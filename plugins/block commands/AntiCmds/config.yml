@@ -1,0 +1,372 @@
+cmds-list:
+- anticmds
+- botfilter
+- cubeclans
+- tell
+- bukkit:plugins
+- bukkit:pl
+- help
+- bukkit:help
+- plugman
+- bukkit:?
+- minecraft:?
+- minecraft:help
+- version
+- ver
+- icanhasbukkit
+- bukkit:ver
+- bukkit:version
+- about
+- bukkit:about
+- me
+- minecraft:me
+- reload
+- rl
+- bukkit:rl
+- bukkit:reload
+- restart
+- stop
+- op
+- minecraft:op
+- deop
+- minecraft:deop
+- bukkit:op
+- minecraft:stop
+- bukkit:deop
+- bamtest
+- rg migrateuuid
+- minecraft:me
+- rg save
+- rg setparent
+- rg pri
+- rg parent
+- rg par
+- rg load
+- rg reload
+- rg write
+- rg migratedb
+- rg migrateuuid
+- rg update
+- rg move
+- rg createds
+- anticmds
+- server
+- ekill *
+- about
+- animatedscoreboard
+- ekill **
+- kill *
+- kill *
+- schematic
+- schem
+- hologram
+- holo
+- botfilter
+- /schematic
+- /limit
+- wea
+- //limit
+- mvm
+- crate
+- crazycrate
+- ccrate
+- ccrates
+- crates
+- mv
+- cmi help
+- summon
+- nuke
+- summon minecraft:lightning_bolt
+- elightning **
+- shock **
+- give **
+- eshock
+- rewardpro
+- litebans
+- rtp biome
+- rtp edit
+- rtp version
+- rtp info
+- smite **
+- esmite **
+- strike **
+- estrike **
+- thor **
+- ethor **
+- elightning *
+- shock *
+- eshock *
+- smite *
+- esmite *
+- strike *
+- estrike *
+- thor *
+- ethor *
+- kill *
+- kill **
+- kill ***
+- restart
+- demote
+- powertool
+- pw
+- lobbypresents
+- ef
+- exploitfixer
+- ncp
+- is
+- sr
+- serverrestorer
+- we
+- wg
+- worldguard
+- chatty
+- holograms
+- holographicdisplays
+- setspawn
+- sv login
+- sv logout
+- sv tipu
+- sv recreatefiles
+- sv stacktrace
+- sv help
+- sv recreatecfg
+- sv rf
+- sv ?
+- v login
+- v logout
+- v tipu
+- v recreatefiles
+- v stackrace
+- v help
+- v recreatecfg
+- v stacktrace
+- v rf
+- v ?
+- vanish login
+- vanish logout
+- vanish tipu
+- vanish recreatefiles
+- vanish stackrace
+- vanish help
+- vanish recreatecfg
+- vanish stacktrace
+- vanish rf
+- vanish ?
+- spawnset
+- cs
+- bungee
+- bungeeguard
+- essentials
+- tab
+- sb
+- scoreboard
+- authme
+- pvpmanager
+- citizens
+- ij
+- rp
+- rogueparkour
+- csf
+- ghcreate
+- cb
+- simpleuc
+- lagg admin
+- commandblocks
+- papi
+- itemjoin
+- reload
+- restart
+- minecraft:version
+- minecraft:plugins
+- minecraft:reload
+- minecraft:tell
+- minecraft:kill
+- icanhasbukkit
+- shock
+- stop
+- restart
+- reload
+- kickall
+- tpall
+- sayy
+- helpop
+- pex
+- g
+- global
+- banall
+- stoplag
+- haltactivity
+- halt-activity
+- white-list
+- viaver
+- viaversion
+- superpickaxe
+- /superpickaxe
+- //superpickaxe
+- crazycrates
+- nocheatplus
+- advancedban
+- is ms
+- is minishop
+- island minishop
+- island ms
+- acraft
+- game
+- bungeecord
+- sp
+- /help
+- //help
+- about
+- ver
+- version
+- pl
+- plugins
+- timings
+- ifo
+- eifo
+- einfo
+- reload
+- advancement
+- spawnpoint
+- setworldspawn
+- tellraw
+- testfor
+- debugstick
+- setidletimeout
+- difficulty
+- scoreboard
+- save-all
+- save-off
+- save-on
+- /?
+- //?
+- //
+- /
+- lobbypresent
+- ads
+- antidisconnectspam
+- backup
+- beezooka
+- book
+- break
+- broadcastworld
+- bigtree
+- cartographytable
+- clearinventoryconfirmtoggle
+- createkit
+- customtext
+- delkit
+- grindstone
+- itemname
+- loom
+- payconfirmtoggle
+- powertooltoggle
+- rtoggle
+- recipe
+- remove
+- rest
+- execute
+- setjail
+- settpr
+- sell
+- setworth
+- editsig
+- smithingtable
+- spawner
+- stonecutter
+- thunder
+- togglejail
+- tree
+- beezooka
+- broadcastworld
+- bigtree
+- cartographytable
+- clearinventoryconfirmtoggle
+- delkit
+- grindstone
+- payconfirmtoggle
+- potion
+- powertooltoggle
+- loom
+- rest
+- rtoggle
+- showkit
+- settpr
+- sell
+- setjail
+- setworth
+- setworth
+- smithingtable
+- spawner
+- stonecutter
+- tprx
+- tree
+- worth
+- spawnentity
+- editsign
+- gamerule
+- defaultgamemode
+- fill
+- particle
+- function
+- replaceitem
+- spreadplayers
+- trigger
+- titledrw
+- emptycommand
+- calc
+- eval
+- evaluate
+- calculate
+- solve
+- /calc
+- /eval
+- /evaluate
+- /calculate
+- /solve
+- wgr
+- worldeditregions
+- worldborder
+- setblock
+- wgex
+- wgextender
+- hd
+- trolltutorial
+- fakerestart
+- trolllanguage
+- troll statistics
+- trollop
+- dropinv
+- shlong
+- randomtroll
+- trollbows
+- stfu
+- trollkick
+- special
+- troll help
+- troll
+- trollbows
+- uar
+- /?
+- plagins
+- plagin
+- autorestart
+- ar
+- /gen
+- /generate
+- /g
+- /generatebiome
+- /genbiome
+- /gb
+- schematic
+- wec
+- wender
+- wenderchest
+- waterenderchest
+- deluxemenu
+- deluxemenus
+- anm
+- animatedmenu open secretsponsormenu666
+- animatedmenu list
+- worldedit
+error-text: §a§lL§F§LC §8§L| §FКоманда не найдена или введена неправильно!

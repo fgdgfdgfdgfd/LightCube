@@ -1,0 +1,105 @@
+# en_US translation by Esophose
+# Plugin Message Prefix
+prefix: '§a§lL§F§LC§7§l: '
+
+# Currency
+currency-singular: лайт
+currency-plural: лайтов
+currency-separator: ','
+
+# Misc
+no-permission: '&fУ вас недостаточно прав'
+no-console: '&fЭта команду вводить через игру'
+invalid-amount: '&fСумма должна быть целым положительным числом'
+unknown-player: '&fИгрок не найден'
+unknown-command: '&fКоманда не существует'
+votifier-voted: '&fСпасибо за голосование за &a&l%service% &a&lλ%amount% &fлайтов добавлено вам'
+
+# Base Command Message
+base-command-color: '&a&l'
+base-command-help: '&fИспользуйте: &a&l/lights help &f- чтобы узнать информацию'
+
+# Help Command
+command-help-description: '&8 - &a&l/lights help &f- Информация о командах'
+command-help-title: '&fКоманды плагина:'
+
+# Give Command
+command-give-description: '&8 - &a&l/lights give &f- Выдать лайты игроку'
+command-give-usage: '&fИспользуйте: &a&l/lights give &f(&a&lИгрок&f) &f(&a&lКоличество&f)'
+command-give-success: '&fВы зачислили игроку &a%player% &aλ%amount% &f%currency%.'
+command-give-received: '&fНа ваш баланс зачислено &aλ%amount% &f%currency%.'
+
+# Give All Command
+command-giveall-description: '&8 - &a&l/lights giveall &f- Выдать всем лайты'
+command-giveall-usage: '&fИспользуйте: &a&l/lights giveall &f(&a&lКоличество&f)'
+command-giveall-success: '&fВсем было выдано &aλ%amount% &f%currency%'
+
+# Take Command
+command-take-description: '&8 - &a&l/lights take &f- Забрать лайты'
+command-take-usage: '&fИспользуйте: &a&l/lights take &f(&a&lИгрок&f) &f(&a&lКоличество&f)'
+command-take-success: '&fВы забрали &a&lλ%amount% &f%currency% &fу игрока &a&l%player%'
+command-take-lacking-funds: '&fУ игрока &a&l%player% &fнет столько лайтов'
+
+# Look Command
+command-look-description: '&8 - &a&l/lights balance &f- Показать баланс игрока'
+command-look-usage: '&fИспользуйте: &a&l/lights balance &f(&a&lИгрок&f)'
+command-look-success: '&fИгрок &a&l%player% &fимеет &a&lλ%amount% &f%currency%'
+
+# Pay Command
+command-pay-description: '&8 - &a&l/lights pay &f- Передать лайты'
+command-pay-usage: '&fИспользуйте: &a&l/lights pay &f(&a&lИгрок&f) &f(&a&lКоличество&f)'
+command-pay-sent: '&fВы передали игроку &a&l%player% λ%amount% &f%currency%'
+command-pay-received: '&fВы получили &a&lλ%amount% &f%currency% &fот &a&l%player%'
+command-pay-lacking-funds: '&fУ вас недостаточно лайтов'
+
+# Set Command
+command-set-description: '&8 - &a&l/lights set &f- Установить лайты'
+command-set-usage: '&fИспользуйте: &a&l/lights set &f(&a&lИгрок&f) &f(&a&lКоличество&f)'
+command-set-success: '&fУстановлено &a&lλ%amount% %currency% &fигроку &a&l%player%'
+
+# Reset Command
+command-reset-description: '&8 - &a&l/lights reset &f- Сбросить лайты'
+command-reset-usage: '&fИспользуйте: &a&l/lights reset &f(&a&lИгрок&f)'
+command-reset-success: '&fИгроку &a&l%player% &fсброшены лайты'
+
+# Me Command
+command-me-description: '&8 - &a&l/lights me &f- Показать свой баланс'
+command-me-usage: '&fИспользуйте: &a&l/lights me'
+command-me-success: '&fВаш баланс &a&lλ%amount% &f%currency%'
+
+# Lead Command
+command-lead-description: '&8 - &a&l/lights lead &f- Показать топ по лайтам'
+command-lead-usage: '&fИспользуйте: &a&l/lights lead &f(&a&lNext&f/&a&lPrev&f/&a&l#&f)'
+command-lead-title: '&fТоп по лайтам &f(&a&l%page%&f/&a&l%pages%&f)'
+command-lead-entry: '&a&l%position%&f. &a&l%player% &f- &a&lλ%amount% %currency%'
+
+# Broadcast Command
+command-broadcast-description: '&8 - &a&l/lights broadcast &f- Показать всем баланс игрока'
+command-broadcast-usage: '&fИспользуйте: &a&l/lights broadcast &f(&a&lИгрок&f)'
+command-broadcast-message: '&fБаланс игрока &a%player% &fсоставляет: &aλ%amount% &f%currency%'
+
+# Reload Command
+command-reload-description: '&8 - &a&l/lights reload &f- Перезагрузить плагин'
+command-reload-usage: '&fИспользуйте: &a&l/lights reload'
+command-reload-success: '&fПлагин перезагружен'
+
+# Export Command
+command-export-description: '&8 - &a&l/lights export &f- Экспортировать в storage.yml'
+command-export-usage: '&fИспользуйте: &a&l/lights export'
+command-export-success: '&fДанные сохранены в storage.yml'
+command-export-warning: '&fФайл уже существует если вы хотите заменить пишите &a&l/lights export confirm'
+
+# Import Command
+command-import-description: '&8 - &a&l/lights import &f- Импортировать данные из storage.yml'
+command-import-usage: '&fИспользуйте: &a&l/lights import'
+command-import-success: '&fДанные были импортированы из storage.yml.'
+command-import-no-backup: '&fФайла storage.yml не существует'
+command-import-warning: '&fЭта операция удалит все данные из активной данные и будет заменена из storage.yml &fЕсли вы уверены пропишите &a&l/lights import confirm'
+
+# Convert Command
+command-convert-description: '&8 - &a&l/lights convert &f- Загрузить данные из другого плагина'
+command-convert-usage: '&fИспользуйте: &a&l/lights convert &f(&a&lПлагин&f)'
+command-convert-invalid: '&fПлагин &a&l%plugin% &fэто не название корентируемой валюты'
+command-convert-success: '&fДанные валюты из плагина &a&l%plugin% &fуспешно передались'
+command-convert-failure: '&fПроизошла ошибка напишите разработчику плагина &a&lPlayerPoints'
+command-convert-warning: '&fЭта операция удалит все данные из плагина PlayerPoints &fЕсли вы уверены пропишите &a&l/lights convert %plugin% confirm'

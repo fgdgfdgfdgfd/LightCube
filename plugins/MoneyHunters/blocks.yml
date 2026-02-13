@@ -1,0 +1,26 @@
+List:
+  COAL_ORE:
+    Enabled: true
+    MinMoney: 0.0
+    MaxMoney: 1.0
+    Chance: 100.0
+  IRON_ORE:
+    Enabled: true
+    MinMoney: 19.0
+    MaxMoney: 27.0
+    Chance: 100.0
+  GOLD_ORE:
+    Enabled: true
+    MinMoney: 21.0
+    MaxMoney: 31.0
+    Chance: 100.0
+  DIAMOND_ORE:
+    Enabled: true
+    MinMoney: 32.0
+    MaxMoney: 47.0
+    Chance: 100.0
+  EMERALD_ORE:
+    Enabled: true
+    MinMoney: 52.0
+    MaxMoney: 78.0
+    Chance: 100.0

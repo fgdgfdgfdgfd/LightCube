@@ -1,0 +1,447 @@
+menu_title: '&a&l↯ &0&lЛесоруб'
+open_command: minehype_quest.wooder
+size: 54
+open_requirement:
+  requirements:
+    permission:
+      type: has permission
+      permission: wooder.quests
+      deny_commands:
+        - '[message] &a&lL&F&LC&7&L: &fСначала выполните предыдущие квесты!'
+items:
+  # квест 1
+  'quest_1_no':
+    material: LOG
+    slot: 20
+    priority: 2
+    display_name: '&f&L◈ &a&LП&a&LЕРВЫЙ &a&LК&a&LВЕСТ'
+    lore:
+    - ''
+    - '&a&L ┏ &fВам нужно сломать &a100 &fдуба'
+    - '&a&L ┗ &fПрогресс: &a%statistic_mine_block:LOG%&8/&a100'
+    - ''
+    - '&a&L ┏ &fНаграды:'
+    - '&a&L ┗ &a150 λлайтов'
+    - ''
+    - '§8 ▸ &a§nНажмите§f, чтобы сдать'
+    left_click_requirement:
+      requirements:
+        quest_check:
+          type: javascript
+          expression: '%statistic_mine_block:LOG% >= 100'
+          deny_commands:
+          - '[sound] BLOCK_LEVER_CLICK'
+    left_click_commands:
+      - '[sound] ENTITY_PLAYER_LEVELUP'
+      - '[console] lp user %player_name% permission set wooder.quest.2'
+      - '[console] lp user %player_name% permission set wooder.quest.3.no'
+      - '[console] p give %player_name% 150'
+      - '[message] &a&lL&F&LC&7&L: &fВы &aуспешно &fвыполнили этот квест!'
+      - '[refresh]'
+  'quest_1_yes':
+    material: LOG
+    slot: 20
+    priority: 1
+    display_name: '&f&L◈ &a&LП&a&LЕРВЫЙ &a&LК&a&LВЕСТ &8(&aВыполнен&8)'
+    lore:
+    - ''
+    - '&a&L ┏ &fВам нужно сломать &a100 &fдуба'
+    - '&a&L ┗ &fПрогресс: &a100&8/&a100'
+    - ''
+    - '&a&L ┏ &fНаграды:'
+    - '&a&L ┗ &a150 λлайтов'
+    - ''
+    - '§8 ▸ &c§nОшибка§f, квест выполнен'
+    view_requirement:
+      requirements:
+        complete:
+         type: has permission
+         permission: 'wooder.quest.2'
+    left_click_commands:
+      - '[sound] ENTITY_PLAYER_LEVELUP'
+      - '[message] &a&lL&F&LC&7&L: &fКвест уже выполнен'
+      - '[refresh]'
+
+  # квест 2
+  'quest_2_no1':
+    material: BARRIER
+    slot: 21
+    priority: 5
+    display_name: '&f&L◈ &c&lНЕДОСТУПНО'
+    lore:
+    - ''
+    - '&a&L ┏ &fДля начала выполните'
+    - '&a&L ┗ &fпредыдущие задания'
+    - ''
+  'quest_2_no':
+    material: LOG
+    slot: 21
+    priority: 4
+    display_name: '&f&L◈ &a&LВ&a&LТОРОЙ &a&LК&a&LВЕСТ'
+    lore:
+    - ''
+    - '&a&L ┏ &fВам нужно сломать &a300 &fдуба'
+    - '&a&L ┗ &fПрогресс: &a%statistic_mine_block:LOG%&8/&a300'
+    - ''
+    - '&a&L ┏ &fНаграды:'
+    - '&a&L ┗ &6&lМЕЧ АХИЛЕСА'
+    - ''
+    - '§8 ▸ &a§nНажмите§f, чтобы сдать'
+    view_requirement:
+      requirements:
+        complete:
+         type: has permission
+         permission: 'wooder.quest.3.no'
+    left_click_requirement:
+      requirements:
+        quest_check:
+          type: javascript
+          expression: '%statistic_mine_block:LOG% >= 300'
+          deny_commands:
+          - '[sound] BLOCK_LEVER_CLICK'
+    left_click_commands:
+      - '[sound] ENTITY_PLAYER_LEVELUP'
+      - '[console] lp user %player_name% permission unset wooder.quest.3.no'
+      - '[console] lp user %player_name% permission set wooder.quest.3.yes'
+      - '[console] lp user %player_name% permission set wooder.quest.4.no'
+      - '[console] give %player_name% DIAMOND_SWORD 1 0 {ench:[{id:16,lvl:7},{id:20,lvl:2},{id:22,lvl:3},{id:34,lvl:3}],display:{Name:"§6§lМЕЧ АХИЛЕСА"}}'
+      - '[message] &a&lL&F&LC&7&L: &fВы &aуспешно &fвыполнили этот квест!'
+      - '[refresh]'
+  'quest_2_yes':
+    material: LOG
+    slot: 21
+    priority: 3
+    display_name: '&f&L◈ &a&LВ&a&LТОРОЙ &a&LК&a&LВЕСТ &8(&aВыполнен&8)'
+    lore:
+    - ''
+    - '&a&L ┏ &fВам нужно сломать &a300 &fдуба'
+    - '&a&L ┗ &fПрогресс: &a300&8/&a300'
+    - ''
+    - '&a&L ┏ &fНаграды:'
+    - '&a&L ┗ &6&lМЕЧ АХИЛЕСА'
+    - ''
+    - '§8 ▸ &c§nОшибка§f, квест выполнен'
+    view_requirement:
+      requirements:
+        complete:
+         type: has permission
+         permission: 'wooder.quest.3.yes'
+    left_click_commands:
+      - '[sound] ENTITY_PLAYER_LEVELUP'
+      - '[message] &a&lL&F&LC&7&L: &fКвест уже выполнен'
+      - '[refresh]'
+  # квест 3
+  'quest_3_no1':
+    material: BARRIER
+    slot: 22
+    priority: 5
+    display_name: '&f&L◈ &c&lНЕДОСТУПНО'
+    lore:
+    - ''
+    - '&a&L ┏ &fДля начала выполните'
+    - '&a&L ┗ &fпредыдущие задания'
+    - ''
+  'quest_3_no':
+    material: LOG
+    slot: 22
+    priority: 4
+    display_name: '&f&L◈ &a&LТ&a&LРЕТИЙ &a&LК&a&LВЕСТ'
+    lore:
+    - ''
+    - '&a&L ┏ &fВам нужно сломать &a1000 &fдуба'
+    - '&a&L ┗ &fПрогресс: &a%statistic_mine_block:LOG%&8/&a1000'
+    - ''
+    - '&a&L ┏ &fНаграды:'
+    - '&a&L ┗ &a300 λлайтов'
+    - ''
+    - '§8 ▸ &a§nНажмите§f, чтобы сдать'
+    view_requirement:
+      requirements:
+        complete:
+         type: has permission
+         permission: 'wooder.quest.4.no'
+    left_click_requirement:
+      requirements:
+        quest_check:
+          type: javascript
+          expression: '%statistic_mine_block:LOG% >= 1000'
+          deny_commands:
+          - '[sound] BLOCK_LEVER_CLICK'
+    left_click_commands:
+      - '[sound] ENTITY_PLAYER_LEVELUP'
+      - '[console] lp user %player_name% permission unset wooder.quest.4.no'
+      - '[console] lp user %player_name% permission set wooder.quest.4.yes'
+      - '[console] lp user %player_name% permission set wooder.quest.5.no'
+      - '[console] p give %player_name% 300'
+      - '[message] &a&lL&F&LC&7&L: &fВы &aуспешно &fвыполнили этот квест!'
+      - '[refresh]'
+  'quest_3_yes':
+    material: LOG
+    slot: 22
+    priority: 3
+    display_name: '&f&L◈ &a&LТ&a&LРЕТИЙ &a&LК&a&LВЕСТ &8(&aВыполнен&8)'
+    lore:
+    - ''
+    - '&a&L ┏ &fВам нужно сломать &a1000 &fдуба'
+    - '&a&L ┗ &fПрогресс: &a1000&8/&a1000'
+    - ''
+    - '&a&L ┏ &fНаграды:'
+    - '&a&L ┣ &a300 λлайтов'
+    - ''
+    - '§8 ▸ &c§nОшибка§f, квест выполнен'
+    view_requirement:
+      requirements:
+        complete:
+         type: has permission
+         permission: 'wooder.quest.4.yes'
+    left_click_commands:
+      - '[sound] ENTITY_PLAYER_LEVELUP'
+      - '[message] &a&lL&F&LC&7&L: &fКвест уже выполнен'
+      - '[refresh]'
+  # квест 4
+  'quest_4_no1':
+    material: BARRIER
+    slot: 23
+    priority: 5
+    display_name: '&f&L◈ &c&lНЕДОСТУПНО'
+    lore:
+    - ''
+    - '&a&L ┏ &fДля начала выполните'
+    - '&a&L ┗ &fпредыдущие задания'
+    - ''
+  'quest_4_no':
+    material: LOG_2
+    slot: 23
+    priority: 4
+    display_name: '&f&L◈ &a&LЧ&a&LЕТВЁРТЫЙ &a&LК&a&LВЕСТ'
+    lore:
+    - ''
+    - '&a&L ┏ &fВам нужно сломать &a1000 &fакации'
+    - '&a&L ┗ &fПрогресс: &a%statistic_mine_block:LOG_2%&8/&a1000'
+    - ''
+    - '&a&L ┏ &fНаграды:'
+    - '&a&L ┗ &a1 мега кейс с лайтами'
+    - ''
+    - '§8 ▸ &a§nНажмите§f, чтобы сдать'
+    view_requirement:
+      requirements:
+        complete:
+         type: has permission
+         permission: 'wooder.quest.5.no'
+    left_click_requirement:
+      requirements:
+        quest_check:
+          type: javascript
+          expression: '%statistic_mine_block:LOG_2% >= 1000'
+          deny_commands:
+          - '[sound] BLOCK_LEVER_CLICK'
+    left_click_commands:
+      - '[sound] ENTITY_PLAYER_LEVELUP'
+      - '[console] lp user %player_name% permission unset wooder.quest.5.no'
+      - '[console] lp user %player_name% permission set wooder.quest.5.yes'
+      - '[console] lp user %player_name% permission set wooder.quest.6.no'
+      - '[console] cases give %player_name% megacaserub 1'
+      - '[message] &a&lL&F&LC&7&L: &fВы &aуспешно &fвыполнили этот квест!'
+      - '[refresh]'
+  'quest_4_yes':
+    material: LOG_2
+    slot: 23
+    priority: 3
+    display_name: '&f&L◈ &a&LЧ&a&LЕТВЁРТЫЙ &a&LК&a&LВЕСТ &8(&aВыполнен&8)'
+    lore:
+    - ''
+    - '&a&L ┏ &fВам нужно сломать &a1000 &fакации'
+    - '&a&L ┗ &fПрогресс: &a1000&8/&a1000'
+    - ''
+    - '&a&L ┏ &fНаграды:'
+    - '&a&L ┗ &a1 мега кейс с лайтами'
+    - ''
+    - '§8 ▸ &c§nОшибка§f, квест выполнен'
+    view_requirement:
+      requirements:
+        complete:
+         type: has permission
+         permission: 'wooder.quest.5.yes'
+    left_click_commands:
+      - '[sound] ENTITY_PLAYER_LEVELUP'
+      - '[message] &a&lL&F&LC&7&L: &fКвест уже выполнен'
+      - '[refresh]'
+  # квест 5
+  'quest_5_no1':
+    material: BARRIER
+    slot: 24
+    priority: 5
+    display_name: '&f&L◈ &c&lНЕДОСТУПНО'
+    lore:
+    - ''
+    - '&a&L ┏ &fДля начала выполните'
+    - '&a&L ┗ &fпредыдущие задания'
+    - ''
+  'quest_5_no':
+    material: LOG_2
+    slot: 24
+    priority: 4
+    display_name: '&f&L◈ &a&LП&a&LЯТЫЙ &a&LК&a&LВЕСТ'
+    lore:
+    - ''
+    - '&a&L ┏ &fВам нужно сломать &a5000 &fакации'
+    - '&a&L ┗ &fПрогресс: &a%statistic_mine_block:LOG_2%&8/&a5000'
+    - ''
+    - '&a&L ┏ &fНаграды:'
+    - '&a&L ┗ &a500 λлайтов'
+    - ''
+    - '§8 ▸ &a§nНажмите§f, чтобы сдать'
+    view_requirement:
+      requirements:
+        complete:
+         type: has permission
+         permission: 'wooder.quest.6.no'
+    left_click_requirement:
+      requirements:
+        quest_check:
+          type: javascript
+          expression: '%statistic_mine_block:LOG_2% >= 5000'
+          deny_commands:
+          - '[sound] BLOCK_LEVER_CLICK'
+    left_click_commands:
+      - '[sound] ENTITY_PLAYER_LEVELUP'
+      - '[console] lp user %player_name% permission unset wooder.quest.6.no'
+      - '[console] lp user %player_name% permission set wooder.quest.6.yes'
+      - '[console] lp user %player_name% permission set wooder.quest.5.no'
+      - '[console] lp user %player_name% permission set wooder.quest.prize.no'
+      - '[console] money give %player_name% 15000'
+      - '[console] p give %player_name% 500'
+      - '[message] &a&lL&F&LC&7&L: &fВы &aуспешно &fвыполнили этот квест!'
+      - '[refresh]'
+  'quest_5_yes':
+    material: LOG_2
+    slot: 24
+    priority: 3
+    display_name: '&f&L◈ &a&LП&a&LЯТЫЙ &a&LК&a&LВЕСТ &8(&aВыполнен&8)'
+    lore:
+    - ''
+    - '&a&L ┏ &fВам нужно сломать &a5000 &fакации'
+    - '&a&L ┗ &fПрогресс: &a5000&8/&a5000'
+    - ''
+    - '&a&L ┏ &fНаграды:'
+    - '&a&L ┣ &a500 λлайтов'
+    - ''
+    - '§8 ▸ &c§nОшибка§f, квест выполнен'
+    view_requirement:
+      requirements:
+        complete:
+         type: has permission
+         permission: 'wooder.quest.6.yes'
+    left_click_commands:
+      - '[sound] ENTITY_PLAYER_LEVELUP'
+      - '[message] &a&lL&F&LC&7&L: &fКвест уже выполнен'
+      - '[refresh]'
+  # приз
+  'quest_prize_no':
+    material: basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvODBkODQxNGNmY2JiZGZkYjM4M2E4YjNmMzFkMjg5MTQ2ZjM4NjcyZDU3NGUxNTQyOTZlMTEwYWFkOWUxMTQyOCJ9fX0=
+    slot: 31
+    priority: 4
+    display_name: '&f&L◈ &a&LЗ&a&LАВЕРШИТЬ &a&LК&a&LАМПАНИЮ'
+    lore:  
+    - ''
+    - '&a&L ┏ &fСпасибо, что прошёл эту кампанию.'
+    - '&a&L ┗ &fЗдесь ты можешь забрать награду!'
+    - ''
+    - '§8 ▸ &c§nНажмите§f, чтобы завершить'
+    view_requirement:
+      requirements:
+        complete:
+         type: has permission
+         permission: 'wooder.quest.prize.no'
+    left_click_commands:
+      - '[sound] ENTITY_PLAYER_LEVELUP'
+      - '[console] title %player_name% title {"text":"۩ Кампания успешно пройдена!","color":"green"}'
+      - '[console] adodvarrows give %player_name% TELEPORT 16'
+      - '[console] adodvarrows give %player_name% TELEPORT 32'
+      - '[console] customitems give %player_name% rune-1'
+      - '[console] money give %player_name% 30000'
+      - '[console] lp user %player_name% permission unset wooder.quest.prize.no'
+      - '[console] lp user %player_name% permission set wooder.quest.prize.yes'
+      - '[console] p give %player_name% 200'
+      - '[message] &a&lL&F&LC&7&L: &fВы &aуспешно &fвыполнили этот квест!'
+      - '[refresh]'
+      - '[close]'
+  'quest_prize_yes':
+    material: basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvODBkODQxNGNmY2JiZGZkYjM4M2E4YjNmMzFkMjg5MTQ2ZjM4NjcyZDU3NGUxNTQyOTZlMTEwYWFkOWUxMTQyOCJ9fX0=
+    slot: 31
+    priority: 5
+    display_name: '&f&L◈ &c&lНЕДОСТУПНО'
+    lore:
+    - ''
+    - '&a&L ┏ &fСначала выполни последний'
+    - '&a&L ┗ &fквест в этой кампании!'
+    - ''
+    left_click_commands:
+      - '[message] &a&lL&F&LC&7&L: &fВыполни последнее задание!'
+      - '[refresh]'
+  'quest_prize_vsal':
+    material: barrier
+    slot: 31
+    view_requirement:
+      requirements:
+        complete:
+         type: has permission
+         permission: 'wooder.quest.prize.yes'
+    priority: 3
+    display_name: '&f&L◈ &a&LЗ&a&LАВЕРШИТЬ &a&LК&a&LАМПАНИЮ &8(&aНаграда получена&8)'
+    lore:
+    - ''
+    - '&a&L ┏ &fСпасибо, что прошёл эту кампанию.'
+    - '&a&L ┗ &fМожешь приступить к кампании шахтёра!'
+    - ''
+    - '§8 ▸ &c§nОшибка§f, вы уже завершили кампанию'
+    left_click_commands:
+      - '[refresh]'
+#################################### FOOTER ####################################
+  "back":
+    material: spectral_arrow
+    display_name: "&a&LВЕРНУТЬСЯ НАЗАД"
+    lore: 
+      - "&a&L↳ &fНажмите, чтобы вернуться назад"
+    priority: 1
+    slot: 49
+    left_click_commands:
+    - "[player] quest1"
+    right_click_commands:
+    - "[player] quest1"
+  'HoweShop1':
+    material: stained_glass_pane
+    data: 5
+    display_name: '&3'
+    priority: 2
+    slots:
+    - 0
+    - 1
+    - 9
+    - 7
+    - 8
+    - 17
+    - 36
+    - 45
+    - 46
+    - 53
+    - 52
+    - 44
+  'HoweShop21':
+    material: stained_glass_pane
+    data: 0
+    display_name: '&3'
+    priority: 2
+    slots:
+    - 2
+    - 10
+    - 16
+    - 26
+    - 6
+    - 18
+    - 27
+    - 37
+    - 47
+    - 51
+    - 43
+    - 35

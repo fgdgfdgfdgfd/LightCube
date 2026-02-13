@@ -1,0 +1,412 @@
+price: 3200
+buy: "&a&lL&F&LC&7&L: &FВы успешно стакнули зелья! С вас было снято &a$3200"
+menu:
+  displayname: '&8&lАЛХИМИК ∫ СТАКНУТЬ ЗЕЛЬЯ'
+  size: 6
+  firstItem:
+    slot: 19
+  secondItem:
+    slot: 20
+  thirdItem:
+    slot: 21
+  fourthItem:
+    slot: 22
+  resultItem:
+    slot: 24
+  moneyItem:
+  items:
+    1:
+      material: STAINED_GLASS_PANE
+      displayname: '&r'
+      lore:
+        - '&8'
+      amount: 1
+      data: 5
+      slot: 0
+    2:
+      material: STAINED_GLASS_PANE
+      displayname: '&r'
+      lore:
+        - '&8'
+      amount: 1
+      data: 5
+      slot: 1
+    3:
+      material: STAINED_GLASS_PANE
+      displayname: '&r'
+      lore:
+        - '&8'
+      amount: 1
+      data: 5
+      slot: 2
+    4:
+      material: STAINED_GLASS_PANE
+      displayname: '&r'
+      lore:
+        - '&8'
+      amount: 1
+      data: 5
+      slot: 3
+    5:
+      material: STAINED_GLASS_PANE
+      displayname: '&r'
+      lore:
+        - '&8'
+      amount: 1
+      data: 5
+      slot: 4
+    6:
+      material: STAINED_GLASS_PANE
+      displayname: '&r'
+      lore:
+        - '&8'
+      amount: 1
+      data: 5
+      slot: 5
+    7:
+      material: STAINED_GLASS_PANE
+      displayname: '&r'
+      lore:
+        - '&8'
+      amount: 1
+      data: 5
+      slot: 6
+    8:
+      material: STAINED_GLASS_PANE
+      displayname: '&r'
+      lore:
+        - '&8'
+      amount: 1
+      data: 5
+      slot: 7
+    9:
+      material: STAINED_GLASS_PANE
+      displayname: '&r'
+      lore:
+        - '&8'
+      amount: 1
+      data: 5
+      slot: 8
+    10:
+      material: STAINED_GLASS_PANE
+      displayname: '&r'
+      lore:
+        - '&8'
+      amount: 1
+      data: 5
+      slot: 9
+    11:
+      material: STAINED_GLASS_PANE
+      displayname: '&r'
+      lore:
+        - '&8'
+      amount: 1
+      data: 5
+      slot: 17
+    12:
+      material: STAINED_GLASS_PANE
+      displayname: '&r'
+      lore:
+        - '&8'
+      amount: 1
+      data: 5
+      slot: 18
+    13:
+      material: STAINED_GLASS_PANE
+      displayname: '&r'
+      lore:
+        - '&8'
+      amount: 1
+      data: 5
+      slot: 26
+    14:
+      material: STAINED_GLASS_PANE
+      displayname: '&r'
+      lore:
+        - '&8'
+      amount: 1
+      data: 5
+      slot: 27
+    15:
+      material: STAINED_GLASS_PANE
+      displayname: '&r'
+      lore:
+        - '&8'
+      amount: 1
+      data: 5
+      slot: 35
+    16:
+      material: STAINED_GLASS_PANE
+      displayname: '&r'
+      lore:
+        - '&8'
+      amount: 1
+      data: 5
+      slot: 36
+    17:
+      material: STAINED_GLASS_PANE
+      displayname: '&r'
+      lore:
+        - '&8'
+      amount: 1
+      data: 5
+      slot: 44
+    18:
+      material: STAINED_GLASS_PANE
+      displayname: '&r'
+      lore:
+        - '&8'
+      amount: 1
+      data: 5
+      slot: 45
+    19:
+      material: STAINED_GLASS_PANE
+      displayname: '&r'
+      lore:
+        - '&8'
+      amount: 1
+      data: 5
+      slot: 46
+    20:
+      material: STAINED_GLASS_PANE
+      displayname: '&r'
+      lore:
+        - '&8'
+      amount: 1
+      data: 5
+      slot: 47
+    21:
+      material: STAINED_GLASS_PANE
+      displayname: '&r'
+      lore:
+        - '&8'
+      amount: 1
+      data: 5
+      slot: 51
+    22:
+      material: STAINED_GLASS_PANE
+      displayname: '&r'
+      lore:
+        - '&8'
+      amount: 1
+      data: 5
+      slot: 52
+    23:
+      material: STAINED_GLASS_PANE
+      displayname: '&r'
+      lore:
+        - '&8'
+      amount: 1
+      data: 5
+      slot: 53
+    24:
+      material: STAINED_GLASS_PANE
+      displayname: '&r'
+      lore:
+        - '&8'
+      amount: 1
+      data: 5
+      slot: 39
+    25:
+      material: STAINED_GLASS_PANE
+      displayname: '&r'
+      lore:
+        - '&8'
+      amount: 1
+      data: 5
+      slot: 40
+    26:
+      material: STAINED_GLASS_PANE
+      displayname: '&r'
+      lore:
+        - '&8'
+      amount: 1
+      data: 5
+      slot: 41
+    paper1:
+      material: STAINED_GLASS_PANE
+      displayname: '&r'
+      lore:
+        - '&8'
+      amount: 1
+      slot: 48
+      data: 5
+    paper2:
+      material: BOOK
+      displayname: '&a&l&nИНФОРМАЦИЯ'
+      lore:
+      - '&r'
+      - '&a◽ &fДля того, чтобы стакнуть зелья'
+      - '&a◽ &fВы должны иметь на балансе &a$3200'
+      - '&r'
+      amount: 1
+      data: 5
+      slot: 49
+    paper3:
+      material: STAINED_GLASS_PANE
+      displayname: '&r'
+      lore:
+        - '&8'
+      amount: 1
+      slot: 50
+      data: 5
+    selected1:
+      material: STAINED_GLASS_PANE
+      displayname: '&r'
+      lore:
+        - '&8'
+      amount: 1
+      data: 0
+      slot: 10
+    selected2:
+      material: STAINED_GLASS_PANE
+      displayname: '&r'
+      lore:
+        - '&8'
+      amount: 1
+      data: 0
+      slot: 11
+    selected3:
+      material: STAINED_GLASS_PANE
+      displayname: '&r'
+      lore:
+        - '&8'
+      amount: 1
+      data: 0
+      slot: 12
+    selected4:
+      material: STAINED_GLASS_PANE
+      displayname: '&r'
+      lore:
+        - '&8'
+      amount: 1
+      data: 0
+      slot: 13
+    selected5:
+      material: STAINED_GLASS_PANE
+      displayname: '&r'
+      lore:
+        - '&8'
+      amount: 1
+      data: 0
+      slot: 14
+    selected6:
+      material: STAINED_GLASS_PANE
+      displayname: '&r'
+      lore:
+        - '&8'
+      amount: 1
+      data: 0
+      slot: 15
+    selected7:
+      material: STAINED_GLASS_PANE
+      displayname: '&r'
+      lore:
+        - '&8'
+      amount: 1
+      data: 0
+      slot: 16
+    selected8:
+      material: STAINED_GLASS_PANE
+      displayname: '&r'
+      lore:
+        - '&8'
+      amount: 1
+      data: 0
+      slot: 23
+    selected9:
+      material: STAINED_GLASS_PANE
+      displayname: '&r'
+      lore:
+        - '&8'
+      amount: 1
+      data: 0
+      slot: 25
+    selected10:
+      material: STAINED_GLASS_PANE
+      displayname: '&r'
+      lore:
+        - '&8'
+      amount: 1
+      data: 0
+      slot: 28
+    selected11:
+      material: STAINED_GLASS_PANE
+      displayname: '&r'
+      lore:
+        - '&8'
+      amount: 1
+      data: 0
+      slot: 29
+    selected12:
+      material: STAINED_GLASS_PANE
+      displayname: '&r'
+      lore:
+        - '&8'
+      amount: 1
+      data: 0
+      slot: 30
+    selected13:
+      material: STAINED_GLASS_PANE
+      displayname: '&r'
+      lore:
+        - '&8'
+      amount: 1
+      data: 0
+      slot: 31
+    selected14:
+      material: STAINED_GLASS_PANE
+      displayname: '&r'
+      lore:
+        - '&8'
+      amount: 1
+      data: 0
+      slot: 32
+    selected15:
+      material: STAINED_GLASS_PANE
+      displayname: '&r'
+      lore:
+        - '&8'
+      amount: 1
+      data: 0
+      slot: 33
+    selected16:
+      material: STAINED_GLASS_PANE
+      displayname: '&r'
+      lore:
+        - '&8'
+      amount: 1
+      data: 0
+      slot: 34
+    selected17:
+      material: STAINED_GLASS_PANE
+      displayname: '&r'
+      lore:
+        - '&8'
+      amount: 1
+      data: 0
+      slot: 37
+    selected18:
+      material: STAINED_GLASS_PANE
+      displayname: '&r'
+      lore:
+        - '&8'
+      amount: 1
+      data: 0
+      slot: 38
+    selected19:
+      material: STAINED_GLASS_PANE
+      displayname: '&r'
+      lore:
+        - '&8'
+      amount: 1
+      data: 0
+      slot: 42
+    selected20:
+      material: STAINED_GLASS_PANE
+      displayname: '&r'
+      lore:
+        - '&8'
+      amount: 1
+      data: 0
+      slot: 43

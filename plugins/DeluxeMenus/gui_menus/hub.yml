@@ -1,0 +1,58 @@
+menu_title: '&8&nПереход в лобби'
+open_command:
+  - hub
+  - lobby
+size: 45
+items:
+  'glass':
+    material: stained_glass_pane
+    display_name: '&5'
+    data: 5
+    slots:
+    - 1
+    - 2
+    - 3
+    - 4
+    - 5
+    - 6
+    - 7
+    - 37
+    - 38
+    - 39
+    - 40
+    - 41
+    - 42
+    - 43
+  'glass1':
+    material: stained_glass_pane
+    display_name: '&9'
+    data: 0
+    slots:
+    - 0
+    - 8
+    - 36
+    - 44
+  'hub_123':
+    material: basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvOWQzNzM0NzI0ZDVjNWFlMTY1OTI0MWYzYTNjZWVhZjJhNjVhZTczYjQ5Y2RjNTA0YWY5NWVmZDk1YWFhNGQ2YyJ9fX0=
+    data: 3
+    slot: 22
+    priority: 10
+    hide_attributes: true
+    display_name: '&c&lПЕРЕЙТИ В ХАБ'
+    lore:  
+    - ''
+    - '&a╔ &aНажмите&f, для того чтобы'    
+    - '&a╚ &fПерейти в &aлобби'
+    - '' 
+    view_requirement:
+      requirements:
+        vanila_online:
+          type: '<'
+          input: '%bungee_hub-1%'
+          output: '180'
+    left_click_commands:
+    - '[connect] hub'
+    - '[close]'
+    right_click_commands:
+    - '[connect] hub'
+    - '[close]'

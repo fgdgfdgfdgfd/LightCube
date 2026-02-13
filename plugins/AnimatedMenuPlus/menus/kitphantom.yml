@@ -1,0 +1,194 @@
+Enable: yes
+Menu-Name: '§8§nНабор'
+Rows: 6
+Command: 'kitphantom'
+Items:
+- Slot: 12
+  Material: 276
+  NAME: ''
+  # Hide-Flags: unbreakable, attributes
+  enchantments:
+  - damage_all:5
+  - fire_aspect:2
+  - looting:3
+  - durability:3
+- Slot: 13
+  Material: BOW
+  NAME: ''
+  enchantments:
+  - power:5
+  - durability:3
+  - infinity:1
+  - flame:1
+- Slot: 14
+  Material: arrow:64
+  NAME: ''
+- Slot: 15
+  Material: SHIELD
+  NAME: ''
+  # Hide-Flags: unbreakable, attributes
+  enchantments:
+  - durability:1
+- Slot: 16
+  Material: 279
+  NAME: ''
+  # Hide-Flags: unbreakable, attributes
+  enchantments:
+  - damage_all:4
+  - efficiency:5
+  - durability:2
+  - looting:1
+- Slot: 20
+  Material: 278
+  NAME: ''
+  enchantments:
+  - efficiency:5
+  - durability:2
+- Slot: 21
+  Material: 277
+  NAME: ''
+  enchantments:
+  - efficiency:5
+  - durability:2
+- Slot: 22
+  Material: 310
+  NAME: ''
+  enchantments:
+  - protection:4
+  - durability:3
+  - water_worker:1
+  - respiration:3
+- Slot: 23
+  Material: 311
+  NAME: ''
+  enchantments:
+  - protection:4
+  - durability:3
+  - water_worker:1
+  - respiration:3
+- Slot: 24
+  Material: 312
+  NAME: ''
+  enchantments:
+  - protection:4
+  - durability:3
+  - protection_explosions:1
+  - fire_protection:2
+  - protection_projectile:2
+- Slot: 25
+  Material: 313
+  NAME: ''
+  enchantments:
+  - protection:4
+  - durability:3
+  - protection_explosions:1
+  - fire_protection:2
+  - protection_projectile:2
+- Slot: 26
+  Material: 449
+  NAME: ''
+- Slot: 29
+  Material: 449
+  NAME: ''
+- Slot: 30
+  Material: 449
+  NAME: ''
+- Slot: 31
+  Material: cooked_beef:64
+  NAME: ''
+- Slot: 32
+  Material: golden_apple:48
+  NAME: ''
+- Slot: 33
+  Material: log:64
+  NAME: ''
+- Slot: 34
+  Material: log:64:1
+  NAME: ''
+- Slot: 35
+  Material: cobblestone:64
+  NAME: ''
+- Slot: 39
+  Material: stained_glass_pane:64:7
+  NAME: ''
+- Slot: 40
+  Material: torch:64
+  NAME: ''
+- Slot: 41
+  Material: tipped_arrow:16:2
+  Potion: harming
+  Amplifier: 1
+  ShowParticles: 0b
+  NAME: '&fСтрела вреда'
+- Slot: 4, 6
+  Material: chest
+  NAME: ' §a§l◊ §4§lНАБОР §4§lPHANTOM'
+  LORE:
+  - ''
+  - ' §a§l▸ §fНажмите сюда для'
+  - ' §a§l▸ §fПолучения набора §4PHANTOM'
+  - ''
+  - ' §a§l➥ §fНабор доступен для §4§lPHANTOM§f, §c§lСТ.МОДЕР'
+  - ''
+  Commands:
+  - 'kit phantom'
+- Slot: 6, 6
+  Material: ender_chest
+  Points: 579
+  Points-message: '&a&lL&F&LC&7&L: &FУ вас недостаточно средств.'
+  NAME: ' §a§l◊ §4§lНАБОР §4&lPHANTOM &8&l| &fЦена: &a579 λлайтов'
+  LORE:
+  - ''
+  - ' §a§l▸ §fНажмите сюда для'
+  - ' §a§l▸ §fПокупки набора §4PHANTOM '
+  - ''
+  Commands:
+  - 'console: kit phantom %player_name%'
+- Slot: 
+  - 1, 1
+  - 2, 1
+  - 3, 1
+  - 4, 1
+  - 5, 1
+  - 6, 1
+  - 7, 1
+  - 8, 1
+  - 9, 1
+  - 1, 2
+  - 2, 2
+  - 8, 2
+  - 9, 2
+  - 1, 3
+  - 9, 3
+  - 1, 4
+  - 9, 4
+  - 1, 5
+  - 2, 5
+  - 8, 5
+  - 9, 5
+  - 1, 6
+  - 2, 6
+  - 3, 6
+  #- 4, 6
+  - 5, 6
+  #- 6, 6
+  - 7, 6
+  - 8, 6
+  - 9, 6
+  Hide-Flags: 63
+  Material: stained_glass_pane:1:0
+  Close: always
+  Name: '&7'
+  Commands:
+  - 'menu'
+- Slot:
+  - 1
+  - 9
+  - 46
+  - 54
+  Hide-Flags: 63
+  Material: stained_glass_pane:1:0
+  Close: always
+  Name: ''
+  Commands:
+  - 'menu'

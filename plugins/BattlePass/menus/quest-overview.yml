@@ -1,0 +1,205 @@
+menu-title: '   &8&l&nЕЖЕНЕДЕЛЬНЫЕ ЗАДАНИЯ'
+menu-rows: 5
+
+week-slots:
+  slots: '21...23'
+
+menu:
+  '39':
+    item:
+      material: barrier:0
+      name: '&cВернуться обратно'
+      lore: []
+    actions:
+      - '[menu](page = 1) {portal}'
+      - '[menu](page ! 1) {previous-page}'
+  '41':
+    item:
+      material: paper:0
+      name: '&fЧто тут делать?'
+      lore:
+        - ''
+        - '&f Багоюз заданий наказуем, будьте честны.'
+        - ''
+        - '&f Выполняй еженедельные задачи, чтобы прокачать'
+        - '&f уровень своего пропуска и получить награды!'
+        - ''
+        - '&a ● Нажми, чтобы просмотреть награды...'
+        - ''
+    actions:
+      - '[menu] {rewards}'
+  '0':
+    item:
+      material: stained_glass_pane:0
+      name: ''
+      lore:
+  '1':
+    item:
+      material: stained_glass_pane:0
+      name: ''
+      lore:
+  '2':
+    item:
+      material: stained_glass_pane:0
+      name: ''
+      lore:
+  '3':
+    item:
+      material: stained_glass_pane:5
+      name: ''
+      lore:
+  '4':
+    item:
+      material: stained_glass_pane:5
+      name: ''
+      lore:
+  '5':
+    item:
+      material: stained_glass_pane:5
+      name: ''
+      lore:
+  '6':
+    item:
+      material: stained_glass_pane:0
+      name: ''
+      lore:
+  '7':
+    item:
+      material: stained_glass_pane:0
+      name: ''
+      lore:
+  '8':
+    item:
+      material: stained_glass_pane:0
+      name: ''
+      lore:
+  '9':
+    item:
+      material: stained_glass_pane:5
+      name: ''
+      lore:
+  '10':
+    item:
+      material: stained_glass_pane:0
+      name: ''
+      lore:
+  '16':
+    item:
+      material: stained_glass_pane:0
+      name: ''
+      lore:
+  '17':
+    item:
+      material: stained_glass_pane:5
+      name: ''
+      lore:
+  '18':
+    item:
+      material: stained_glass_pane:5
+      name: ''
+      lore:
+  '19':
+    item:
+      material: stained_glass_pane:0
+      name: ''
+      lore:
+  '25':
+    item:
+      material: stained_glass_pane:0
+      name: ''
+      lore:
+  '26':
+    item:
+      material: stained_glass_pane:5
+      name: ''
+      lore:
+  '27':
+    item:
+      material: stained_glass_pane:5
+      name: ''
+      lore:
+  '28':
+    item:
+      material: stained_glass_pane:0
+      name: ''
+      lore:
+  '34':
+    item:
+      material: stained_glass_pane:0
+      name: ''
+      lore:
+  '35':
+    item:
+      material: stained_glass_pane:5
+      name: ''
+      lore:
+  '36':
+    item:
+      material: stained_glass_pane:0
+      name: ''
+      lore:
+  '37':
+    item:
+      material: stained_glass_pane:0
+      name: ''
+      lore:
+  '38':
+    item:
+      material: stained_glass_pane:0
+      name: ''
+      lore:
+  '39':
+    item:
+      material: stained_glass_pane:5
+      name: ''
+      lore:
+  '40':
+    item:
+      material: stained_glass_pane:4
+      name: '&7● &a&lНАЗАД &7●'
+      lore:
+    actions:
+      - '[menu] {portal}'
+  '41':
+    item:
+      material: stained_glass_pane:5
+      name: ''
+      lore:
+  '42':
+    item:
+      material: stained_glass_pane:0
+      name: ''
+      lore:
+  '43':
+    item:
+      material: stained_glass_pane:0
+      name: ''
+      lore:
+  '44':
+    item:
+      material: stained_glass_pane:0
+      name: ''
+      lore:
+
+static-items:
+  week-item:
+    material: enchanted_book:0
+    name: '&fНеделя &a#%week%'
+    lore:
+      - ''
+      - '&8● &fСтатус: &r%status%'
+      - ''
+  locked-week-item:
+    material: writable_book:0
+    name: '&fНеделя &a#%week%'
+    lore:
+      - ''
+      - '&8● &fСтатус: &r%status%'
+      - ''
+  requires-previous-completion-item:
+    material: book:0
+    name: '&fНеделя &a#%week%'
+    lore:
+      - ''
+      - '&8● &fСтатус: &r%status%'
+      - ''

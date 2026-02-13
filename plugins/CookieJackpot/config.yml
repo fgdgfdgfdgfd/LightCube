@@ -1,0 +1,24 @@
+invName: '&8&nКазино'
+enterMsg: '&a&lL&F&LC&7&L: &fВы поставили на игру &a$%amount%'
+maxTime: 20
+MAXsecondMsg: '&a&lКАЗИНО&7&L: &fИгра начнется через &a20 &fсекунд&f! &fУспей сделать
+  свою ставку!&f &7(/warp casino)'
+30secondMsg: '&a&lКАЗИНО&7&L: &fИгра начнется через&8 &a30 &fсекунд&f! &fУспей сделать
+  свою ставку!&f &7(/warp casino)'
+10secondMsg: '&a&lКАЗИНО&7&L: &fИгра начнется через&8 &a10 &fсекунд!'
+3secondMsg: '&a&lКАЗИНО&7&L: &fИгра начнется через&8 &a3 &fсекунды!'
+2secondMsg: '&a&lКАЗИНО&7&L: &fИгра начнется через&8 &a2 &fсекунды!'
+1secondMsg: '&a&lКАЗИНО&7&L: &fИгра начнется через&8 &a1 &fсекунду!'
+lowbalMsg: '&a&lL&F&LC&7&L: &fУ Вас недостаточно средств!'
+injackpotMsg: '&a&lL&F&LC&7&L: &fВы уже сделали ставку!'
+winjackpotMsg: '&a&lL&F&LC&7&L: &fИгрок &a%player% &fвыиграл в казино &a$%total% &fс
+  шансом &a%chance%&a%'
+price1: 1000
+price2: 5000
+price3: 10000
+price4: 50000
+price5: 100000
+price6: 250000
+price7: 500000
+price8: 1000000
+color-pane: 5

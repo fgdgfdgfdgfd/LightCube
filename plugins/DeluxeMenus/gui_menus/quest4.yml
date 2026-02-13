@@ -1,0 +1,454 @@
+menu_title: '&a&l↯ &0&lШахтёр'
+open_command: minehype_quest.miner
+size: 54
+open_requirement:
+  requirements:
+    permission:
+      type: has permission
+      permission: miner.quests
+      deny_commands:
+        - '[message] &a&lL&F&LC&7&L: &fСначала выполните предыдущие квесты!'
+items:
+  # квест 1
+  'quest_1_no':
+    material: diamond_ore
+    slot: 20
+    priority: 2
+    display_name: '&f&l◈ &a&lПЕРВЫЙ КВЕСТ'
+    lore:
+    - ''
+    - '&a&l ┏ &fВам нужно добыть &a180 &fалмазной руды'
+    - '&a&l ┗ &fПрогресс: &a%statistic_mine_block:DIAMOND_ORE%&8/&a180'
+    - ''
+    - '&a&l ┏ &fНаграды:'
+    - '&a&l ┗ &a500 λлайтов'
+    left_click_requirement:
+      requirements:
+        quest_check:
+          type: javascript
+          expression: '%statistic_mine_block:DIAMOND_ORE% >= 180'
+          deny_commands:
+          - '[sound] BLOCK_LEVER_CLICK'
+    left_click_commands:
+      - '[sound] ENTITY_PLAYER_LEVELUP'
+      - '[console] lp user %player_name% permission set miner.quest.2'
+      - '[console] p give %player_name% 500'
+      - '[console] lp user %player_name% permission set miner.quest.3.no'
+      - '[message] &a&lL&F&LC&7&L: &fВы &aуспешно &fвыполнили этот квест!'
+      - '[refresh]'
+  'quest_1_yes':
+    material: diamond_ore
+    slot: 20
+    priority: 1
+    display_name: '&f&l◈ &a&lПЕРВЫЙ КВЕСТ &8(&aВыполнен&8)'
+    lore:
+    - ''
+    - '&a&l ┏ &fВам нужно добыть &a180 &fалмазной руды'
+    - '&a&l ┗ &fПрогресс: &a180&8/&a180'
+    - ''
+    - '&a&l ┏ &fНаграды:'
+    - '&a&l ┗ &a500 λлайтов'
+    - ''
+    - '§8 ▸ &c§nОшибка§f, квест выполнен'
+    view_requirement:
+      requirements:
+        complete:
+         type: has permission
+         permission: 'miner.quest.2'
+    left_click_commands:
+      - '[sound] ENTITY_PLAYER_LEVELUP'
+      - '[message] &a&lL&F&LC&7&L: &fКвест уже выполнен'
+      - '[refresh]'
+
+  # квест 2
+  'quest_2_no1':
+    material: BARRIER
+    slot: 21
+    priority: 5
+    display_name: '&f&l◈ &c&lН&c&lЕДОСТУПНО'
+    lore:
+    - ''
+    - '&a&l ┏ &fДля начала выполните'
+    - '&a&l ┗ &fПредыдущие задания'
+    - ''
+  'quest_2_no':
+    material: EMERALD_ORE
+    slot: 21
+    priority: 4
+    display_name: '&f&l◈ &a&lВТОРОЙ КВЕСТ'
+    lore:
+    - ''
+    - '&a&l ┏ &fВам нужно добыть &a45 &fизумрудной руды'
+    - '&a&l ┗ &fПрогресс: &a%statistic_mine_block:EMERALD_ORE%&8/&a45'
+    - ''
+    - '&a&l ┏ &fНаграды:'
+    - '&a&l ┗ &a150 λлайтов'
+    view_requirement:
+      requirements:
+        complete:
+         type: has permission
+         permission: 'miner.quest.3.no'
+    left_click_requirement:
+      requirements:
+        quest_check:
+          type: javascript
+          expression: '%statistic_mine_block:EMERALD_ORE% >= 45'
+          deny_commands:
+          - '[sound] BLOCK_LEVER_CLICK'
+    left_click_commands:
+      - '[sound] ENTITY_PLAYER_LEVELUP'
+      - '[console] lp user %player_name% permission unset miner.quest.3.no'
+      - '[console] lp user %player_name% permission set miner.quest.3.yes'
+      - '[console] lp user %player_name% permission set miner.quest.4.no'
+      - '[console] p give %player_name% 150'
+      - '[message] &a&lL&F&LC&7&L: &fВы &aуспешно &fвыполнили этот квест!'
+      - '[refresh]'
+  'quest_2_yes':
+    material: EMERALD_ORE
+    slot: 21
+    priority: 3
+    display_name: '&f&l◈ &a&lВТОРОЙ КВЕСТ &8(&aВыполнен&8)'
+    lore:
+    - ''
+    - '&a&l ┏ &fВам нужно добыть &a45 &fизумрудной руды'
+    - '&a&l ┗ &fПрогресс: &a45&8/&a45'
+    - ''
+    - '&a&l ┏ &fНаграды:'
+    - '&a&l ┗ &a150 λлайтов'
+    - ''
+    - '§8 ▸ &c§nОшибка§f, квест выполнен'
+    view_requirement:
+      requirements:
+        complete:
+         type: has permission
+         permission: 'miner.quest.3.yes'
+    left_click_commands:
+      - '[sound] ENTITY_PLAYER_LEVELUP'
+      - '[message] &a&lL&F&LC&7&L: &fКвест уже выполнен'
+      - '[refresh]'
+  # квест 3
+  'quest_3_no1':
+    material: BARRIER
+    slot: 22
+    priority: 5
+    display_name: '&f&l◈ &c&lН&c&lЕДОСТУПНО'
+    lore:
+    - ''
+    - '&a&l ┏ &fДля начала выполните'
+    - '&a&l ┗ &fПредыдущие задания'
+    - ''
+  'quest_3_no':
+    material: GOLD_INGOT
+    slot: 22
+    priority: 4
+    display_name: '&f&l◈ &a&lТРЕТИЙ КВЕСТ'
+    lore:
+    - ''
+    - '&a&l ♦ &fНужно принести &a200 &fзолота'
+    - ''
+    - '&a&l ┏ &fНаграды:'
+    - '&a&l ┣ &a200 λлайтов'
+    - '&a&l ┗ &aНабор ELITE'
+    - ''
+    - '§8 ▸ &a§nНажмите§f, чтобы сдать'
+    view_requirement:
+      requirements:
+        complete:
+         type: has permission
+         permission: 'miner.quest.4.no'
+    left_click_requirement:
+      requirements:
+        Item:
+          type: has item
+          material: GOLD_INGOT
+          amount: 200
+          data: 0
+      deny_commands:
+      - '[message] &a&lL&F&LC&7&L: &fУ Вас должно быть &a200 &fзолота.'
+      - '[close]'
+    left_click_commands:
+      - '[sound] ENTITY_PLAYER_LEVELUP'
+      - '[console] lp user %player_name% permission unset miner.quest.4.no'
+      - '[console] lp user %player_name% permission set miner.quest.4.yes'
+      - '[console] lp user %player_name% permission set miner.quest.5.no'
+      - '[console] p give %player_name% 200'
+      - '[console] kit elite %player_name%'
+      - '[console] clear %player_name% GOLD_INGOT 2000'
+      - '[message] &a&lL&F&LC&7&L: &fВы &aуспешно &fвыполнили этот квест!'
+      - '[refresh]'
+  'quest_3_yes':
+    material: GOLD_INGOT
+    slot: 22
+    priority: 3
+    display_name: '&f&l◈ &a&lТРЕТИЙ КВЕСТ &8(&aВыполнен&8)'
+    lore:
+    - ''
+    - '&a&l ♦ &fНужно принести &a200 &fзолота'
+    - ''
+    - '&a&l ┏ &fНаграды:'
+    - '&a&l ┣ &a200 λлайтов'
+    - '&a&l ┗ &aНабор ELITE'
+    - ''
+    - '§8 ▸ &c§nОшибка§f, квест выполнен'
+    view_requirement:
+      requirements:
+        complete:
+         type: has permission
+         permission: 'miner.quest.4.yes'
+    left_click_commands:
+      - '[sound] ENTITY_PLAYER_LEVELUP'
+      - '[message] &a&lL&F&LC&7&L: &fКвест уже выполнен'
+      - '[refresh]'
+  # квест 4
+  'quest_4_no1':
+    material: BARRIER
+    slot: 23
+    priority: 5
+    display_name: '&f&l◈ &c&lН&c&lЕДОСТУПНО'
+    lore:
+    - ''
+    - '&a&l ┏ &fДля начала выполните'
+    - '&a&l ┗ &fПредыдущие задания'
+    - ''
+  'quest_4_no':
+    material: QUARTZ_ORE
+    slot: 23
+    priority: 4
+    display_name: '&f&l◈ &a&lЧЕТВЁРТЫЙ КВЕСТ'
+    lore:
+    - ''
+    - '&a&l ┏ &fВам нужно добыть &a200 &fкварцевой руды'
+    - '&a&l ┗ &fПрогресс: &a%statistic_mine_block:QUARTZ_ORE%&8/&a200'
+    - ''
+    - '&a&l ┏ &fНаграды:'
+    - '&a&l ┣ &aТотем х1'
+    - '&a&l ┗ &a230 λлайтов'
+    - ''
+    - '§8 ▸ &a§nНажмите§f, чтобы сдать'
+    view_requirement:
+      requirements:
+        complete:
+         type: has permission
+         permission: 'miner.quest.5.no'
+    left_click_requirement:
+      requirements:
+        quest_check:
+          type: javascript
+          expression: '%statistic_mine_block:QUARTZ_ORE% >= 200'
+          deny_commands:
+          - '[sound] BLOCK_LEVER_CLICK'
+    left_click_commands:
+      - '[sound] ENTITY_PLAYER_LEVELUP'
+      - '[console] lp user %player_name% permission unset miner.quest.5.no'
+      - '[console] lp user %player_name% permission set miner.quest.5.yes'
+      - '[console] lp user %player_name% permission set miner.quest.6.no'
+      - '[console] p give %player_name% 230'
+      - '[console] give %player_name% totem'
+      - '[message] &a&lL&F&LC&7&L: &fВы &aуспешно &fвыполнили этот квест!'
+      - '[refresh]'
+  'quest_4_yes':
+    material: QUARTZ_ORE
+    slot: 23
+    priority: 3
+    display_name: '&f&l◈ &a&lЧЕТВЁРТЫЙ КВЕСТ &8(&aВыполнен&8)'
+    lore:
+    - ''
+    - '&a&l ┏ &fВам нужно добыть &a200 &fкварцевой руды'
+    - '&a&l ┗ &fПрогресс: &a200&8/&a200'
+    - ''
+    - '&a&l ┏ &fНаграды:'
+    - '&a&l ┣ &aТотем х1'
+    - '&a&l ┗ &a230 λлайтов'
+    - ''
+    - '§8 ▸ &c§nОшибка§f, квест выполнен'
+    view_requirement:
+      requirements:
+        complete:
+         type: has permission
+         permission: 'miner.quest.5.yes'
+    left_click_commands:
+      - '[sound] ENTITY_PLAYER_LEVELUP'
+      - '[message] &a&lL&F&LC&7&L: &fКвест уже выполнен'
+      - '[refresh]'
+  # квест 5
+  'quest_5_no1':
+    material: BARRIER
+    slot: 24
+    priority: 5
+    display_name: '&f&l◈ &c&lН&c&lЕДОСТУПНО'
+    lore:
+    - ''
+    - '&a&l ┏ &fДля начала выполните'
+    - '&a&l ┗ &fПредыдущие задания'
+    - ''
+  'quest_5_no':
+    material: gold_nugget
+    slot: 24
+    priority: 4
+    display_name: '&f&l◈ &a&lПЯТЫЙ КВЕСТ'
+    lore:
+    - ''
+    - '&a&l ┏ &fВам нужно принести &a128 &fалмазных блоков'
+    - '&a&l ┗ &fПрогресс: &a%statistic_craft_item:gold_nugget%&8/&a128'    
+    - ''
+    - '&a&l ┏ &fНаграды:'
+    - '&a&l ┗ &a300 λлайтов'
+    - ''
+    - '§8 ▸ &a§nНажмите§f, чтобы сдать'
+    view_requirement:
+      requirements:
+        complete:
+         type: has permission
+         permission: 'miner.quest.6.no'
+    left_click_requirement:
+      requirements:
+        Item:
+          type: has item
+          material: DIAMOND_BLOCK
+          amount: 128
+          data: 0
+      deny_commands:
+      - '[message] &a&lL&F&LC&7&L: &fУ Вас должно быть &a128 &fалмазных блоков.'
+      - '[close]'
+    left_click_commands:
+      - '[sound] ENTITY_PLAYER_LEVELUP'
+      - '[console] lp user %player_name% permission unset miner.quest.6.no'
+      - '[console] lp user %player_name% permission set miner.quest.6.yes'
+      - '[console] lp user %player_name% permission set miner.quest.5.no'
+      - '[console] lp user %player_name% permission set miner.quest.prize.no'
+      - '[console] p give %player_name% 300'
+      - '[console] clear %player_name% diamond 5000'
+      - '[message] &a&lL&F&LC&7&L: &fВы &aуспешно &fвыполнили этот квест!'
+      - '[refresh]'
+  'quest_5_yes':
+    material: gold_nugget
+    slot: 24
+    priority: 3
+    display_name: '&f&l◈ &a&lПЯТЫЙ КВЕСТ &8(&aВыполнен&8)'
+    lore:
+    - ''
+    - '&a&l ┏ &fВам нужно принести &a128 &fалмазных блоков'
+    - '&a&l ┗ &fПрогресс: &a128&8/&a128'  
+    - ''
+    - '&a&l ┏ &fНаграды:'
+    - '&a&l ┗ &a300 λлайтов'
+    - ''
+    - '§8 ▸ &c§nОшибка§f, квест выполнен'
+    view_requirement:
+      requirements:
+        complete:
+         type: has permission
+         permission: 'miner.quest.6.yes'
+    left_click_commands:
+      - '[sound] ENTITY_PLAYER_LEVELUP'
+      - '[message] &a&lL&F&LC&7&L: &fКвест уже выполнен'
+      - '[refresh]'
+  # приз
+  'quest_prize_no':
+    material: basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvODBkODQxNGNmY2JiZGZkYjM4M2E4YjNmMzFkMjg5MTQ2ZjM4NjcyZDU3NGUxNTQyOTZlMTEwYWFkOWUxMTQyOCJ9fX0=
+    slot: 31
+    priority: 4
+    display_name: '&f&l◈ &a&lЗАВЕРШИТЬ &a&lКАМПАНИЮ'
+    lore:  
+    - ''
+    - '&a&l ┏ &fСпасибо, что прошёл эту кампанию.'
+    - '&a&l ┗ &fЗдесь ты можешь забрать награду!'
+    - ''
+    - '§8 ▸ &a§nНажмите§f, чтобы завершить'
+    view_requirement:
+      requirements:
+        complete:
+         type: has permission
+         permission: 'miner.quest.prize.no'
+    left_click_commands:
+      - '[sound] ENTITY_PLAYER_LEVELUP'
+      - '[console] title %player_name% title {"text":"۩ Кампания успешно пройдена!","color":"green"}'
+      - '[console] give %player_name% golden_apple:1 1'
+      - '[console] give %player_name% potion 1 {CustomPotionEffects:[{Id:12,Duration:3600},{Id:14,Duration:3600},{Id:15,Duration:120},{Id:16,Duration:3600},{Id:21,Amplifier:2,Duration:3600},{Id:24,Duration:3600}],CustomPotionColor:16770130,display:{Name:"§6§lЗЕЛЬЕ §6§l«&c§lМАРИОНЕТКИ§6§l»"}}'
+      - '[console] eco give %player_name% 5000'
+      - '[console] lp user %player_name% permission unset miner.quest.prize.no'
+      - '[console] lp user %player_name% permission set miner.quest.prize.yes'
+      - '[console] lp user %player_name% permission set killer.quests'
+      - '[console] p give %player_name% 250'
+      - '[message] &a&lL&F&LC&7&L: &fВы &aуспешно &fвыполнили этот квест!'
+      - '[refresh]'
+      - '[close]'
+  'quest_prize_yes':
+    material: basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvODBkODQxNGNmY2JiZGZkYjM4M2E4YjNmMzFkMjg5MTQ2ZjM4NjcyZDU3NGUxNTQyOTZlMTEwYWFkOWUxMTQyOCJ9fX0=
+    slot: 31
+    priority: 5
+    display_name: '&f&l◈ &c&lН&c&lЕДОСТУПНО'
+    lore:
+    - ''
+    - '&a&l ┏ &fСначала выполни последний'
+    - '&a&l ┗ &fквест в этой кампании!'
+    - ''
+    left_click_commands:
+      - '[message] &a&lL&F&LC&7&L: &fВыполни последнее задание!'
+      - '[refresh]'
+  'quest_prize_vsal':
+    material: barrier
+    slot: 31
+    view_requirement:
+      requirements:
+        complete:
+         type: has permission
+         permission: 'miner.quest.prize.yes'
+    priority: 3
+    display_name: '&f&l◈ &a&lЗАВЕРШИТЬ &a&lКАМПАНИЮ &8(&aНаграда получена&8)'
+    lore:
+    - ''
+    - '&a&l ┏ &fСпасибо, что прошёл эту кампанию.'
+    - '&a&l ┗ &fМожешь приступить к следующей кампании!'
+    - ''
+    - '§8 ▸ &c§nОшибка§f, вы уже завершили кампанию'
+    left_click_commands:
+      - '[refresh]'
+#################################### FOOTER ####################################
+  "back":
+    material: spectral_arrow
+    display_name: "&a&lВЕРНУТЬСЯ НАЗАД"
+    lore: 
+      - "&a&l↳ &fНажмите, чтобы вернуться назад"
+    priority: 1
+    slot: 49
+    left_click_commands:
+    - "[player] quest1"
+    right_click_commands:
+    - "[player] quest1"
+  'HoweShop1':
+    material: stained_glass_pane
+    data: 5
+    display_name: '&3'
+    priority: 2
+    slots:
+    - 0
+    - 1
+    - 9
+    - 7
+    - 8
+    - 17
+    - 36
+    - 45
+    - 46
+    - 53
+    - 52
+    - 44
+  'HoweShop21':
+    material: stained_glass_pane
+    data: 0
+    display_name: '&3'
+    priority: 2
+    slots:
+    - 2
+    - 10
+    - 16
+    - 26
+    - 6
+    - 18
+    - 27
+    - 37
+    - 47
+    - 51
+    - 43
+    - 35

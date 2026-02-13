@@ -1,0 +1,897 @@
+main:
+  title: '         &8&l&nПРОКАЧКА БРОНИ'
+  size: 6
+  items:
+    rubles:
+      material: "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMjZhMmFjYjZkOGI3MDUzNzliZWJkMDQ3Mjg4OTQ2MzhmOWViY2YzZGMyYjk1YzNlZGRjNTYzZjRiNTJkODdiYSJ9fX0="
+      count: 1
+      data: 0
+      title: '&f&l&nПРОКАЧКА &a&l&nЗА ЛАЙТЫ'
+      lore:
+        - '&r'
+        - '&a• &fНажмите, чтобы прокачать броню'
+        - '&a• &fС помощью &a&lλлайтов'
+        - '&r'
+        - '&a• &fДля того, чтобы прокачать броню'
+        - '&a• &fНа вас она &a&nдолжна быть надета'
+        - '&r'
+      slot: 20
+      execute:
+        - 'open:armor_rubles'
+    money:
+      material: "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYzRiMDgyMzhiMjdiZjZjMGM2MmE3NTAyYWFkZWQ4ZDlkNmZkNjAzNDViYzVmNzk5M2IyNjYxYjcxODBlMjIwYiJ9fX0="
+      count: 1
+      data: 04
+      title: '&f&l&nПРОКАЧКА &A&L&NЗА ДОЛЛАРЫ'
+      lore:
+        - '&r'
+        - '&a• &fНажмите, чтобы прокачать броню'
+        - '&a• &fС помощью &a&lдолларов'
+        - '&r'
+        - '&a• &fДля того, чтобы прокачать броню'
+        - '&a• &fНа вас она &a&nдолжна быть надета'
+        - '&r'
+      slot: 24
+      execute:
+        - 'open:armor_coins'
+    1:
+      material: STAINED_GLASS_PANE
+      title: '&r'
+      lore:
+        - '&r'
+      count: 1
+      data: 5
+      slot: 0
+    2:
+      material: STAINED_GLASS_PANE
+      title: '&r'
+      lore:
+        - '&r'
+      count: 1
+      data: 5
+      slot: 1
+    3:
+      material: STAINED_GLASS_PANE
+      title: '&r'
+      lore:
+        - '&r'
+      count: 1
+      data: 5
+      slot: 2
+    4:
+      material: STAINED_GLASS_PANE
+      title: '&r'
+      lore:
+        - '&r'
+      count: 1
+      data: 5
+      slot: 3
+    5:
+      material: STAINED_GLASS_PANE
+      title: '&r'
+      lore:
+        - '&r'
+      count: 1
+      data: 5
+      slot: 4
+    6:
+      material: STAINED_GLASS_PANE
+      title: '&r'
+      lore:
+        - '&r'
+      count: 1
+      data: 5
+      slot: 5
+    7:
+      material: STAINED_GLASS_PANE
+      title: '&r'
+      lore:
+        - '&r'
+      count: 1
+      data: 5
+      slot: 6
+    8:
+      material: STAINED_GLASS_PANE
+      title: '&r'
+      lore:
+        - '&r'
+      count: 1
+      data: 5
+      slot: 7
+    9:
+      material: STAINED_GLASS_PANE
+      title: '&r'
+      lore:
+        - '&r'
+      count: 1
+      data: 5
+      slot: 8
+    10:
+      material: STAINED_GLASS_PANE
+      title: '&r'
+      lore:
+        - '&r'
+      count: 1
+      data: 5
+      slot: 9
+    11:
+      material: STAINED_GLASS_PANE
+      title: '&r'
+      lore:
+        - '&r'
+      count: 1
+      data: 5
+      slot: 17
+    12:
+      material: STAINED_GLASS_PANE
+      title: '&r'
+      lore:
+        - '&r'
+      count: 1
+      data: 5
+      slot: 18
+    13:
+      material: STAINED_GLASS_PANE
+      title: '&r'
+      lore:
+        - '&r'
+      count: 1
+      data: 5
+      slot: 26
+    14:
+      material: STAINED_GLASS_PANE
+      title: '&r'
+      lore:
+        - '&r'
+      count: 1
+      data: 5
+      slot: 27
+    15:
+      material: STAINED_GLASS_PANE
+      title: '&r'
+      lore:
+        - '&r'
+      count: 1
+      data: 5
+      slot: 35
+    16:
+      material: STAINED_GLASS_PANE
+      title: '&r'
+      lore:
+        - '&r'
+      count: 1
+      data: 5
+      slot: 36
+    17:
+      material: STAINED_GLASS_PANE
+      title: '&r'
+      lore:
+        - '&r'
+      count: 1
+      data: 5
+      slot: 44
+    18:
+      material: STAINED_GLASS_PANE
+      title: '&r'
+      lore:
+        - '&r'
+      count: 1
+      data: 5
+      slot: 45
+    19:
+      material: STAINED_GLASS_PANE
+      title: '&r'
+      lore:
+        - '&r'
+      count: 1
+      data: 5
+      slot: 46
+    20:
+      material: STAINED_GLASS_PANE
+      title: '&r'
+      lore:
+        - '&r'
+      count: 1
+      data: 0
+      slot: 47
+    21:
+      material: STAINED_GLASS_PANE
+      title: '&r'
+      lore:
+        - '&r'
+      count: 1
+      data: 0
+      slot: 51
+    22:
+      material: STAINED_GLASS_PANE
+      title: '&r'
+      lore:
+        - '&r'
+      count: 1
+      data: 5
+      slot: 52
+    23:
+      material: STAINED_GLASS_PANE
+      title: '&r'
+      lore:
+        - '&r'
+      count: 1
+      data: 5
+      slot: 53
+    paper1:
+      material: STAINED_GLASS_PANE
+      title: '&r'
+      lore:
+        - '&r'
+      count: 1
+      amount: 1
+      data: 0
+      slot: 48
+    paper2:
+      material: STAINED_GLASS_PANE
+      title: '&r'
+      lore:
+        - '&r'
+      count: 1
+      amount: 1
+      data: 0
+      slot: 49
+    paper3:
+      material: STAINED_GLASS_PANE
+      title: '&r'
+      lore:
+        - '&r'
+      count: 1
+      amount: 1
+      data: 0
+      slot: 50
+armor:
+  title: '     &8&l&nВЫБОР БРОНИ'
+  size: 6
+  helmet:
+    title: '&f&lНАЖМИТЕ, ЧТОБЫ ВЫБРАТЬ &a&lШЛЕМ'
+    slot: 20
+    execute:
+      - 'open:helmet'
+  chestplace:
+    title: '&f&lНАЖМИТЕ, ЧТОБЫ ВЫБРАТЬ &a&lНАГРУДНИК'
+    slot: 21
+    execute:
+      - 'open:chestplace'
+  leggings:
+    title: '&f&lНАЖМИТЕ, ЧТОБЫ ВЫБРАТЬ &a&lШТАНЫ'
+    slot: 23
+    execute:
+      - 'open:leggings'
+  boots:
+    title: '&f&lНАЖМИТЕ, ЧТОБЫ ВЫБРАТЬ &a&lБОТИНКИ'
+    slot: 24
+    execute:
+      - 'open:boots'
+  items:
+    helmet1:
+      material: BARRIER
+      count: 1
+      data: 0
+      title: '&f&lК СОЖАЛЕНИЮ, &a&lШЛЕМ &f&lНА ВАС НЕ НАЙДЕН'
+      lore:
+        - '&r'
+      slot: 20
+      execute:
+        - ''
+    chestplace1:
+      material: BARRIER
+      count: 1
+      data: 0
+      title: '&f&lК СОЖАЛЕНИЮ, &a&lНАГРУДНИК &f&lНА ВАС НЕ НАЙДЕН'
+      lore:
+        - '&r'
+      slot: 21
+      execute:
+        - ''
+    leggings1:
+      material: BARRIER
+      count: 1
+      data: 0
+      title: '&f&lК СОЖАЛЕНИЮ, &a&lШТАНЫ &f&lНА ВАС НЕ НАЙДЕНЫ'
+      lore:
+        - '&r'
+      slot: 23
+      execute:
+        - ''
+    boots1:
+      material: BARRIER
+      count: 1
+      data: 0
+      title: '&f&lК СОЖАЛЕНИЮ, &a&lБОТИНКИ &f&lНА ВАС НЕ НАЙДЕНЫ'
+      lore:
+        - '&r'
+      slot: 24
+      execute:
+        - ''
+    1:
+      material: STAINED_GLASS_PANE
+      title: '&r'
+      lore:
+        - '&r'
+      count: 1
+      data: 5
+      slot: 0
+    2:
+      material: STAINED_GLASS_PANE
+      title: '&r'
+      lore:
+        - '&r'
+      count: 1
+      data: 5
+      slot: 1
+    3:
+      material: STAINED_GLASS_PANE
+      title: '&r'
+      lore:
+        - '&r'
+      count: 1
+      data: 5
+      slot: 2
+    4:
+      material: STAINED_GLASS_PANE
+      title: '&r'
+      lore:
+        - '&r'
+      count: 1
+      data: 5
+      slot: 3
+    5:
+      material: STAINED_GLASS_PANE
+      title: '&r'
+      lore:
+        - '&r'
+      count: 1
+      data: 5
+      slot: 4
+    6:
+      material: STAINED_GLASS_PANE
+      title: '&r'
+      lore:
+        - '&r'
+      count: 1
+      data: 5
+      slot: 5
+    7:
+      material: STAINED_GLASS_PANE
+      title: '&r'
+      lore:
+        - '&r'
+      count: 1
+      data: 5
+      slot: 6
+    8:
+      material: STAINED_GLASS_PANE
+      title: '&r'
+      lore:
+        - '&r'
+      count: 1
+      data: 5
+      slot: 7
+    9:
+      material: STAINED_GLASS_PANE
+      title: '&r'
+      lore:
+        - '&r'
+      count: 1
+      data: 5
+      slot: 8
+    10:
+      material: STAINED_GLASS_PANE
+      title: '&r'
+      lore:
+        - '&r'
+      count: 1
+      data: 5
+      slot: 9
+    11:
+      material: STAINED_GLASS_PANE
+      title: '&r'
+      lore:
+        - '&r'
+      count: 1
+      data: 5
+      slot: 17
+    12:
+      material: STAINED_GLASS_PANE
+      title: '&r'
+      lore:
+        - '&r'
+      count: 1
+      data: 5
+      slot: 18
+    13:
+      material: STAINED_GLASS_PANE
+      title: '&r'
+      lore:
+        - '&r'
+      count: 1
+      data: 5
+      slot: 26
+    14:
+      material: STAINED_GLASS_PANE
+      title: '&r'
+      lore:
+        - '&r'
+      count: 1
+      data: 5
+      slot: 27
+    15:
+      material: STAINED_GLASS_PANE
+      title: '&r'
+      lore:
+        - '&r'
+      count: 1
+      data: 5
+      slot: 35
+    16:
+      material: STAINED_GLASS_PANE
+      title: '&r'
+      lore:
+        - '&r'
+      count: 1
+      data: 5
+      slot: 36
+    17:
+      material: STAINED_GLASS_PANE
+      title: '&r'
+      lore:
+        - '&r'
+      count: 1
+      data: 5
+      slot: 44
+    18:
+      material: STAINED_GLASS_PANE
+      title: '&r'
+      lore:
+        - '&r'
+      count: 1
+      data: 5
+      slot: 45
+    19:
+      material: STAINED_GLASS_PANE
+      title: '&r'
+      lore:
+        - '&r'
+      count: 1
+      data: 5
+      slot: 46
+    20:
+      material: STAINED_GLASS_PANE
+      title: '&r'
+      lore:
+        - '&r'
+      count: 1
+      data: 0
+      slot: 47
+    21:
+      material: STAINED_GLASS_PANE
+      title: '&r'
+      lore:
+        - '&r'
+      count: 1
+      data: 0
+      slot: 51
+    22:
+      material: STAINED_GLASS_PANE
+      title: '&r'
+      lore:
+        - '&r'
+      count: 1
+      data: 5
+      slot: 52
+    23:
+      material: STAINED_GLASS_PANE
+      title: '&r'
+      lore:
+        - '&r'
+      count: 1
+      data: 5
+      slot: 53
+    24:
+      material: STAINED_GLASS_PANE
+      title: '&r'
+      lore:
+        - '&r'
+      count: 1
+      data: 0
+      slot: 39
+    25:
+      material: STAINED_GLASS_PANE
+      title: '&r'
+      lore:
+        - '&r'
+      count: 1
+      data: 0
+      slot: 40
+    26:
+      material: STAINED_GLASS_PANE
+      title: '&r'
+      lore:
+        - '&r'
+      count: 1
+      data: 0
+      slot: 41
+    27:
+      material: STAINED_GLASS_PANE
+      title: '&r'
+      lore:
+        - '&r'
+      count: 1
+      data: 0
+      slot: 42
+    28:
+      material: STAINED_GLASS_PANE
+      title: '&r'
+      lore:
+        - '&r'
+      count: 1
+      data: 0
+      slot: 38
+    paper1:
+      material: STAINED_GLASS_PANE
+      title: '&r'
+      lore:
+        - '&r'
+      count: 1
+      amount: 1
+      data: 5
+      slot: 48
+    paper2:
+      material: STAINED_GLASS_PANE
+      title: '&r'
+      lore:
+        - '&r'
+      count: 1
+      amount: 1
+      data: 5
+      slot: 49
+    paper3:
+      material: STAINED_GLASS_PANE
+      title: '&r'
+      lore:
+        - '&r'
+      count: 1
+      amount: 1
+      data: 5
+      slot: 50
+buy:
+  title: '&8&L&nПОКУПКА ЭФФЕКТОВ'
+  size: 6
+  items:
+    speed:
+      material: ENCHANTED_BOOK
+      count: 1
+      effect: '1'
+      data: 0
+      title: '&b&lСКОРОСТЬ III'
+      lore:
+        - '&r'
+        - '&a• &fСтоимость в лайтах: &a&lλ1.079'
+        - '&a• &fСтоимость в долларах: &a&l$1.500.000'
+        - '&a• &fСтатус: {status}'
+        - '&r'
+      slot: 20
+      execute:
+        - 'buy:1'
+        - 'gui:close'
+    sila:
+      material: ENCHANTED_BOOK
+      count: 1
+      effect: '2'
+      data: 0
+      title: '&c&lСИЛА III'
+      lore:
+        - '&r'
+        - '&a• &fСтоимость в лайтах: &a&lλ2.149'
+        - '&a• &fСтоимость в долларах: &a&l$3.000.000'
+        - '&a• &fСтатус: {status}'
+        - '&r'
+      slot: 21
+      execute:
+        - 'buy:2'
+        - 'gui:close'
+    ognestoy:
+      material: ENCHANTED_BOOK
+      count: 1
+      effect: '3'
+      data: 0
+      title: '&e&lОГНЕСТОЙКОСТЬ II'
+      lore:
+        - '&r'
+        - '&a• &fСтоимость в лайтах: &a&lλ649'
+        - '&a• &fСтоимость в долларах: &a&l$500.000'
+        - '&a• &fСтатус: {status}'
+        - '&r'
+      slot: 22
+      execute:
+        - 'buy:3'
+        - 'gui:close'
+    jump:
+      material: ENCHANTED_BOOK
+      count: 1
+      effect: '4'
+      data: 0
+      title: '&a&lПРЫГУЧЕСТЬ II'
+      lore:
+        - '&r'
+        - '&a• &fСтоимость в лайтах: &a&lλ239'
+        - '&a• &fСтоимость в долларах: &a&l$120.000'
+        - '&a• &fСтатус: {status}'
+        - '&r'
+      slot: 23
+      execute:
+        - 'buy:4'
+        - 'gui:close'
+    speshka:
+      material: ENCHANTED_BOOK
+      count: 1
+      effect: '5'
+      data: 0
+      title: '&e&lСПЕШКА II'
+      lore:
+        - '&r'
+        - '&a• &fСтоимость в лайтах: &a&lλ239'
+        - '&a• &fСтоимость в долларах: &a&l$120.000'
+        - '&a• &fСтатус: {status}'
+        - '&r'
+      slot: 24
+      execute:
+        - 'buy:5'
+        - 'gui:close'
+    1:
+      material: STAINED_GLASS_PANE
+      title: '&r'
+      lore:
+        - '&r'
+      count: 1
+      data: 5
+      slot: 0
+    2:
+      material: STAINED_GLASS_PANE
+      title: '&r'
+      lore:
+        - '&r'
+      count: 1
+      data: 5
+      slot: 1
+    3:
+      material: STAINED_GLASS_PANE
+      title: '&r'
+      lore:
+        - '&r'
+      count: 1
+      data: 5
+      slot: 2
+    4:
+      material: STAINED_GLASS_PANE
+      title: '&r'
+      lore:
+        - '&r'
+      count: 1
+      data: 5
+      slot: 3
+    5:
+      material: STAINED_GLASS_PANE
+      title: '&r'
+      lore:
+        - '&r'
+      count: 1
+      data: 5
+      slot: 4
+    6:
+      material: STAINED_GLASS_PANE
+      title: '&r'
+      lore:
+        - '&r'
+      count: 1
+      data: 5
+      slot: 5
+    7:
+      material: STAINED_GLASS_PANE
+      title: '&r'
+      lore:
+        - '&r'
+      count: 1
+      data: 5
+      slot: 6
+    8:
+      material: STAINED_GLASS_PANE
+      title: '&r'
+      lore:
+        - '&r'
+      count: 1
+      data: 5
+      slot: 7
+    9:
+      material: STAINED_GLASS_PANE
+      title: '&r'
+      lore:
+        - '&r'
+      count: 1
+      data: 5
+      slot: 8
+    10:
+      material: STAINED_GLASS_PANE
+      title: '&r'
+      lore:
+        - '&r'
+      count: 1
+      data: 5
+      slot: 9
+    11:
+      material: STAINED_GLASS_PANE
+      title: '&r'
+      lore:
+        - '&r'
+      count: 1
+      data: 5
+      slot: 17
+    12:
+      material: STAINED_GLASS_PANE
+      title: '&r'
+      lore:
+        - '&r'
+      count: 1
+      data: 5
+      slot: 18
+    13:
+      material: STAINED_GLASS_PANE
+      title: '&r'
+      lore:
+        - '&r'
+      count: 1
+      data: 5
+      slot: 26
+    14:
+      material: STAINED_GLASS_PANE
+      title: '&r'
+      lore:
+        - '&r'
+      count: 1
+      data: 5
+      slot: 27
+    15:
+      material: STAINED_GLASS_PANE
+      title: '&r'
+      lore:
+        - '&r'
+      count: 1
+      data: 5
+      slot: 35
+    16:
+      material: STAINED_GLASS_PANE
+      title: '&r'
+      lore:
+        - '&r'
+      count: 1
+      data: 5
+      slot: 36
+    17:
+      material: STAINED_GLASS_PANE
+      title: '&r'
+      lore:
+        - '&r'
+      count: 1
+      data: 5
+      slot: 44
+    18:
+      material: STAINED_GLASS_PANE
+      title: '&r'
+      lore:
+        - '&r'
+      count: 1
+      data: 5
+      slot: 45
+    19:
+      material: STAINED_GLASS_PANE
+      title: '&r'
+      lore:
+        - '&r'
+      count: 1
+      data: 5
+      slot: 46
+    20:
+      material: STAINED_GLASS_PANE
+      title: '&r'
+      lore:
+        - '&r'
+      count: 1
+      data: 0
+      slot: 47
+    21:
+      material: STAINED_GLASS_PANE
+      title: '&r'
+      lore:
+        - '&r'
+      count: 1
+      data: 0
+      slot: 51
+    22:
+      material: STAINED_GLASS_PANE
+      title: '&r'
+      lore:
+        - '&r'
+      count: 1
+      data: 5
+      slot: 52
+    23:
+      material: STAINED_GLASS_PANE
+      title: '&r'
+      lore:
+        - '&r'
+      count: 1
+      data: 5
+      slot: 53
+    24:
+      material: STAINED_GLASS_PANE
+      title: '&r'
+      lore:
+        - '&r'
+      count: 1
+      data: 0
+      slot: 39
+    25:
+      material: STAINED_GLASS_PANE
+      title: '&r'
+      lore:
+        - '&r'
+      count: 1
+      data: 0
+      slot: 40
+    26:
+      material: STAINED_GLASS_PANE
+      title: '&r'
+      lore:
+        - '&r'
+      count: 1
+      data: 0
+      slot: 41
+    27:
+      material: STAINED_GLASS_PANE
+      title: '&r'
+      lore:
+        - '&r'
+      count: 1
+      data: 0
+      slot: 42
+    28:
+      material: STAINED_GLASS_PANE
+      title: '&r'
+      lore:
+        - '&r'
+      count: 1
+      data: 0
+      slot: 38
+    paper1:
+      material: STAINED_GLASS_PANE
+      title: '&r'
+      lore:
+        - '&r'
+      count: 1
+      amount: 1
+      data: 5
+      slot: 48
+    paper2:
+      material: STAINED_GLASS_PANE
+      title: '&r'
+      lore:
+        - '&r'
+      count: 1
+      amount: 1
+      data: 5
+      slot: 49
+    paper3:
+      material: STAINED_GLASS_PANE
+      title: '&r'
+      lore:
+        - '&r'
+      count: 1
+      data: 5
+      amount: 1
+      slot: 50

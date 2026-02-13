@@ -1,0 +1,381 @@
+#
+# The following variables can be used in most messages that involve a punishment:
+#
+# Punishment specific variables
+# $id - The ID of the punishment in the database.
+# $type - Type of punishment - ban, mute, warn, kick.
+# $reason - the reason for the punishment
+# $executor - the moderator's name, or their display name (/nick) if this is enabled in the configuration
+# $executorUUID - the moderator's UUID
+# $permanent - whether this punishment is permanent
+# $ipban - whether this is an IP-ban
+# $silent - whether this punishment was executed silently (-s)
+# $active - whether this punishment is active
+#
+# Affected player specific variables
+# $playerDisplayName - player display name. If display names are not enabled in the configuration or if the player's display name is not available in the message's context, the player's regular name will be used instead.
+# $playerName - player name
+# $playerUUID - UUID of affected player
+# $playerIP - IP of affected player
+# $geoip - Country of affected player, requires GeoIP to be enabled in the configuration, won't work with imported bans
+#
+# Servers
+# These variables represent a server.
+# If the plugin is installed on Spigot, a server is represented by the "server_name" option in config.yml.
+# If the plugin is installed on BungeeCord, a server is represented by their name in the "servers" section in the proxy's config.yml.
+# $serverScope - the scope of the punishment (the server(s) it will affect)
+# $serverOrigin - the origin of the punishment (the server/subserver it was placed on)
+#
+# Dates
+# Example format: "2017-02-03", depends on time_format
+# $dateStart - date the punishment was placed
+# $dateEnd - date the punishment will expire, "forever" if permanent
+#
+# Durations
+# Example format: "20 days, 5 hours, 2 minutes". If permanent, "forever", if expired, "expired" (both are configurable).
+# $duration - time until expiry
+# $originalDuration - the full duration of the punishment.
+# $timeSince - time since placement
+#
+# Placeholders
+# These variables represent messages in this configuration (messages.yml)
+# $base - banned_message_base
+# $appealMessage - banned_message_appeal_message
+#
+# Global variables
+# $activeBans, $activeMutes, $activeWarnings - total number of global active punishments
+# $totalBans, $totalMutes, $totalWarnings - total number of global punishments (including inactive ones)
+#
+# Any message can be disabled by setting it to "". Empty messages will not be sent by the plugin.
+#
+# JSON examples:
+# message: 'Test message {hoverText: Hover text here!}'
+# Hover text requires "litebans.json.hover_text" to view, players without this permission will see messages without hover text.
+#
+# https://docs.oracle.com/javase/tutorial/i18n/format/simpleDateFormat.html
+# Example time format with hours + minutes:
+# time_format: 'dd/MM/yyyy HH:mm'
+time_format: dd-MM-yy HH:mm:ss &7(МСК+3)
+history_time_format: dd-MM-yyyy
+banned_message_base: |
+  &fВы были забанены на этом сервере!&f
+
+  &fВас забанил игрок: &a$executor
+  &fПо причине: &a$reason&f
+  \n&fБан по IP: &a$ipban
+  &fНачало блокировки: &a$dateStart
+  &fОкончание блокировки: &a$dateEnd
+
+  $appealMessage
+banned_message: |-
+  &fВы были забанены на этом сервере!&f
+
+  &fВас забанил игрок: &a$executor
+  &fПо причине: &a$reason&f
+  \n&fБан по IP: &a$ipban
+  &fНачало блокировки: &a$dateStart
+  &fОкончание блокировки: &a$dateEnd
+
+    $appealMessage
+banned_message_permanent: |-
+  &fВы были забанены на этом сервере!&f
+
+  &fВас забанил игрок: &a$executor
+  &fПо причине: &a$reason&f
+  \n&fБан по IP: &a$ipban
+  &fНачало блокировки: &a$dateStart
+  &fОкончание блокировки: &aНикогда
+
+  $appealMessage
+banned_message_appeal_message: '&fПлатный разбан можно купить на нашем сайте &aLightCube.pw'
+banned_message_geoip_blacklist: |-
+  &fПечалька, вы были &aзабанены &fна этом сервере!
+
+  Your location is blacklisted:  $geoip
+default_ban_reason: '&cНе указана'
+default_mute_reason: '&cНе указана'
+permission_error: '&a&lL&F&LC &8| &fУ вас нет прав!'
+muted: '&a&lL&F&LC &8| &a$executor&f заблокировал вам чат по причине &a$reason\n&7
+  >> &fВы снова сможете писать через &a$duration'
+muted_permanent: '&a&lL&F&LC &8| &fВам выдали перманентную молчанку!'
+notify:
+  banned_player_join: '&a&lL&F&LC &8| &f$player&f попытался зайти, но он забанен ($duration)!'
+  banned_geoip_blacklist: '&a&lL&F&LC &8| &f$player&f попытался зайти, но находится
+    в чёрном списке ($geoip)!'
+error_no_reason_provided: '&a&lL&F&LC &8| &fВы должны написать причину наказания!'
+error_no_sql_connection: '&a&lL&F&LC &8| &fLiteBans не может подключится к базе данных!'
+internal_error: '&a&lL&F&LC &8| &fПроизошла внутреняя ошибка при попытке выполнить
+  эту команду.'
+duration_limit_error: '&a&lL&F&LC &8| &fМаксимальное значение срока: $duration'
+warned_join: '&a&lL&F&LC &8| &fУ вас есть новые предупреждения:'
+warned_join_entry: |-
+  &4 - Предупреждены &a$executor&4: &a$reason
+     &4(&a$timeSince ago&4)
+command:
+  ban:
+    usage: '&a&lL&F&LC &8| &fИспользуйте: /tempban [-s] <игрок> [время] [причина]'
+    unban_usage: '&a&lL&F&LC &8| &fИспользуйте: /unban <игрок>'
+    example: '&a&lL&F&LC &8| &fПример: /ban petruwka228 7d 2.5'
+    silent_prefix: '&f[&7&lСкрытый&f]\n'
+    broadcast_ban: '&7╔\n&7║ &fИгрок &a$executor &fзабанил игрока &a$bannedPlayer&f
+      навсегда\n&7║ &fПричина блокировки: &a$reason\n&7╚'
+    broadcast_tempban: '&7╔\n&7║ &fИгрок &a$executor &fзабанил игрока &a$bannedPlayer
+      &fна &a$tempDuration\n&7║ &fПричина блокировки: &a$reason\n&7╚'
+    broadcast_ip_ban: '&7╔\n&7║ &fИгрок &a$executor &fзабанил игрока &a$bannedPlayer
+      &fпо айпи &fнавсегда\n&7║ &fПричина блокировки: &a$reason\n&7╚'
+    broadcast_temp_ip_ban: '&7╔\n&7║ &fИгрок &a$executor &fзабанил игрока &a$bannedPlayer
+      &fпо айпи &fна &a$tempDuration\n&7║ &fПричина блокировки: &a$reason\n&7╚'
+    broadcast_ip_ban_hidden: '[Скрытый IP]\n'
+    broadcast_unban: '&7╔\n&7║ &fИгрок &a$executor &fразблокировал игрока &a$bannedPlayer&f
+      \n&7╚'
+    previous_ban_removed: '&a&lL&F&LC &8| &fБлокировка с &a$bannedPlayer&f была убрана.'
+    previous_ban_existing: '&a&lL&F&LC &8| &a$bannedPlayer&f уже заблокирован, и вы
+      не имеете права сменить время бана.'
+    unban_queue: '&a&lL&F&LC &8| &fЕсли он переподключится, он будет разбанен.'
+    error_no_spec: '&7╔\n&7║ &fВремя не указано!\n&7╚'
+    unban_fail: '&7╔\n&7║ &fИгрок не найден в базе данных!\n&7╚'
+    exempt: '&a&lL&F&LC &8| &fВы не можете забанить $player!'
+    broadcast_unmute: '&a&lL&F&LC &8| &a$executor &fразмутил &a$mutedPlayer'
+    no_override: '&a&lL&F&LC &8| &fИгрок уже забанен!'
+    response: ''
+    cooldown: '&a&lL&F&LC &8| &fВы должны подождать &a$seconds &fсекунд перед тем
+      как использовать команду снова'
+  mute:
+    usage: '&a&lL&F&LC &8| &fИспользуйте: /mute [-s] <игрок> [время] [правило]'
+    unmute_usage: '&a&lL&F&LC &8| &fИспользуйте: /unmute <игрок>'
+    example: '&a&lL&F&LC &8| &fПример: /mute player 7d Правило'
+    broadcast: '&7╔\n&7║ &fИгрок &a$executor&f заблокировал чат игроку &a$mutedPlayer\n&7║
+      &fПричина: &a$reason\n&7║ &fСрок: &a$tempDuration \n&7╚'
+    broadcast_tempmute: '&7╔\n&7║ &fИгрок &a$executor&f заблокировал чат игроку &a$mutedPlayer\n&7║
+      &fПричина: &a$reason\n&7║ &fСрок: &a$tempDuration \n&7╚'
+    message: |-
+      &a&lL&F&LC &8| &a$executor&f заблокировал вам чат по причине &a$reason
+      &a&lL&F&LC &8| &fВы снова сможете писать через &a$duration
+    message_permanent: |-
+      &a&lL&F&LC &8| &a$executor&f заблокировал вам чат навсегда по причине &a$reason
+      &a&lL&F&LC &8| &fВозможно, вы больше &aникогда&f не сможете писать.
+    unmute_fail: '&a&lL&F&LC &8| &fИгрок не был замутен!'
+    previous_mute_removed: '&a&lL&F&LC &8| &fПредыдущий мут для игрока &a$mutedPlayer&f
+      был убран.'
+    previous_mute_existing: '&a&lL&F&LC &8| &a$mutedPlayer &fуже замучен, и у вас
+      нет прав чтобы перезаписать время мута.'
+    exempt: '&a&lL&F&LC &8| &fВы не можете заткнуть $player!'
+    notification: '&a&lL&F&LC &8| &a$mutedPlayer&f попытался что-то написать, но его
+      заткнули.'
+    error_not_enabled: '&a&lL&F&LC &8| &fФункция мута не включена в конфигурации!'
+    broadcast_ip_mute: '&7╔\n&7║ &fИгрок &a$executor&f заблокировал чат игроку &a$mutedPlayer\n&7║
+      &fПричина: &a$reason\n&7║ &fСрок: &a$tempDuration \n&7╚'
+    broadcast_temp_ip_mute: '&7╔\n&7║ &fИгрок &a$executor&f заблокировал чат игроку
+      &a$bannedPlayer\n&7║ &fПричина: &a$reason\n&7║ &fСрок: &a$tempDuration\n&7╚'
+    no_override: '&a&lL&F&LC &8| &fУ данного игрока уже заблокирован чат!'
+    response: ''
+    broadcast_unmute: '&7╔\n&7║ &fИгрок &a$executor&f снял блокировку чата с &a$bannedPlayer\n&7╚'
+  warn:
+    usage: '&a&lL&F&LC &8| &fИспользуйте: /warn [-s] <игрок> [причина]'
+    unwarn_usage: '&a&lL&F&LC &8| &fИспользуйте: /unwarn <игрок>'
+    example: ''
+    broadcast: '&7╔\n&7║ &fИгрок &a$executor&f выдал предуприждение &a$warnedPlayer\n&7║
+      &fПричина: &a$reason\n&7╚'
+    message: |-
+      &a&lL&F&LC &8| &a$executor&f выдал вам предупреждение за &a$reason&f
+      &a&lL&F&LC &8| &fЭто предупреждение будет снято через &a$duration
+    list_entry: ' \- &fВы были предупреждены игроком &a$executor&f по причине &a$reason&f'
+    unwarn_response: '&fПоследнее предупреждение было убрано &a$player&f.'
+    unwarn_fail: '&a&lL&F&LC &8| &fУ игрока нет предупреждений!'
+    exempt: '&a&lL&F&LC &8| &fВы не можете выдать предупреждение игроку &a$player&f!'
+    cooldown: '&a&lL&F&LC &8| &fВы должны подождать &a$seconds&f секунд, прежде чем
+      &a$player&f будет предупреждён вновь.'
+    response: ''
+    broadcast_unwarn: '&a$executor &fснял предупреждение игроку &a$warnedPlayer'
+  history:
+    usage: '&a&lL&F&LC &8| &f/history <игрок> [записей=10]'
+    start: '&a&lL&F&LC &8| &fОткрываем историю &a$name'
+    ban_entry: |-
+      &a -- [&f$timeSince назад&a] --&f
+      &f $name был &aзабанен $executor: &a$reason&f
+    mute_entry: |-
+      &a -- [&f$timeSince назад&a] --&f
+      &f $name был &aзаткнут $executor: &a$reason&f
+    warn_entry: |-
+      &a -- [&f$timeSince назад&a] --&f
+      &f $name был &aпредупреждён $executor: &a$reason&f
+    kick_entry: |-
+      &a -- [&f$timeSince назад&a] --&f
+      &f $name был &aкикнут $executor: &a$reason&f
+    active_suffix: '&f [&aАктивно&f]'
+    active_suffix_temp: |-
+      &f
+      &f Статус: &aАктивно
+      &f Окончание через: &a$duration.
+      &f
+    error_no_history: '&a&lL&F&LC &8| &fИстории не найдена.'
+    unban_entry: |2-
+
+       &a$executor&f снял игровой бан с игрока &a$name
+    unmute_entry: |2-
+
+       &a$executor&f снял бан чата с игрока &a$name
+    expired_suffix: ''
+    error_no_user: '&cUser not found.'
+  checkban:
+    usage: '&a&lL&F&LC &8| &f/checkban <игрок>'
+    no_ban: '&a&lL&F&LC &8| &fИгрок &a$target&f не забанен.'
+    banned: |-
+      \n
+      &fИгрок &a$target&f забанен:
+      &fБан выдан: &a$executor
+      &fПричина: &a$reason&a
+      &fЗабанен: &a$dateStart
+      &fОкончание срока: &a$dateEnd &f(&a$duration&f)
+      &fIP бан: &a$ipban&f, &fскрыто: &a$silent&f, перманентно: &a$permanent
+  lastuuid:
+    usage: '&a&lL&F&LC &8| &f/lastuuid <&aНик/Айпи&f>'
+    message: '&a&lL&F&LC &8| &fПоследний UUID для &a$name&f: &a$uuid'
+  geoip:
+    usage: '&a&lL&F&LC &8| &f/geoip <&aНик/Айпи&f>'
+    message: '&f$target&f из: &f$result'
+    error_disabled: '&a&lL&F&LC &8| &fGeoIP подержка отключена в конфигурации!'
+    error_unavailable: '&a&lL&F&LC &8| &fGeoIP поддержка сейчас невозможна, хотите
+      загрузить?'
+    error_not_found: '&a&lL&F&LC &8| &fGeoIP информация для $target не найдена.'
+  lockdown:
+    usage: '&a&lL&F&LC &8| &f/lockdown <причина> | /lockdown end'
+    message: '&a&lL&F&LC &8| &fСервер временно закрыт (причина: "$reason&a")'
+    stopped: '&fСервер снова открыт.'
+    kick_message: |-
+      &a**
+      &fСервер временно закрыт по причине:
+      &a$reason
+    error_not_active: '&a&lL&F&LC &8| &fLockdown не активен!'
+    kick_message_global: |-
+      Сеть блокировка активна, повторите попытку позже.
+      Причина: $reason
+  kick:
+    usage: '&a&lL&F&LC &8| &f/kick <игрок> [причина]'
+    no_match: '&a&lL&F&LC &8| &fОшибка: &aИгрок не найден.'
+    message: '&fВы были кикнуты с сервера &a&lLIGHT&F&LCUBE \n \n &fВас кикнул игрок
+      &a$executor&f \nПо причине: &a$reason \n \n &fПодать жалобу можно в Группе ВК
+      - &avk.com/lightcube_srv'
+    message_no_reason: '&fВы были кикнуты с сервера &a&lLIGHT&F&LCUBE \n \n &fВас
+      кикнул игрок &a$executor&f \nПо причине: &cБез причины \n \n &fПодать жалобу
+      можно в Группе ВК - &avk.com/lightcube_srv'
+    response: '&a$player &fбыл кикнут.'
+    broadcast: '&7╔\n&7║ &fИгрок &a$executor&f кикнул игрока &a$player\n&7║ &fПричина:
+      &a$reason\n╚'
+    broadcast_no_reason: '&7╔\n&7║ &fИгрок &a$executor&f кикнул игрока &a$player\n&7║
+      &fПричина: &a$reason\n╚'
+    exempt: '&a&lL&F&LC &8| &fВы не можете кикнуть игрока &a$player'
+    kick_requested: '&a&lL&F&LC &8| &fИгрок &a$player&f сейчас оффлайн.'
+  togglechat:
+    toggle_off: '&a&lL&F&LC &8| &fЧат отключён.'
+    toggle_on: '&a&lL&F&LC &8| &fЧат включён.'
+  clearchat:
+    broadcast: '&a&lL&F&LC &8| &fЧат был очищен &a$executor.'
+  mutechat:
+    response: '&a&lL&F&LC &8| &fСерверный чат отключён.'
+    broadcast_disabled: '&a&lL&F&LC &8| &fСерверный чат был отключён $executor.'
+    broadcast_enabled: '&a&lL&F&LC &8| &fСерверный чат был включён $executor.'
+  litebans:
+    reload_success: '&a&lL&F&LC &8| &fLiteBans успешно перезагружен.'
+    reload_fail_connect: '&a&lL&F&LC &8| &fLiteBans перезагружен. &aНе удалось подключится
+      к базе данных.'
+    add_history_usage: '&a&lL&F&LC &8| &f/litebans addhistory <имя> <UUID> <IP>'
+    add_history: '&a&lL&F&LC &8| &fИстория добавлена.'
+    fix_history: '&a&lL&F&LC &8| &fИсправление истории для таблицы $table...'
+    fix_history_result: '&a&lL&F&LC &8| &fДобавлено $amount записи.'
+    import_usage: '&a&lL&F&LC &8| &f/litebans импорт запущен.'
+    import_start: '&a&lL&F&LC &8| &fИмпорт из $db, это может занять несколько минут...'
+    import_finish: '&a&lL&F&LC &8| &fИмпорт успешно завершён. $bans банов импортировано,
+      $s IP-банов.'
+    import_finish_litebans: '&a&lL&F&LC &8| &fИмпорт успешно завершён. Добавлено $amount
+      записей в базу данных.'
+    import_fail: '&a&lL&F&LC &8| &fИмпорт не завершён. Проверьте консоль.'
+    import_unsupported: '&a&lL&F&LC &8| &fИмпорт из ''$name'' не поддерживается!'
+    sqlexec_success: '&a&lL&F&LC &8| &fSQL запрос успешно выполнен.'
+    sqlexec_failure: '&a&lL&F&LC &8| &fНе удалось выполнить.'
+    reload_fail: '&a&lL&F&LC &8| &fПерезагрузка не удалась.'
+    reload_fail_config: |-
+      &a[LiteBans] &4config.yml Недействительна и не может быть загружена, будет использоваться конфигурация по умолчанию.
+      &aПожалуйста, проверьте консоль сервера для получения дополнительной информации.
+    reload_fail_messages: |-
+      &a[LiteBans] &4messages.yml не действует и не может быть загружен, будет использоваться по умолчанию сообщения.
+      &aПожалуйста, проверьте консоль сервера для получения дополнительной информации.
+    fix_history_offline_uuids: '&a&lL&F&LC &8| &f$amount UUID, не были доставлены
+      с Mojang так Они находятся в автономном режиме, UUIDs.'
+  warnings:
+    usage: '&a&lL&F&LC &8| &f/warnings <игрок>'
+    start: '&fАктивные предупреждения для &a$target'
+  prunehistory:
+    usage: '&a&lL&F&LC &8| &f/prunehistory <игрок> [время]'
+    message: '&fИстория обрезка.'
+  staffhistory:
+    usage: '&a&lL&F&LC &8| &f/staffhistory <игрок> [entries=10]'
+    start: '&fИстория персонала для &a$target&f (Limit: $limit):'
+  staffrollback:
+    usage: '&a&lL&F&LC &8| &f/staffrollback <игрок> [время]'
+    message: '&fОткат завершен, всего записей удалены: &a$amount'
+  banlist:
+    start: '&f=== &fСтраница &a$page&f из &a$total&f ==='
+  iphistory:
+    usage: '&a&lL&F&LC &8| &f/iphistory <игрок> [entries=10]'
+    start: '&fВойти История для $target (Limit: $limit):'
+    entry: '&f - [&f$date&f]&f $name&f:&f $ip'
+    error_no_history: '&a&lL&F&LC &8| &fИстория не найдена.'
+  dupeip:
+    usage: '&a&lL&F&LC &8| &f/dupeip <игрок>'
+    start: '&a&lL&F&LC &8| &fСканирование &7$name&f на &f$ip&f. &f[&fОнлайн&f] [&7Оффлайн&f]
+      [&aЗабанен&f]'
+    start_no_ip: '&a&lL&F&LC &8| &fСканирование &7$name&f. &f[&fОнлайн&f] [&7Оффлайн&f]
+      [&aЗабанен&f]'
+    separator: '&f, '
+    online: '&f[&fОнлайн&f]'
+    offline: '&7[&7Оффлайн&f]'
+    banned: '&7[&aЗабанен&f]'
+    muted: '&a'
+    multiple_addresses: '[$num addresses]'
+    ip_banned: '&a'
+  ipreport:
+    start: '&a&lL&F&LC &8| &fСканирование &f$num&f онлайн игроков.. [&fОнлайн&f] [&7Оффлайн&f]
+      [&aЗабанен&f]'
+    entry: '&a&lL&F&LC &8| &f$player&f: $result'
+  checkmute:
+    usage: '&a&lL&F&LC &8| &f/checkmute <игрок>'
+    no_mute: '&a&lL&F&LC &8| &fУ игрока &a$target&f нет блокировки на чат.'
+    muted: |-
+      &fИгрок &a$target&f был заткнут:
+      &fМут выдал: &a$executor
+      &fПо причина: &a$reason&r
+      &fПолучил блокировку: &a$dateStart
+      &fОкончание блокировки: &a$dateEnd &7($duration)
+      &fIP мут: &a$ipban&f, скрыто: &a$silent&f, перманентно: &a$permanent
+duration:
+  forever: навсегда
+  year: год
+  years: лет
+  month: месяц
+  months: месяцев
+  week: неделю
+  weeks: недель
+  day: день
+  days: дней
+  hour: час
+  hours: часов
+  minute: минут
+  minutes: минут
+  second: секунд
+  seconds: секунд
+  expired: expired
+  format: '%d %s'
+  separator: ', '
+strings:
+  global: Глобальн
+  'null': undefined
+  'true': 'yes'
+  'false': 'no'
+bungee_switch_banned: |-
+  &cYou are banned on $serverScope! Reason:
+  $reason
+error_no_uuid_found: '&cИгрок не существует.'
+error_console_only: '&cЭту команду можно использовать только из консоли!'
+error_no_reason_removal: '&cВы должны указать причину снятия наказания!'
+error_no_duration: '&cВы должны указать время наказания!'

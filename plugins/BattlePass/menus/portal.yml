@@ -1,0 +1,216 @@
+# by x7lare
+menu-title: '        &8&l&nБОЕВОЙ ПРОПУСК'
+menu-rows: 5
+menu:
+  '23':
+    item:
+      material: book:0
+      name: '&c&lСТАТИСТИКА'
+      lore:
+        - ''
+        - '&a▶ &fТип пропуска: %pass_type%'
+        - ''
+        - '&a▶ &fТекущий уровень: &a%tier%'
+        - '&a▶ &fТекущее количество очков: &a%points%&7/&a%required_points%'
+        - ''
+  '24':
+    item:
+      material: redstone:0
+      name: '&c&lЗАКРЫТЬ МЕНЮ'
+      lore: []
+    actions:
+      - '[menu] {close}'
+  '22':
+    item:
+      material: chest_minecart:0
+      name: '&c&lНАГРАДЫ'
+      lore:
+        - ''
+        - '&a▶ &fНаграды различаются в зависимости'
+        - '&a▶ &fОт вида пропуска, который имеется у игрока.'
+        - ''
+        - '&a▶ &fДоступные виды:'
+        - ''
+        - '&a▶ &f1. &fБесплатный'
+        - '&a▶ &f2. &aПлатный'
+        - ''
+        - '&a▶ &fНажми, чтобы просмотреть награды'
+        - ''
+    actions:
+      - '[menu] {rewards}'
+  '20':
+    item:
+      material: hopper_minecart:0
+      name: '&c&lЕЖЕДНЕВНЫЕ ЗАДАНИЯ'
+      lore:
+        - ''
+        - '&a▶ &fЕжедневные задания необходимо выполнять в течении дня'
+        - '&a▶ &fОни обновляются каждый день ровно в &a12:00&f по &aМСК&f.'
+        - ''
+        - '&a▶ &fНажми, чтобы просмотреть задания'
+        - ''
+    actions:
+      - '[menu] {daily-quests}'
+  '21':
+    item:
+      material: explosive_minecart:0
+      name: '&c&lЕЖЕНЕДЕЛЬНЫЕ ЗАДАНИЯ'
+      lore:
+        - ''
+        - '&a▶ &fЕженедельные задания необходимо выполнять'
+        - '&a▶ &fВ течении недели, постепенно подбираясь к цели.'
+        - ''
+        - '&a▶ &fНажми, чтобы просмотреть задания'
+        - ''
+    actions:
+      - '[menu] {quest-overview}'
+  '0':
+    item:
+      material: stained_glass_pane:0
+      name: ''
+      lore:
+  '1':
+    item:
+      material: stained_glass_pane:0
+      name: ''
+      lore:
+  '2':
+    item:
+      material: stained_glass_pane:0
+      name: ''
+      lore:
+  '3':
+    item:
+      material: stained_glass_pane:5
+      name: ''
+      lore:
+  '4':
+    item:
+      material: stained_glass_pane:5
+      name: ''
+      lore:
+  '5':
+    item:
+      material: stained_glass_pane:5
+      name: ''
+      lore:
+  '6':
+    item:
+      material: stained_glass_pane:0
+      name: ''
+      lore:
+  '7':
+    item:
+      material: stained_glass_pane:0
+      name: ''
+      lore:
+  '8':
+    item:
+      material: stained_glass_pane:0
+      name: ''
+      lore:
+  '9':
+    item:
+      material: stained_glass_pane:5
+      name: ''
+      lore:
+  '10':
+    item:
+      material: stained_glass_pane:0
+      name: ''
+      lore:
+  '16':
+    item:
+      material: stained_glass_pane:0
+      name: ''
+      lore:
+  '17':
+    item:
+      material: stained_glass_pane:5
+      name: ''
+      lore:
+  '18':
+    item:
+      material: stained_glass_pane:5
+      name: ''
+      lore:
+  '19':
+    item:
+      material: stained_glass_pane:0
+      name: ''
+      lore:
+  '25':
+    item:
+      material: stained_glass_pane:0
+      name: ''
+      lore:
+  '26':
+    item:
+      material: stained_glass_pane:5
+      name: ''
+      lore:
+  '27':
+    item:
+      material: stained_glass_pane:5
+      name: ''
+      lore:
+  '28':
+    item:
+      material: stained_glass_pane:0
+      name: ''
+      lore:
+  '34':
+    item:
+      material: stained_glass_pane:0
+      name: ''
+      lore:
+  '35':
+    item:
+      material: stained_glass_pane:5
+      name: ''
+      lore:
+  '36':
+    item:
+      material: stained_glass_pane:0
+      name: ''
+      lore:
+  '37':
+    item:
+      material: stained_glass_pane:0
+      name: ''
+      lore:
+  '38':
+    item:
+      material: stained_glass_pane:0
+      name: ''
+      lore:
+  '39':
+    item:
+      material: stained_glass_pane:5
+      name: ''
+      lore:
+  '40':
+    item:
+      material: stained_glass_pane:5
+      name: ''
+      lore:
+  '41':
+    item:
+      material: stained_glass_pane:5
+      name: ''
+      lore:
+  '42':
+    item:
+      material: stained_glass_pane:0
+      name: ''
+      lore:
+  '43':
+    item:
+      material: stained_glass_pane:0
+      name: ''
+      lore:
+  '44':
+    item:
+      material: stained_glass_pane:0
+      name: ''
+      lore:

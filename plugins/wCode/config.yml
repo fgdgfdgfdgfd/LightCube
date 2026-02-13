@@ -1,0 +1,57 @@
+# Создатель плагина WinLocker - vk.com/winlocker02
+# Права:
+# wcode.code - Доступ к команде /code
+# wcode.bypasslimit - Обход ограничений
+# wcode.reload - Доступ к команде /codereload
+
+codes:
+    w1ldex:
+        limit: 1
+        limit-players: 10000
+        commands: 
+            - 'cases give %player% donatefree 1'
+            - 'p give %player% 50'
+        message: '&fВы &aуспешно&f активировали &aпромо-код&f!;title: &a&lПРОМОКОД АКТИВИРОВАН!%nl% &c&l+1 КЕЙС С ДОНАТОМ И 50 ЛАЙТОВ!'
+        message-limit: '&fВы уже использовали этот промо-код!;title: &f'
+        message-limit-players: '&fСрок действия данного промо-кода истёк!;title: &f'  
+    getdon:
+        limit: 1
+        limit-players: 10000
+        commands: 
+            - 'cases give %player% donateshop 3'
+            - 'p give %player% 150'
+        message: '&fВы &aуспешно&f активировали &aпромо-код&f!;title: &a&lПромокод активирован!%nl% &fВы получили &a3&f кейса с донатом и &a150&f лайтов!'
+        message-limit: '&fВы уже использовали этот промо-код!;title: &f'
+        message-limit-players: '&fСрок действия данного промо-кода истёк!;title: &f'
+    freedon:
+        limit: 1
+        limit-players: 10000
+        commands: 
+            - 'lp user %player% group add elite'
+        message: '&fВы &aуспешно&f активировали &aпромо-код&f!;title: &a&lПромокод активирован!%nl% &fВы получили донат &a&lELITE'
+        message-limit: '&fВы уже использовали этот промо-код!;title: &f'
+        message-limit-players: '&fСрок действия данного промо-кода истёк!;title: &f'
+    nikeron:
+        limit: 1
+        limit-players: 12000
+        commands: 
+            - 'p give %player% 30'
+            - 'cases give %player% donatefree 1'
+        message: '&fВы успешно активировали промо-код от ютубера!;title: &a&lПРОМОКОД АКТИВИРОВАН!%nl% &c&l+1 КЕЙС С ДОНАТОМ И 30 ЛАЙТОВ!'
+        message-limit: '&fВы уже использовали этот промо-код!;title: &f'
+        message-limit-players: '&fСрок действия данного промо-кода истёк!;title: &f'
+    neklapon:
+        limit: 1
+        limit-players: 12000
+        commands: 
+            - 'cases give %player% donatefree 1'
+        message: '&fВы &aуспешно &fактивировали промо-код!;title: &a&lПРОМОКОД АКТИВИРОВАН!%nl% &c&l+1 КЕЙС С ДОНАТОМ!'
+        message-limit: '&fВы уже использовали этот промо-код!;title: &f'
+        message-limit-players: '&fСрок действия данного промо-кода истёк!;title: &f'
+        
+messages:
+    prefix: '§a§lL§F§LC§7§L: &f'
+    no-permission: 'У вас недостаточно прав!'
+    code-notfound: 'Данный промокод не найден!'
+    codereload: 'Конфигурация перезагружена!'
+    code: 'Использование&7: &a/promo промо-код'

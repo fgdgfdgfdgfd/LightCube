@@ -1,0 +1,6 @@
+NPClookclose: true
+CommandCooldown: 20 # in ticks
+AppearanceAnimation: 'SWING_MAIN_HAND' #available: SWING_MAIN_HAND, SWING_OFF_HAND, TAKE_DAMAGE, CRITICAL_EFFECT, MAGIC_CRITICAL_EFFECT, LIGHTNING_STRIKE
+
+prefix: '&a&lL&F&LC&7&L: &f'
+language: ru

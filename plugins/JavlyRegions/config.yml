@@ -1,0 +1,29 @@
+#░░░▒█ █▀▀█ ▀█░█▀ █░░ █░░█ Aᴜᴛʜᴏʀ: h1kyou * vk.com/h1kyou
+#░▄░▒█ █▄▄█ ░█▄█░ █░░ █▄▄█ Vᴇʀ: 1.3 / Dᴇᴘᴇɴᴅs: WorldGuard
+#▒█▄▄█ ▀░░▀ ░░▀░░ ▀▀▀ ▄▄▄█.̲d̲e̲v̲     / 1.12.2 купленная версия
+# ⁑ Команды:
+#  ➛ /javly regions reload - перезагружается конфигурацию (javly.regions.reload)
+
+messages:
+  no-permissions: "&cУ вас нет прав."
+  config-reloaded: "&aКонфиг перезагружен."
+  reload-usage: "&aИспользуйте: &e/javly regions reload"
+  not-enough-args: "&cНедостаточно аргументов."
+
+settings:
+  update_time: 1.5 # Частота обновления (в секундах)
+
+# Форматы (%region - название региона)
+global: "&e&lСвободная территория"
+format: "&c&lЗанятая территория"
+owner: "&a&lВаша территория"
+spawn: "&c&lСПАВН"
+
+# Кастомные регионы
+custom-regions:
+  pvp232323232321fg: "&e▪ &c&lМАГАЗИН &e▪"
+  pvpdfsdsdfb: "&e▪ &c&lПВП &e▪"
+  regionboss: "&c&lСПАВН &7&l| &a&lПВП АРЕНА"
+  pvp: "&c&lСПАВН &7&l| &a&lПВП АРЕНА"
+  spawnrtp: "&c&lСПАВН"
+  svyatayavoda: "&c&lСПАВН &7&l| &a&lСВЯТАЯ ВОДА"

@@ -1,0 +1,486 @@
+messages:
+  prefix: '&6&lПРЕДМЕТЫ&7&l: &f'
+  no-allowed: 'У вас недостаточно прав.'
+  no-permission: 'У вас недостаточно прав.'
+  unknown-command: 'Вы ввели неверный аргумент.'
+  only-players: 'Команду можно выполнить только от имени игрока.'
+
+  give:
+    usage: 'Использование: &6&l/customitems give &7(&6&lник&7) &7(&6&lпредмет&7)'
+    player-null: 'Игрока нет на сервере.'
+    item-null: 'Предмета не сущевствует.'
+  reload:
+    usage: 'Использование: &6&l/customitems'
+    reload: 'Конфигурация перезагружена.'
+
+disable-worlds:
+  - 'lobby_the_end'
+  - 'lobby'
+
+blacklist-blocks:
+  - 'CHEST'
+  - 'GRAY_SHULKER_BOX'
+  - 'GREEN_SHULKER_BOX'
+  - 'LIGHT_BLUE_SHULKER_BOX'
+  - 'LIME_SHULKER_BOX'
+  - 'MAGENTA_SHULKER_BOX'
+  - 'ORANGE_SHULKER_BOX'
+  - 'PINK_SHULKER_BOX'
+  - 'PURPLE_SHULKER_BOX'
+  - 'RED_SHULKER_BOX'
+  - 'SILVER_SHULKER_BOX'
+  - 'WHITE_SHULKER_BOX'
+  - 'YELLOW_SHULKER_BOX'
+  - 'CYAN_SHULKER_BOX'
+  - 'BLACK_SHULKER_BOX'
+  - 'BROWN_SHULKER_BOX'
+  - 'BLUE_SHULKER_BOX'
+  - 'TRAPPED_CHEST'
+  - 'FURNACE'
+  - 'MOB_SPAWNER'
+items:
+  item-1:
+    item:
+      type: DIAMOND_PICKAXE
+      title: '§7§lШАХТЁР'
+      lore:
+        - ''
+        - '§fСпособность:'
+        - '§a> §aПри разрушении любой руды, автоматически переплавит её'
+        - ''
+      enchants:
+          - 'DIG_SPEED:5'
+          - 'DURABILITY:3'
+    type: MELT
+  item-2:
+    item:
+      type: DIAMOND_PICKAXE
+      title: '§e§lКИРКА НА БУР'
+      lore:
+        - ''
+        - '§fСпособность:'
+        - '§a> &aКирка ломает блоки в радиусе 3x3x3'
+        - ''
+      enchants:
+        - 'DIG_SPEED:5'
+        - 'DURABILITY:3'
+    type: RADIUS
+    radius: 1
+  item-3:
+    item:
+      type: SKULL_ITEM
+      texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMzc0ZWUxNTQyYzQ1NjNmZDZlN2Q3MmRlMjZlNzM3Y2YxOGZiZDA0Y2NhYjFiOGIyODM1M2RhODczNDhlY2ZiIn19fQ==
+      data: 3
+      title: '§6§lПЕРЕНОСНОЙ ЭНДЕР-СУНДУК'
+      lore:
+        - ''
+        - ' §fСпособность:'
+        - '  §6Открывает эндер-сундук в любом месте'
+        - ''
+    type: ENDERCHEST
+  item-4:
+    item:
+      type: DIAMOND_PICKAXE
+      title: '§e§lКИРКА НА БУР+'
+      lore:
+        - ''
+        - '§fСпособность:'
+        - '§a> &aКирка ломает блоки в радиусе 5x5x5'
+        - ''
+      enchants:
+         - 'DIG_SPEED:5'
+         - 'DURABILITY:3'
+    type: RADIUS
+    radius: 2.5
+  item-5:
+    item:
+      type: DIAMOND_PICKAXE
+      title: '§6§lМАГИЧЕСКАЯ КИРКА'
+      lore:
+        - ''
+        - ' §fСпособность:'
+        - '  §6Кирка ломает блоки в регионах'
+        - ''
+        - '&6&l⚠ &fЗапрещено совмещать с другими кирками &6&l⚠'
+        - ''
+    type: REGION
+    time: 4
+    message: '&6&lСЕРВЕР&7&l: &fВы не можете данный блок сломать.'
+    sounds: ENTITY_CHICKEN_EGG BLOCK_ANVIL_PLACE
+
+    ##РУНЫ ###
+  rune-1:
+    item:
+      type: dragons_breath
+      title: '&c&lСИЛА БОГОВ'
+      lore:
+        - ''
+        - '&fКогда во второй руке:'
+        - '&a> Сила II'
+        - '&a> Огнестойкость'
+        - '&a> Скорость II'
+        - ''
+      enchants:
+        - 'PROTECTION_ENVIRONMENTAL:1'
+      flags:
+        - 'hide_enchants'
+    type: RUNE
+    effects:
+      - 'INCREASE_DAMAGE:2'
+      - 'FIRE_RESISTANCE:1'
+      - 'SPEED:2'
+  rune-2:
+    item:
+      type: shulker_shell
+      title: '&c&lПАНЦИРЬ ДИОНИСА'
+      lore:
+        - ''
+        - '&fКогда во второй руке:'
+        - '&a> Сопротивление II'
+        - '&a> Регенерация'
+        - ''
+        - '&fЗачарования:'
+        - '&c> Проклятие утраты'
+        - ''
+      enchants:
+        - 'PROTECTION_ENVIRONMENTAL:11'
+        - 'DURABILITY:10'
+        - 'VANISHING_CURSE:1'
+      flags:
+        - 'hide_enchants'       
+    type: RUNE
+    effects:
+      - 'DAMAGE_RESISTANCE:2'
+      - 'REGENERATION:1'
+  rune-22:
+    item:
+      type: diamond_barding
+      title: '&c&lЧЕШУЯ ФЕНИКСА'
+      lore:
+        - ''
+        - '&fКогда во второй руке:'
+        - '&a> Сопротивление II'
+        - '&a> Огнестойкость'
+        - ''
+        - '&fЗачарования:'
+        - '&c> Проклятие утраты'
+        - ''
+      enchants:
+        - 'PROTECTION_ENVIRONMENTAL:11'
+        - 'DURABILITY:10'
+        - 'VANISHING_CURSE:1'
+      flags:
+        - 'hide_enchants'       
+    type: RUNE
+    effects:
+      - 'DAMAGE_RESISTANCE:2'
+      - 'FIRE_RESISTANCE:1'
+  rune-3:
+    item:
+      type: nether_star
+      title: '&c&lЗВЕЗДА КУПИДОНА'
+      lore:
+        - ''
+        - '&fКогда во второй руке:'
+        - '&a> Сила III'
+        - '&a> Сопротивление II'
+        - '&a> Огнестойкость'
+        - '&a> Скорость II'
+        - ''
+        - '&fЗачарования:'
+        - '&c> Проклятие утраты'
+        - ''
+      enchants:
+        - 'PROTECTION_ENVIRONMENTAL:1'
+        - 'VANISHING_CURSE:1'
+      flags:
+        - 'hide_enchants'
+    type: RUNE
+    effects:
+      - 'INCREASE_DAMAGE:3'
+      - 'SPEED:2'
+      - 'DAMAGE_RESISTANCE:2'
+      - 'FIRE_RESISTANCE:1'
+  rune-4:
+    item:
+      type: record_8
+      data: 3
+      title: '&c&lУДАЧА СТРАННИКА'
+      lore:
+        - ''
+        - '&fКогда во второй руке:'
+        - '&a> Свечение'
+        - '&a> Скорость V'
+        - ''
+      enchants:
+        - 'PROTECTION_ENVIRONMENTAL:1'
+      flags:
+        - 'hide_enchants'
+    type: RUNE
+    effects:
+      - 'GLOWING:1'
+      - 'SPEED:5'
+    enchants:
+      - 'PROTECTION_ENVIRONMENTAL:16'
+      - 'DURABILITY:10'
+    flags:
+      - 'hide_enchants'
+  amulet1:
+    item:
+      type: feather
+      title: '&c&lКРЫЛО УРАНА'
+      lore:
+        - ''
+        - '&fКогда во второй руке:'
+        - '&a> Левитация'
+        - '&c> Иссушение'
+        - '&c> Слепота II'
+        - ''
+        - '&fЗачарования:'
+        - '&c> Проклятие утраты'
+        - ''
+      enchants:
+        - 'VANISHING_CURSE:1'
+    type: RUNE
+    effects:
+      - 'levitation:1'
+      - 'blindness:2'
+      - 'wither:1'
+  rune-5:
+    item:
+      type: SKULL_ITEM
+      texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYjFlNGYzMTFlYmZiOTQ1YmY3NWFlNGY3NGUyZTg3MDQyODI4OWZkZTczNzIxMWE1Yzc5MTc1ODJjNzZlZWMzZiJ9fX0=
+      data: 3
+      title: '&f&lРУНА &8∫ &b&lФЕНИКСА'
+      lore:
+        - ''
+        - ' &fЭффекты:'
+        - '  &6Сила II &f(&6**:**&f)'
+        - '  &6Сопротивление I &f(&6**:**&f)'
+        - '  &6Огнестойкость &f(&6**:**&f)'
+        - ''
+    type: RUNE
+    effects:
+      - 'DAMAGE_RESISTANCE:1'
+      - 'INCREASE_DAMAGE:2'
+      - 'FIRE_RESISTANCE:1'
+  rune-6:
+    item:
+      type: SKULL_ITEM
+      texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNDVmNWNhYjE5OTUwODcyNWVhMmJiZTNlZDJkODRiODkxYzVkOGI3ZWU3ZWFlZGM2OWU2NzE5NmRjNmZlZTNkOSJ9fX0=
+      data: 3
+      title: '§c§lТАЛИСМАН СПОНСОРА'
+      lore:
+        - ''
+        - '&fКогда во второй руке:'
+        - '&a> Сопротивление'
+        - '&a> Регенерация II'
+        - '&a> Сила II'
+        - '&a> Скорость III'
+        - '&a> Огнестойкость'
+        - ''
+        - '&fЗачарования:'
+        - '&c> Проклятие утраты'
+        - ''
+      enchants:
+        - 'VANISHING_CURSE:1'
+    type: RUNE
+    effects:
+      - 'DAMAGE_RESISTANCE:1'
+      - 'REGENERATION:2'
+      - 'SPEED:3'
+      - 'INCREASE_DAMAGE:2'
+      - 'FIRE_RESISTANCE:1'
+  elytra:
+    item:
+      type: ELYTRA
+      title: '§c§lЭЛИТРЫ ЗЕВСА'
+      lore:
+        - ''
+        - '§fКогда надеты:'
+        - '§a> §aЗащищают §aтак же'
+        - '§a> §aКак и §aнагрудник зевса'
+        - ''
+      enchants:
+        - 'PROTECTION_ENVIRONMENTAL:16'
+        - 'DURABILITY:10'
+      flags:
+        - 'hide_enchants'
+  shield-1:
+    item:
+      type: SHIELD
+      data: 0
+      title: '§e§lЩИТ СКОРОСТИ'
+      lore:
+        - ''
+        - '&fКогда во второй руке:'
+        - '&a> Скорость II'
+        - ''
+      enchants:
+        - 'PROTECTION_ENVIRONMENTAL:1'
+      flags:
+        - 'hide_enchants'
+    type: RUNE
+    effects:
+      - 'SPEED:2'
+  shield-2:
+    item:
+      type: SHIELD
+      data: 0
+      title: '§c§lЩИТ СИЛЫ'
+      lore:
+        - ''
+        - '&fКогда во второй руке:'
+        - '&a> Сила II'
+        - ''
+      enchants:
+        - 'PROTECTION_ENVIRONMENTAL:1'
+      flags:
+        - 'hide_enchants'
+    type: RUNE
+    effects:
+      - 'INCREASE_DAMAGE:2'
+  shield-3:
+    item:
+      type: SHIELD
+      data: 0
+      title: '§b§lЛЕГЕНДАРНЫЙ ЩИТ'
+      lore:
+        - ''
+        - '&fКогда во второй руке:'
+        - '&a> Сила II'
+        - '&a> Скорость II'
+        - '&a> Огнестойкость'
+        - ''
+      enchants:
+        - 'PROTECTION_ENVIRONMENTAL:1'
+      flags:
+        - 'hide_enchants'
+    type: RUNE
+    effects:
+      - 'INCREASE_DAMAGE:2'
+      - 'FIRE_RESISTANCE:1'
+      - 'SPEED:2'
+  shield-4:
+    item:
+      type: SHIELD
+      data: 0
+      title: '§c§lЩИТ ПОВЕЛИТЕЛЯ'
+      lore:
+        - ''
+        - '&fКогда во второй руке:'
+        - '&a> Сила II'
+        - '&a> Огнестойкость'
+        - '&a> Сопротивление'
+        - ''
+      enchants:
+        - 'PROTECTION_ENVIRONMENTAL:1'
+      flags:
+        - 'hide_enchants'
+    type: RUNE
+    effects:
+      - 'INCREASE_DAMAGE:2'
+      - 'FIRE_RESISTANCE:1'
+      - 'DAMAGE_RESISTANCE:1'
+  totem-1:
+    item:
+      type: TOTEM
+      data: 0
+      title: '§e§lТОТЕМ СКОРОСТИ'
+      lore:
+        - ''
+        - '&fКогда во второй руке:'
+        - '&a> Скорость II'
+        - ''
+      enchants:
+        - 'PROTECTION_ENVIRONMENTAL:1'
+      flags:
+        - 'hide_enchants'
+    type: RUNE
+    effects:
+      - 'SPEED:2'
+  totem-2:
+    item:
+      type: TOTEM
+      data: 0
+      title: '§c§lТОТЕМ СИЛЫ'
+      lore:
+        - ''
+        - '&fКогда во второй руке:'
+        - '&a> Сила II'
+        - ''
+      enchants:
+        - 'PROTECTION_ENVIRONMENTAL:1'
+      flags:
+        - 'hide_enchants'
+    type: RUNE
+    effects:
+      - 'INCREASE_DAMAGE:2'
+  totem-228:
+    item:
+      type: GOLD_PICKAXE
+      data: 0
+      title: '§c§lСЛАВА ШАХТЁРА'
+      lore:
+        - ''
+        - '&fКогда во второй руке:'
+        - '&a> Ночное зрение II'
+        - '&a> Спешка II'
+        - '&a> Замедление I'
+        - ''
+        - '&fЗачарования:'
+        - '&c> Проклятие утраты'
+      enchants:
+        - 'PROTECTION_ENVIRONMENTAL:1'
+        - 'VANISHING_CURSE:1'
+      flags:
+        - 'hide_enchants'
+    type: RUNE
+    effects:
+      - 'night_vision:2'
+      - 'FAST_DIGGING:2'
+      - 'SLOW:1'
+  totem-3:
+    item:
+      type: TOTEM
+      data: 0
+      title: '§c§lТОТЕМ АПОЛЛОНА'
+      lore:
+        - ''
+        - '&fКогда во второй руке:'
+        - '&a> Сила II'
+        - '&a> Скорость II'
+        - '&a> Огнестойкость'
+        - ''
+      enchants:
+        - 'PROTECTION_ENVIRONMENTAL:1'
+      flags:
+        - 'hide_enchants'
+    type: RUNE
+    effects:
+      - 'INCREASE_DAMAGE:2'
+      - 'FIRE_RESISTANCE:1'
+      - 'SPEED:2'
+  totem-4:
+    item:
+      type: TOTEM
+      data: 0
+      title: '§c§lТОТЕМ ПОВЕЛИТЕЛЯ'
+      lore:
+        - ''
+        - '&fКогда во второй руке:'
+        - '&a> Сила II'
+        - '&a> Скорость III'
+        - '&a> Огнестойкость'
+        - '&a> Сопротивление'
+        - ''
+      enchants:
+        - 'PROTECTION_ENVIRONMENTAL:1'
+      flags:
+        - 'hide_enchants'
+    type: RUNE
+    effects:
+      - 'INCREASE_DAMAGE:2'
+      - 'FIRE_RESISTANCE:1'
+      - 'SPEED:3'
+      - 'DAMAGE_RESISTANCE:1'

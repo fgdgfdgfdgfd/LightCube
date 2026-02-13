@@ -1,0 +1,175 @@
+'1':
+  type: command
+  name: '&c&lНАГРАДА #1'
+  lore-addon:
+    - '&a> &fВалюта - &a$2.000 долларов'
+  commands:
+    - 'money give %player% 2000'
+'2':
+  type: command
+  name: '&c&lНАГРАДА #2'
+  lore-addon:
+    - '&a> &fВалюта - &a$4.000 долларов'
+  commands:
+    - 'money give %player% 4000'
+'3':
+  type: command
+  name: '&c&lНАГРАДА #3'
+  lore-addon:
+    - '&a> &fВалюта - &a$7.500 долларов'
+    - '&a> &fПредмет -&c&l &c&lТОТЕМ &ax1'
+  commands:
+    - 'money give %player% 7500'
+    - 'give %player% totem'
+'4':
+  type: command
+  name: '&c&lНАГРАДА #4'
+  lore-addon:
+    - '&a> &fВалюта - &a$12.500 долларов'
+    - '&a> &fКейс -&c&l &c&lС ТИТУЛАМИ &ax1'
+  commands:
+    - 'money give %player% 12500'
+    - 'cases give %player% title 1'
+'5':
+  type: command
+  name: '&c&lНАГРАДА #5'
+  lore-addon:
+    - '&a> &fВалюта - &a$15.000 долларов'
+    - '&a> &fКейс -&c&l &c&lС ТИТУЛАМИ &ax1'
+  commands:
+    - 'money give %player% 15000'
+    - 'cases give %player% title 1'
+'6':
+  type: command
+  name: '&c&lНАГРАДА #6'
+  lore-addon:
+    - '&a> &fВалюта - &a$18.500 долларов'
+  commands:
+    - 'money give %player% 18500'
+'7':
+  type: command
+  name: '&c&lНАГРАДА #7'
+  lore-addon:
+    - '&a> &fВалюта - &a$21.500 долларов'
+    - '&a> &fПредмет -&c&l &c&lОТВАР ДИОНИСА'
+  commands:
+    - 'money give %player% 21500'
+    - 'kit dionisa %player%'
+'8':
+  type: command
+  name: '&c&lНАГРАДА #8'
+  lore-addon:
+    - '&a> &fВалюта - &a$26.000 долларов'
+  commands:
+    - 'money give %player% 26000'
+'9':
+  type: command
+  name: '&c&lНАГРАДА #9'
+  lore-addon:
+    - '&a> &fВалюта - &a$28.500 долларов'
+    - '&a> &fВалюта - &aλ120 лайтов'
+  commands:
+    - 'money give %player% 28500'
+    - 'points give %player% 120'
+'19':
+  type: command
+  name: '&c&lНАГРАДА #10'
+  lore-addon:
+    - '&a> &fВалюта - &a$30.200 долларов'
+  commands:
+    - 'money give %player% 30200'
+'20':
+  type: command
+  name: '&c&lНАГРАДА #11'
+  lore-addon:
+    - '&a> &fВалюта - &a$40.500 долларов'
+    - '&a> &fВалюта - &aλ300 лайтов'
+    - '&a> &fПредмет -&c&l &c&lНЕРАЗРУШАЕМЫЕ ЭЛИТРЫ'
+  commands:
+    - 'money give %player% 40500'
+    - 'p give %player% 300'
+    - 'kit nerushimki123 %player%'
+
+
+# premium
+'10':
+  type: command
+  name: '&c&lНАГРАДА #1'
+  lore-addon:
+    - '&a> &fВалюта - &aλ80 лайтов'
+    - '&a> &fВалюта - &a$7.500 долларов'
+  commands:
+    - 'p give %player% 80'
+    - 'money give %player% 7500'
+'11':
+  type: command
+  name: '&c&lНАГРАДА #2'
+  lore-addon:
+    - '&a> &fВалюта - &aλ200 лайтов'
+  commands:
+    - 'p give %player% 200'
+'12':
+  type: command
+  name: '&c&lНАГРАДА #3'
+  lore-addon:
+    - '&a> &fВалюта - &aλ250 лайтов'
+    - '&a> &fВалюта - &a$20.500 долларов'
+  commands:
+    - 'p give %player% 250'
+    - 'money give %player% 20500'
+'13':
+  type: command
+  name: '&c&lНАГРАДА #4'
+  lore-addon:
+    - '&a> &fВалюта - &aλ400 лайтов'
+  commands:
+    - 'p give %player% 400'
+'14':
+  type: command
+  name: '&c&lНАГРАДА #5'
+  lore-addon:
+    - '&a> &fВалюта - &aλ500 лайтов'
+    - '&a> &fПредмет -&c&l &c&lОТВАР МУДРОСТИ'
+  commands:
+    - 'p give %player% 500'
+    - 'kit mudrosti %player%'
+'15':
+  type: command
+  name: '&c&lНАГРАДА #6'
+  lore-addon:
+    - '&a> &fВалюта - &aλ650 лайтов'
+    - '&a> &fПредмет -&c&l &c&lПЕРЕНОСЧИК'
+  commands:
+    - 'p give %player% 650'
+    - 'kit perenos %player%'
+'16':
+  type: command
+  name: '&c&lНАГРАДА #7'
+  lore-addon:
+    - '&a> &fВалюта - &aλ720 лайтов'
+    - '&a> &fПредмет -&c&l &c&lТОТЕМ &ax1'
+  commands:
+    - 'p give %player% 720'
+    - 'give %player% totem'
+'17':
+  type: command
+  name: '&c&lНАГРАДА #8'
+  lore-addon:
+    - '&a> &fВалюта - &aλ1.000 лайтов'
+    - '&a> &fКейс -&c&l &c&lС ТИТУЛАМИ &ax2'
+  commands:
+    - 'p give %player% 1000'
+    - 'cases give %player% title 2'
+'18':
+  type: command
+  name: '&c&lНАГРАДА #9'
+  lore-addon:
+    - '&a> &fВалюта - &aλ1.500 лайтов'
+    - '&a> &fВалюта - &a$120.000 долларов'
+    - '&a> &fКейс -&c&l &c&lС ТИТУЛАМИ &ax2'
+    - '&a> &fПредмет -&c&l &c&lСИЛА БОГОВ'
+  commands:
+    - 'p give %player% 1500'
+    - 'cases give %player% title 2'
+    - 'money give %player% 120000'
+    - 'customitems give %player% rune-1'

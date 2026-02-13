@@ -1,0 +1,151 @@
+configuration-version: 12
+
+debug-log: false
+
+# You can disable the plugin's payout feature in certain worlds
+disabled_in_worlds:
+- "creative_world"
+
+# You can define if the player gets a payout whether player is afk or not.
+# the permission tim.afkbypass would avoid this for certain user or groups.
+afk_payout: false
+# If afk payout is enabled, what percent should be paid out?
+afk_payout_percent: 10
+
+display-messages-in-chat: true
+display-messages-in-actionbar: true
+display-messages-in-actionbar-time: 1
+give_money_every_second: 1200
+store-money-in-bank: false
+
+# Define if multiple accounts should get payed with the same ip-address. You may disable this if your players are using multiple accounts per ip.
+allow-multiple-accounts: false
+# Option to increase the maximal amount of players of the same IP getting a payout. Only applies when allow-multiple-accounts is set to false.
+max-multiple-accounts: 100
+
+# Optional: Define a server bank account for withdrawing money from that account for the payouts instead of creating money out of nowhere
+bank-account: ""
+
+# Payouts will be delivered by "chance" instead "permission".
+choose-payout-by-chance: false
+
+# Enable this if you want to add up all lower payouts to the final payout (only relevant when using permissions)
+merge-payouts: true
+
+# You can add as many payouts you want. You only can choose between "permission"
+# and "chance", not both.
+payouts:
+  star:
+    payout_amount: 150
+    max_payout_per_day: 500000
+    permission: star.default
+  epic:
+    payout_amount: 230
+    max_payout_per_day: 500000
+    permission: epic.default
+  hero:
+    payout_amount: 315
+    max_payout_per_day: 500000
+    permission: hero.default
+  prince:
+    payout_amount: 475
+    max_payout_per_day: 500000
+    permission: prince.default
+  elite:
+    payout_amount: 520
+    max_payout_per_day: 500000
+    permission: elite.default
+  legend:
+    payout_amount: 615
+    max_payout_per_day: 500000
+    permission: legend.default   
+  phantom:
+    payout_amount: 720
+    max_payout_per_day: 500000
+    permission: phantom.default   
+  king:
+    payout_amount: 930
+    max_payout_per_day: 500000
+    permission: king.default   
+  aristocrat:
+    payout_amount: 1250
+    max_payout_per_day: 500000
+    permission: aristocrat.default   
+  youtube:
+    payout_amount: 930
+    max_payout_per_day: 500000
+    permission: youtube.default     
+  helper:
+    payout_amount: 720
+    max_payout_per_day: 500000
+    permission: helper.default 
+  st.helper:
+    payout_amount: 850
+    max_payout_per_day: 500000
+    permission: st.helper.default 
+  moder:
+    payout_amount: 940
+    max_payout_per_day: 500000
+    permission: moder.default 
+  st.moder:
+    payout_amount: 1020
+    max_payout_per_day: 500000
+    permission: st.moder.default 
+  admin:
+    payout_amount: 1020
+    max_payout_per_day: 5000000
+    permission: admin.default 
+    
+# Translations
+message: "&a\n &a╔ &fВы успешно получили зарплату!\n &a╚ &fОна составила: &a%money%&f\n&a "
+message_payoutlimit_reached: "&a&lL&F&LC&7&L: &fСегодняшний лимит зарплаты истёк!"
+message_afk: "&a&lL&F&LC&7&L: &fВы не можете получить зарплату так-как вы в афк."
+message_afk_payout: "&a&lL&F&LC&7&L: &fВы получили зарплату в размере &a%money%"
+message_multiple_ips: "&cВы не заработали деньги, потому что играете с нескольких аккаунтов!"
+message_actionbar: ""
+message_payoutlimit_reached_actionbar: ""
+message_afk_actionbar: ""
+message_afk_actionbar_payout: ""
+message_atm_noperms: "&cУ вас нет разрешения на использование банкоматов!"
+message_atm_nomoneyinbank: "&cУ вас недостаточно денег в банке!"
+message_atm_nomoney: "&cУ тебя недостаточно денег!"
+message_atm_nopermbuild: "&cУ вас нет разрешения на создание банкоматов (tim.atm.place)"
+message_atm_created: "&2Банк создан!! "
+
+# Set this to true to send the payout limit reached message only one time once reached
+display-payout-limit-reached-message-once: false
+
+# ATM -> Place down a sign with [atm] on the first line to use it!
+enable_atm: false
+# The label that is drawn on the sign upon placement (keep in mind that ATM signs are tracked using this tag, so choose something "unique")
+atm_sign_label: "&cATM"
+atm_title: "&cATM"
+atm_withdraw: "&cWithdraw"
+atm_deposit: "&cDeposit"
+atm_balance: "&cBank balance:"
+atm_worth_gradation:
+  - 10.0
+  - 100.0
+  - 1000.0
+  - 10000.0
+
+
+# You can seperate the ATM balances for different worlds by group them. Just set group-atms to true and write atm_groups as described below.
+# Note: Existing bank accounts will be removed when enabling this feature. 
+group-atms: false
+# Example groups for seperating all worlds:
+#atm_groups:
+#  group1:
+#  - world
+#  group2:
+#  - world_nether
+#  group3:
+#   - world_the_end
+# Example groups for seperating skyblock worlds and survival worlds:
+#atm_groups:
+#  group1:
+#  - ASkyblock_world
+#  - Askyblock_spawn
+#  group2:
+#  - survival_world
+#  - farm_world

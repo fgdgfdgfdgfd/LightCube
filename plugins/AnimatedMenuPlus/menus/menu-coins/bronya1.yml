@@ -1,0 +1,290 @@
+Enable: yes
+Menu-Name: '§nМагазин брони'
+Rows: 5
+Command: 'bronya'
+Items:
+- Slot: 3
+  Material: diamond_helmet:1:0
+  Name: '&c&lШЛЕМ ЗЕВСА'
+  Lore:
+  - ''
+  - '&8▪ &fСтоимость - &a649 λлайтов'
+  - ''
+  - '&8▪ &fНажмите, чтобы купить'
+  Requirement-Script: '%playerpoints_points% >= 649'
+  Script-Message: '&a&lL&F&LC&7&l: &fУ вас недостаточно средств.'
+  Close: on-failure
+  enchantments:
+  - Protection:6
+  - unbreaking:3
+  - fire_protection:6
+  - projectile_protection:6
+  - aqua_affinity:6
+  - respiration:4
+  - mending:1
+  Commands:
+  - 'give: 310:1:0 {ench:[{id:70,lvl:1},{id:0,lvl:6},{id:1,lvl:6},{id:34,lvl:3},{id:4,lvl:6},{id:6,lvl:1},{id:5,lvl:4}],display:{Name:"&c&lШЛЕМ ЗЕВСА&r"}}'
+  - 'console: p take %player_name% 649'
+  - 'message: &a&lL&F&LC&7&l: &fВы совершили покупку.'
+- Slot: 4
+  Material: diamond_chestplate:1:0
+  Name: '&c&lНАГРУДНИК ЗЕВСА'
+  Lore:
+  - ''
+  - '&8▪ &fСтоимость - &a649 λлайтов'
+  - ''
+  - '&8▪ &fНажмите, чтобы купить'
+  Requirement-Script: '%playerpoints_points% >= 649'
+  Script-Message: '&a&lL&F&LC&7&l: &fУ вас недостаточно средств.'
+  Close: on-failure
+  enchantments:
+  - Protection:6
+  - fire_protection:6
+  - unbreaking:3
+  - projectile_protection:6
+  - mending:1
+
+  Commands:
+  - 'give: 311:1:0 {ench:[{id:70,lvl:1},{id:0,lvl:6},{id:1,lvl:6},{id:34,lvl:3},{id:4,lvl:6}],display:{Name:"&c&lНАГРУДНИК ЗЕВСА"}}'
+  - 'console: p take %player_name% 649'
+  - 'message: &a&lL&F&LC&7&l: &fВы совершили покупку.'
+- Slot: 6
+  Material: diamond_leggings:1:0
+  Name: '&c&lПОНОЖИ ЗЕВСА'
+  Lore:
+  - ''
+  - '&8▪ &fСтоимость - &a519 λлайтов'
+  - ''
+  - '&8▪ &fНажмите, чтобы купить'
+  Requirement-Script: '%playerpoints_points% >= 519'
+  Script-Message: '&a&lL&F&LC&7&l: &fУ вас недостаточно средств.'
+  Close: on-failure
+  enchantments:
+  - Protection:6
+  - unbreaking:3
+
+  - fire_protection:6
+  - projectile_protection:6
+  - mending:1
+
+  Commands:
+  - 'give: 312:1:0 {ench:[{id:70,lvl:1},{id:0,lvl:6},{id:1,lvl:6},{id:34,lvl:3},{id:4,lvl:6}],display:{Name:"&c&lПОНОЖИ ЗЕВСА"}}'
+  - 'console: p take %player_name% 519'
+  - 'message: &a&lL&F&LC&7&l: &fВы совершили покупку.'
+- Slot: 7
+  Material: diamond_boots:1:0
+  Name: '&c&lБОТИНКИ ЗЕВСА'
+  Lore:
+  - ''
+  - '&8▪ &fСтоимость - &a490 λлайтов'
+  - ''
+  - '&8▪ &fНажмите, чтобы купить'
+  Requirement-Script: '%playerpoints_points% >= 490'
+  Script-Message: '&a&lL&F&LC&7&l: &fУ вас недостаточно средств.'
+  Close: on-failure
+  enchantments:
+  - Protection:6
+  - unbreaking:3
+
+  - fire_protection:6
+  - feather_falling:6
+  - projectile_protection:6
+  - depth_strider:3
+  - mending:1
+
+  Commands:
+  - 'give: 313:1:0 {ench:[{id:70,lvl:1},{id:0,lvl:6},{id:1,lvl:6},{id:34,lvl:3},{id:4,lvl:6},{id:2,lvl:6},{id:8,lvl:3}],display:{Name:"&c&lБОТИНКИ ЗЕВСА"}}'
+  - 'console: p take %player_name% 490'
+  - 'message: &a&lL&F&LC&7&l: &fВы совершили покупку.'
+- Slot: 12
+  Material: diamond_helmet:1:0
+  Enchantments:
+  - unbreaking:1
+  Hide-Flags: 63
+  Name: '&d&l&nШЛЕМ ХРАНИТЕЛЯ'
+  Lore:
+  - '&c⚔ Неразрушаемый ⚔'
+  - '&7Защита V'
+  - '&7Огнеупорность III'
+  - '&7Прочность III'
+  - '&7Взрывоустойчивость IV'
+  - '&7Защита от снарядов IV'
+  - '&7Подводник'
+  - ''
+  - '&8▪ &fСтоимость - &a2.519 λлайтов'
+  - ''
+  - '&8▪ &fНажмите, чтобы купить'
+  Requirement-Script: '%playerpoints_points% >= 2519'
+  Script-Message: '&a&lL&F&LC&7&l: &fУ вас недостаточно средств.'
+  Close: on-failure
+  Commands:
+  - 'console: kit hranitel1 %player_name%'
+  - 'console: p take %player_name% 2519'
+  - 'message: &a&lL&F&LC&7&l: &fВы совершили покупку.'
+- Slot: 13
+  Material: diamond_chestplate:1:0
+  Enchantments:
+  - unbreaking:1
+  Hide-Flags: 63
+  Name: '&d&l&nНАГРУДНИК ХРАНИТЕЛЯ'
+  Lore:
+  - '&c⚔ Неразрушаемый ⚔'
+  - '&7Защита V'
+  - '&7Огнеупорность III'
+  - '&7Прочность III'
+  - '&7Взрывоустойчивость IV'
+  - '&7Защита от снарядов IV'
+  - '&7Подводник'
+  - ''
+  - '&8▪ &fСтоимость - &a3.179 λлайтов'
+  - ''
+  - '&8▪ &fНажмите, чтобы купить'
+  Requirement-Script: '%playerpoints_points% >= 3179'
+  Script-Message: '&a&lL&F&LC&7&l: &fУ вас недостаточно средств.'
+  Close: on-failure
+  Commands:
+  - 'console: kit hranitel2 %player_name%'
+  - 'console: p take %player_name% 3179'
+  - 'message: &a&lL&F&LC&7&l: &fВы совершили покупку.'
+- Slot: 15
+  Material: diamond_leggings:1:0
+  Enchantments:
+  - unbreaking:1
+  Hide-Flags: 63
+  Name: '&d&l&nПОНОЖИ ХРАНИТЕЛЯ'
+  Lore:
+  - '&c⚔ Неразрушаемые ⚔'
+  - '&7Защита V'
+  - '&7Огнеупорность III'
+  - '&7Прочность III'
+  - '&7Взрывоустойчивость IV'
+  - '&7Защита от снарядов IV'
+  - '&7Подводник'
+  - ''
+  - '&8▪ &fСтоимость - &a2.849 λлайтов'
+  - ''
+  - '&8▪ &fНажмите, чтобы купить'
+  Requirement-Script: '%playerpoints_points% >= 2849'
+  Script-Message: '&a&lL&F&LC&7&l: &fУ вас недостаточно средств.'
+  Close: on-failure
+  Commands:
+  - 'console: kit hranitel3 %player_name%'
+  - 'console: p take %player_name% 2849'
+  - 'message: &a&lL&F&LC&7&l: &fВы совершили покупку.'
+- Slot: 16
+  Material: diamond_boots:1:0
+  Enchantments:
+  - unbreaking:1
+  Hide-Flags: 63
+  Name: '&d&l&nБОТИНКИ ХРАНИТЕЛЯ'
+  Lore:
+  - '&c⚔ Неразрушаемые ⚔'
+  - '&7Защита V'
+  - '&7Огнеупорность III'
+  - '&7Прочность III'
+  - '&7Взрывоустойчивость IV'
+  - '&7Защита от снарядов IV'
+  - '&7Подводник'
+  - ''
+  - '&8▪ &fСтоимость - &a2.769 λлайтов'
+  - ''
+  - '&8▪ &fНажмите, чтобы купить'
+  Requirement-Script: '%playerpoints_points% >= 2769'
+  Script-Message: '&a&lL&F&LC&7&l: &fУ вас недостаточно средств.'
+  Close: on-failure
+  Commands:
+  - 'console: kit hranitel4 %player_name%'
+  - 'console: p take %player_name% 2769'
+  - 'message: &a&lL&F&LC&7&l: &fВы совершили покупку.'
+- Slot: 22
+  Material: elytra
+  Enchantments:
+  - unbreaking:1
+  Hide-Flags: 63
+  Name: '&c&lЭЛИТРЫ ЗЕВСА'
+  Lore:
+  - ''
+  - '&fКогда надето:'
+  - '&a> Защищают так же'
+  - '&a> Как и нагрудник зевса'
+  - ''
+  - '&8▪ &fСтоимость - &a3.249 λлайтов'
+  - ''
+  - '&8▪ &fНажмите, чтобы купить'
+  Requirement-Script: '%playerpoints_points% >= 3249'
+  Script-Message: '&a&lL&F&LC&7&l: &fУ вас недостаточно средств.'
+  Close: on-failure
+  Commands:
+  - 'console: customitems give %player_name% elytra'
+  - 'console: p take %player_name% 3249'
+  - 'message: &a&lL&F&LC&7&l: &fВы совершили покупку.'
+- Slot: 23
+  Material: elytra
+  Hide-Flags: 63
+  Name: '&c&lЭЛИТРЫ'
+  Lore:
+  - ''
+  - '&8▪ &fСтоимость - &a319 λлайтов'
+  - ''
+  - '&8▪ &fНажмите, чтобы купить'
+  Requirement-Script: '%playerpoints_points% >= 319'
+  Script-Message: '&a&lL&F&LC&7&l: &fУ вас недостаточно средств.'
+  Close: on-failure
+  Commands:
+  - 'console: give %player_name% elytra'
+  - 'console: p take %player_name% 319'
+  - 'message: &a&lL&F&LC&7&l: &fВы совершили покупку.'
+- Slot: 24
+  Material: elytra
+  Enchantments:
+  - unbreaking:1
+  Hide-Flags: 63
+  Name: '&c&lНЕРАЗРУШАЕМЫЕ ЭЛИТРЫ'
+  Lore:
+  - '&c⚔ Неразрушаемые ⚔'
+  - ''
+  - '&8▪ &fСтоимость - &a879 λлайтов'
+  - ''
+  - '&8▪ &fНажмите, чтобы купить'
+  Requirement-Script: '%playerpoints_points% >= 879'
+  Script-Message: '&a&lL&F&LC&7&l: &fУ вас недостаточно средств.'
+  Close: on-failure
+  Commands:
+  - 'console: kit nerushimki123 %player_name%'
+  - 'console: p take %player_name% 879'
+  - 'message: &a&lL&F&LC&7&l: &fВы совершили покупку.'
+- Slot: 5, 6
+  Material: skull:1:3
+  Skull-Owner: 'eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZTRjNDE3NDZhZjU1N2EyNGJlOGEwOTAzNjlhNTkxYWU2M2Q1Y2U5YzRiZjQwNWQzNTQyNDdkODEwYzdjNyJ9fX0='
+  Name: '&a&lНАЗАД'
+  Lore:
+  - ''
+  - '&a▪ &fНажмите, чтобы вернуться назад'
+  Commands:
+  - 'menu: shop'
+- Slot:
+  - 1
+  - 9
+  - 46
+  - 10
+  - 18
+  - 36
+  - 37
+  - 28
+  Hide-Flags: 63
+  Material: stained_glass_pane:1:5
+  Close: always
+  Name: ''
+  Commands:
+- Slot:
+  - 38
+  - 39
+  - 40
+  - 42
+  - 43
+  - 44
+  Hide-Flags: 63
+  Material: stained_glass_pane:1:0
+  Close: always
+  Name: ''
+  Commands:

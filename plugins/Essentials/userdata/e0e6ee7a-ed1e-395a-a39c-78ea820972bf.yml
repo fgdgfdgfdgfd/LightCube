@@ -1,0 +1,20 @@
+lastAccountName: w1ldex
+timestamps:
+  login: 1691675412466
+  logout: 1691673243187
+ipAddress: 127.0.0.1
+money: '4808707.6'
+lastlocation:
+  world: spawn
+  x: -43.60963466588586
+  y: 11.0
+  z: -7.280859399325763
+  yaw: -19.875284
+  pitch: 36.449646
+logoutlocation:
+  world: spawn
+  x: -4.1084034072363425
+  y: 69.0
+  z: -2.3648391302545324
+  yaw: 152.70007
+  pitch: 8.40004

@@ -1,0 +1,204 @@
+data:
+  auto-save: 15
+  storage:
+    type: sqlite
+    username: none
+    password: none
+    host: none
+    database: none
+  purge:
+    enabled: false
+    days: 60
+options:
+  auto-open:
+    enabled: false
+    only-when-have: true
+  days-row: 8
+  rewards-cooldown: 86400
+  unlock-after-midnight: true
+rewards:
+  '1':
+    lore:
+    - '&a• &fНаграда:'
+    - '   &a• &fВалюта - &a$2.000 долларов'
+    - '   &a• &fПредмет - &c&lЖЕМЧУГ ЭНДЕРА &ax6'
+    - '   &a• &fПредмет - &c&lЗОЛОТОЕ ЯБЛОКО &ax2'
+    commands:
+    - 'console: money give %player% 2000'
+    - 'console: give %player% ender_pearl 6'
+    - 'console: give %player% golden_apple 2'
+    messages:
+    - '§A§LL§F§LC§7§L: &fВы &aуспешно &fполучили ежедневную награду за &a%day% &fдень!'
+  '2':
+    lore:
+    - '&a• &fНаграда:'
+    - '   &a• &fВалюта - &a$5.000 долларов'
+    - '   &a• &fПредмет - &c&lКРИСТАЛЛ &ax8'
+    commands:
+    - 'console: money give %player% 5000'
+    - 'console: give %player% end_crystal 8'
+    messages:
+    - '§A§LL§F§LC§7§L: &fВы &aуспешно &fполучили ежедневную награду за &a%day% &fдень!'
+  '3':
+    lore:
+    - '&a• &fНаграда:'
+    - '   &a• &fВалюта - &a$8.000 долларов'
+    - '   &a• &fВалюта - &aλ60 лайтов'
+    - '   &a• &fПредмет - &c&lБУТЫЛКА С ОПЫТОМ &ax32'
+    - '   &a• &fКейс - &c&lС ТИТУЛАМИ &ax2'
+    commands:
+    - 'console: money give %player% 8000'
+    - 'console: points give %player% 60'
+    - 'console: cases give %player% title 2'
+    - 'console: give %player% exp_bottle 32'
+    messages:
+    - '§A§LL§F§LC§7§L: &fВы &aуспешно &fполучили ежедневную награду за &a%day% &fдень!'
+  '4':
+    lore:
+    - '&a• &fНаграда:'
+    - '   &a• &fВалюта - &a$10.000 долларов'
+    - '   &a• &fВалюта - &aλ100 лайтов'
+    - '   &a• &fПредмет - &c&lХОРУС &ax32'
+    - '   &a• &fПредмет - &c&lТОТЕМ'
+    commands:
+    - 'console: money give %player% 10000'
+    - 'console: p give %player% 100'
+    - 'console: give %player% chorus_fruit 32'
+    - 'console: give %player% totem'
+    messages:
+    - '§A§LL§F§LC§7§L: &fВы &aуспешно &fполучили ежедневную награду за &a%day% &fдень!'
+  '5':
+    lore:
+    - '&a• &fНаграда:'
+    - '   &a• &fВалюта - &a$12.000 долларов'
+    - '   &a• &fПредмет - &c&lЖЕМЧУГ ЭНДЕРА &ax32'
+    - '   &a• &fПредмет - &c&lЗОЛОТОЕ ЯБЛОКО &ax24'
+    - '   &a• &fПредмет - &c&lЗЕЛЬЕ ГЕРОЯ'
+    commands:
+    - 'console: money give %player% 12000'
+    - 'console: kit zelie %player$'
+    - 'console: give %player% ender_pearl 32'
+    - 'console: give %player% golden_apple 24'
+    messages:
+    - '§A§LL§F§LC§7§L: &fВы &aуспешно &fполучили ежедневную награду за &a%day% &fдень!'
+  '6':
+    lore:
+    - '&a• &fНаграда:'
+    - '   &a• &fВалюта - &a$12.000 долларов'
+    - '   &a• &fВалюта - &aλ150 лайтов'
+    - '   &a• &fПредмет - &c&lСТРЕЛА ЛЕВИТАЦИИ &ax8'
+    - '   &a• &fПредмет - &c&lШАЛКЕР'
+    - '   &a• &fПредмет - &c&lТОТЕМ'
+    commands:
+    - 'console: money give %player% 12000'
+    - 'console: kit strela %player%'
+    - 'console: give %player% red_shulker_box 1'
+    - 'console: give %player% totem 1'
+    - 'console: p give %player% 150'
+    messages:
+    - '§A§LL§F§LC§7§L: &fВы &aуспешно &fполучили ежедневную награду за &a%day% &fдень!'
+  '7':
+    lore:
+    - '&a• &fНаграда:'
+    - '   &a• &fВалюта - &a$15.000 долларов'
+    - '   &a• &fПредмет - &c&lОТВАР МУДРОСТИ'
+    - '   &a• &fПредмет - &c&lТОТЕМ'
+    - '   &a• &fКейс - &c&lС ЛАЙТАМИ &Ax1'
+    commands:
+    - 'console: money give %player% 15000'
+    - 'console: cases give %player% rub 1'
+    - 'console: give %player% totem 1'
+    - 'console: kit mudrosti %player%'
+    messages:
+    - '§A§LL§F§LC§7§L: &fВы &aуспешно &fполучили ежедневную награду за &a%day% &fдень!'
+  '8':
+    lore:
+    - '&a• &fНаграда:'
+    - '   &a• &fВалюта - &a$20.000 долларов'
+    - '   &a• &fВалюта - &aλ250 лайтов'
+    - '   &a• &fПредмет - &c&lОТВАР САКУРЫ'
+    - '   &a• &fПредмет - &c&lВЕРА В ЖИЗНЬ'
+    - '   &a• &fКейс - &c&lС ТИТУЛАМИ &ax2'
+    - '   &a• &fКейс - &c&lС ЛАЙТАМИ &ax2'
+    commands:
+    - 'console: money give %player% 20000'
+    - 'console: cases give %player% title 2'
+    - 'console: cases give %player% rub 2'
+    - 'console: p give %player% 250'
+    - 'console: kit sakuri1 %player%'
+    - 'console: kit vera1 %player%'
+    messages:
+    - '§A§LL§F§LC§7§L: &fВы &aуспешно &fполучили ежедневную награду за &a%day% &fдень!'
+gui:
+  title: '&8&nЕжедневные награды'
+  size: 45
+  days-positions: 11,12,13,14,15,21,22,23
+  days-display:
+    available:
+      material: MINECART:0:1
+      name: '&c&l%day% ДЕНЬ'
+      lore:
+      - ''
+      - ' &a▪ &fСтатус: &aдоступна'
+      - ' &a▪ &fОбнулится через: &c%expire%'
+      - ''
+      - '%reward-lore%'
+      - ''
+      - '&a&l► &fНажмите, чтобы забрать награду'
+    taken:
+      material: STORAGE_MINECART:0:1
+      name: '&c&l%day% ДЕНЬ'
+      lore:
+      - ''
+      - ' &a▪ &fСтатус: &aполучена'
+      - ''
+      - '%reward-lore%'
+      - ''
+      - '&a&l► &fВы уже забрали данную награду!'
+    locked:
+      material: MINECART:0:1
+      name: '&c&l%day% ДЕНЬ'
+      lore:
+      - ''
+      - ' &a▪ &fСтатус: &cнедоступна'
+      - ''
+      - '%reward-lore%'
+      - ''
+      - '&a&l► &fДанная награда недоступна для вас!'
+    next:
+      material: MINECART:0:1
+      name: '&c&l%day% ДЕНЬ'
+      lore:
+      - ''
+      - ' &a▪ &fСтатус: &cнедоступна'
+      - ' &a▪ &fБудет доступна через: &a%expire%'
+      - ''
+      - '%reward-lore%'
+      - ''
+      - '&a&l► &fУже совсем скоро вы сможете забрать данную награду!'
+  items:
+    info:
+      material: BOOK:0:1
+      name: '&c&lИНФОРМАЦИЯ'
+      enchanted: false
+      lore:
+      - ''
+      - ' &a• &fЗаходите на сервер &fкаждый день'
+      - ' &a• &fИ &aполучайте &fежедневные награды'
+      - ' &a• &fНо учтите, &fесли &fвы &aпропустите &fхотя бы'
+      - ' &a• &fОдин день, то &aнаграды &fобнулятся!'
+      slots: 31
+    '1':
+      material: STAINED_GLASS_PANE:5:1
+      name: '&r'
+      enchanted: false
+      lore:
+      - ''
+      slots: 0,8,9,17,27,35,36,44,2,3,4,5,6,7,8,1,10,16,28,29,30,32,33,34,37,38,39,40,41,42,43
+    '2':
+      material: STAINED_GLASS_PANE:0:1
+      name: '&r'
+      enchanted: false
+      lore:
+      - ''
+      slots: 18,26,19,20,24,25

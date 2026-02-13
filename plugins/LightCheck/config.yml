@@ -1,0 +1,53 @@
+### INFOMATION ###
+# Developer - kainlight | https://vk.com/kainlight | https://www.spigotmc.org/members/1614514/
+# Tested on 1.12.2 or HIGHEST
+#
+### Permission - Command ###
+# lightcheck.list - /check list
+# lightcheck.check - /check <player> and etc...
+# lightcheck.check.bypass - protection against a call for verification
+# lightcheck.confirm - /check confirm > for player
+# lightcheck.confirm.other - /check confirm > for staff
+# lightcheck.rt - /check rt > Remove timer
+# lightcheck.reload - /check reload
+
+update-notification:
+  console: true
+  player: true
+
+settings:
+  plugin:
+    lang: RU
+  titles:
+    enable: true
+  actionbar:
+    enable: true
+  list:
+    header: "\n  &8&m   &e&l LIGHTCHECK | LIST &8&m   "
+    text: " %list%"
+    footer: ""
+    elements:
+      staff-color: "&c"
+      separator: " &7› "
+      player-color: "&a"
+  delay-message-one: 10 # every 10 seconds a message will be sent with the line "check-message-one"
+  delay-message-two: 15 # every 15 seconds a message will be sent with the line "check-message-two"
+  timer: 300 # after how many seconds will the player be banned
+  abilities:
+    teleport-to-staff: true
+    teleport-back: true
+    movePlayer: true
+    dropItems: true
+    damagePlayer: true
+    blockBreak: true
+    blockPlace: true
+    blockChat: true
+  commands:
+    allowed: # allowed commands during verification
+      - 'check'
+    confirm: # If the PLAYER pleads guilty or the STAFF recognizes the player as a cheater
+      - 'tempban %player% 6h Recognition of the use of cheats'
+    quit:
+      - 'tempban %player% 6h Exit from verification'
+    timer:
+      - 'tempban %player% 6h Time expired on verification'

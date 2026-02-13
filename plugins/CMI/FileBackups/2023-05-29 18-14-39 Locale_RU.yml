@@ -1,0 +1,4631 @@
+# Full color code support and some variables
+# Keep in mind that variables wont work for some lines, when it will for anothers :)
+# Just keep them where there are now and everything will be ok :)
+# Some lines can have global variables set. For player who will be effected. In example /heal Zrips then Zrips data will be used
+# [serverName] to show server name
+# [playerName] to show target player name
+# [playerDisplayName] to show target player display name
+# [lvl] to show target player level
+# [exp] to show target player total exp
+# [hp] to show target player health
+# [maxHp] to show target player max health
+# [hunger] to show target player hunger level
+# [gameMode] to show target player gamemode
+# [prefix] to show target player prefix if possible
+# [suffix] to show target player suffix if possible
+# Sender is console or player who performs command. In example Zrips performs /heal Zhax then Zrips data will be used
+# [senderName] to show Sender player name
+# [senderDisplayName] to show Sender player display name
+# [senderLvl] to show Sender player level
+# [senderExp] to show Sender player total exp
+# [senderHp] to show Sender player health
+# [senderMaxHp] to show Sender player max health
+# [senderHunger] to show Sender player hunger level
+# [senderGameMode] to show Sender player gamemode
+# [senderPrefix] to show Sender player prefix if possible
+# [senderSuffix] to show Sender player suffix if possible
+# Source is player which is being used for extra info. In example Zrips performs /tp Zhax Zrips then Zhax data will be used as its location is being taken for new player location
+# [sourceName] to show source player name
+# [sourceDisplayName] to show source player display name
+# [sourceLvl] to show source player level
+# [sourceExp] to show source player total exp
+# [sourceHp] to show source player health
+# [sourceMaxHp] to show source player max health
+# [sourceHunger] to show source player hunger level
+# [sourceGameMode] to show source player gamemode
+# [sourcePrefix] to show source player prefix if possible
+# [sourceSuffix] to show source player suffix if possible
+# ***********************************************
+# Some lines supports option to send them to custom places, like action bar, title, sub title or even create JSON/clickable messages
+# If line starts with !toast! then player will get toast message (advancement popup, only 1.12 and up). Some extra variables can be used to define type and icon. example: !toast! -t:goal -icon:paper Hello world!
+# If line starts with !actionbar! then player will get action bar message defined after this variable
+# If line starts with !actionbar:[seconds]! then player will get action bar message for defined amount of time
+# If line starts with !broadcast! then everyone will receive message. You can add extra !toast! !actionbar! or !title! to send message for everyone to specific place, in example !broadcast!!title!
+# If line starts with !customtext:[cTextName]! then custom text will be taken by name provided and shown for player. In case its used after !broadcast! then everyone who is online will get this custom text message
+# If line starts with !title! then player will get title message defined after this variable, in addition it can contain !subtitle! which will add subtitle message
+# If line starts with !bosbar:[name]-[timer]! then player will get bossbar message defined after this variable, in addition you can define how long this message will be visible. You need to define bossbar name which can be anything you want, but lines with same name will override each other to prevent stacking
+# To include clickable messages: <T>Text</T><H>Hover text</H><C>command</C><SC>Suggested text</SC>
+# <T> and </T> required, other is optional
+# Use /n to break line
+# To have more than one JSON message use <Next>
+# <C> performs command as a player who clicked
+# <CC> performs command from console once
+# <CCI> performs command from console every time player clicks text
+# <URL> includes url
+info:
+  # Use !prefix! in any locale line to automatically include this prefix
+  prefix: ''
+  NoPermission: '&A&LL&F&LC &8&l| &fУ вас недостаточно прав!'
+  CantHavePermission: §a§lLIGHT§f§LCUBE &7» &fУ вас не может быть прав на это!
+  WrongGroup: '&cYou are in wrong group for this!'
+  NoPlayerPermission: '§a§lLIGHT§f§LCUBE &7» &f[playerName] не имеет права: [permission]'
+  Ingame: §a§lLIGHT§f§LCUBE &7» &f&cВы можете использовать это только в игре
+  NoInformation: §a§lLIGHT§f§LCUBE &7» &f&cНе могу найти какую-либо информацию
+  Console: Rcon
+  FromConsole: '&cОшибка, данная команда доступно только для консоли!'
+  NotOnline: §a§lLIGHT§f§LCUBE &7» &f&cИгрок не в сети!
+  NobodyOnline: §a§lLIGHT§f§LCUBE &7» &f&cНикто не в сети!
+  Same: '§a&lL&F&LC&7&L: &f&fВы не можете посмотреть свой инвентарь!'
+  cantLoginWithDifCap: '&cНе можете войти в систему с другим именем. Старое имя: &4[oldName]&c.
+    Текущее: &4[currentName]'
+  Searching: '&4Поиск данных игрока, подожди, так как это может занять некоторое время'
+  NoPlayer: §a§lLIGHT§f§LCUBE &7» &cИгрок не найден!
+  NoCommand: §a§lLIGHT§f§LCUBE &7» &cНет команды под этим именем!
+  NoCommandWhileSleeping: '&cCan''t perform commands while sleeping!'
+  cantFindCommand: '&5Couldn''t find &7[%1]&5 command, did you mean &7[%2]&5?'
+  nolocation: '&4Can''t find suitable location'
+  PurgeNotEnabled: '&cФункция очистки не включена в файле конфигурации.'
+  FeatureNotEnabled: '&cЭта функция не включена'
+  TeamManagementDisabled: '&7This feature will have limited functionalaty while DisableTeamManagement
+    is set to true!'
+  ModuleNotEnabled: '&cЭтот модуль не активирован.'
+  versionNotSupported: '&cВерсия сервера не поддерживает эту функцию.'
+  bungeeNoGo: '&cThis feature will not work on bungee network based servers'
+  clickToTeleport: '&fКликни, чтобы тепепортироватьяс'
+  UseMaterial: '&fИспользуйте имена материалов!'
+  UseInteger: '&fПожалуйста, используйте цифры.'
+  UseBoolean: '&fИспользуйте &aTrue &fили &cFalse'
+  NoLessThan: '&fЧисло не может быть меньше [amount]!'
+  NoMoreThan: §a§lLIGHT§f§LCUBE &7» &fЗначение не может быть больше &a[amount]
+  NoGameMode: §a§lLIGHT§f§LCUBE &7» &cИспользуйте 0/1/2/3 или Survival/Creative/Adventure/Spectator
+  NoWorld: §a§lLIGHT§f§LCUBE &7» &cМир с таким именем не найден.
+  IncorrectLocation: §a§lLIGHT§f§LCUBE &7» &fНеверное местоположение.
+  NameChange: '§a§lLIGHT§f§LCUBE &7» &a[playerDisplayName] &fвошел, также известный
+    как&7: &a[namelist]'
+  Cooldowns: '§a§lL§f§LC&7&l: &fВы сможете выполнить эту команду через &a[time]'
+  specializedCooldowns: '&a&lL&F&LC&7&L: &fДля этой команды действует задержка, подожди
+    &a[time]'
+  CooldownOneTime: §a§lLIGHT§f§LCUBE &7» &fЭта команда используется только 1 раз.
+  WarmUp:
+    canceled: §a§lLIGHT§f§LCUBE &7» &cОшибка, действие отменено из-за того, что вы
+      двигались.
+    counter: §a§lLIGHT§f§LCUBE &7» &fПодождите &a[time] &fсек. &8(&c&lНЕ ДВИГАЙТЕСЬ!&8)
+    DontMove: '!title!!subtitle!&aНе двигайся!'
+    Boss:
+      DontMove: '&4Don''t move for &7[autoTimeLeft] &4seconds!'
+      WaitFor: '&4Wait for &7[autoTimeLeft] &4seconds!'
+  Spawner: '&r[type] Спавнер'
+  FailedSpawnerMine: '!actionbar!&cFailed to mine spawner. &7[percent]% &cdrop chance'
+  ClickSpawner: '!actionbar!&7[percent]% &eDrop chance'
+  Elevator:
+    created: '&4Лифт успешно создан.'
+  CantPlaceSpawner: '&cНевозможно разместить спавнер настолько близко к другому спавнеру.
+    Минимальное расстояние: (&6[range]&4)'
+  ChunksLoading: '&4Данные мира все еще загружаются. Подождите немного и повторите
+    попытку.'
+  ShulkerBox: Шалкеровый ящик
+  CantuseShulkerBox: '&cВы не можете использовать шалкер во время ПВП. Подождите ещё:
+    [time]'
+  CantUseNonEncrypted: '!actionbar!&cCommands on this item are not encrypted. Can''t
+    use them!'
+  CantDecode: '!actionbar!&cCan''t decode message/command. Key file contains wrong
+    key for this task. Inform server administration about this'
+  Show: '&4Показать'
+  Remove: '&cУбрать'
+  Back: '&4Назад'
+  Forward: '&4Вперед'
+  Update: '&4Обновить'
+  Save: '&4Сохранить'
+  Delete: '&cУдалить'
+  Click: '&4Клик'
+  Preview: '&ePreview'
+  PasteOld: '&4Вставить старое'
+  ClickToPaste: '&4Нажми, чтобы вставить в чат.'
+  CantTeleportWorld: '&4Вы не можете телепортироваться в этот мир.'
+  CantTeleportNoWorld: '&cTarget world doesn''t exist. Teleportation canceled'
+  CantTeleport: '&4Вы не можете телепортироваться, ибо у вас слишком много предметов.
+    Используйте скролл мыши на этом сообщении, чтобы ознакомиться с допустимыми лимитами.'
+  teleported: '&4Вы были успешно телепортированы.'
+  BlackList: '&4[material] [amount] &6Максимум: [max]'
+  PlayerSpliter: '&4----- &6[playerName] &4-----'
+  Spliter: '&d'
+  ListSpliter: ', '
+  ProgressBarFill: '&2▏'
+  ProgressBarEmpty: '&4▏'
+  nothingInHand: '&A&LL&F&LC &8&l| &fВы должны держать предмет в руке'
+  nothingInHandLeather: '&A&lLIGHT&F&LCUBE &8&l| &fВозьмите кожу в руку.'
+  nothingToShow: '&A&lLIGHT&F&LCUBE &8&l| &fНечего показать'
+  noItem: '&A&lLIGHT&F&LCUBE &8&l| &fНе могу найти предмет'
+  dontHaveItem: '&cУ вас нет &a[itemName] x[amount] &fв инвентаре'
+  wrongWorld: '&A&lLIGHT&F&LCUBE &8&l| &fВ данном мире это недоступно.'
+  wrongPortal: '&cYou are in incorrect area of effect'
+  differentWorld: '&cDifferent worlds'
+  HaveItem: '&A&lLIGHT&F&LCUBE &8&l| &cУ вас есть &a[amount]x [itemName] &fв инвентаре.'
+  ItemWillBreak: '!actionbar!&4Ваш предмет (&6[itemName]&4) скоро сломается! &4[current]&6/&4[max]'
+  ArmorWillBreak: '!actionbar!&eYour [itemName] will break soon! &e[current]&6/&e[max]'
+  cantDoInGamemode: '&A&lLIGHT&F&LCUBE &8&l| &fОтключите режим &cкреатива&f!'
+  cantDoForPlayer: '&A&lLIGHT&F&LCUBE &8&l| &fВы не можете сделать это с этим игроком'
+  cantDoForYourSelf: '&A&lLIGHT&F&LCUBE &8&l| &fВы не можете сделать это с собой.'
+  cantDetermineMobType: '&A&lLIGHT&F&LCUBE &8&l| &fНевозможно определить тип моба
+    из слова &a[type]'
+  cantRename: '!actionbar!&A&lLIGHT&F&LCUBE &8&l| &fВы не можете переименовать предмет
+    этим именем'
+  wrongName: '&cНеправильное имя'
+  unknown: unknown
+  invalidName: '&cНеверное имя'
+  alreadyexist: '&A&lLIGHT&F&LCUBE &8&l| &fЭто имя занято'
+  dontexist: '&A&lLIGHT&F&LCUBE &8&l| &cНичего не найдено по этому имени'
+  worldDontExist: '&A&lLIGHT&F&LCUBE &8&l| &cУказанный мир не найден. Телепоратация
+    невозможна.'
+  flyingToHigh: '&A&lLIGHT&F&LCUBE &8&l| &cВы не можете летать так высоко, максимальная
+    высота &c[max]&c!'
+  specializedItemFail: '&cНевозможно определить требуемое значение элемента команды
+    по значению: &7[value]'
+  sunSpeeding: Сон [count] на протяжении [total] [hour] часов со скоростью [speed]X
+  sleepersRequired: '&f[sleeping] &7of &f[required] &7sleeping from required for night
+    time speedup'
+  sunSpeedingTitle: '&7[hour]'
+  skippingNight: '!title!&7'
+  sunSpeedingSubTitle: '&f[count]&7/&f[total] &8(&f[speed]X&8)'
+  repairConfirm: '&4Click to confirm &7[items] &4item repair for &7[cost]'
+  bookDate: '&7Written at &f[date]'
+  maintenance: '&7&lТех. работы'
+  notSet: Не задано
+  mapLimit: '&cCant go beyond 30 000 000 blocks'
+  startedEditingPainting: '&4Вы включили режим редактирования. Нажмите на любой другой
+    блок, чтобы отменить.'
+  canceledEditingPainting: '&4Вы выключили режим редактирования'
+  changedPainting: '!actionbar!&4Изменить картину &6[name] &4с id &6[id]'
+  noSpam: '!title!&cНе нужно спамить!'
+  noCmdSpam: '!title!&cНе спамьте командами!'
+  spamConsoleInform: '&cPlayer (&7[playerName]&c) triggered (&7[rules]&c) chat filter
+    with:&r [message]'
+  lookAtSign: '&4Посмотрите на табличку'
+  lookAtBlock: '&4Посмотрите на блок'
+  lookAtEntity: '&4Посмотрите на сущность'
+  notOnGround: '&a&lLIGHT&F&LCUBE &7>> &cВы не можете выполнить это во время полета!'
+  # This line can have extra variables: [totalUsers] [onlinePlayers]
+  FirstJoin: '&4Добро пожаловать,&6[playerDisplayName] &4.'
+  LogoutCustom: ' &6[playerDisplayName] &4вышел'
+  LoginCustom: ' &6[playerDisplayName] &4присоединился'
+  deathlocation: '&a&lL&F&LC&7&L: &fВы умерли на координатах &a[x]&f, &a[y]&f, &a[z]&f
+    в мире &a[world]'
+  bungee:
+    Online: '&aОнлайн'
+    Offline: '&cОффлайн'
+    not: '&cСервер не подключен к BungeeCord.'
+    noserver: '&cНе удается найти сервер с этим именем!'
+    server: '&4Server: &7[name]'
+  variables:
+    Online: '&aОнлайн'
+    Offline: '&cОффлайн'
+    TrueColor: '&a'
+    FalseColor: '&c'
+    'True': '&aВключено'
+    'False': '&cВыключено'
+    Enabled: '&6Включено'
+    Disabled: '&cВыключено'
+    survival: '&cВыживание'
+    creative: '&aКреатив'
+    adventure: '&4Приключение'
+    spectator: '&4Наблюдатель'
+    flying: '&aЛетает'
+    notflying: '&cНе летает'
+  noSchedule: '&cДанный шаблон не найден.'
+  totem:
+    cooldown: '&4Кулдаун тотема: [time]'
+    warmup: '&4Эффект тотема: [time]'
+    cantConsume: '&4Использование тотема невозможно, пока идёт кулдаун.'
+  Inventory:
+    FullDrop: '&a&lL&F&LC&7&L: &fВаш инвентарь &aзаполнен&f! &fПредметы были сброшены
+      вокруг Вас.'
+  InventorySave:
+    info: '&8Инвентарь игрока &8[playerName]'
+    saved: '&4[time] &4Инвентарь сохранён с идентификатором: &4[id]'
+    NoSavedInv: '&4У этого игрока нет сохраненных инвентарей'
+    NoEntries: '&4Файл существует, но Никаких инвентарей не найдено!'
+    CantFind: '&4Нет инвентаря с этим идентификатором'
+    TopLine: '&4*************** [playerDisplayName] сохраненный инвентарь ***************'
+    List: '&4Идентификатор: &6[id]&4. &6[time]'
+    KillerSymbol: '&c ☠'
+    Click: '&4Нажми, чтобы проверить ([id]) сохраненных ресурсов'
+    IdDontExist: '&4Данный идентификатор не существует!'
+    Deleted: '&4Сохраненный инвентарь успешно удален!'
+    Restored: '&4Вы восстановили инвентарь &4[sourcename] &4для игрока &4[targetname]
+      &4.'
+    GotRestored: '&4Ваш инвентарь был восстановлен из &4[sourcename] &4сохранения
+      инвентаря &4[time]'
+    LoadForSelf: '&4Загрузить этот инвентарь для себя'
+    LoadForOwner: '&4Загрузить этот инвентарь для владельца'
+    NextInventory: '&4Следующий инвентарь'
+    PreviousInventory: '&4Предыдущий инвентарь'
+    Editable: '&4Режим редактирования включен'
+    NonEditable: '&4Режим редактирования выключен'
+  TimeNotRecorded: '&e-No record-'
+  years: '[years] лет '
+  oneYear: '[years] год '
+  day: '[days]дн '
+  oneDay: '[days]дн '
+  hour: '[hours]ч '
+  oneHour: '[hours]ч '
+  min: '[mins]м '
+  sec: '[secs]с'
+  vanishSymbolOn: '&8[&7H&8]&r'
+  vanishSymbolOff: ''
+  afkSymbolOn: '&8[&7Afk&8]&r'
+  afkSymbolOff: ''
+  nextPageConsole: '&fFor next page perform &5[command]'
+  prevPage: '&c← &cПредыдущая '
+  prevPageGui: '&6Предыдущая страница '
+  prevPageClean: '&c ← Предыдущая'
+  prevPageOff: '&c← &cПредыдущая '
+  prevPageHover: '&7<<<'
+  firstPageHover: '&7|<'
+  nextPage: ' &aСледующая →'
+  nextPageGui: '&aСледующая страница'
+  nextPageClean: '&a Следующая →'
+  nextPageOff: '&a Следующая → '
+  nextPageHover: '&7>>>'
+  lastPageHover: '&7>|'
+  pageCount: '&f[current]&7/&f[total]'
+  pageCountHover: '&f• Всего&7: &a[totalEntries]'
+  skullOwner: '!actionbar!&7'
+  beeinfo: '!actionbar!&7Honey level: &e[level]&7/&e[maxlevel] &7Bees inside: &e[count]&7/&e[maxcount]'
+  circle: '&4Крут'
+  square: '&5Квадрат'
+  protectedArea: '&cДанная территория защищена. Вам запрещено делать это.'
+  valueToLong: '&a&lLIGHT&F&LCUBE &7>> &cЗначение слишком велико. Максимум: [max]'
+  valueToShort: '&a&lLIGHT&F&LCUBE &7>> &cЗначение слишком мало. Минимум: [min]'
+  pvp:
+    noGodDamage: '!actionbar!&cВы не можете наносить урон в режиме бога!'
+  InvEmpty:
+    armor: '&a&lLIGHT&F&LCUBE &7>> &cНа вас не должно быть брони.'
+    hand: '&a&lLIGHT&F&LCUBE &7>> &cВ руке не должно ничего быть.'
+    maininv: '&4Your main inventory should be empty!'
+    maininvslots: '&4Your main inventory should have atleast &6[count] &4empty slots!'
+    inv: '&a&lLIGHT&F&LCUBE &7>> &fВаш инвентарь должен быть пуст.'
+    offhand: '&a&lLIGHT&F&LCUBE &7>> &fВаша вторая рука должна быть пуста.'
+    quickbar: '&сПанель быстрого доступа к предметам должна быть пуста.'
+    quickbarslots: '&4Your quick bar should have atleast &6[count] &4empty slots!'
+    subinv: '&4Ваш суб-инвентарь долже быть пуст.'
+    subinvslots: '&4Your  sub inventory should have atleast &6[count] &4empty slots!'
+  pickIcon: '&8Выберите иконку дома'
+  DamageCause:
+    block_explosion: Взрыв
+    contact: Повреждение_блока
+    cramming: Переполняющий
+    custom: Неизвестный
+    dragon_breath: Дыхание_дракона
+    drowning: Утопление
+    entity_attack: Атака_мобов
+    entity_explosion: Взрыв
+    entity_sweep_attack: Атака_стрел
+    fall: Падение
+    falling_block: Падающий_блок
+    fire: Огонь
+    fire_tick: Огонь
+    fly_into_wall: Полёт_в_стену
+    hot_floor: Куб_магмы
+    lava: Лава
+    lightning: Молния
+    magic: Магия
+    melting: Плавление
+    poison: Отравление
+    projectile: Метательный
+    starvation: Голодание
+    suffocation: Удушение
+    suicide: Суицид
+    thorns: Шипы
+    void: Пустота
+    wither: Иссушение
+  Biomes:
+    BEACHES: Beaches
+    BIRCH_FOREST: Берёзовый_лес
+    BIRCH_FOREST_HILLS: Холмы_берёзового_леса
+    COLD_BEACH: Cold beach
+    DEEP_OCEAN: Глубокий_океан
+    DESERT: Пустыня
+    DESERT_HILLS: Пустынные_холмы
+    EXTREME_HILLS: Extreme hills
+    EXTREME_HILLS_WITH_TREES: Extreme hills with trees
+    FOREST: Лес
+    FOREST_HILLS: Forest hills
+    FROZEN_OCEAN: Замёрзший_океан
+    FROZEN_RIVER: Замёрзшая_река
+    HELL: Hell
+    ICE_FLATS: Ice flats
+    ICE_MOUNTAINS: Ice mountains
+    JUNGLE: Джунгли
+    JUNGLE_EDGE: Край_джунглей
+    JUNGLE_HILLS: Холмы_в_Джунглях
+    MESA: Mesa
+    MESA_CLEAR_ROCK: Mesa clear rock
+    MESA_ROCK: Mesa rock
+    MUSHROOM_ISLAND: Mushroom island
+    MUSHROOM_ISLAND_SHORE: Mushroom island shore
+    MUTATED_BIRCH_FOREST: Mutated birch forest
+    MUTATED_BIRCH_FOREST_HILLS: Mutated birch forest hills
+    MUTATED_DESERT: Mutated desert
+    MUTATED_EXTREME_HILLS: Mutated extreme hills
+    MUTATED_EXTREME_HILLS_WITH_TREES: Mutated extreme hills with trees
+    MUTATED_FOREST: Mutated forest
+    MUTATED_ICE_FLATS: Mutated ice flats
+    MUTATED_JUNGLE: Mutated jungle
+    MUTATED_JUNGLE_EDGE: Mutated jungle edge
+    MUTATED_MESA: Mutated mesa
+    MUTATED_MESA_CLEAR_ROCK: Mutated mesa clear rock
+    MUTATED_MESA_ROCK: Mutated mesa rock
+    MUTATED_PLAINS: Mutated plains
+    MUTATED_REDWOOD_TAIGA: Mutated redwood taiga
+    MUTATED_REDWOOD_TAIGA_HILLS: Mutated redwood taiga hills
+    MUTATED_ROOFED_FOREST: Mutated roofed forest
+    MUTATED_SAVANNA: Mutated savanna
+    MUTATED_SAVANNA_ROCK: Mutated savanna rock
+    MUTATED_SWAMPLAND: Mutated swampland
+    MUTATED_TAIGA: Mutated taiga
+    MUTATED_TAIGA_COLD: Mutated taiga cold
+    OCEAN: Океан
+    PLAINS: Равнины
+    REDWOOD_TAIGA: Redwood taiga
+    REDWOOD_TAIGA_HILLS: Redwood taiga hills
+    RIVER: Река
+    ROOFED_FOREST: Roofed forest
+    SAVANNA: Саванна
+    SAVANNA_ROCK: Savanna rock
+    SKY: Sky
+    SMALLER_EXTREME_HILLS: Smaller extreme hills
+    STONE_BEACH: Stone beach
+    SWAMPLAND: Swampland
+    TAIGA: Тайга
+    TAIGA_COLD: Taiga cold
+    TAIGA_COLD_HILLS: Taiga cold hills
+    TAIGA_HILLS: Таёжные_холмы
+    VOID: Void
+  EntityType:
+    area_effect_cloud: Зона_частиц_эффектов
+    armor_stand: Стойка_для_брони
+    arrow: Стрела
+    bat: Летучая_мышь
+    blaze: Ифрит
+    boat: Лодка
+    cave_spider: Пещерный_паук
+    chicken: Цыплёнок
+    complex_part: Complex part
+    cow: Корова
+    creeper: Крипер
+    donkey: Осёл
+    dragon_fireball: Драконий_файербол
+    dropped_item: Выброшенный_предмет
+    egg: Яйцо
+    elder_guardian: Древний_страж
+    enderman: Эндермен
+    endermite: Чешуйница_края
+    ender_crystal: Кристалл_края
+    ender_dragon: Дракон_края
+    ender_pearl: Жемчуг_края
+    ender_signal: Сигнал_края
+    evoker: Вызыватель
+    evoker_fangs: Челюсти_вызывателя
+    experience_orb: Частица_опыта
+    falling_block: Падающий_блок
+    fireball: Файрбол
+    firework: Фейерверк
+    fishing_hook: Рыболовный_крючок
+    ghast: Гаст
+    giant: Гигант
+    guardian: Страж
+    horse: Лошадь
+    husk: Мул
+    illusioner: Иллюзионист
+    iron_golem: Железный_голем
+    item_frame: Пламя
+    leash_hitch: Поводок
+    lightning: Молния
+    lingering_potion: Lingering potion
+    llama: Лама
+    llama_spit: Плевок_ламы
+    magma_cube: Магма-куб
+    minecart: Вагонетка
+    minecart_chest: Сундук_в_вагонетке
+    minecart_command: Коммандный_блок_в_вагонетке
+    minecart_furnace: Печка_в_вагонетке
+    minecart_hopper: Воронка_в_вагонетке
+    minecart_mob_spawner: Спаунер_в_вагонетке
+    minecart_tnt: Динамит_в_вагонетке
+    mule: Мул
+    mushroom_cow: Грибная_корова
+    ocelot: Оцелот
+    painting: Картина
+    parrot: Попугай
+    pig: Свинья
+    pig_zombie: Свинозомби
+    player: Игрок
+    polar_bear: Полярный_медведь
+    primed_tnt: Зажжённый_динамит
+    rabbit: Кролик
+    sheep: Овца
+    shulker: Шалкер
+    shulker_bullet: Снаряд_шалкера
+    silverfish: Чешуйница
+    skeleton: Скелет
+    skeleton_horse: Скелетная_лошадь
+    slime: Слизень
+    small_fireball: Маленький_фаербол
+    snowball: Снежок
+    snowman: Снеговик
+    spectral_arrow: Спектральная_стрела
+    spider: Паук
+    splash_potion: Взрывное_зелье
+    squid: Спрут
+    stray: Зимогор
+    thrown_exp_bottle: Брошеная_бутылка_с_опытом
+    tipped_arrow: Tipped arrow
+    unknown: Неизвестно
+    vex: Досаждатель
+    villager: Житель
+    vindicator: ПоборНик
+    weather: Weather
+    witch: Ведьма
+    wither: Иссушитель
+    wither_skeleton: Скелет-иссушитель
+    wither_skull: Голова_иссушителя
+    wolf: Волк
+    zombie: Зомби
+    zombie_horse: Зомби-лошадь
+    zombie_villager: Зомби-житель
+  EnchantAliases:
+    protection_environmental:
+    - Защита
+    protection_fire:
+    - Защита_от_огня
+    protection_fall:
+    - Защита_от_падения
+    protection_explosions:
+    - Защита_от_взрыва
+    protection_projectile:
+    - Защита_от_снарядов
+    oxygen:
+    - Подводное_дыхание
+    water_worker:
+    - Работа_под_водой
+    mending:
+    - Починка
+    thorns:
+    - Шипы
+    vanishing_curse:
+    - Проклятье_утраты
+    depth_strider:
+    - Подводная_ходьба
+    frost_walker:
+    - Заморозка_воды
+    binding_curse:
+    - Проклятье_несъёмности
+    damage_all:
+    - Острота
+    damage_undead:
+    - Небесная_кара
+    damage_arthropods:
+    - Бич_членистоногих
+    knockback:
+    - Отдача
+    fire_aspect:
+    - Заговор_огня
+    loot_bonus_mobs:
+    - Добыча
+    sweeping_edge:
+    - Разящий_клинок
+    dig_speed:
+    - Эффективность
+    silk_touch:
+    - Шелковое_касание
+    durability:
+    - Прочность
+    loot_bonus_blocks:
+    - Удача
+    arrow_damage:
+    - Сила
+    arrow_knockback:
+    - Отталкиваение
+    arrow_fire:
+    - Огонь
+    arrow_infinite:
+    - Бесконечность
+    luck:
+    - Удача
+    lure:
+    - Приманка
+  PotionEffectAliases:
+    speed:
+    - Скорость
+    slow:
+    - Замедление
+    fast_digging:
+    - Ускоренное_копание
+    slow_digging:
+    - Замедленное_копание
+    increase_damage:
+    - Увеличенный_урон
+    heal:
+    - Лечение
+    harm:
+    - Урон
+    jump:
+    - Прыжок
+    confusion:
+    - Путаница
+    regeneration:
+    - Регенерация
+    damage_resistance:
+    - Сопротивление_урону
+    fire_resistance:
+    - Сопротивление_огню
+    water_breathing:
+    - Подводное_дыхание
+    invisibility:
+    - Невидимость
+    blindness:
+    - Слепота
+    night_vision:
+    - Ночное_зрение
+    hunger:
+    - Голод
+    weakness:
+    - Слабость
+    poison:
+    - Отравление
+    wither:
+    - Иссушение
+    health_boost:
+    - Повышение_здоровья
+    absorption:
+    - Поглощение
+    saturation:
+    - Сытость
+    glowing:
+    - Свечение
+    levitation:
+    - Левитация
+    luck:
+    - Удача
+    unluck:
+    - Неудача
+direction:
+  n: ↑
+  ne: ↗
+  e: →
+  se: ↘
+  s: ↓
+  sw: ↙
+  w: ←
+  nw: ↖
+modify:
+  middlemouse: '&8▪&7 Нажмите &dСКИ&7 для редактирования.'
+  newItem: '&7Помести здесь новый пункт'
+  newLine: '&2<Новая Линия>'
+  newLineHover: '&2Добавить линию'
+  newPage: '&2<Новая Страница>'
+  newPageHover: '&2Новая страница'
+  removePage: '&c<Удалить страницу>'
+  removePageHover: '&cУдалить страницу'
+  deleteSymbol: '&cX'
+  deleteSymbolHover: '&cУдалить &4[text]'
+  extraEditSymbol: ' &6!'
+  addSymbol: ' &2+'
+  addSymbolHover: '&2Добавить новую'
+  cancelSymbol: ' &c&l[ОТМЕНИТЬ]'
+  cancelSymbolHover: '&cОтменить'
+  acceptSymbol: '         &7(&a&lПРИНЯТЬ&7) '
+  acceptSymbolHover: '&aПринять'
+  denySymbol: ' &7(&c&lОТКЛОНИТЬ&7) '
+  denySymbolHover: '&cОтменить'
+  enabledSymbol: '&2[+]'
+  disabledSymbol: '&c[-]'
+  enabled: '&2Включено'
+  disabled: '&cВыключено'
+  running: '&2В процессе...'
+  paused: '&cПриостановленный'
+  editSymbol: '&4✎'
+  editSymbolHover: '&4Редактировать &6[text]'
+  editLineColor: '&f'
+  listUpSymbol: '&6⇑'
+  listUpSymbolHover: '&4Вверх'
+  listDownSymbol: '&6⇓'
+  listDownSymbolHover: '&4Вниз'
+  listNumber: '&e[number].'
+  ChangeHover: '&4Нажми, чтобы изменить'
+  commandTitle: ' &4--- &6[Имя] &4---'
+  commandList: ' &4[команда]  '
+  emptyLine: '&7[пустая линия]'
+  commandEdit: '&4Редактировать список'
+  lineAddInfo: '&eEnter new line. Type &6cancel &eto cancel'
+  commandAddInfo: '&eEnter new command. Type &6cancel &eto cancel'
+  commandAddInformationHover: "&4[playerName] может быть использован для получения\
+    \ имени игрока \n&4Чтобы включить задержку в командах: \n&4delay! 5 \n&4Поддер\
+    живаются специальные команды. Больше информации на \n&4www.spigotmc.org/wiki/cmi-specialized-commands/"
+  commandEditInfo: '&eClick to paste old text. Type &6cancel &eto cancel action'
+  commandEditInfoHover: '&4Кликни, чтобы вставить старый текст.'
+warp:
+  list: '&4[pos]. &6[warpName] &f- &7[worldName] ([x]:[y]:[z])'
+teleportation:
+  relocation: '!actionbar!&c'
+afk:
+  'on': '&aотошёл'
+  'off': '&aиграет'
+  left: '&a[playerName] &fне в AFK'
+  MayNotRespond: '&cИгрок в AFK.'
+  MayNotRespondStaff: '&cИгрок в AFK и может не отвечать. Попробуйте связаться через
+    позже.'
+BossBar:
+  hpBar: '&f[victim] &d[max]&7/&c[current] &8(&c-[damage]&8)'
+Potion:
+  Effects: '&8Эффект отравления'
+  List: '&4[PotionName] [PotionAmplifier] &4Продолжительность: &4[LeftDuration] &4секунд'
+  NoPotions: '&4Ничего'
+Information:
+  Title: '&fИнформация о игроке&7:'
+  Health: '&fЗдоровье&7: &d[Health]&7/&c[maxHealth]'
+  Hunger: '&fГолод&7: &6[Hunger]'
+  Saturation: '&fНасыщение&7: &4[Saturation]'
+  Exp: '&fОпыт&7: &d[Exp]'
+  NotEnoughExp: '&4Недостаточно опыта: &6[Exp]'
+  NotEnoughExpNeed: '&4Недостаточно опыта: &6[Exp]/[need]'
+  tooMuchExp: '&4Слишком много опыта: &6[Exp]/[need]'
+  NotEnoughVotes: '&4Недостаточно голосов: &6[votes]'
+  TooMuchVotes: '&4Слишком много голосов: &6[votes]'
+  BadGameMode: '&cВы не можете сделать это в вашем текущем игровом режиме'
+  BadArea: '&cВы не можете сделать это здесь.'
+  GameMode: '&fИгровой режим&7: &d[GameMode]'
+  GodMode: '&fРежим бога&7: &c[GodMode]'
+  Flying: '&fРежим полёта&7: &a[Flying]'
+  CanFly: '&4Может летать: &6[CanFly]'
+  Uuid: '&f'
+  ip: '&IP: &6[address]'
+  FirstConnection: '&fПервое подключение: &6[time]'
+  Lastseen: '&fПоследний раз заходил: &6[time]'
+  Onlinesince: '&fВ сети с: &6[time]'
+  Money: '&fБаланс: &6[money]'
+  Group: '&fРанг: &6[group]'
+econ:
+  disabled: '&a&lL&F&LC &8&L| &FКоманда не найдена или введена неправильно!'
+  noMoney: '&cНедостаточно средств.'
+  charged: '!actionbar!&fCharged: &6[amount]'
+  notEnoughMoney: '&cYou dont have enough money. Required (&6[amount]&c)'
+  tooMuchMoney: '&cУ вас слишком много денег.'
+  commandCost: '&7This command cost is &6[cost] &7repeat it or click here to confirm'
+Elytra:
+  Speed: '&d&k&l|&f Скорость&7: &c[speed]&f км./ч. &d&k&l|&f'
+  SpeedBoost: ' &4+ '
+  SpeedSuperBoost: ' &4+ '
+  CanUse: '&cНевозможно одеть элитры без разрешения!'
+  Charging: '&fЗаряд&7: &d[percentage]%'
+Selection:
+  SelectPoints: '&cВыберите 2 точки с помощью инструмента выделения! : &6[tool]'
+  PrimaryPoint: '&4Первая &6точка &4выбрана [point]'
+  SecondaryPoint: '&4Вторая &6точка &4выбрана [point]'
+  CoordsTop: '&4X:&6[x] &4Y:&6[y] &4Z:&6[z]'
+  CoordsBottom: '&4X:&6[x] &4Y:&6[y] &4Z:&6[z]'
+NetherPortal:
+  ToHigh: '&cПортал слишком большой, максимальная высота &a[max]&c!'
+  ToWide: '&cПортал слишком широкий, максимальная ширина &a[max]&c!'
+  Creation: '!actionbar!&7Created [height]x[width] nether portal!'
+  Disabled: '&cСоздание портала отключено!'
+Location:
+  Title: '&8Расположение'
+  Killer: '&4Убийца: &6[killer]'
+  OneLiner: '&4Location: &6[location]'
+  DeathReason: '&4Причина смерти: &6[reason]'
+  Full: '&7[world] &f[x]&7:&f[y]&7:&f[z]'
+  World: '&fМир: &6[world]'
+  X: '&fX: &6[x]'
+  Y: '&fY: &6[y]'
+  Z: '&fZ: &6[z]'
+  Pitch: '&fPitch: &6[pitch]'
+  Yaw: '&fYaw: &6[yaw]'
+Ender:
+  Title: '&7Открыть эндер сундук'
+Chat:
+  localPrefix: ''
+  shoutPrefix: '&c[S]&r'
+  shoutDeduction: '!actionbar!&cСчитается &4[amount] &cза крик'
+  # Use \n to add new line
+  publicHover: '&a• &fДата&7: &a%server_time_hh:mm:ss%'
+  privateHover: '&a• &fДата&7: &a%server_time_hh:mm:ss%'
+  staffHover: '&a• &fОтправлено&7: &a%server_time_hh:mm:ss%'
+  helpopHover: '&a• &fОтправлено&7: &a%server_time_hh:mm:ss%'
+  link: '&l&4≪&7Ссылка&4&l≫'
+  item: '&7[%cmi_iteminhand_displayname%[количество]&7]'
+  itemAmount: ' x[количество]'
+  itemEmpty: '&7[Основная рука]'
+command:
+  help:
+    output:
+      usage: |
+        &a&l&a&lL&F&LC &8&L| &fИспользуй&7: &a%usage%
+      cmdInfoFormat: '&4[command] &f- &a[description]'
+      cmdFormat: '&a/[command][arguments]'
+      helpPageDescription: |
+        &a&l&a&lL&F&LC &8&L| &fОписание&7: &a[description]
+      explanation: '&4 * [толкование]'
+      title: |
+        &f                   &f
+        &fСписок команд&7:
+        &f                   &f
+  nocmd:
+    help:
+      info: '&aВсе команды'
+      args: ''
+  actionbarmsg:
+    help:
+      info: '&aОтправляет сообщение в панель действий игроку'
+      args: <Игрок> [message]
+    info:
+      message: '&f[messsage]'
+  afk:
+    help:
+      info: '&aПереключить режим AFK'
+      args: <Игрок>
+  afkcheck:
+    help:
+      info: '&aПроверить, стоит ли игрок в АФК'
+      args: <Игрок>
+    info:
+      feedback: '&4[playerName]&4: &6[status]'
+      feedbackInactive: '&4Неактивен уже &6[time]'
+      feedbackReason: '&7[reason]'
+  air:
+    help:
+      info: '&aУстановить кислород игроку'
+      args: <Игрок> [amount]
+    info:
+      feedback: '&4вы установили &4[amount]&4 ед. кислорода для &4[playerName]&4 (&4[offon]&4).'
+      targetFeedback: '&4Ваш кислород установлен на &4[amount]&4, это сделал &4[senderDisplayName]&4.'
+      current: '&a&lL&F&LC&7&L: &fТекущий кислород игрока &4[playerDisplayName]&4:
+        &4[amount]'
+  alert:
+    help:
+      info: '&aСообщает администрации, если игрок вошёл'
+      args: <Игрок> <Причина>
+      explanation:
+      - '&fПрава:'
+      - '&fcommand.alert.info.inform &f- чтобы видеть информацию о заходе игрока'
+    info:
+      inform:
+      - '&f'
+      - '&a• &fИгрок &a[name]&f зашел на сервер!'
+      - '&a• &fНаблюдается администрацией с помощью &7- &a/alert'
+      - '&f'
+      reason: '&a• &fПричина оповещений&7: &a[reason]'
+      removed: '&a&lL&F&LC&7&L: &fНаблюдатель &a[playerName] &fудалён из списка отслеживания.'
+      added: |
+        &f                    &f
+        &a• &fСообщение о входе игрока будет отправлено всем администраторам, если
+        &a• &fИгрок &a[playerName] &fзайдёт в течении 24 часов
+        &f                    &f
+      online: '&a&lL&F&LC&7&L: &fИгрок &a[playerName] &fнаходится в сети!'
+  aliaseditor:
+    help:
+      info: '&aРедактор Альянсов команд'
+      args: ''
+    info:
+      ListNumber: '&4[number].'
+      aliasName: ' &6[alias]   '
+      commandList: ' &4/[command]  '
+      commandListDelay: ' &6[command]  '
+      permReq: '&2Необходимо специальное разрешение: &6[state]'
+      permReqExplanation: '&7Необходимо &6cmi.customalias.[alias] &7, чтобы использовать'
+      newAliasInfo: '&eEnter new alias command name and press enter'
+      addInfo: '&eEnter new command. Type &6cancel &eto cancel'
+      addInformationHover: "&4Глобальные переменные поддерживаются в категории отп\
+        равителя\n&4Включить задержку в командах: \n&4delay! 5 \n&4Дополнительные\
+        \ переменные могут быть использованы для вставки переменных по их месту \n\
+        &4$1 которые будут принимать предоставленную переменную новой командой и б\
+        удут размещаться в этом месте \n$e$1-  беря все переменные из этой точки и\
+        \ вставляя в исходные команды"
+      editInfo: '&eClick to paste old text. Type &6cancel &eto cancel action. Type
+        &6remove &eto remove line'
+  anvil:
+    help:
+      info: '&aOpen anvil'
+      args: (playerName)
+    info:
+      feedback: '&4You have opened anvil for &4[playerName]&4 (&4[offon]&4).'
+      targetfeedback: '&4[senderDisplayName]&4 opened anvil for you.'
+  armorstand:
+    help:
+      info: '&aОткрыть редактор стендов брони'
+      args: (last)
+    info:
+      cantClick: '&cНе могу этого сделать. Кто-то редактирует эту броню'
+      tooFar: '&cСтенд брони слишком далеко'
+      title: Editor
+      coordX: '&cX'
+      coordY: '&2Y'
+      coordZ: '&4Z'
+      body: '&7Вращение тела: &f[amount]'
+      head: '&7Голова[coord]&7: &f[amount]'
+      torso: '&7Торс [coord]&7: &f[amount]'
+      leftArm: '&7Левая рука [coord]&7: &f[amount]'
+      rightArm: '&7Правая рука [coord]&7: &f[amount]'
+      leftLeg: '&7Левая нога [coord]&7: &f[amount]'
+      rightLeg: '&7Правая нога [coord]&7: &f[amount]'
+      pos: '&7Положение [coord]&7: &f[amount]'
+      plate: '&7Пластина'
+      size: '&7Маленький'
+      visible: '&7Видимый'
+      arms: '&7Видимые руки'
+      gravity: '&7Гравитация'
+      glow: '&7Яркость'
+      invulnerable: '&7Неуязвимость'
+      name: '&7Имя'
+      nameEdit: '&7Middle mouse click to edit name'
+      interactable: '&7Доступный к взаимодействию'
+      explanation: '&8Левый или правый клик регулирует значение'
+      explanation2: '&8Удерживай shift, чтобы сделать его в 10 раз быстрее'
+      disableGravity: '&4Disable gravity if you want to change this value'
+      copyLabel: '&7Open clone picker'
+      copyTitle: '&8Pick what you want to clone'
+      click: '&eClick armor stand to duplicate it, or punch any block to cancel process'
+      canceled: '&eArmorStand copy process cancelled'
+      updated: '&eArmorStand updated'
+      action:
+        head: '&7Head'
+        body: '&7Body'
+        torso: '&7Torso'
+        leftArm: '&7Leftarm'
+        rightArm: '&7Rightarm'
+        leftLeg: '&7Leftleg'
+        rightLeg: '&7Rightleg'
+        pos: '&7Pos'
+        updateitems: '&7Updateitems'
+        plate: '&7Plate'
+        size: '&7Size'
+        visible: '&7Visible'
+        arms: '&7Arms'
+        gravity: '&7Gravity'
+        glow: '&7Glow'
+        invulnerable: '&7Invulnerable'
+        name: '&7Name'
+        interactable: '&7Interactable'
+  attachcommand:
+    help:
+      info: '&aПрикрепляет команду к элементу'
+      args: '[command]'
+      explanation:
+      - Отдельные команды с;;
+      - Вы можете определить, как запускать команду с левой или правой кнопкой мыши
+        по отдельности с помощью
+      - '!left! для выполнения команды левой кнопкой мыши'
+      - '!right! для выполнения команды правой кнопкой мыши'
+      - '!limiteduse:[amount]! определяет, сколько раз вы можете использовать этот
+        элемент'
+      - '!cc! выполняет команду с консоли, требует cmi.command.attachcommand.cc право'
+      - Глобальные переменные, работающие с [itemUses]
+    info:
+      list: ' &4[id]. &6[cmd]'
+      noCmds: ' &4К этому элементу не прилагаются команды'
+      uses: '&4Использование предметов: &6[amount]'
+      usesLeft: '!actionbar!&4Элемент используется слева: &6[itemUses]'
+      cooldown: '&7Item is on cooldown. Wait [time]'
+  autorecharge:
+    help:
+      info: '&eToggle auto flight recharge'
+      args: (playerName) [exp/money/off] (-s)
+    info:
+      disabled: '&eAuto recharge disabled'
+      moneyEnabled: '&eEnabled automatic flight charge recharging by using &6money'
+      expEnabled: '&eEnabled automatic flight charge recharging by using &2exp'
+  back:
+    help:
+      info: '&aТелепортация на последнюю сохранённую точку'
+      args: ''
+    info:
+      noinfo: §a§lLIGHT§f§LCUBE &7» &cУ вас нет сохранённой точки!
+      feedback: §a§lLIGHT§f§LCUBE &7» &fВозвращаемся на последнюю сохранённую точку
+        &8(&a[worldName]&7, &a[x]&7, &a[y]&7, &a[z]&7)
+  balance:
+    help:
+      info: '&aПроверить баланс игрока'
+      args: <Игрок>
+    info:
+      balance: '&r\n§a§lLIGHT§f§LCUBE &8| &fДолларовый баланс&7: &a[money]\n§a§lLIGHT§f§LCUBE
+        &8| &fРублевый баланс&7: &a%playerpoints_points% рублей\n &r'
+      balanceOther: '§a§lLIGHT§f§LCUBE &8| &fДолларовый баланс &a[playerName]&7: &a[money]'
+  baltop:
+    help:
+      info: '&aПроверить денежный баланс'
+      args: <Игрок>
+    info:
+      topLine: '&8&l&m-----&8&l→ &a&lТОП &f&lбогачей &8&l←&8&l&m-----'
+      topLineHover: '&fВсего валюты на сервере: &a[total]'
+      list: '&e[place]. &f[playerName]: &a[balance]'
+      ownLine: '&e[place]. &f[playerName]: &a[balance]'
+      recalculating: '&fРассчитывается топ &cбогачей&f, подождите пару секунд и повторите
+        попытку'
+  ban:
+    help:
+      info: '&aБан игроку'
+      args: <Игрок> (причина)
+      explanation:
+      - cmi.command.ban.bypass - обход бана
+    info:
+      # Make sure that OverrideLoginMessage is enabled in config file
+      message: '&c&lВы были забанены!'
+      reason: '&f&lПричина - &c[reason]'
+      defaultReason: '&cНе указана'
+      messageToAll: '&7╔\n&7║ &fИгрок &c[senderDisplayName] &fзабанил игрока &c[playerDisplayName]
+        &fнавсегда\n&7║ &fПричина: &c[reason]\n&7╚'
+      banedSilent: '&7╔\n&7║ &fИгрок &c[senderDisplayName] &fзабанил игрока &c[playerDisplayName]
+        &fнавсегда\n&7║ &fПричина: &c[reason]\n&7╚'
+      noSelfBan: '&cВы не можете забанить себя!'
+      cantBan: '&cВы не можете забанить этого игрока!'
+  banlist:
+    help:
+      info: '&eBan list'
+      args: ''
+  bbroadcast:
+    help:
+      info: '&eSends special message to all players on all servers'
+      args: (!) [message] (-s:[serverName,serverName])
+      explanation:
+      - If message starts with ! then clean message will be shown
+      - Servers can be defined to broadcast messages only in those servers
+    info:
+      format: '&e[&eBroadcast&e] &2[message]'
+  blockcycling:
+    help:
+      info: '&aСостояние зацикленных блоков'
+      args: ''
+  blockinfo:
+    help:
+      info: '&aПроверка информации о блоке'
+      args: ''
+    info:
+      Info: ' &4Id: &6[id][data] &4Material: &6[name][ndata]'
+      RealName: ' &4Реальное название: &6[name]'
+      TempLight: ' &4Температура: &6[temp]&4, Светимость: &6[blevel]&4, Высота: &6[slevel]&4,
+        Кроме того: &6[level]'
+      Resistance: ' &4Устойчивость - Для кирки: &6[mining]&4, Для взрыва: &6[explosion]'
+      noteBlock: ' &4Тон: &6[tone] &4Октава: &6[octave] &6Инструмент: &4[instrument]
+        &6Pitch: &7[pitch]'
+      BlockState: ' &7[state]: &f[value]'
+  blocknbt:
+    help:
+      info: '&cПоказывать NBT-информацию о блоке '
+      args: ''
+    info:
+      noNbt: '&cБлок не содержит Никаких NBT-данных '
+  book:
+    help:
+      info: '&aРедактор Книг'
+      args: '[Author/Title/Unlock] [value]'
+    info:
+      noitem: '&cВы должны держать книгу в руке.'
+      notBook: '&cПредмет который вы держите в руке не является книгой.'
+      wrongValue: '&cПредмет не явялется написанной книгой.'
+      inccorectAction: '&4Неправильное название действия.'
+      authorChanged: '&4Автор изменён на: [author]'
+      titleChanged: '&4Название изменено на: [title]'
+      unlocked: '&4Книга была разблокирована'
+  bossbarmsg:
+    help:
+      info: '&aОтправляет сообщение bossbar игроку'
+      args: '[playerName/all] (-t:[timeToKeepFor]) (-n:nameOfBar) (-p:[maxValue/current])
+        (-c:[color]) (-s:[1,6,10,12,20]) (-cmd:"command;;command2") (-a:[ticks]) [message]'
+      explanation:
+      - PlaceHolderAPI поддерживается для прогрессирования и текста
+      - Время определяется обычным способом, например, 1 с - одна секунда, а 1 м -
+        одна минута. Это определит, как долго будет висеть сообщение, показанное игроку,
+        перед тем, как оно будет автоматически убрано.
+      - nameOfBar является опцией и при определении того же самого, то текущий бар
+        будет обновляться с новой информацией
+      - 'Цвета: red, green, pink, purple, white, yellow'
+      - Максимальные и текущие значения определяют заполнение бара, переменные PlaceHolderAPI
+        могут использоваться для динамических обновлений
+      - 'Примеры:'
+      - /cmi bossbar Zrips BossBarTitle
+      - /cmi bossbarmsg all -t:1s -p:%server_max_players%/%server_online% -n:testbar
+        -c:red &2Title of bar %server_online%/%server_max_players% &4%cmi_user_name%
+      - /cmi bossbarmsg all -p:+1 -n:testbar - добавит один процент в текущий индикатор
+        выполнения по имени
+      - /cmi bossbarmsg all -p:-1 -n:testbar - убавит один процент от текущего индикатора
+        выполнения по имени
+      - /cmi bossbarmsg all -s:10 -n:testbar - установит стиль bossbar на 10 сегментов
+        по имени бара
+      - https://www.spigotmc.org/wiki/cmi-bossbar-usage/
+  broadcast:
+    help:
+      info: '&aОтправляет специальное сообщение всем игрокам'
+      args: <Сообщение>
+      explanation:
+      - Если сообщение начинается с! то будет показано чистое сообщение
+    info:
+      format: |
+        &f                   &f
+        &a&l╔
+        &a&l║ &fГлобальное &aобъявление&f от &r[senderName]&r:
+        &a&l║ &fСообщение&7: &a[message]
+        &a&l╚
+        &f                   &f
+  burn:
+    help:
+      info: '&aПоджечь игрока'
+      args: <Игрок> (время)
+    info:
+      feedback: §a§lLIGHT§f§LCUBE &7» &fВы подожгли игрока &a[playerName]&f на &a[time]&f
+      targetfeedback: §a§lLIGHT§f§LCUBE &7» &fВас поджег &a[senderName]&f на &a[time]&f
+  charges:
+    help:
+      info: '&aПоказывает раздачи'
+      args: <Игрок> [add/set/take/clear/reset] (-f)
+    info:
+      charges: '&4* Раздачи: &6[current]&4/&6[max] [bypass]'
+      cd: '&4* CD: &6[cdtime] &4Далее в: &6[time]'
+      bypass: '&6(Bypass)'
+      allUsed: '&4Все раздачи израсходованы! Далее в [time]'
+      noGroup: '&4Не назначена группа'
+      cantBreak: '&4Вы не можете сломать, пока не будет назначена группа'
+      minusCd: '&4 Минус &6[sec]&4сек на перезагрузку'
+      add: '&4Добавил &6[amount] &4spawner charges for &6[playerDisplayName]'
+      set: '&4Установил &6[amount] &4спавнеров игроку &6[playerDisplayName]'
+      clear: '&4Удалил все спавнеры игроку &6[playerDisplayName]'
+      reset: '&4Обнулил группу спавнеров игроку &6[playerDisplayName]'
+      take: '&4Принял &6[amount] &4спавнеров игрок &6[playerDisplayName]'
+  chat:
+    help:
+      info: '&aЧат с целевым игроком бросает публичные сообщения'
+      args: '[playerName/off]'
+    info:
+      joined: '&eJoined chat room: &7[chatRoomName]'
+      joinedInfo: '&e[playerDisplayName] &7joined chat room'
+      alreadyIn: '&eYou are already in &7[chatRoomName]'
+      left: '&eLeft &7[chatRoomName] &echat room'
+      leftInfo: '&e[playerDisplayName] &7left chat room'
+      invite: '&6[playerDisplayName] &einvites you to join chat room: &7[chatRoomName]'
+      format: '&3|&7[chatRoomName]&3| &6[playerDisplayName]: &r[message]'
+      nobody: '&4Nobody is in chat room'
+      notOwner: '&4Only chat owner can do this'
+      wrongName: '&4Wrong chat room name'
+      takenName: '&4Chat room name is taken, use different one'
+      notIn: '&4User is not in chat room'
+      cantJoin: '&4Chat room is private and you don''t have invitation'
+      kicked: '&6[playerDisplayName] &ekicked from chat room'
+      gotKicked: '&4You got kicked from &7[chatRoomName] &4chat room'
+      list: '&e[chatRoomName]&e: &7[list]'
+      globalList: '&7[number]. [joined]&e[chatRoomName][private]&e: &7[count][expires]'
+      globalListPrivate: '&2(P)'
+      globalListJoined: '&2+'
+      globalListHover:
+        Owner: '&7Owner: [playerDisplayName]'
+        Ends: ' &7Expires in: [time]'
+        Names: '&7[playerDisplayName]'
+  checkaccount:
+    help:
+      info: '&aПроверить игрока на наличие другие аккаунтов'
+      args: (playerName/ip)
+      explanation:
+      - 'Экстра Право: cmi.command.checkaccount.showip'
+    info:
+      place: '&4[place]. &6'
+      ip: '&6[ip]&4: '
+      name: '&6[name]&4(&6[times]&4)'
+      nonIpList: '&4Аккаунты: &6'
+      nonIpName: '&6[name]'
+      click: '&4Нажмите чтобы проверить игрока &6[name] &4на другие аккаунты'
+      noData: '&cНет записей для этого пользователя'
+  checkban:
+    help:
+      info: '&aПроверка на наличие банов'
+      args: <Игрок>
+    info:
+      list: '&6[place]&4. &4[playerName] &6[time]'
+      permanent: '&4Навсегда'
+      bannedUntil: '&4Время: &6[time]'
+      reason: '&4Причина: &6[reason]'
+      bannedBy: '&4Забанил: &6[sourceDisplayName]'
+      bannedWhen: '&4Дата: &6[date]'
+  checkcommand:
+    help:
+      info: '&aПроверить возможные команды по ключевому слову'
+      args: (key word)
+    info:
+      list: '&4[place]. &f[command] &7[args]'
+      hover: '&4[desc]'
+      variableColor: '&f'
+      noCommandFound: '&7No commands found by this keyword'
+  checkexp:
+    help:
+      info: '&aПроверить опыт игрока'
+      args: <Игрок>
+    info:
+      current: '&4Уровен: &6[currentLevel] &4Exp: &6[levelExp] &4Опыт: &6[exp]'
+      need: '&4Требуется опыта до следующего уровня: &6[missingExp]'
+  checkperm:
+    help:
+      info: '&aПроверить возможные привилегии'
+      args: (key word)
+    info:
+      list: '&4[place]. [permission]'
+      hover: '&4[desc]'
+      others: |-
+        &4
+        ---->When command is used on another player<----
+        &cBase command required
+      permissionColor: '&6'
+      cmdPermissionColor: '&2'
+      variableColor: '&f'
+      noPermissionFound: '&7Для этого ключевого слова не найдено прав.'
+  cheque:
+    help:
+      info: '&aПеревести деньги на чек'
+      args: <Игрок> <Кол-во>
+    info:
+      transfered: '&fПеревод &a[amount] &fна ваш счёт. Новый баланс: &a[balance]'
+      chequeName: '&fЧек на &a[amount]'
+      chequeLore:
+      - '&r&fВыдано &7[senderName]'
+      - '&r&fПКМ, чтобы ввести'
+      holdPaper: '&cДержи бумагу в руке'
+      cantUse: '&cНельзя использовать этот лист бумаги. Он уже является чеком!'
+  clear:
+    help:
+      info: '&cОчистить инвентарь игрока'
+      args: <Игрок> (-s)
+      explanation:
+      - 'Posible clearTypes: quickbar, inventory, partinventory, weapons, armorslots,
+        tools, armors, mainhand, offhand'
+      - Should start with + sign
+      - Multiple types can be used
+      - cmi clear +armors - will remove armor type items
+      - cmi clear +armorslots - will remove items from armorslots
+    info:
+      feedback: '&a&lL&F&LC&7&l: &fВы &aочистили &fсвой инвентарь.'
+      targetfeedback: '&a&lL&F&LC&7&l: &fИгрок &a[senderName]&f очистил ваш инвентарь.'
+      confirm: '&a&lL&F&LC&7&l ▪ &c&lНажми для подтвержения. Все предметы будут удалены!'
+  clearchat:
+    help:
+      info: '&aОчистить чат'
+      args: '[self]'
+      explanation:
+      - 'Права:'
+      - ' &6cmi.command.clearchat.bypass &4- игнорировать чатовую очистку'
+    info:
+      information: '&a&lL&F&LC&7&l: &fЧат был очищен администрацией.'
+  clearender:
+    help:
+      info: '&aОчистка зндер-сундуков у игроков'
+      args: <Игрок> (-s)
+    info:
+      feedback: '&a&lL&F&LC&7&l: &fВы очистили свой эндер-сундук.'
+      targetfeedback: '&a&lL&F&LC&7&l: &fИгрок &a[senderName]&f очистил ваш эндер-сундук.'
+  colorlimits:
+    help:
+      info: '&aПоказывает все возможные цвета'
+      args: <Игрок>
+    info:
+      publicmessage: ' &cПубличные: '
+      privatemessage: ' &cПриватные: '
+      nickname: ' &cНик: '
+      signs: ' &cТаблички: '
+      books: ' &cBooks: '
+      me: ' &cMe: '
+      None: '&c-'
+  colorpicker:
+    help:
+      info: '&ePick hex color'
+      args: (hex/colorname)
+    info:
+      hovers:
+      - '[color]⬛⬛⬛⬛⬛⬛⬛⬛⬛⬛⬛⬛⬛⬛'
+      - '&f#[hex]'
+      - '&7Closest match: '
+      - '[colorHex] - [colorName]'
+      - '[closeColor]⬛⬛⬛⬛⬛⬛⬛⬛⬛⬛⬛⬛⬛⬛'
+      - Shift+Click
+  colors:
+    help:
+      info: '&aПоказать все доступные цвета'
+      args: <Игрок>
+    info:
+      List:
+      - '&4***************************************'
+      - '     &0&%0  &1&%1  &2&%2  &4&%3  &4&%4  &5&%5  &6&%6  &7&%7'
+      - '     &8&%8  &9&%9  &d&%a  &4&%b  &c&%c  &d&%d  &4&%e  &f&%f'
+      - '       &%k - &kMagic&r      &%l - &lBold'
+      - '       &%m - &mStrike&r     &%n - &nUline'
+      - '       &%o - &oItalic&r      &%r - &rReset'
+      - '&4***************************************'
+  commandspy:
+    help:
+      info: '&aВключить режим шпиона'
+      args: <Игрок>
+      explanation:
+      - cmi.command.commandspy.hide - Скрывает команды от шпиона
+    info:
+      command: '&c&l[РЕЖИМ ШПИОНА] &a[senderName] &fиспользовал команду &a[command]'
+      toggled: '&a&lL&F&LC&7&l: &fРежим консоли — [state]'
+  compass:
+    help:
+      info: '&aУстанавливает точку компаса на ваше местоположение или местоположение
+        другого игрока'
+      args: '[sourceName] (targetName) (x) (y) (z) (worldname) (-s)'
+      explanation:
+      - 'Пример: /cmi compass Ник'
+      - /cmi compass Ник mrcolt
+      - /cmi compass СЕРВЕР 0 0 0 Ник -s
+    info:
+      wrongworld: '&cЭтого мира не существует!'
+      feedback: '&4Вы установили игроку &4[playerDisplayName] &4направление стрелки
+        компаса на местоположение &4[sourceDisplayName]'
+      feedbackCustom: '&4Вы установили игроку &4[playerDisplayName] &4стрелку компаса
+        на &4[x] [y] [z] [world] &4местоположение.'
+      targetFeedback: '&4Ваш компас теперь показывает на местоположение игрока &4[sourceDisplayName]&4,
+        это сделал &4[senderName]&4.'
+      targetFeedbackCustom: '&4Ваш компас теперь показывает на &4[x] [y] [z] [world]
+        &4локацию, это сделал &4[sourceDisplayName]&4.'
+      reset: '&4Цель компаса была сброшена'
+  condense:
+    help:
+      info: '&aКонвертация элементов в блоки'
+      args: (itemName)
+    info:
+      converted: '&4Конвертировать &7[items] &4предметы в &7[blocks] &4блоки'
+      nothing: '&cВ вашем инвентаре нет ничего, что можно было бы конвертировать.'
+  counter:
+    help:
+      info: '&aНачинает отсчёт для окружающих игроков'
+      args: '[join/leave/start] (t:time) (r:range) (msg:custom_message) (-f)'
+      explanation:
+      - '&4Права:'
+      - '&6cmi.command.counter.force &4- Чтобы запустить счётчик для всех в радиусе '
+      - '&6cmi.command.counter.time &4- Чтобы установить своё время '
+      - '&6cmi.command.counter.range &4- Чтобы установить свой радиус'
+      - '&6cmi.command.counter.msg &4- Чтобы указать своё сообщение'
+      - '&6cmi.command.counter.autojoin &4- автоматически присоединяется к счетчику'
+      - -f запустит счётчик для всех в радиусе
+    info:
+      join: '&4Счётчик входа'
+      leave: '&4Счётчик выхода'
+      go: '&4ВПЕРЁД!'
+      tooFast: '&cНельзя повторять команду так быстро, подожди: &6[sec]&4 сек'
+      noOne: '&cНикто не видит этот счётчик!'
+  cplaytime:
+    help:
+      info: '&aДетальное время воспроизведения'
+      args: <Игрок>
+    info:
+      moreDetails: '&7Кликни для получения подробной информации'
+      title: '&8[playerName] &7в игре'
+      date: '&8[date]'
+      time: '&7[hour]:00&f-&7[nextHour]:00'
+      thishour: '&7Текущий час'
+      hourback: '&7Предыдущий час'
+      today: '&7Сегодня'
+      yesterday: '&7Вчера'
+      thisweek: '&7Текущая неделя'
+      week: '&77-ми дневный диапозон'
+      thismonth: '&7Текущий месяц'
+      month: '&730-ти дневный диапозон'
+      thisyear: '&7Текущий год'
+      year: '&7365-ти дневный диапозон'
+      total: '&7Итого'
+  ctellraw:
+    help:
+      info: '&aSend tellraw type message'
+      args: '[playerName/all] [formattedMessage]'
+      explanation:
+      - Usage is same as shown in http://www.zrips.net/cmi/custom-text/ aka customtext
+        command
+  ctext:
+    help:
+      info: '&aПоказывает Пользовательский Текст'
+      args: '[cText]'
+    info:
+      list: '&4Пользовательский Текст: &6'
+      check: '&4Проверка: &6[text]'
+  cuff:
+    help:
+      info: '&aЗапрещает игроку использовать команды, кроме определенных'
+      args: <Игрок>
+    info:
+      noChat: '&cВсе ваши действия были запрещены. Вы не можете писать в чат.'
+      noCommand: '&cВы не можете использовать эти команды в этом состоянии. &cРазрешенные
+        команды: &6/msg, /r, /tell'
+      cuffed: '&a[playerName] &fбыл ограничен в командах'
+      unCuffed: '&a[playerName] &fбольше не ограничен в командах'
+      free: '&aТеперь Вы снова можете использовать доступные Вам команды!'
+      gotCuffed: '&cВы были в наручниках'
+      cuffedInfo: '&cYou are cuffed'
+      cantCuff: '&cВы не можете ограничивать этого игрока!'
+  customrecipe:
+    help:
+      info: '&aУправление рецептами'
+      args: ''
+    info:
+      removed: '&4Удаление рецепта: [id]. Для полного эффекта потребуется перезагрузка
+        сервера'
+      noRecipe: '&4Нет индивидуального рецепта по этому идентификатору'
+      edit: '&8Редактировать рецепт (&6[type]&8)'
+      addNew: '&4Добавить новый рецепт (&6[type]&4)'
+      shapelessRecipe: '&6Сделать новый бесформенный рецепт'
+      shapedRecipe: '&4Сделать новый рецепт'
+      furnaceRecipe: '&2Сделать новый рецепт печи'
+      mainTitle: '&8Пользовательские рецепты (&7[current]&8/&7[total]&8)'
+  dback:
+    help:
+      info: '&aВернуться на место смерти'
+      args: ''
+    info:
+      noinfo: '&aНет сохранённого местоположения чтобы вернуться на него!'
+      feedback: '&aВозвращаемся на последнюю сохранённую локацию ([world],[x],[y],[z])!'
+  disableenchant:
+    help:
+      info: '&aОтключить чары'
+      args: '[enchant/id] (disable/enable)'
+    info:
+      title: Зачарования отключены
+      feedback: '&6[enchantName] &4получил [state]'
+  dispose:
+    help:
+      info: '&aУтилизировать ненужные предметы'
+      args: <Игрок>
+    info:
+      title: '&cУтилизация предметов'
+  distance:
+    help:
+      info: '&aCheck distance between 2 points'
+      args: <Игрок> <Игрок>
+    info:
+      feedback: |
+        &f                    &f
+        &a&l╔
+        &a&l║ &fДистанция до этого игрока &a[dist]&f блоков.
+        &a&l║ &fПо X&7: &a[x]&f, &fПо Y&7: &a[y]&f, &fПо Z&7: &a[z]&f.
+        &a&l╚
+        &f                    &f
+  donate:
+    help:
+      info: '&aПожертвовать предмет в руке'
+      args: <Игрок> <Кол-во>
+    info:
+      donated: '&4Пожертвовано &6[type]&4X&6[amount] &4предметов &6[playerDisplayName]'
+      got: '&4Получено &6[type]&4X&6[amount] &4пожертвований от &6[playerDisplayName]'
+      sentOffer: '&4Отправить пожертвование &6[playerDisplayName]&4. Нужно подождать,
+        пока игрок примет его.'
+      gotOffer: '&4Получено &6[type]&4X&6[amount] &4пожертвований от &6[sourceDisplayName]&4.
+        Нажми, чтобы принять.'
+      doesnthave: '&4У игрока больше нет этого предмета.'
+      'no': '&eNo pending donations'
+      list: '&7[number]. &e[playerDisplayName] &e- &7[material] &6x &e[amount]'
+  dsign:
+    help:
+      info: '&aУправление динамическими знаками'
+      args: ''
+      explanation:
+      - Посмотри на табличку и напиши /cmi dsign new
+    info:
+      howTo: '&cЭто не динамический знак, чтобы создать новый - &4/cmi dsign new'
+      gui: '&7---- &f<Открыть меню> &7----'
+      guiHover: '&7Открыть GUI - динамические настройки значков'
+      individual: '&7Individual: [state]'
+      individualLore:
+      - '&2True &7- Результат будет отличаться для каждого игрока'
+      - '&2True &7- Будет обновлять плейсхолдеры игроков'
+      - '&2False &7-Результатом станет физическое обновление знака'
+      - '&2False &7- Является более эффективным, но более ограниченным в то же время'
+      interval: '&7Обновлять каждые &6[second] &7секунд'
+      intervalLore:
+      - '&7Как часто во второй информации о знаке обновления'
+      - '&7Это также определяет скорость прокрутки '
+      range: '&7Диапазон активации: &6[blocks]'
+      rangeLore:
+      - '&7Определяет область вокруг знака для запуска обновлений'
+  dye:
+    help:
+      info: '&aПокраска кожанной брони'
+      args: <Игрок> (red,green,blue/hexCode/colorName/random/clear/rainbow/day/biome/health)
+        (-s)
+    info:
+      color: '&4Текущий цвет - &c[red],&2[green],&9[blue] &4Hex:&6#[hex]'
+      custom: '&4Включен режим собственных цветов: &6[mode]'
+      bound: '&4SoulBound to: &6'
+      boundName: '[playerName]'
+  editctext:
+    help:
+      info: '&aРедактор Пользовательского Текста'
+      args: ''
+    info:
+      noText: '&cНе удалось найти пользовательский текст'
+      editInfo: '&eClick to paste old text. Type &6cancel &eto cancel action. Type
+        &6remove &eto remove line'
+      addInfo: '&eEnter new line text. Type &6cancel &eto cancel'
+      addInformationHover: "&4Глобальные переменные, доступные для отправления \n\
+        &4Интерактивное сообщение: \n&4<T>&rТекст&4</T><H>&rТекст При Наведении&4</H><C>&rк\
+        оманда&4</C><SC>&rПродолженный текст&4</SC> \n&6<T> &4и такой &6</T> \n&4И\
+        спользуй \\u005Cn чтобы перенести на следующую строку \n&4Чтобы использова\
+        ть более одного сообщения используйте <Next> \n&6<CC> &4Выполнять команду\
+        \ консоли один раз \n&6<CCI> &4Выполнять команду консоли каждый раз если и\
+        грок нажмёт на текст"
+      newInfo: '&eEnter name of new custom text. Type &6cancel &eto cancel'
+      deleteInfo: '&eType in &6confirm &eto confirm removal or type &6cancel &eto
+        cancel this action'
+      deleted: '&4Пользовательский Текст (&a[ctext]&4) удалён'
+      createdNew: '&4Пользовательский Текст (&a[ctext]&4) создан'
+      createNew: '&2 + '
+      createNewHover: '&4Добавить'
+      autoPage: '&4Авто Страница: &6[state]'
+      autoAlias: '&4Авто Привязка: &6[state]'
+      permReq: '&4Требуется разрешение: &6[state]'
+      list: '&4Пользовательский Текст: &6'
+  editlocale:
+    help:
+      info: '&aРедактирование вашего локального файла'
+      args: (keyword(-s))
+    info:
+      found: '&7********* &4Найдено: [found] &7*********'
+  editplaytime:
+    help:
+      info: '&aИзменить время игрока'
+      args: <Игрок> [add/take/set] [amount] (-s)
+    info:
+      cantSet: '&cНе удалось изменить время воспроизведения'
+      set: '&4Изменено с &6[old] &4на &6[new]'
+  editwarnings:
+    help:
+      info: '&aПроверить предупреждения игрока'
+      args: (playerName/clearall) (clear)
+    info:
+      list: '&7[place]. &4[time] &6от [warnedBy] &cза: &7[warnedFor]'
+      hover: '&7Истекает через: [time]'
+      cleared: '&cВсе предупреждения игрока очищены'
+      allCleared: '&cВсе предупреждения ВСЕХ игроков очищены'
+  editwarp:
+    help:
+      info: '&aИзменение варпов'
+      args: (warpName)
+    info:
+      exists: '&cWarp by this name (&7[newName]&c) already exists. Pick different
+        one'
+      updated: '&eUpdated name from &7[oldName]&e into &7[newName]'
+      placeItem: '&2Помести элемент для установки пользовательского значка'
+      placeOffItem: '&2Помести элемент, чтобы установить пользовательский значок'
+      autoLore: '&2Автоматическое знание: [state]'
+      group: '&2Group: &7[group]'
+      newGroup: '&eEnter new group name'
+      randomizeYaw: '&2Randomize direction: [state]'
+      permission: '&2Требуется право на использование: [state]'
+      reqPermission: '&2Показать без права: [state]'
+      hidden: '&2Hidden: [state]'
+      location: '&2Установить новое местоположение'
+      slot: '&2Слот: &6[slot]'
+      page: '&2Страница: &6[page]'
+      overllaps: '&2Пересекается с:'
+      notSet: '&4Не задано'
+  effect:
+    help:
+      info: '&aДобавляет эффект зелья для игрока. Используйте clear чтобы удалить
+        все эффекты'
+      args: <Игрок> [effect] [duration] [multiplier]
+      explanation:
+      - -visual добавит видимые пузырьки и значок в верхнем правом углу
+      - 'Examples:'
+      - /cmi effect zrips nightvision 60 1 - даст 60 секунд ночного видения для Zrips
+      - /cmi effect zrips nightvision +10 - добавит 10 секунд к текущему ночному видению
+      - /cmi effect zrips nightvision -10 - убавит 10 секунд с текущей ночи
+    info:
+      feedback: '&4Эффект зелья &6[effect] &4добавлен для &4[playerName]&4 на &6[sec]sec&4
+        с коэффициентом силы &6[power] &4(&4[offon]&4).'
+      cleared: '&4Эффекты зелий были очищены для &4[playerName]&4 (&4[offon]&4).'
+  enchant:
+    help:
+      info: '&aЗачаровать предмет'
+      args: <Игрок> <Зачарование> <Уровень>
+      explanation:
+      - -o зачаровать предмет во второй руке, зачарование писать на русском.
+    info:
+      feedback: '&a&lL&F&LC&7&L: &fВы зачаровали предмет на &a[enchant]&a:[level]&f
+        для &a[playerName]'
+      removed: '&a&lL&F&LC&7&L: &fВы удалили зачарование &a[enchant] &fс предмета
+        для &a[playerName]'
+      cleared: '&a&lL&F&LC&7&L: &fОчищены &aвсе &fзачарования с предмета для &a[playerName]'
+      noitem: '&a&lL&F&LC&7&L: &fПредмет должен быть в руке.'
+      invalidEnchant: '&a&lL&F&LC&7&L: &fУ вас нет разрешения на зачарование предмета
+        с помощью недействительной чары'
+      clearedInvalid: '&4Removed &6[amount] &4invalid enchantments from item'
+      inccorectId: '&a&lL&F&LC&7&L: &fНеправильное имя или ID зачарования!'
+      wrongItem: '&a&lL&F&LC&7&L: &fНеправильный предмет в руке!'
+      enchantlimit: '&cYou dont have access to this enchantment'
+      levellimit: '&a&lL&F&LC&7&L: &fУровень зачарования превышен, максимальный уровень
+        - &a[level]&f.'
+      posible: '&a&lL&F&LC&7&L: &fВозможные зачарования: '
+      posibleList: '&a[enchant]'
+  ender:
+    help:
+      info: '&aОткрывает ендер-сундук игроков'
+      args: <Игрок>
+      explanation:
+      - cmi.command.ender.preventmodify - предотвращает изменения эндер-сундука
+      - cmi.enderedit - позволяет редактировать чужой эндер-сундук
+    info:
+      title: '&8Эндер-сундук &a[playerName]'
+      feedback: '&a&lL&F&LC&7&L: &fВы редактируете эндер-сундук игрока &a[playerName].'
+  endgateway:
+    help:
+      info: '&aToggle end gateway beam'
+      args: ''
+    info:
+      'off': '&7Beam was toggled &4Off'
+      'on': '&7Beam was toggled &6On'
+  entityinfo:
+    help:
+      info: '&aПроверка информации об объекте'
+      args: ''
+    info:
+      type: '&4Тип объекта: &6[type]'
+      customName: '&4Пользовательское имя: &6[name]'
+      health: '&4Здоровье: &6[current]&4/&6[max]'
+      lastDamage: '&4Последняя причина повреждения: &6[cause]'
+      tamed: '&4Прирученный: &6[state]'
+      owner: '&4Владелец: &6[playerDisplayName]'
+      grows: '&eGrows up in: &6[time]'
+      horse: '&eHorse: jump &6[jump]&eblocks, speed &6[speed]&eblocks/sec'
+      villager: '&eProfession: &7[profession] &eLvl: &7[lvl] &eType: &7[type]'
+  entitynbt:
+    help:
+      info: '&aПроверьте информацию об объекте nbt'
+      args: ''
+  exp:
+    help:
+      info: '&aУстановить игроку exp. Пишите L для установки уровня'
+      args: <Игрок> [add/set/take/clear] [amount]
+      explanation:
+      - 'Пример:'
+      - /exp 10
+      - /exp add 10
+      - /exp set 10L
+      - /exp take 10
+      - /exp Ник clear
+      - /exp Ник add 10
+    info:
+      current: '&4[playerName] &4на &6[lvl]&4lvl с &6[currentExp]&4exp или &6[exp]&4exp
+        всего.'
+      selfFeedback: '&4Exp установлен &4[exp] &4для &4[playerName]&4 (&4[offon]&4).'
+      targetFeedback: '&4Ваш уровень exp &4[exp]&4установлен игроком &4[senderName]&4.'
+  ext:
+    help:
+      info: '&aПотушить игрока'
+      args: <Игрок> (-s)
+    info:
+      feedback: '&A&LL&F&LC &8&l| &fВы потушили игрока &a[playerName]&f.'
+      targetfeedback: '&A&LL&F&LC &8&l| &fВы были потушены игроком &a[senderName]&f.'
+  feed:
+    help:
+      info: '&aНакормить игрока'
+      args: <Игрок>
+    info:
+      feedback: '&A&LL&F&LC &8&l| &f&aВы покушали.'
+      feedbackMulti: '&A&LL&F&LC &8&l| &fВы накормили &a[count] &fигроков.'
+      targetfeedback: '&A&LL&F&LC &8&l| &fВы были накормлены игроком &a[senderName]&f.'
+  findbiome:
+    help:
+      info: '&aНайти ближайший биом по названию'
+      args: '&4(biomeName/stop)'
+    info:
+      infoShow: '&6TPS: &4[tps] &6Осталось &4[left] &6(&4[time]&6) &6Скорость: &4[speed]'
+      stopped: '&4Остановлено!'
+      cantFindBiome: '&4Невозможно найти нужный биом. Проверено &6[amount] &4чанков.'
+      teleportedTo: '&4Вы были телепортированы в &6[biome] &4.'
+  fixchunk:
+    help:
+      info: '&aСканирование на наличие битых чанков'
+      args: '&4w &6[ИмяМира]&4 r &6[радиус в чанках]&4 c &6[x:z]&4 '
+      explanation:
+      - '&6Подкоманды:'
+      - '- &6stats &4- Показывает текущее состояние сканирования'
+      - '- &6pause &4- Останавливает сканирование'
+      - '- &6continue &4- Продолжает сканирование'
+      - '- &6stop &4- Останавливает сканирование'
+      - '- &6speed [amount] &4- Устанавливает скорость сканирования'
+      - '- &6autospeed [true/false] &4- Устанавливает автоскорость на off или on'
+      - '- &6messages [true/false] &4- Устанавливает отправку сообщений на off или
+        on'
+      - 'Пример:'
+      - /fixchunk w СЕРВЕР
+      - /fixchunk w СЕРВЕР r 50 c 1024:-2048
+      - /fixchunk w СЕРВЕР r g
+      - /fixchunk fix
+    info:
+      startScanning: '&4Найдено &6[amount] &4чанков для проверки. Начинаем!'
+      paused: '&Сканирование приостановлено, чтобы продолжить используйте &6/cmi fixchunk
+        continue.'
+      continuing: '&4Сканирование продолжено'
+      stoped: '&4Сканирование остановлено. Вы можете проверить результат с помощью
+        команды /cmi fixchunk info'
+      speedChange: '&4Скорость установлена на [amount]'
+      autospeedChange: '&4АвтоСкорость установлена на [state]'
+      messagesChange: '&4Отправка Сообщений установлена на [state]'
+      NoInfo: '&eThere is no info'
+      InfoShow: '&6TPS: &4[tps] &6Осталось &4[left] &6(&4[min]m:[sec]s&6) &6Скорость:
+        &4[speed] &6Найдено: &4[found]'
+      scanList: '&2[number]. &7X:&f[x] &7Z:&f[z]'
+      finished: '&4Сканирование завершено, используйте &6/cmi fixchunk fix &4чтобы
+        исправить найденные проблемы. &cЧанки будут перегенерированы!'
+      fixed: '&2[number] &4чанков исправлено'
+      total: '&4Проверено [current]/[until] из [total]'
+      stats:
+      - '&4************************************************************'
+      - '&4* &6Чанков: &4[checked]/[total]'
+      - '&4* &6Радиус сканирования: &4[range]'
+      - '&4* &6Скорость сканирования: &4[scanspeed] &6(&4[autospeed]&6)'
+      - '&4* &6Реальная скорость сканирования: &4[cps] &6CPS (&4[avgcps] avg&6)'
+      - '&4* &6Мир: &4[world]'
+      - '&4* &6Найдено: &4[found]'
+      - '&4* &6Прошло времени: &4[min]мин [sec]сек'
+      - '&4************************************************************'
+  flightcharge:
+    help:
+      info: '&aПроверить заряд'
+      args: (add/take/set/show/expcharge/moneycharge/recharge) <Игрок> <Кол-во>
+    info:
+      charge: '&4Текущий заряд: &6[charge]&4/&6[max]'
+      changed: '&4Уровень вашего заряда изменен на &6[charge]'
+      newCharge: '&4Новый уровень заряда: &6[charge]'
+      bossbar: '&2>> &fСтоимость заряда [charge][changeAmount]&7/&f[max] &2<<'
+      guiTitle: '&8Пополнение заряда'
+      buttonExp: '&6Пополнение с помощью exp'
+      buttonMoney: '&6Пополнение с помощью денег'
+      max: '&6Полностью заряжено.'
+      lore:
+      - '&eLeft click +1. Cost: &7[amount1]'
+      - '&6Shift left click +10. Cost: &7[amount10]'
+      - '&eRight click +100. Cost: &7[amount100]'
+      - '&6Shift right click +1000. Cost: &7[amount1000]'
+      - ''
+      changeAmount: '&4([amount]&4)'
+      cost: '&eCharged &6[amount] &efor &6[charge] &eflight charges'
+  fly:
+    help:
+      info: '&aУстанавливает игроку полёт'
+      args: <Игрок> [true/false]
+    info:
+      feedback: '&A&LL&F&LC &8&l| &fРежим полёта — &a[boolean]'
+      targetFeedback: '&A&LL&F&LC &8&l| &fРежим полёта — &a[boolean]'
+  flyc:
+    help:
+      info: '&aПереключение режима зарядки'
+      args: <Игрок> (true/false) (-s)
+    info:
+      feedback: '&4Вы установили режим зарядки &4[boolean]&4 для &4[playerDisplayName]&4
+        (&4[offon]&4).'
+      targetFeedback: '&4Ваш режим зарядки установлен на &4[boolean]&4, это сделал
+        &4[senderDisplayName]&4.'
+      targetFeedbackSelf: '&4Ваш режим зарядки установлен на &4[boolean]'
+      noCharge: '&a&lL&F&LC &8&L| &cРежим полета закончился!'
+  flyspeed:
+    help:
+      info: '&aУстанавливает скорость игрока от 0 до 10'
+      args: <скорость>
+    info:
+      feedback: '&A&LL&F&LC &8&l| &fСкорость установлена на &a[amount]'
+      targetfeedback: '&A&LL&F&LC &8&l| &fВаша скорость установлена на &a[amount]&f
+        игроком &a[senderName]&f.'
+      max: '&fМаксимальная разрешённая скорость для вас &f- &a[max]&f.'
+  gamerule:
+    help:
+      info: '&aManage gamerules'
+      args: ''
+  getbook:
+    help:
+      info: '&aПолучить книгу'
+      args: '[cTextName] <Игрок>'
+    info:
+      list: '&4Книги: &6'
+      check: '&4Проверьте: &6[text]'
+      title: '&7[title]'
+  give:
+    help:
+      info: '&aВыдать предмет игроку'
+      args: <Игрок> [предмет] <Кол-во>
+      explanation:
+      - 'Пример: /give stone'
+      - /give Ник stone 5 n Stonehenge
+      - /give stick e knockback:1
+      - /give Ник sponge l Got_item_on:_%date/YY/MM/dd-HH:mm:ss%
+      - /cmi give Ник sponge 1 e Knockback:%rand/1-5%
+      - /cmi give Ник sponge %rand/1-10%
+      - /give sponge a maxhealth:5:mainhand
+      - /give diamond_sword unbreakable
+      - /give mob_spawner:creeper
+      - /give minecraft:diamond_helmet 1 0 {ench:[{id:0,lvl:100},{id:2,lvl:100},{id:34,lvl:100}]}
+    info:
+      feedback: '&A&lLIGHT&F&LCUBE &8&l| &fВыдано &a[amount] &a[itemname]&a[customitemname]&f
+        игроку &a[playerName]'
+      maxLimit: '&cYou can''t give more than &7[max] &citems in one go'
+      notItem: '&cWe can''t give you this, its not an item'
+      maxLimitResize: '&cYou can''t give more than &7[max]. &cResizing to limit.'
+  giveall:
+    help:
+      info: '&aВыдать предмет всем игрокам'
+      args: <Название предмета> <Кол-во> (e|l|n|offline)
+      explanation:
+      - '&4- Выдать предмет по имени или по id возможно выдать с data value'
+      - '&4- Необходимо указать количество которые вы хотите выдать  '
+      - '&4- &6n &4- указать имя предмета '
+      - '&4- &6l &4- указать описание предмета '
+      - '&4- &6e &4 - указать зачарование предмета '
+      - '&4- &6-s &4 - не показывать сообщение о выдаче '
+      - '&4- &6h &4 - указать имя игрока, предмет будет выдан тот, который он держит
+        в руках '
+      - '&4- &6inv &4 - указать имя игрока, будет выдан его инвентарь '
+      - '&4- &6offline &4- включить с и игроков которые не в сети'
+      - '&4cmi giveall stone 1 n &2Название_камня l &4Описание_Камня offline'
+      - '&4cmi giveall h Ник'
+      - '&4cmi giveall inv Ник'
+    info:
+      starting: '&6Начинаем выдавать предметы всем игрокам. Это может занять некоторое
+        время'
+      running: '&6[amount] уже получили предметы, продолжаем раздачу.'
+      feedback: '&6Закончено. &4[amount] &6игроков получили предметы.'
+  glow:
+    help:
+      info: '&aУстанавливает игроку свечение'
+      args: <Игрок> [true/false/color]
+      explanation:
+      - 'Пример: /glow Ник red'
+      - 'Право: cmi.command.glow.[color] - позволяет установить определенный цвет
+        свечения'
+    info:
+      feedback: §a§lLIGHT§f§LCUBE &7» &fУстановлено свечение &fна &4[boolean]&f для
+        &a[playerName]&8
+      targetfeedback: §a§lLIGHT§f§LCUBE &7» &fИгрок &a[senderName] &fустановил вам
+        свечение на &4[boolean]&f
+      title: Pick glow color
+      incorrect: '&4Incorrect color name'
+  gm:
+    help:
+      info: '&aУстанавливает игроку режим игры'
+      args: <Игрок> <Режим>
+    info:
+      feedback: |
+        &A&LL&F&LC &8&l| &fРежим игры был успешно изменен на &4[gameMode]&f.
+      targetfeedback: '&A&LL&F&LC &8&l| &a[senderName]&f установил вам режим игры
+        на &a[gameMode]&f.'
+  god:
+    help:
+      info: '&aУстановить игроку режим бога на true или false'
+      args: <Игрок> (true/false)
+    info:
+      feedback: '&A&LL&F&LC &8&l| &fРежим бога — &a[boolean].'
+      targetfeedback: '&A&LL&F&LC &8&l| &fРежим бога — &a[boolean]'
+  groundclean:
+    help:
+      info: '&aОчищает сервер от ненужных элементов'
+      args: ''
+      explanation:
+      - +cm будет убирать вагонетки тоже
+      - +cb будет убирать лодки
+      - +ci определяет, будет ли включено оружие и доспехи
+      - +b оповещает всех игроков об этом
+    info:
+      removed: '&4Удалено -[list]'
+      items: ' &4Предметов: &6[items]'
+      arrows: ' &4Стрел: &6[arrows]'
+      exporbs: ' &4Очков Опыта: &6[exporbs]'
+      blocks: ' &4Падающих блоков: &6[blocks]'
+      projectiles: ' &4Снарядов: &6[projectiles]'
+      tnt: ' &4ТНТ: &6[tnt]'
+      boat: ' &4Лодок: &6[boat]'
+      minecart: ' &4Вагонеток: &6[minecart]'
+      nothing: ' &4Ничего не удалено.'
+  haspermission:
+    help:
+      info: '&aПроверьте, имеет ли игрок определенное право'
+      args: <Игрок> [permissionNode]
+    info:
+      title: '&6[playerName] &4-> &6[permission]'
+      none: '&4Разрешение не установлено для игрока, и он не оператор. Результат -
+        &6[state]'
+      softSet: '&4Set by plugin.yml to &6[state]'
+      hardSet: '&4Жесткий набор для &6[state] &4для плагинов'
+      notHardSet: '&4Не жёсткий набор, это приведёт к ответу: &cНЕТ &4в некоторых
+        случаях.'
+      ops: '&4Результаты, &6[state], &4указывают, что игрок является оператором.'
+  hat:
+    help:
+      info: '&aОдеть предмет на голову.'
+      args: <Игрок>
+    info:
+      feedback: '&A&LL&F&LC &8&l| &fВы успешно одели предмет на голову!'
+      targetfeedback: '&A&LL&F&LC &8&l| &fВашу шляпу изменил &a[senderName]&6!'
+      fullinv: '&A&LL&F&LC &8&l| &f[playerName] &aинвентарь полон, невозможно сменить
+        предмет на голове!'
+      incorrect: '&3Incorrect item in head slot, cant replace with new one. Remove
+        it manually'
+  head:
+    help:
+      info: '&aПолучить голову игрока'
+      args: '[sourceName] (targetName) (-s)'
+    info:
+      Feedback: '&A&LL&F&LC &8&l| &fГолова &a[headName]&f создана!'
+      targetFeedback: '&A&LL&F&LC &8&l| &fВы получили голову &a[headName] &fот &a[senderName]&f!'
+  heal:
+    help:
+      info: '&aИсцелить игрока'
+      args: <Игрок> (healamount/healpercent)
+    info:
+      feedback: '&A&LL&F&LC &8&l| &f&aВы вылечились.'
+      feedbackMulti: '&A&LL&F&LC &8&l| &fВы исцелили &a[count] &fигроков.'
+      targetfeedback: '&A&LL&F&LC &8&l| &fИгрок &a[senderName]&f исцелил вас.'
+  helpop:
+    help:
+      info: '&aОтправляет сообщение в репорт'
+      args: <Сообщение>
+      explanation:
+      - Необходимо cmi.command.helpop.inform , чтобы видеть эти сообщения
+    info:
+      message: '&8&l[&a&LНОВЫЙ РЕПОРТ&8&L] &fСообщение от &a[senderName]&7: &f[message]'
+      feedback: '&a&lL&F&LC&7&L: &FВаш репорт был &aуспешно &fотправлен!'
+      offline: '&a&lL&F&LC&7&L: &fСейчас администрации нет в сети!'
+  hideflags:
+    help:
+      info: '&aСкрывать флаги предметов'
+      args: <Игрок> [flagName]
+    info:
+      feedback: '&4Вы добавили новый флаг для предмета игрока &4[playerDisplayName]&4
+        (&4[offon]&4).'
+      cleared: '&4Вы очистили &4ВСЕ &4флаги для предмета игрока &4[playerDisplayName]&4
+        (&4[offon]&4).'
+      noitem: '&cНужно чтобы игрок держал предмет в руке.'
+      inccorectId: '&4Неправильное имя флага.'
+  hologram:
+    help:
+      info: '&aСоздать голограмму'
+      args: ''
+    info:
+      howTo: '&cЧтобы создать новую голограмму напиги &4/cmi hologram new &6[name]'
+      gui: '&7---- &f<Открыть настройки> &7----'
+      guiHover: '&7Открыть настройки голограмм'
+      interval: '&7Обновлять каждые &6[second] &7секунд'
+      intervalLore:
+      - '&7Как часто в секундах обновлять информацию о голограмме'
+      - '&7Если текст не изменяется, установи значение -1'
+      pageInterval: '&7Change page every &6[second] &7seconds'
+      pageIntervalLore:
+      - '&7How often, in seconds, hologram page is changed automatically'
+      pageIntervalNoPages: '&4This hologram doesn''t have any pages yet'
+      text: '&7Интервал для текста: &6[space]'
+      usync: '&7Text change in sync: &6[state]'
+      reqPermission: '&7Requires permission to see: &6[state]'
+      teleport: '&7Teleport to hologram location'
+      icon: '&7Интервал для значков: &6[space]'
+      iconLore:
+      - '&7Определяет расстояние между объектами'
+      range: '&7Показать диапазон: &6[blocks]'
+      rangeLore:
+      - '&7Определяет область вокруг голограммы, чтобы показать или скрыть ее'
+      updateRange: '&7Диапазон обновления: &6[blocks]'
+      updateRangeLore:
+      - '&7Определяет область вокруг голограммы для запуска обновления'
+      relocate: '&7Перемещение'
+      relocateLore:
+      - '&7Переносит голограмму в ваше текущее местоположение'
+      los: '&7Consider line of sight: &6[state]'
+      losLore:
+      - '&7Check interval: [interval]'
+      interact: '&7Взаимодействие: &6[state]'
+      commands: '&7Команды:'
+      particles: '&7Покывать партиклы: &6[state]'
+      big: '&7Большая кнопка: &6[state]'
+      bigLore:
+      - '&7Помни, ты включил режим большой кнопки,'
+      - '&7Это не позволит вам переместить её.'
+      order: '&7Высота: &6[state]'
+      autoButton: '&7Automatically generate pagination buttons'
+      autoButtonLore:
+      - '&eCurrent hologram doesnt have any pages create'
+      - '&eUse &6!nextpage! &eas a new line to make next page'
+      autoButtonForward: '&2This hologram already has forwards button created'
+      autoButtonBackward: '&2This hologram already has backwards button created'
+      moveX: '&7X:&4[x]'
+      moveY: '&7Y:&4[y]'
+      moveZ: '&7Z:&4[z]'
+      shift:
+      - '&4Изменение на 0,01 или удержание сдвига на изменение на 0,1'
+      list: '&6[place]&4. [name]'
+      addInfo: '&eEnter new line text. Type &6cancel &eto cancel. Extra variables:
+        &6ICON:&7[Value] &6SICON:&7[Value]&e where &7Value&e- &7[MaterialName-amount]%enchanted%&e,
+        &7%itemInHand%&e, &7Head:[headOwner]'
+  hologrampages:
+    help:
+      info: '&aИзменить страницу'
+      args: '[holoName] <Игрок> (next/prev/[pageNumber])'
+  home:
+    help:
+      info: '&aУстановить точку дома'
+      args: (homeName) <Игрок>
+    info:
+      list: '&fДома:&a &6'
+      listNonePrivate: '&f'
+      listPrivate: '&2'
+      click: '&8• &fНажми, чтобы телепортироваться в дом &a[home]'
+      teleported: '&a&lL&F&LC&8&L • &fВы телепортированы в точку дома под названием
+        &a[home]'
+      noHomes: '&A&LL&F&LC &8&l| &fУ вас нет установленных точек дома!'
+      private: '&A&LL&F&LC &8&l| &fЭто расположение дома является приватным!'
+      remove: '&8• &fНажми &cShift+Right&f, чтобы удалить дом'
+      guiTitle: '         &8Ваши дома ([current]/[max])'
+  homes:
+    help:
+      info: '&aПроверить список домов'
+      args: <Игрок>
+    info:
+      nearList: '&7[number]. &f[homeName] &7[distance] blocks away &e[direction]'
+  hunger:
+    help:
+      info: '&aУстанавливает голод игроку'
+      args: <Игрок> [amount]
+    info:
+      feedback: '&4Вы установили голод на &4[hunger]&4 для игрока &4[playerName]&4
+        (&4[offon]&4).'
+      targetfeedback: '&4Ваш голод был установлен на &4[hunger]&4, это сделал &4[senderName]&4.'
+  ic:
+    help:
+      info: '&aСоздать интерактивную команду'
+      args: (new) (name)
+    info:
+      titleC: ' &4--- &6[name] '
+      titleB: '&4[type] &4---'
+      public: ' &2[Public]'
+      notPublic: ' &7[NotPublic]'
+      reqPerm: ' &2[ReqPerm]'
+      noPerm: ' &7[ReqPerm]'
+      permHover: ' &4Requires &7[permission] &4permission to place this sign'
+      editSign: ' &4[EditSignLines]'
+      publicHover: '&4Изменение общественного статуса'
+      createdPublic: '&4Создан новый интерактивный знак'
+      list: '&4[place]. &6[name]'
+      listType: ' &4[type]    '
+      editCommands: '&4Редактировать команды'
+      editBlocks: ' &4Редактировать блоки'
+      addBlock: '&4Добавить блок, на который вы смотрите'
+      addEntity: ' &4Добавить объект, на который вы смотрите'
+      manageCommands: '&4Переключиться в редактор команд'
+      manageBlockEnt: '&4Переключиться на редактор блоков/объектов'
+      locList: '&4[place]. &6[type]   '
+      entList: '&4[place]. &6[type]   '
+      ListHover:
+      - '&4Мир: &6[world]'
+      - '&4X:[x] &6Y:[y] &4Z:[z]'
+      notPublicIc: '&cВы не можете использовать это, он не является общедоступным'
+      block: (Block)
+      entity: (Entity)
+      both: (Both)
+      none: (None)
+      addedNew: '&4Добавлен новый блок/объект для &6[name]'
+      dontExist: '&cИнтерактивная команда не существует по этому имени'
+      exists: '&cИнтерактивная команда с таким именем уже существует'
+      blockExist: '&cЭтот блок уже используется игроком &4[name]'
+      entityExist: '&cЭтот объект уже используется игроком &4[name]'
+      cantUsePlayer: '&cВы не можете использовать обычного игрока в качестве объекта
+        команды'
+      addInfo: '&eEnter new command. Type &6cancel &eto cancel'
+      addInformationHover: "&4Глобальные переменные, поддерживаемые как категория\
+        \ отправителя \n&4Включение задержки команд: \n&4delay! 5 \n&4Дополнительн\
+        ые переменные могут быть использованы для вставки переменных по их месту \n\
+        &4$1 возьмет предоставленную переменную по новой команде и разместит в это\
+        м месте \n&4$1- принимает все переменные с этой точки и вставляет в исходн\
+        ые команды"
+      editInfo: '&eClick to paste old text. Type &6cancel &eto cancel action. Type
+        &6remove &eto remove line'
+  ifoffline:
+    help:
+      info: '&aВыполнять команду только тогда, когда игрок отключен'
+      args: <Игрок> (command)
+  ifonline:
+    help:
+      info: '&aВыполнять команду только если игрок онлайн'
+      args: <Игрок> (command)
+  ignore:
+    help:
+      info: '&aИгнорировать игрока'
+      args: (playerName/uuid/all)
+      explanation:
+      - cmi.command.ignore.bypass - обход игнора
+    info:
+      self: '&A&LL&F&LC &8&l| &cНельзя игнорировать себя.'
+      added: '&A&LL&F&LC &8&l| &fТеперь вы игнорируете &c[playerName]'
+      addedAll: '&A&LL&F&LC &8&l| &fТеперь вы игнорируете всех'
+      all: '&fВсе'
+      removed: '&A&LL&F&LC &8&l| &fВы больше не игнорируете &a[playerName]'
+      removedAll: '&A&LL&F&LC &8&l| &fВы больше не игнорируете всех'
+      list: '&c[place]. [playerName]  '
+      ignoringYou: '&A&LL&F&LC &8&l| &f[playerName] &f теперь игнорирует вас'
+      empty: '&A&LL&F&LC &8&l| &fПока вы никого не игнорируете'
+  importfrom:
+    help:
+      info: '&aИмпорт данных из других плагинов'
+      args: '[essentials]'
+    info:
+      converted: '&4Импортировано: &6[done]&4/&6[total] &4игроков'
+      convertedWarps: '&4Импортировано &6[amount] &4варпов'
+      noInfo: '&cВы забыли предоставить информацию, что именно вы хотите импортировать'
+      savingInProgress: '&eData will be saved into data base in next couple minutes
+        depending on how many entries we need to save'
+      HDfile: '&cНе найдено файлов из HolographicDisplays. Отменяю.'
+      HDexist: '&cГолограмма с именем &7[name] &cуже существует. Пропускаем.'
+      HDfailed: '&cНевозможно загрузить голограмму: (&7[name]&c)'
+      HDimported: '&4Импортировано &7[amount] &4голограмм'
+  importoldusers:
+    help:
+      info: '&aИмпортирует игроков из папки playerdata которая находится в папке главного
+        мира. Сервер может лагать от этого.'
+      args: ''
+    info:
+      starting: '&4Импорт начат'
+      feedback: '&4Импортировано &6[amount] &4новых игроков'
+  info:
+    help:
+      info: '&aПоказывает информацию о игроках'
+      args: '[playerName/uuid]'
+    info:
+      feedback:
+        uuid: '&4Вставь uuid в чат'
+        ouuid: '&eShift + left click to paste online uuid into chat box'
+      newName: '&6[playerName]'
+      newBalance: '&7(&e[balance]&7) '
+      newDisplayName: '&7Display name: &r[playerDisplayName]'
+      newNameHover:
+      - '[playerDisplayName]'
+      - '[nick]'
+      - '[group]'
+      - '[knownAs]'
+      - '[onlineoffline]'
+      - '[playtime]'
+      newIp: '&fIP '
+      newIpHover:
+      - '[ip][country]'
+      - '[ping]'
+      - '[firstLogin]'
+      newNameHoverNick: '&7Nick: &f[nick]'
+      newNameHoverGroup: '&7Group: &f[group]'
+      newNameHoverKnownAs: '&7Also known as: &f[nameList]'
+      newNameHoverIp: '&7Ip: &f[ip]'
+      newNameHoverPing: '&7Ping: &f[ping]'
+      newNameHoverCountry: ' &7[country] &f(&2[countryCode]&f)'
+      newFirstLogin: '&7First login: &6[firstLogin]'
+      newPlaytime: '&7PlayTime: &6[time]'
+      newOnline: '[state] for: &6[logoff]'
+      newOnlineStateOn: '&2Online'
+      newOnlineStateOff: '&7Offline'
+      newUUID: '&fUUID '
+      newUUIDHover: '&7UUID: &6[UUID]'
+      newOUUIDHover: '&7OnlineUUID: &6[OUUID]'
+      newTurnedOnColor: '&a'
+      newTurnedOffColor: '&7'
+      newOp: 'OP '
+      newGod: 'God '
+      newFly: 'CanFly&6([flying]&6) '
+      newFlying: Flying
+      newFlyHover: '&7Fly speed: &6[flyspeed]'
+      newFlyTemp: '&7Temporary fly: &6[time]'
+      newFlyCharge: '&7Flight charge: &6[charge]'
+      newElytraFlyHover: '&7Flying with elytra'
+      newGodHover: '&7TempGod for: &e[time]'
+      newSneaking: Sneaking
+      newSprint: Sprinting
+      newWalkSpeed: '&7Walk speed: &6[walkspeed]'
+      newGameMode: '&fMode: &6[gameMode] '
+      newGameModeHover:
+      - '[sprint]'
+      - '[sneaking]'
+      - '[walkspeed]'
+      - '[hp]'
+      - '[hunger]'
+      - '[saturation]'
+      - '[exp]'
+      newHp: '&7HP: &6[hp]&e/&6[maxhp]'
+      newAir: '&7Air: &6[leftAir]&e/&6[totalAir]'
+      newHunger: '&7Hunger: &6[food]&e/&620'
+      newSaturation: '&7Saturation +&6[saturation]&e'
+      newExp: '&7Exp: &6[totalexp]&7exp -> &6[currentexp]&e/&6[needexp] &e(&6[level]&7lvl&e)'
+      newPos: '&fPos '
+      newPosHover: '&6[world] (&e[x]&6:&e[y]&6:&e[z]&6)'
+      newAfk: 'AFK '
+      newAfkHover: '&6Afk for last: [time]'
+      newBed: '&fBed '
+      newBedHover: '&6[world] (&e[x]&6:&e[y]&6:&e[z]&6)'
+      newDeath: '&fDeath '
+      newDeathHover: '&6[world] (&e[x]&6:&e[y]&6:&e[z]&6)'
+      newBack: '&fBack '
+      newBackHover: '&6[world] (&e[x]&6:&e[y]&6:&e[z]&6)'
+      newRespawn: '&fRespawn '
+      newRespawnHover: '&6[world] (&e[x]&6:&e[y]&6:&e[z]&6)'
+      newSee: '◕‿◕ '
+      newSeeHover: '&6Can see you'
+      newSeeHoverNot: '&2Can''t see you'
+      newBanned: 'Banned '
+      newBannedHover:
+      - '&7Banned by: &e[name]'
+      - '&7Left: &e[left]'
+      - '&7For: &e[reason]'
+      newMuted: 'Muted '
+      newMutedHover:
+      - '&7Left: &e[left]'
+      - '&7For: &e[reason]'
+      newShadowMutedHover: '&4Shadow mute'
+      newCuffed: 'Cuffed '
+      newJailed: 'Jailed '
+      newJailedHover:
+      - '&7Jail: &e[jail]'
+      - '&7Cell: &e[id]'
+      - '&7Left: &e[time]'
+      - '&7Reason: &e[reason]'
+      newHomes: '&fHomes: &e[count] '
+      newMail: '&fMail: &e[count] '
+      newWarnings: '&fWarnings: &e[count] '
+      newAlert: 'Alert '
+      newAlertHover:
+      - '&7Left: &e[left]'
+      - '&7For: &e[reason]'
+      newChatRoom: 'ChatRoom '
+      newChatRoomHover:
+      - '&7ChatRoom: &e[name]'
+      - '&7Users in: &e[count]'
+      nList:
+      - '&e------------- [enableColor]Enabled [disableColor]Disabled&e -------------'
+      - '&e| [name][balance][UUID][ip]'
+      - '&e| [OP][god][fly][gameMode][afk][see]'
+      - '&e| [banned][muted][cuffed][jailed][alert][chatroom]'
+      - '&e| [pos][bed][respawn][death][back]'
+      - '&e| [homes][mail][warnings]'
+      - '&e-----------------------------------------'
+  inv:
+    help:
+      info: '&aОткрывает инвентарь игрока'
+      args: <Игрок>
+      explanation:
+      - cmi.command.inv.preventmodify - предотвращает редактирование инвентаря
+      - cmi.invedit - позволяет редактировать инвентарь
+    info:
+      feedback: '&a&lL&F&LC &8&L| &FВы просматриваете инвентарь игрока &a[playerName]'
+  invcheck:
+    help:
+      info: '&aОткрывает сохранённый инвентарь игрока в режиме предпросмотра'
+      args: <Игрок> [i
+  invlist:
+    help:
+      info: '&aПоказывает список сохранённых инвентарей'
+      args: <Игрок>
+  invload:
+    help:
+      info: '&aЗагрузить сохранённый инвентарь'
+      args: (sourceName) (targetName) [id]
+  invremove:
+    help:
+      info: '&aУдаление сохраненного инвенторя игрока'
+      args: <Игрок> [id/all/last]
+  invremoveall:
+    help:
+      info: '&aУдалить все сохраненные инвентари'
+      args: '[confirmed]'
+    info:
+      removed: '&4Все сохраненные инвентари удалены ([count])'
+  invsave:
+    help:
+      info: '&aСохранение инвентаря'
+      args: <Игрок>
+  ipban:
+    help:
+      info: '&aБан по ip'
+      args: '[ip/playerName] (reason) (-s)'
+      explanation:
+      - cmi.command.banip.bypass - обход бана по ip
+    info:
+      message: '&c&lВы были забанены по ip!'
+      reason: '&f&lПричина - [reason]'
+      defaultReason: '&4Читайте правила сервера'
+      messageToAll: '&4[playerDisplayName] &6был забанен игроком &4[senderDisplayName]&6.
+        Причина: &4[reason]'
+      banedSilent: '&4[playerDisplayName] &6забанил &4[senderDisplayName]&6. Причина:
+        &4[reason]'
+  ipbanlist:
+    help:
+      info: '&aСписок забаненых по ip'
+      args: ''
+    info:
+      list: '&4[place]. &7[ip] &4- &6[reason]  '
+      bannedBy: '&7Забанен: &f[source]'
+      ends: '&7Оконачание бана: &f[time]'
+      related: |-
+        &7Связанные аккаунты:
+        &f[list]
+  item:
+    help:
+      info: '&aGive item to yourself'
+      args: <Название предмета> <Кол-во>
+      explanation:
+      - Name and lore supports placeholders
+      - 'Example: /give stone'
+      - /give stone 5 n Stonehenge
+      - /give stick e knockback:1
+      - /give sponge l Got_item_on:_%date/YY/MM/dd-HH:mm:ss%
+      - /cmi give sponge 1 e Knockback:%rand/1-5%
+      - /cmi give sponge %rand/1-10%
+      - /give sponge a maxhealth:5:mainhand
+      - /give diamond_sword unbreakable
+      - /give mob_spawner:creeper
+      - /give minecraft:diamond_helmet 1 0 {ench:[{id:0,lvl:100},{id:2,lvl:100},{id:34,lvl:100}]}
+  itemframe:
+    help:
+      info: '&eManage item frames'
+      args: (invisible/fixed/invulnerable)
+    info:
+      enabled: Enabled
+      disabled: Disabled
+      feedback: '&e[count] &6item frames are invisible around you'
+  iteminfo:
+    help:
+      info: '&aПосмотреть информацию предмета'
+      args: <Игрок>
+    info:
+      nameMat: ' &fНазвание: &a[name] &fМатериал: &a[material]'
+      mojangHover: '&fНазвание Mojang: &a[name]'
+      display: ' &fОтображаемое название: &a[display]'
+      lore: ' &fОписание:'
+      loreLine: '   &a[loreLine]'
+      enchants: ' &fЗачарования: &a[enchants]'
+      entityType: ' &fТип: &a[type]'
+      durability: ' &fПрочность: &a[current]&f/&a[max]'
+  itemlore:
+    help:
+      info: '&aИзменяет описание предмета'
+      args: <Игрок> [linenumber] [remove/insert/ new lore line]
+    info:
+      feedback: '&4Вы изменили описание на ''&r&5[loreLine]&4'' для &4[playerDisplayName]&4
+        (&4[offon]&4).'
+      noitem: '&cНужно чтобы предмет которому вы хотите изменить описание был в руке.'
+      removed: '&4Сточка описания &6[line] &4была удалена для &4[playerDisplayName]&4
+        (&4[offon]&4).'
+      inserted: '&4Строчка описания &6[line] &4была вставлена для &4[playerDisplayName]&4
+        (&4[offon]&4).'
+      maxLines: '&4Здесь есть только &6[lines] &4строчек описания.'
+      blocked: '&4У этого предмета нельзя изменить описание.'
+  itemname:
+    help:
+      info: '&aПереименовать элементы'
+      args: <Игрок> [remove/your new item name]
+    info:
+      feedback: '&4Вы переименовали элемент  [itemname]&4 для &4[playerDisplayName]&4
+        (&4[offon]&4).'
+      noitem: '&cВы не держите предмет в руке.'
+      removed: '&4Имя элемента было удалено для &4[playerDisplayName]&4 (&4[offon]&4).'
+      blocked: '&4Этот предмет нельзя переименовать.'
+  itemnbt:
+    help:
+      info: '&aПоказать информацию предмета NBT'
+      args: <Игрок>
+    info:
+      step: ' &6->: &6[name]'
+      final: '&4[value]'
+      list: '&4- &r[value]'
+      noNbt: '&4Элемент не содержит NBT-данных '
+  jail:
+    help:
+      info: '&aПосадить игрока в тюрьму'
+      args: <Игрок> (time) (jailName) (cellId) (-s) (r:jail_reasson)
+    info:
+      jailed: '&4Вы заперли игрока &6[playerDisplayName] &4в тюрьме на [time]'
+      jailedPlayer: '&6[playerDisplayName] &4заперт в тюрьме на &6[time]'
+      reason: ' &4For: &c[reason]'
+      leftTime: '!title!&7Осталось времени:!subtitle![time]'
+      jailedTarget: '&4Вы были посажены в трюрьму на &6[time]'
+      cantTalk: '&cВы не можете говорить, находясь в тюрьме.'
+      cantTalkRange: '!actionbar!&fВаш диапазон чата ограничен &c[range] &fблоками'
+      failed: '&cНе удалось посадить игрока в тюрьму. Проверьте имя тюрьмы, ID ячейки
+        или формат времени'
+      bossbar: '&7Оставшееся время: [autoTimeLeft]'
+      noCommand: '&cВы не можете использовать эту команду находясь в тюрьме!'
+  jailedit:
+    help:
+      info: '&aРедактор тюрем'
+      args: ''
+    info:
+      notInArea: '&cВы не находитесь в тюрьме'
+      noName: '&cНет тюрьмы с этим именем'
+      noCell: '&cНет ячейки по этому ID'
+      exist: '&cТюрьма с таким именем уже существует'
+      createdJail: '&4Новая тюрьма удачно создана (&6[jail]&4)'
+      createdCell: '&4Успешно создана новая тюремная ячейка (&6[jail]&4:&6[cellId]&4)'
+      collides: '&cCollides with &6[jailName] &4jail'
+      jailList: '&4[place]. &6[jail] &4Ячейки:&6[cells] &4Количество заключенных:
+        &6[amount]    '
+      editCells: '&4Изменить список ячеек'
+      cellList: '&4ID ячейки:&6[id] &4jailed: &6[amount]    '
+      jailListTp: ' &7[tp] '
+      jailListTpHover: '&4Установить местоположение телепорта на выходе'
+      jailListArea: ' &7[area] '
+      jailListAreaHover: '&4Переопределить область'
+      jailRemoved: '&4Тюрьма (&6[jail]&4) удалена'
+      jailOutside: '&4Установить новое внешнее местоположение'
+      jailArea: '&4Переопределенная область для &6[jail]'
+      cellRemoved: '&4Удалена ячейка (&6[cellId]&4) тюрьмы &6[jail]'
+  jaillist:
+    help:
+      info: '&aСписок тюрем'
+      args: (jailName) (cellId)
+    info:
+      jailList: '&6[place]. &4[jailName] &7Ячейки:&4[cellCount] &7Заключённых:&6[count]'
+      cellList: '&6[place]. &7Id:&4[cellId] &7Заключённых:&6[count]'
+      cellJailedList: '&6[place]. &4[playerDisplayName] &7выйдёт на свободу через
+        &4[time]'
+      Release: '&7Нажми, чтобы принять.'
+  jump:
+    help:
+      info: '&aПрыгнуть на блок, на который смотрите'
+      args: ''
+    info:
+      tooFar: '&cНет блока в поле зрения или он слишком далеко (max [max] blocks)'
+  kick:
+    help:
+      info: '&aКикнуть игрока с сервера'
+      args: <Игрок> (message)
+      explanation:
+      - cmi.command.kick.bypass - защита от кика
+    info:
+      defaultMessage: '&4Кикнут с сервера'
+      cantKick: '&4Нельзя кикнуть этого игрока'
+      messageToAll: '&6[playerDisplayName] &4был кикнут с сервера'
+      kickReason: ' &4RПричина: &6[reason]'
+      all: '&4С севера было кикнуто &6[amount] &4игроков'
+  killall:
+    help:
+      info: '&aУбить мобов вокруг вас'
+      args: (-monsters/-pets/-npc/-animals/-ambient/-named/-f/-lightning/-list/[mobType])
+        (range) (-s)
+    info:
+      infoList: '&a[category]&7: &a[amount] &f[list]'
+      removedList: '&a[type]&7: &f[amount]'
+      total: '&a&lL&F&LC&7&L: &fИтого убито: &a[amount] &f[list]'
+      noRemove: '&a&lL&F&LC&7&L: &fУбить-то некого :('
+      monsters: Монстров
+      pets: Питомцев
+      npc: NPC
+      animals: Животных
+      ambient: Ambient
+      vehicles: Транспортных_средств
+      named: Названных
+  kit:
+    help:
+      info: '&aВыдать уНикальный набор.'
+      args: '[kitName] <Игрок>'
+      explanation:
+      - '&4Права:'
+      - '&6cmi.kit.[kitName] &4- право на использование конкретного набора'
+      - '&6cmi.kit.bypass.money &4- право на обходи стоимости комплекта в деньгах'
+      - '&6cmi.kit.bypass.exp &4-  право на обходи стоимости комплекта в опыте'
+      - '&6/cmi kit [kitName] [playerName] &4- право выдавать наборы другим игрокам'
+    info:
+      noMoney: '&4Недостаточно средств. Стоимость набора: &6[cost] &4, а у вас есть
+        только &6[balance]'
+      noExp: '&a&lL&F&LC &8&L| &fНедостаточно опыта. Стоимость набора: &6[cost] &4,
+        а у вас есть только &a[balance]'
+      noCondition: '&a&lL&F&LC &8&L| &fУ вас нет специального разрешение на использование
+        этого набора: &a[condition]'
+      oneTime: '&a&lL&F&LC &8&L| &cЭтот набор можно использовать только один раз!
+        Вы уже его использовали!'
+      cantUseNow: '&a&lL&F&LC &8&L| &fВам будет доступен данный набор через &a[time]'
+      limitedTimeUseError: '&a&lL&F&LC &8&L| &fНельзя использовать больше чем &a[times]
+        &fраз'
+      limitedTimeUse: '&a&lL&F&LC &8&L| &7Можно использовать &a[times] &7раз'
+      limitedTimeAllUsed: '&a&lL&F&LC &8&L| &cНельзя получить новый'
+      canUseIn: '&8▪&f Будет доступно через&7: [time]'
+      cooldown: '&8▪&f Перезарядка&7: [time]'
+      noKit: '&cНевозможно найти комплект с таким именем'
+      kitDoesntExist: '&a&lL&F&LC &8&L| &fНабора под названием &c[kitName] &fне существует!'
+      noKitAccess: '&a&lL&F&LC &8&L| &cУ вас нет доступа к этому набору!'
+      noFoundKit: '&a&lL&F&LC &8&L| &cНеудалось найти какой-либо набор'
+      givenKit: '&a&lL&F&LC &8&L| &fВы выдали набор &a[kit] &fдля &a[playerName]'
+      title: '&8▪&d Разное&7 >&d Наборы'
+      nameCanUse: '&a[kitName]'
+      nameCantUse: '&7[kitName]'
+      group: '&4Группы: &6[group]'
+      left: '&8▪&d Левое нажатие&f для использования.'
+      right: '&8▪&d Правое нажатие&f для предпросмотра&f.'
+      take: '&6Возьмите этот комплект!'
+      eye: ' &e'
+      use: '&2'
+      cantuse: '&7'
+      list: '&7[number]. &fНабор &a[kitName]'
+  kitcdreset:
+    help:
+      info: '&aСброс таймера уникального набора'
+      args: (kitName) <Игрок>
+    info:
+      notCd: '&a&lL&F&LC&7&L: &fНабор не находится в состоянии кулдауна.'
+      reset: '&a&lL&F&LC&7&L: &fКулдаун у набора &a[kit]&f сброшен для &a[playerName]'
+      resetAll: '&a&lL&F&LC&7&L: &aKit &f[kit] cooldown got reset for &a[count] &fplayers'
+      list: '&f[place]. &a[kit] &a[time]'
+      listHover: '&fКликни, чтобы сбросить.'
+      noCd: '&fНет наборов на кулдауне.'
+  kiteditor:
+    help:
+      info: '&aРедактор наборов.'
+      args: ''
+      explanation:
+      - '&4Права:'
+      - '&6cmi.kit.[kitName] &4- позволяет использовать конкретный набор'
+      - '&6cmi.kit.bypass.money &4- обход оплаты деньгами для получения набора'
+      - '&6cmi.kit.bypass.exp &4- обход оплаты опытом для получения набора'
+      - '&6/cmi kiteditor &4- показывает список наборов'
+    info:
+      kits: '&fНаборы: '
+      iconSet: '&a&lL&F&LC&7&L: &fНовая иконка создана для набора &a[kitname]'
+      kitExists: '&a&lL&F&LC&7&L: &fНабор с таким именем уже существует!'
+      deleteConfirm: '&4Нажмите если действительно хотите удалить (&6[kitname]&4)
+        набор!'
+      deleteConfirmFinal: '&a&lL&F&LC&7&L: &cЭто действие необратимо!'
+      kitRemoved: '&a&lL&F&LC&7&L: &fНабор &a[kitname] &fудалён'
+      kitNotRemoved: '&cНе удалось удалить набор (&6[kitname]&c)'
+      addNewInfo: '&eType kit name into chat and press enter. Type ''&6cancel&e''
+        to cancel this action.'
+      renameCommandInfo: '&eType new kit &6command &ename into chat and press enter.
+        Type ''&6cancel&e'' to cancel this action.'
+      renameConfigInfo: '&eType new kit &6config &ename into chat and press enter.
+        Type ''&6cancel&e'' to cancel this action.'
+      groupInfo: '&eType new group name into chat and press enter. Type ''&6none&e''
+        to remove group. Type ''&6cancel&e'' to cancel this action.'
+      commandInfo: '&eType new command into chat and press enter. Type ''&6cancel&e''
+        to cancel this action. Possible placeholders: &6{USERNAME} {DISPLAYNAME} {WORLDNAME}
+        {KITNAME} {RANDOMPLAYER}'
+      conditionsInfo: '&eType new required permission node into chat and press enter.
+        Type ''&6cancel&e'' to cancel this action'
+      descInfo: '&eType new description into chat and press enter. Type ''&6cancel&e''
+        to cancel this action'
+      renamed: '&4Переименован набор &6[kitname] &4в &6[newkitname]&4.'
+      groupSet: '&4Новая группа (&6[groupname]&4) установлена для &6[kitname]'
+      commandsListTitle: '&4✎&6Команды:'
+      conditionsListTitle: '&4✎&6Условия:'
+      descListTitle: '&4✎&6Описание:'
+      ListTitleHover: '&4Нажмите чтобы открыть GUI'
+      ListEditKitHover: '&cРедактировать &6[kitname]'
+      ListAdd: ' &2+'
+      ListAddHover: '&2Добавить новый'
+      guiClickery:
+      - '&4ЛКМ для увеличения, ПКМ для уменьшения'
+      - '&4Зажми &6Shift &4Чтобы ускорить процесс в 10 раз'
+      - '&4Быстрое нажатие приведёт к увеличению скорости'
+      - '&4Останови нажатие в течении 1 секунды, чтобы вернуться к значению по умолчанию '
+      OffHand: '&4Помести здесь предмет второй руки. Он сразу же будет одет'
+      Helmet: '&4Помести здесь шлем. Он сразу же будет одет'
+      Chest: '&4Помести здесь нагрудНик. Он сразу же будет одет'
+      Legs: '&4Помести здесь штаны. Они сразу же будут одеты'
+      Boots: '&4Помести здесь ботинки. Они сразу же будут одеты'
+      Weight: '&4Приоритет: &6[Weight]'
+      WeightExtra:
+      - '&4Более высокое значение приоритета влияет на отображение'
+      - '&4Наборы должны быть в одной группе'
+      despiteWeight: '&4Show despite weight: &6[Weight]'
+      despiteWeightExtra:
+      - '&4Игрок не получает доступ к набору, но может его просмотреть'
+      Slot: '&4Слот: &6[slot]'
+      SlotAuto: '&6Авто'
+      Clone: '&4Клонировать предметы из инвентаря'
+      CloneExtra:
+      - '&4Используйте ПКМ чтобы клонировать и доспехи'
+      - '&4Нажмите повторно, чтобы отменить изменения'
+      timeDelay: '&4Ожидание: &6[time]'
+      usages: '&4Может быть использовано &6[times] &4времени'
+      usagesUnlimited: '&6Бесконечно'
+      ignoreWeight: '&4Показать: &6[state]'
+      timeDelaySeconds: '&4В секундах: &6[time]'
+      moneyCost: '&4Стоимость в деньгах: [cost]'
+      expCost: '&4Стоимость в опыте: [cost]'
+      enabled: '&4Включен'
+      disabled: '&6Выключен'
+      delete: '&6Delete kit'
+      clickToSwitch: '&4Нажми, чтобы переключить'
+      clickToEdit: '&4Нажми, чтобы начать редактирование'
+      editConfigName:
+      - '&4Нажми, чтобы переименовать имя конфига'
+      - '&4Это влияет только на право получения. Осторожно с этим.'
+      editCommandName:
+      - '&4Нажми, чтобы переименовать команду'
+      - '&4Это установит команду, которую нужно ввести, чтобы получить набор'
+      displayName: '&7DisplayName: &r&f[name]'
+      editDisplayName:
+      - '&eClick to change display name'
+      - '&eThis only used for visual purposes'
+      kitGroup: '&4Категория наборов: &6[group]'
+      dropItems: '&4Выбросить, если инвентарь полон: &6[state]'
+      commands: '&4Команды:'
+      conditions: '&4Условия:'
+      desc: '&4Описание:'
+      mainMenu: '&4Главное меню'
+      settings: '&4Настройки'
+      icon: '&4Иконка используеися, когда кит &2доступен'
+      iconCd: '&4Иконка используеися, когда кит &cнедоступен'
+  kitusagereset:
+    help:
+      info: '&aСброс счётчика использования наборов'
+      args: (kitName) <Игрок>
+    info:
+      notLimited: '&4Набор можно использовать неограниченное количество раз.'
+      reset: '&4Счётчик набора (&6[kit]&4) был сброшен для &a[playerName]'
+      list: '&4[place]. &6[kit] &4[used]/[usages]'
+      listHover: '&4Нажми, чтобы сбросить.'
+      noCd: '&4Нет наборов, допустимое использование которых больше 0.'
+  lastonline:
+    help:
+      info: '&aПоказывает игроков которые играют последние N минут'
+      args: '[timeRange/list/stop] [page]'
+    info:
+      searching: '&fПоиск &a[checked]&7/&a[total] &a[found]'
+      List: ' &f[place]. &a[name] &f➟ &a[time]'
+  launch:
+    help:
+      info: '&aЗапуск в направлении, куда вы смотрите, или под углом'
+      args: <Игрок> (p:[power]) (a:[angle]) (d:[direction]) (loc:[x]:[y]:[z])
+      explanation:
+      - cmi launch - запуститься направлении, куда вы смотрите
+      - cmi launch p:3.2 - будет запускаться с мощностью 3.2
+      - cmi launch p:2.5 a:25 - будет запускаться в направлении, в котором вы смотрите
+        с углом 25 градусов и мощностью 2,5
+      - cmi launch Zrips d:east - запуститься в восточном направлении в тот же угол,
+        в который вы смотрите
+      - cmi launch Zrips d:0 - начнется в направлении 0 градусов (на юг), куда ты
+        смотрите
+      - cmi launch d:45 a:30 p:2 - будет запускаться на юго-запад под углом 30 градусов
+        с мощностью 2
+      - cmi launch loc:150:120:123 - запустит игрока в целевое местоположение
+    info:
+      feedback: '!actionbar!&8&l▪&a&l Полетели! &8&l▪'
+  lfix:
+    help:
+      info: '&aИсправьте свет в чанках вокруг вас'
+      args: (range) <Игрок>
+    info:
+      NoMore: '&4Диапазон не может быть больше, чем диапазон просмотра сервера.'
+      startFixing: '&4Найдено &6[amount] &4чанков для фикса. Старт..!'
+      InfoShow: '&6TPS: &4[tps] &6Осталось &4[left] &6(&4[min]m:[sec]s&6) &6Скорость:
+        &4[speed]'
+      Finished: '&4Фикс света закончен'
+      Stopped: '&4Стоп'
+  list:
+    help:
+      info: '&aСписок онлайн игроков'
+      args: ''
+      explanation:
+      - 'Права: '
+      - cmi.command.list.admin
+      - cmi.command.list.staff
+      - cmi.command.list.hidden
+      - cmi.command.list.group[number]
+    info:
+      # [groupLine] can be replaced with specific grouped names like [group1] and [group2] and so on, you can have as many of those as you want and order them by your own liking
+      List:
+      - '&a&lL&F&LC &8&L| &cДанная функция временна отключена!'
+      staffL: '&9КП&7: &f[list]'
+      adminL: '&cАдминистрация&7: &f[list]'
+      hiddenPref: '&4&7[H]'
+      hiddenCount: '&4&8([amount])'
+      groupL: '&6[groupName]: &f[list]'
+      player: '%cmi_user_afk_symbol%&f[playerName]'
+      # Add as many groups as you wish, by default there is only 10, to create new one, just copy paste one line and add increment into lines name, like group11 or group12 and so on.
+      # ATTENTION! group names should be in 'group[number]' format, where you have word 'group' followed by number. This is required and you cant have custom names as they are not required, but we are using number provided to determine which group goes after which
+      # Player need to have appropriate permission node to be placed in group cmi.command.list.group.[groupnumber], bigger number have bigger priority
+      groups:
+        group1: '&fИгрок: &f[list]'
+        group2: '&4Флай: &f[list]'
+        group3: '&4Вип: &f[list]'
+        group4: '&dКреатив: &f[list]'
+        group5: '&2Модератор: &f[list]'
+        group6: '&4Админ: &f[list]'
+        group7: '&6Лорд: &f[list]'
+        group8: '&1Гл.Админ: &f[list]'
+        group9: '&9Создатель: &f[list]'
+        group10: '&cОснователь: &f[list]'
+        group11: '&4Овнер: &f[list]'
+      noGroupLine: '&4Список'
+  lockip:
+    help:
+      info: '&aПредотвращает вход в учетную запись с разных IP-адресов'
+      args: <Игрок> [add/remove/list/clear] [ip]
+    info:
+      CantLogin: '&cВы не можете войти с этого IP-адреса!'
+      add: '&a&lL&F&LC&7&L: &fНовый ip &a[ip] &fустановлен для &a[playerName]'
+      remove: '&a&lL&F&LC&7&L: &fАйпи &a[ip]&f удален игроку &a[playerName]'
+      clear: '&a&lL&F&LC&7&L: &fВсе ip удалены игроку &a[playerName]'
+      ipNotFound: '&a&lL&F&LC&7&L: &cIp нет в базе данных'
+      empty: '&cСписок пуст'
+      list: '&a[place]&f. &a[ip]'
+  mail:
+    help:
+      info: '&aПроверить или отправить почту'
+      args: <send/clear/read> <Игрок> <Сообщение>
+    info:
+      sentMail: '&aОтправить письмо [prefix] [playerDisplayName]'
+      gotMail: '!actionbar!&aВы получили почту от [senderPrefix] [senderDisplayName]'
+      clearMail: '&4Все письма удалены'
+      removedMail: '&4Удаленная почта'
+      noMailsById: '&cОшибка, нет сообщений от этого id для игрока'
+      noMails: '&cОшибка, писем не найдено.'
+      mailHover: '&a[senderName] /n &4[time]'
+      list: '&7[id]#. &7[senderName] &7- &a[mail] '
+      waitingMail: "&f                      &f\n&4&l┏\n&4&l| &fУ вас накопилось &a[amount]\
+        \ &7непрочитанных&f писем. \n&4&l| &7Нажмите, чтобы прочитать их.\n&4&l└\n\
+        &f                      &f\n"
+  mailall:
+    help:
+      info: '&aПроверить или отправить почту всем игрокам'
+      args: '[send/clear/remove] [message]'
+    info:
+      sentMail: '&4Отправить &6[amount] &4сообщений'
+      clearMail: '&6[amount] &4сообщений было отправлено'
+      removedMail: '&4Удалить &6[amount] &4сообщений'
+  maintenance:
+    help:
+      info: '&aУстановить сервер в режим обслуживания'
+      args: (message)
+      explanation:
+      - cmi.command.maintenance.bypass - обход обслуживания
+    info:
+      feedback: '&cСервер находится на тех. работах!'
+      set: |
+        &f                    &f
+        &a&l┏
+        &a&l| &fПротокол &aтех. работы &f успешно [state]&f!
+        &a&l| &fВсех кикнуло по причине&f: &a[message]
+        &a&l└
+        &f                    &f
+  maxhp:
+    help:
+      info: '&aУстановка максимального уровня опыта игроку'
+      args: set/add/take/clear [playerName] [amount] (-s)
+    info:
+      feedback: '&a&lL&F&LC&7&L: &fВы установили &a[maxHp] хп &fигроку &a[playerName]'
+      targetfeedback: '&a&lL&F&LC&7&L: &fИгрок &a[senderName] &fустановил вам &a[maxHp]
+        хп'
+  maxplayers:
+    help:
+      info: '&aУстанавливает максимальное количество игроков на сервере'
+      args: '[amount]'
+      explanation:
+      - '&4Право: '
+      - '&6cmi.fullserver.bypass &4- заход на полный сервер'
+    info:
+      changed: '§a§lLIGHT§f§LCUBE &7» &fИзменнено кол-во макс. онлайна с &a[old] &fна
+        &a[new]&f. &fТекущий онлайн&7: &a[current]'
+  me:
+    help:
+      info: '&aОтправляет специальное сообщение всем игрокам'
+      args: <Сообщение>
+    info:
+      format: '&a&lМИНИ-ОБЪЯВЛЕНИЕ&7: &f[message]'
+  merchant:
+    help:
+      info: '&aОткрыть окно торговли'
+      args: '[type] [playerName]'
+    info:
+      incorrect: '&cНеверная профессия.'
+      feedback: §a§lLIGHT§f§LCUBE &7» &fУспешно открыты &d[type] &fторги с &4[playerDisplayName]&4
+        (&4[offon]&4).
+      targetfeedback: '&4[senderDisplayName]&4 открыл &6[type] &4торги с вами.'
+  migratedatabase:
+    help:
+      info: '&aИзменяет систему базы данных и переносит все данные'
+      args: ''
+  mirror:
+    help:
+      info: '&aЗеркальное отображение статистики блоков установка/добыча'
+      args: '[start/stop]'
+    info:
+      started: '&4Зеркальное отображение старт'
+      stopped: '&6Зеркальное отображение стоп'
+      tooFar: '&cВы слишком далеко от центра зеркала (max &6[blocks] &cblocks). Пауза!'
+      title: Зеркало
+      notSet: '&cЦентр не установлен'
+      set: '&2Центр установлен'
+      noBlocks: '&cНедостаточно блоков.'
+      used: '&7Использовано: &7[blocks]'
+      Action:
+        Name:
+          X: X
+          Y: Y
+          Z: Z
+          XY: XY
+          ZY: ZY
+          XZ: XZ
+          ZX: ZX
+          Rotate90V: Rotate90V
+          Rotate90H: Rotate90H
+          Rotate90HC: Rotate90HC
+          Rotate180H: Rotate180H
+          Pause: Пауза
+          Location: Локация
+        Desc:
+          X: '&4Зеркально относительноy &6X'
+          Y: '&4Зеркально относительноy &6Y'
+          Z: '&4Зеркально относительноy &6Z'
+          XY: '&4Зеркально относительноy &6X &4на &6Y'
+          ZY: '&4Зеркально относительноy &6Z &4на &6Y'
+          XZ: '&4Зеркально относительноy &6X &4на &6Z'
+          ZX: '&4Зеркально относительноy &6Z &4на &6Y'
+          Rotate90V: '&4Поворот вверх'
+          Rotate90H: '&4Поворот на &690 &4градусов по часовой стрелке'
+          Rotate90HC: '&4Поворот на &690 &4градусов против часовой стрелке'
+          Rotate180H: '&4Поворот на &6180 &4degrees'
+          Pause: '&4Остановить отражение'
+          Location: '&4Устанавливает расположение центра зеркального отображения'
+  mobhead:
+    help:
+      info: '&aПолучить голову моба'
+      args: '[mobType] (entryNumber) <Игрок> (-s)'
+    info:
+      got: '&4Got &6[type] &4mob head'
+      base: '&7Base drop chance: &f[chance]%'
+      personal: '&7Drop chance for you: &f[chance]%'
+      headSpecific: '&7Head specific drop chance: &f[chance]%'
+      criteria: '&7Criteria: &f[criteria]%'
+      title: '&7[current]&8/&7[total]'
+  money:
+    help:
+      info: '&aПроверить денежный баланс'
+      args: '[action] [playerName] [amount]'
+    info:
+      newBalance: '§a§lLIGHT§f§LCUBE &7» &fНовый баланс &a[playerName]&7: &a[money]'
+      paid: §a§lLIGHT§f§LCUBE &7» &fВы передали &a[amount] &fигроку &a[playerName]
+      gotMoney: §a§lLIGHT§f§LCUBE &7» &fВы получили &a[amount] &fот &a[senderName]
+      gotMoneyGive: §a§lLIGHT§f§LCUBE &7» &fВам начислено &a[amount]
+      noMoney: §a§lLIGHT§f§LCUBE &7» &fУ вас недостаточно средств!
+      worldGroups: §a§lLIGHT§f§LCUBE &7» &cВы не можете отправлять деньги между мирами.
+      self: §a§lLIGHT§f§LCUBE &7» &fВы не можете передать деньги самому себе!
+      confirm: §a§lLIGHT§f§LCUBE &7» &fКликни, чтобы &cподтвердить&f перевод суммы
+        &a[money] &fигроку &a[playerName]
+      notAccepting: §a§lLIGHT§f§LCUBE &7» &cЭтот пользователь выключил переводы.
+      giveAll: §a§lLIGHT§f§LCUBE &7» &fВы выдали &a[totalAmount] &a[playerCount] &fигрокам
+      takeAll: §a§lLIGHT§f§LCUBE &7» &fВы забрали &a[totalAmount] &fу &a[playerCount]
+        &fигроков
+  more:
+    help:
+      info: '&aЗаполняет стак предметов до максимального значения'
+      args: <Игрок>
+      explanation:
+      - '&4Право:'
+      - ' &6cmi.command.more.oversize &4- стаки больше стандартного значения'
+    info:
+      feedback: '&a&lL&F&LC&7&L: &fЗаполнен стак до &a[amount]&f для &a[playerName]&f.'
+  msg:
+    help:
+      info: '&aОтправить личное сообщение игроку'
+      args: <Игрок> [message]
+      explanation:
+      - Если сообщение начинается с ! то будет показано чистое сообщение без имени
+        отправителя
+      - Требуется разрешение cmi.command.msg.clean
+    info:
+      TargetMsg: '&a&l✉ &f&LЛС от &a[senderName] &a&l➝ &aВам: &f[message]'
+      SenderMsg: '&a&l✉ &f&lВы &a&l➝ &a[playerName]:&f [message]'
+      consoleMsg: '&a&l✉ &a&l[senderName] &a➝ &a[playerName]:&7&f [message]'
+      noPM: '&a&lL&F&LC &8▪ &cИгрок выключил личные сообщения.'
+      badGroup: '&a&lL&F&LC &8▪ &fНельзя отправлять сообщения этой группе игроков!'
+  msgtoggle:
+    help:
+      info: '&aОтключить личные сообщения'
+      args: <Игрок>
+    info:
+      feedbackOn: §a§lLIGHT§f§LCUBE &7» &fЛичные сообщения &aвключены&f.
+      feedbackOff: §a§lLIGHT§f§LCUBE &7» &fЛичные сообщения &cвыключены&f.
+  mute:
+    help:
+      info: '&aВыдать кому-либо мут'
+      args: <Игрок> (Время) [Причина]
+      explanation:
+      - 'Пример: '
+      - /cmi mute zrips 1m
+      - '/cmi mute zrips 1h '
+    info:
+      mutedFor: §7╔\n§7║ &fИгрок &c[senderDisplayName] &fзамутил игрока &c[playerDisplayName]
+        §fна &c[time]\n§7║ \n&7╚
+      muted: '&fВам дали мут на &c[time]'
+      reason: ' &fПричина: &c[reason]'
+  mutechat:
+    help:
+      info: '&aЗапретить публичные сообщения'
+      args: (time)
+      explanation:
+      - 'Пример: '
+      - /cmi mutechat 1m
+      - '/cmi mutechat 1h '
+    info:
+      mutedFor: '&4Общий чат отключен на &6[time]'
+      isMuted: '!actionbar!&4Общий чат отключен на &6[time]'
+      muteReason: '&4Mute reason: &7[reason]'
+  nameplate:
+    help:
+      info: '&aУстановить префикс или суффикс таблички'
+      args: <Игрок> (-pref:[prefix]) (-suf:[suffix])
+    info:
+      feedback: '&a&lL&F&LC&7&L: &fВы обновили паспортную табличку для &a[playerDisplayName]&f.'
+      targetfeedback: '&a&lL&F&LC&7&L: &fВаша табличка с именем была обновлена!'
+  near:
+    help:
+      info: '&aПереключить режим afk'
+      args: <Игрок>
+    info:
+      nope: §a§lLIGHT§f§LCUBE &7» &fПоблизости Вас не находится ни одного игрока!
+      list: '&a> [prefix] &7[playerName] &f[distance]м'
+      aproxList: '&fИгроки поблизости:\n&a > [prefix] &7[playerName] &f[dir] &f[distance]м'
+  nick:
+    help:
+      info: '&aСменить никнейм'
+      args: '[newNickName] <Игрок>'
+      explanation:
+      - 'Чтобы изменить Ник на другой Ник: cmi.command.nick.different'
+      - Чтобы обойти защиту, используйте cmi.command.nick.bypass.length
+    info:
+      changed: '§a§lLIGHT§f§LCUBE &7» &fНик изменен на &r[newNickName]&f &8(&fСтарый
+        ник&8: &r[oldNickName]&8)'
+      changedTarget: '§a§lLIGHT§f§LCUBE &7» &fВаш Ник был изменён на: &r[newNickName]
+        &fигроком &a[senderName]'
+      reset: §a§lLIGHT§f§LCUBE &7» &aВозвращён стандартный Ник.
+      sameNick: §a§lLIGHT§f§LCUBE &7» &f&cУ вас нет разрешения на смену Ника. Вы можете
+        изменять только цвета
+      blockedNick: §a§lLIGHT§f§LCUBE &7» &f&cВы не можете использовать этот Ник
+      blockedNickLength: '§a§lLIGHT§f§LCUBE &7» &f&fНик слишком длинный. Максимум:
+        &c[amount] &fсимволов'
+      blockedNickLengthMin: §a§lLIGHT§f§LCUBE &7» &f&fНик слишком короткий. Минимальная
+        длина - &a[amount] &fсимволов
+      inUse: §a§lLIGHT§f§LCUBE &7» &f&cНик уже используется другим игроком
+  notarget:
+    help:
+      info: '&aОтключения атаки мобов'
+      args: <Игрок> (true/false) (-s)
+    info:
+      enabled: §a§lLIGHT§f§LCUBE &7» &fМобы больше &aне будут вас&f атаковать.
+      disabled: §a§lLIGHT§f§LCUBE &7» &fТеперь мобы снова &aбудут&f вас атаковать.
+  note:
+    help:
+      info: '&aУправление примечаниями игроков'
+      args: <Игрок> <add/remove/clear/list> <id/note>
+    info:
+      newNote: §a§lLIGHT§f§LCUBE &7» &dДобавлено новое примечание для игрока
+      clearNote: §a§lLIGHT§f§LCUBE &7» &fВсе примечания &cочищены&f для игрока
+      removedNote: '&4Удалить примечание для игрока'
+      noNotesById: §a§lLIGHT§f§LCUBE &7» &cНет сохранённых примечаний для этого игрока
+      noNotes: §a§lLIGHT§f§LCUBE &7» &cНет примечаний для этого игрока
+      list: '&d[id]#&7. &4[note]'
+  openbook:
+    help:
+      info: '&aOpen book gui'
+      args: (cText) <Игрок>
+  oplist:
+    help:
+      info: '&aПроверка игроков с правами оператора'
+      args: ''
+    info:
+      feedback: '&a#[number]&7 &f[playerName] &8(&fУ него &c&lOP&8)'
+  panimation:
+    help:
+      info: '&aВключить свою анимацию из партиклов (частиц)'
+      args: ''
+      explanation:
+      - Информация об использовании может быть найдена тут - http://www.zrips.net/cmi/extra/particles/
+  patrol:
+    help:
+      info: '&aНаблюдение'
+      args: ''
+    info:
+      noPatrol: |
+        &cВ данный момент нет игроков за которыми вы можете наблюдать!
+      Patroling: "&f&a&l┏\n&a&l| &fВы телепортированы к &aрандомному&f игроку. \n\
+        &a&l| &fЕго ник&7: &r[prefix] &f[playerName]&f.\\n&a&l└\n&f"
+      lastPatrol: '&aПатруль §8▪ &fПоследний раз &aнаблюдался&f &a[time]&fназад.'
+      notes: '&aПатруль §8▪ &fИмеет &a[amount] &fзаметок'
+  pay:
+    help:
+      info: '&aСовершить денежный перевод'
+      args: <Игрок> <Кол-во>
+  paytoggle:
+    help:
+      info: '&aПереключить платежи от других игроков'
+      args: <Игрок>
+    info:
+      feedbackDisabled: §a§lLIGHT§f§LCUBE &7» &fТеперь вы &aпринимаете&f платежи от
+        других игроков.
+      feedbackEnabled: §a§lLIGHT§f§LCUBE &7» &fВы больше &cне принимаете&f платежи
+        от других игроков.
+  ping:
+    help:
+      info: '&aПоказывает пинг игроков'
+      args: <Игрок>
+    info:
+      feedback: '§a§lL§f§LC§7: &fПинг игрока&7: &a[ping]'
+      selffeedback: '§a§lL§f§LC§7: &fВаш пинг&7: &a[ping]'
+      customMessage: §a§lL§f§LC§7: §fИгрок не найден!
+  placeholders:
+    help:
+      info: '&aСписок всех placeholders'
+      args: ''
+    info:
+      list: '&4[place]. &6[placeholder]'
+      outputResult: ' &fРезультат: &a[result]'
+      parse: '&6[placeholder] &4от [source] &6результат: &8|&f[result]&8|'
+  playercollision:
+    help:
+      info: '&aУстановить режим столкновения игроков'
+      args: <Игрок> [true/false]
+    info:
+      feedback: '&4Вы установили режим стокновения на &4[boolean]&4 для &4[playerDisplayName]&4
+        (&4[offon]&4).'
+      targetfeedback: '&4Ваш режим столкноения установлен на &4[boolean]'
+  playtime:
+    help:
+      info: '&aПоказывает общее время в сети игрока'
+      args: <Игрок>
+    info:
+      total: '§a§lLIGHT§f§LCUBE &7» &fВсего наиграно: [time]'
+      joined: '§a§lLIGHT§f§LCUBE &7» &fПрисоединился: &a[time]'
+  playtimetop:
+    help:
+      info: '&aПоказывает топ игроков по времени проведённому в игре'
+      args: '[page]'
+    info:
+      topLine: '&f----- Топ по времени в игре &f-----'
+      scanning: §a§lLIGHT§f§LCUBE &7» &fДанные в данное время сканируются, подождите
+        минуту и повторите снова
+      loading: §a§lLIGHT§f§LCUBE &7» &fДанные ещё не загружены. Процесс сканирования
+        начат. Результат Вы получите после его завершения
+      list: '&f[number]. &a[playerName] &f- &a[time]'
+      place: '&a[playerName] &fна &a[place] &fместе'
+  point:
+    help:
+      info: '&aУстановить точку на блоке'
+      args: ''
+  portals:
+    help:
+      info: '&aУстановить порталы'
+      args: (new) (portalName)
+    info:
+      collides: '&cПересекается с порталом &6[portalName]'
+      exist: '&cПортал с таким именем уже существует'
+      notExist: '&cПортал с этим именем не существует'
+      locationSet: '&4Расположение портала установлено на вашем месте для &6[portalName]'
+      removed: '&4Портал &6[portalName] &4удален'
+      click: '&4Нажми, чтобы установить местоположение ТП для &6[portalName] &4на
+        вашем месте'
+      bungeeSet: '&4Переместись в нужное место и нажмите на это сообщение, чтобы установить
+        местоположение телепорта'
+      bungeeSetConfirmed: '&eBungee portal (&6[portal]&e) location set from &6[sourceServer]
+        &eserver to &e[location]'
+      bungeeSetEmpty: '&eInitiated portal location set at &6[serverName] &eserver,
+        but no one is online in this server. This action will not complete until some
+        one joins it'
+      list: '&4[number]. &6[portalName]'
+      redefine: '&4Переопределение области от текущего выбора'
+      particles: '&4Эффект: &6[state]'
+      particleType: '&4Тип эффекта: &6[type]'
+      particleAmount: '&4Количество частиц: &6[amount]'
+      particlePercent: '&4Процент сторон частиц: &6[amount]%'
+      activationRange: '&4Диапазон активации: &6[amount]'
+      particlePermission: '&eShow particles without permission: &6[state]'
+      bungeeTeleport: '&4Телепорт в точное место банджи: [state]'
+      requiresPermission: '&4Requires &7[perm] &4permission to use: [state]'
+      kickBack: '&ePrevent enter without permission: [state]'
+      informPermission: '&4Inform on missing permission: [state]'
+      teleportToLocation: '&4Телепорт в местоположение портала'
+      teleportToTarget: '&4Телепорт в целевое местоположение портала'
+      performCommandsWithoutTp: '&4Выполнять команды без правильного местоположения
+        телепорта'
+      editCommands: '&4Редактировать команды портала'
+      setTeleportLocation: '&4Установка местоположение телепорта'
+      setSafeLocation: '&4Установка безопасного внешнего местоположения'
+      save: '&4Сохранение изменения в файле'
+      removePortal: '&4Удаление портала'
+      cantUsePortal: '&cВы не можете использовать этот портал.'
+  pos:
+    help:
+      info: '&aПоказать текущую позицию игрока'
+      args: <Игрок>
+    info:
+      feedback: '&4[playerName] &4(&4[offon]&4) ([world]&4,&6[x]&4:&6[y]&4:&6[z]&4)'
+      feedbackRegion: '&4Чанк &6[chunkx]&4:&6[chunkz]&4 Регион &6[regionx]&4:&6[regionz]'
+      feedbackDirection: '&4Direction &6[direction] &4(&6[degrees] &4degrees)'
+      feedbackBiome: '&4Биом &6[biome]'
+      feedbackLight: '&4Освещение &6[lightLevel]'
+      netherCoord: '&4АД: &4(&6[x]&4:&6[y]&4:&6[z]&4)'
+      normalCoord: '&4Нормальный мир: &4(&6[x]&4:&6[y]&4:&6[z]&4)'
+  preview:
+    help:
+      info: '&aПрогружает чанки в данном радиусе'
+      args: '[range] (innerrange)'
+    info:
+      NoMore: '&4Радиус не может быть больше 32. Однако, можно поменять максимальное
+        значение радиуса.'
+      startSending: '&4Найдено &6[amount] &4чанков. Начинаем!'
+      InfoShow: '&6TPS: &4[tps] &6Осталось &4[left] &6(&4[min]m:[sec]s&6) &6Скорость:
+        &4[speed]'
+      Finished: '&4Завершено. Может потребоваться некоторое время, чтобы ваш ПК обработал
+        их тоже.'
+  prewards:
+    help:
+      info: '&aПроверка наград за игру'
+      args: <Игрок>
+    info:
+      list: '&4[place]. &6[rewardName] &4вознаграждение за &6[time]'
+      listNoStack: '&4[place]. &6[rewardName]'
+      listOneTime: '&4[place]. &6[rewardName]'
+      claim: ' &2Запрос!'
+      claimAmount: ' &2Запрос(x[amount])!'
+      claimHover: '&2Нажмите, чтобы получить вознаграждение!'
+      inform: '!actionbar!&2У вас есть награды, ожидающие вас! /prewards'
+  ptime:
+    help:
+      info: '&aУправление персональным временем игрока'
+      args: ''
+      explanation:
+      - 'Пример:'
+      - /ptime 13:00:00
+      - /ptime 1pm
+      - /ptime 13
+      - /ptime 7000ticks
+      - /ptime Ник 1pm
+      - /ptime freeze
+      - /ptime unfreeze
+      - /ptime realtime
+      - /ptime reset
+    info:
+      check: '§a§lL§f§LC&7: &fПерсональное время установлено на &a[24h]'
+      frozen: ' &c(-)'
+      gotreseted: '§a§lL§f§LC&7: &fПерсональное время сброшено'
+      gotfrozen: '§a§lL§f§LC&7: &fПерсональное время заморожено'
+      gotunfrozen: '§a§lL§f§LC&7: &fПерсональное время разморожено'
+      setto: '§a§lL§f§LC&7: &fВремя установлено на &a[24h] &fдля &a[playerName]'
+  purge:
+    help:
+      info: '&aУдаляет данные игрока из папки мира в неактивные дни'
+      args: (stop)
+    info:
+      stopped: Удаление завершено.
+  pweather:
+    help:
+      info: '&aКонтроль погоды игроков'
+      args: <Игрок> [sun/rain/reset] (-s)
+    info:
+      check: '§a§lLIGHT§f§LCUBE &7» &fПерсональная погода&7: &d[weather]'
+      gotreseted: §a§lLIGHT§f§LCUBE &7» &4[playerName] &fпогода была сброшена
+      setto: §a§lLIGHT§f§LCUBE &7» Погода была установлена на &6[weather] &fдля &4[playerName]
+      gotset: §a§lLIGHT§f§LCUBE &7» &fВаша погода установлена на &d[weather]
+      reset: §a§lLIGHT§f§LCUBE &7» &cСброс погоды
+  rankdown:
+    help:
+      info: '&aУменьши свой ранг'
+      args: <Игрок> (rankName) (confirm)
+      explanation:
+      - -cmd использует команду, если она определена для предыдущего ранга.
+      - -cost забирает деньги\опыт у игрока, если они определены для предыдущего ранга.
+    info:
+      noPrev: '&4Предыдущих рангов не найдено.'
+      list: '&4Выберите один ранг, который вы хотите &6понизить: '
+      confirm: '&4Кликни чтобы &cпонизить ранг &4до &6[rank]'
+      downranked: '&4Понижен до &6[rank]'
+  rankinfo:
+    help:
+      info: '&aИнформация о ранге'
+      args: (rankName)
+    info:
+      distanceCM: '[value]см'
+      distanceM: '[value]м'
+      distanceKm: '[value]км'
+      requiredMoney: ' &4Необходимый баланс: [color][current]&4/&6[needed]'
+      requiredExp: ' &4Опыт: [color][current]&4/&6[needed]'
+      requiredVotes: ' &4Голосов: [color][current]&4/&6[needed]'
+      requiredPerm: ' &4Права: '
+      requiredMcmmo: ' &4Mcmmo: '
+      requiredMcmmoList: ' &4[color][name]'
+      requiredMcmmoListHover: ' &4[color][current]&4/&6[needed]'
+      requiredMcmmoPower: Сила
+      requiredJobs: ' &4Работы: '
+      requiredJobsList: ' &4[color][name]'
+      requiredJobsListHover: ' &4[color][current]&4/&6[needed]'
+      requiredJobsTotalLevel: Общий уровень
+      requiredItem: ' &4Предметы: '
+      requiredItemsList: '&4[color][name]'
+      requiredItemListHover: ' &4[color][current]&4/&6[needed]'
+      currentRank: ' &4Ваш текущий ранг: &6[rankName]'
+      elseCurrentRank: ' &6[playerName] &4current rank: &6[rankName]'
+      rankNameLine: ' &4------ &6[rankName] &4[rankupState] &4------'
+      canRankup: ' &2Можно получить повышение!'
+      cantRankup: ''
+      requiredStats: ' &4[name][extra]&4: [color][current]&4/&6[needed]'
+      requiredStatsExtra: ' (&6[type]&4)'
+      nextRanks: ' &4Следующий ранг: '
+      finalRank: ' &4Это последний ранг'
+      noRank: ' &4Ранг не найден'
+      check: '&4Проверка ранга &6[rank]'
+      progressBarHover: '&4Прогресс: [percent]%'
+  ranklist:
+    help:
+      info: '&aСписок рангов'
+      args: ''
+    info:
+      list: '&4[place]. [currentRankMarker]&6[rankName][currentRankMarker]'
+      currentRankMarker: '&6+'
+  rankset:
+    help:
+      info: '&aУстановка ранга игроку'
+      args: <Игрок> [rankName]
+      explanation:
+      - -cmd будет выполнять команду, определенную для этого рангового ранга вверх
+      - -cost будет взимать с игрока деньги, exp или предметы, если они определены
+        для этого ранга
+      - игрок получит ранг, даже если у него недостаточно денег, опыта или предметов
+    info:
+      set: '&4Установлен ранг &6[rankName] &4игроку &6[playerDisplayName]'
+  rankup:
+    help:
+      info: '&aПовышает ваш ранг'
+      args: (rankName) (confirm)
+    info:
+      noRank: ' &4Нет Ранга связанного с Вами'
+      requiresPrevious: ' &4Вы не можете поднять этот ранг. У вас был &6[rank] &4ранг'
+      list: '&4Выберите один ранг, который хотите получить: '
+      confirm: '&4Нажмите сюда, чтобы получить ранг &6[rank]'
+  realname:
+    help:
+      info: '&cПроверить настоящее имя игрока'
+      args: (playerName/nickName)
+    info:
+      feedback: '&r[playerDisplayName] &a➝ &f[playerName]'
+  recipe:
+    help:
+      info: '&cПроверить рецепт предмета'
+      args: (itemName)
+    info:
+      type: '&0[type]'
+      page: ' &0[current]&7/&0[total]'
+      noRecipes: '&cНевозможно найти рецепты для этого предмета'
+  reload:
+    help:
+      info: '&aПерезагружает конфигурацию плагина и локальные файлы'
+      args: ''
+    info:
+      feedback: §a§lLIGHT§f§LCUBE &7» &aКонфигурация и локальные файлы перезагружены!
+      failedConfig: '&4Не удалось загрузить файл конфигурации! Проверьте орфографию!'
+      failedLocale: '&4Не удалось загрузить файл конфигурации! Проверьте орфографию!'
+  removehome:
+    help:
+      info: '&aУдалить дом'
+      args: (homeName) <Игрок>
+    info:
+      remove: '&cНажмите чтобы удалить'
+      removed: '&a&lL&F&LC&8&L •&f Дом под названием &a[home]&f удалён'
+      list: '&c[home]'
+  removeuser:
+    help:
+      info: '&aУдаляет пользователя и его данные'
+      args: '[uuid]'
+    info:
+      removed: '&4Пользователь (&6[uuid]&4) удалён'
+      removedDuplicate: '&6[amount]/[max] &4duplicates removed'
+  removewarp:
+    help:
+      info: '&aУдалить Варп'
+      args: (warpName)
+    info:
+      remove: '&cНажмите чтобы удалить'
+      removed: §a§lLIGHT§f§LCUBE &7» &fВарп под названием &a[warp] &fудалён
+      notYours: §a§lLIGHT§f§LCUBE &7» &cЭтот варп не принадлежит вам!
+  repair:
+    help:
+      info: '&aПочинить Предметы'
+      args: <Игрок> [hand/armor/all]
+      explanation:
+      - cmi.command.repair.hand - Починить все предметы в руке
+      - cmi.command.repair.armor - Починить все предметы в слоте брони
+      - cmi.command.repair.all - Починить все предметы
+      - cmi.command.repair.repairshare.bypass - позволит отремонтировать предметы
+        без дополнительной защиты
+    info:
+      feedback: §a§lLIGHT§f§LCUBE &7» &fОтремонтировано &a[amount]&f предметов.
+      feedbackMoney: '§a§lLIGHT§f§LCUBE &7» &fПочинено &a[amount]&f предметов. Снято
+        со счета&7: &a[cost] монет'
+      itemOwner: '§a§lLIGHT§f§LCUBE &7» &fПоследним ремонтировал&7: &c[owner]'
+      cantUse: '!title!&cНе можете использовать этот предмет!subtitle!&fОтремонтируйте
+        его самостоятельно!'
+  repaircost:
+    help:
+      info: '&aУстановить цену ремонта'
+      args: <Игрок> [amount]
+      explanation:
+      - 'Пример:'
+      - /repaircost 10
+      - /repaircost set 10
+      - /repaircost add 10
+      - /repaircost take 10
+      - /repaircost Ник clear
+      - /repaircost Ник add 10
+    info:
+      current: '&4Текущая базовая стоимость починки предмета: &6[cost]&4.'
+      noitem: '&cВы должны держать предмет в руке.'
+      cantDetermineCost: '&cНевозможно определить стоимость базового ремонта для этого
+        предмета'
+      selffeedback: '&4Базовая стоимость ремонта изменена на &4[amount] &4для предмета
+        (&4[offon]&4) который &4[playerDisplayName]&4 держит в руке.'
+      targetfeedback: '&4Стоимость ремонта вашего предмета который вы держите в руке
+        была изменена на &4[amount]&4, это сделал &4[senderDisplayNaame]&4.'
+  replaceblock:
+    help:
+      info: '&aЗаменяет блоки в текущем мире вокруг вас'
+      args: '&4id &6[ИмяБлока:data/id:data]&4 w &6[ИмяБлока:data/id:data] &4r &6[радиус
+        в чанках/g]&4 y &6[максимальная высота]'
+      explanation:
+      - '&6Подкоманды:'
+      - '&4- &6pause &4- Приостановить замещение'
+      - '- &6continue &4- Продолжить замещение'
+      - '- &6stop &4- Остановить замещение'
+      - '- &6speed [amount] &4- Установить скорость замещения'
+      - '- &6autospeed [true/false] &4-Установить АвтоСкорость на off или on'
+      - '- &6messages [true/false] &4- Установить отправку сообщений на off или on'
+      - 'Пример:'
+      - /cmi replaceblock id 52 w stone r 10
+      - /cmi replaceblock id 52,gold_block w stone r 15 y 100
+      - /cmi replaceblock id 52 w air r g y 100
+      - /cmi replaceblock id iron_ore%75 w stone%90,dirt%5 r g
+    info:
+      startScanning: '&4Найдено &6[amount] &4чанков для проверки. Начинаем!'
+      paused: '&4Замещение приостановлено, для продолжение используйте &6/cmi blockreplace
+        continue.'
+      continuing: '&4Процесс замены продолжен.'
+      stoped: '&4Процесс замены остановлен.'
+      speedChange: '&4Скорость установлена на [amount]'
+      autospeedChange: '&4Авто-Скорость установлена на [state]'
+      messagesChange: '&4Отправка Сообщений установлена на [state]'
+      infoShow: '&6TPS: &4[tps] &6Осталось &4[left] &6(&4[time]&6) &6Скорость: &4[speed]
+        &6Замещено: &4[found]'
+      finished: '&4Готово. Заменено: &6[amount] &4блоков! За &6[time]&4.'
+  reply:
+    help:
+      info: '&aОтправляет сообщение последнему адресату'
+      args: <Сообщение>
+    info:
+      noOneToReplay: '&a&lL&F&LC&7&L: &fВ последнее время вы Никому не писали сообщение!'
+  resetdbfields:
+    help:
+      info: '&aСбрасывает отдельные столбцы базы данных по умолчанию'
+      args: '[collumnName] (-w:[worldName]) (-p:[playerName])'
+    info:
+      feedback: '&4Обновить &7[amount] &4игроков'
+      nofield: '&cНе могу найти поле с этим именем.'
+  ride:
+    help:
+      info: '&aПрокатись на чем-нибудь...'
+      args: ''
+      explanation:
+      - ' cmi.command.ride.[entityType] - дать доступ к поезде на мобе'
+    info:
+      riding: '&4Вы катаетесь на &6[entityName]'
+      cantRide: '&cВы не можете кататься на ≪&6[entityName]&c≫'
+      someOneElse: '&cКто-то уже катается на этом животном'
+      ridingYou: '&6[playerDisplayName] &4катается на вас, используй &6/shakeitoff
+        &4, чтобы скинуть его.'
+  rt:
+    help:
+      info: '&aТелепортация в случайное место'
+      args: <Игрок> (worldName)
+    info:
+      posible: '&A&LL&F&LC &8&l| &fИспользуйте /rtp'
+      tpLimit: '&4Вы не можете телепортироваться так быстро, пожалуйста подожди &6[time]
+        &4и попробуй снова'
+      IncorrectLocation: '&6Не могу найти корректное место для телепорта, пожалуйста,
+        подожди &4[time] &6и попробуй снова.'
+      teleported: '!actionbar!&aУспешно!'
+      waiting: '!actionbar!&6Looking for suitable location. Please wait'
+  sameip:
+    help:
+      info: '&aСписок игроков, зарегистрированных на одном ip'
+      args: ''
+    info:
+      list: '&f[place]. &6'
+      nothing: '&fНе найдено'
+  saturation:
+    help:
+      info: '&aУстановить насыщение игрока'
+      args: <Игрок> [amount]
+    info:
+      feedback: '&fВы установили на &a[amount]&f насыщение игрока &a[playerName]&f.'
+      targetfeedback: '&fВаше насыщение установлено на &a[amount]&f, это сделал &a[senderName]&f.'
+  saveall:
+    help:
+      info: '&aСохраняет инвентарь каждого игрока'
+      args: '&4(daysRange)'
+      explanation:
+      - -онлайн-переменная может использоваться для сохранения только онлайн-инвентарей
+        игроков
+    info:
+      saving: '[simbol] &2проверено: &4[checked]&2 из &4[total]&2 сохранено: &4[saved]
+        &2пропущено: &4[skipped] [simbol]'
+      saved: |
+        &f                      &f
+        &a&l┏
+        &a&l| &fОбщее сохранение успешно &7завершено&f!
+        &a&l| &fСохранено&7: &a[saved]&f, &fПропущено&7: &c[skipped]
+        &a&l└
+        &f                      &f
+  saveditems:
+    help:
+      info: '&aСохранение элементов или управление ими'
+      args: '[save/get/remove/list] (savedItemName) (-t:playerName) (-s)'
+    info:
+      info:
+      - '&fЛКМ, чтобы получить предмет'
+      - '&fНажмите на колесико мышки, чтобы удалить предмет'
+      got: '&4Вы получили &6[name] &4item'
+      give: '&4Вы взяли &6[name] &4item'
+      removed: '&4Удалено: &6[name]'
+      saved: '&4Сохранено: &6[name]'
+      title: '&8[current]&7/&8[total]'
+  sc:
+    help:
+      info: '&aЗапуск копирования таблички'
+      args: ''
+    info:
+      punch: '&4Клик по табличке, чтобы вставить в неё текст, или клик любой блок
+        без таблички для отмены процесса'
+      canceled: '&4Процесс копирования завершен'
+      updated: '&4Табличка обновлена'
+  scan:
+    help:
+      info: '&aСканирование объектов в текущем мире'
+      args: ''
+      explanation:
+      - '&6Подкоманды:'
+      - '&4- &6stats &4- показать текущую статистику сканирования '
+      - '&4- &6pause &4- пауза сканирования '
+      - '- &6continue &4- продолжение сканирования '
+      - '- &6stop &4- остановка сканирования '
+      - '- &6speed [amount] &4- установить скорость текущего сканирования '
+      - '- &6autospeed [true/false] &4- отключить или включить автоскорость '
+      - '- &6messages [true/false] &4- установить вывод сообщения в выключенное или
+        включенное'
+      - 'Переменные:'
+      - '&4id &6[id:data]'
+      - '&4q &6[minimum quantity]'
+      - '&4r &6[range in chunks] &4- опция &6g &4вместо номера для сканирования всей
+        карты'
+      - '&4n &6[item name]'
+      - '&4l &6[item lore]'
+      - '&4h &6использует информацию о предмете в руке'
+      - '&4e &6[enchantname]'
+      - '&4elvl &6[enchantminlevel]'
+      - '&4oversize'
+      - '&4purge - удалить найденные элементы, эта функция должна быть включена в
+        файле конфигурации'
+      - 'Пример:'
+      - /scan id 52 r 30
+      - scan id diamond_block r g q 32
+    info:
+      loadingChunkInfo: '&eLoading chunk information!'
+      startScanning: '&4Найдено &6[amount] &4проверка чанков. Старт!'
+      paused: '&4Сканирование приостановлено, чтобы продолжить пишите &6/cmi scan
+        continue.'
+      continuing: '&4Сканирование продолжается'
+      holdItem: '&4Вам нужно держать предмет в руке'
+      stoped: '&4Сканирование остановлено. Вы можете проверить результаты с помощью
+        /cmi scan info'
+      speedChange: '&4Скорость изменена на [amount]'
+      autospeedChange: '&4Авто-Скорость изменена на [state]'
+      messagesChange: '&4Состояние сообщения изменено на [state]'
+      NoInfo: '&eThere is no info'
+      infoShow: '&6TPS: &4[tps] &6Осталось &4[left] &6(&4[time]&6) &6Скорость: &4[speed]
+        &6Найдено: &4[found]'
+      Teleport: '&4Нажми, чтобы телепортироваться'
+      scanList: '&2[number]. &4[place] &6[amount] &8(&7X:&f[x] &7Y:&f[y] &7Z:&f[z]&8)'
+      scanListChecked: '&7[number]. [place] [amount] (X:[x] Y:[y] Z:[z])'
+      edit: ' &4(Edit)'
+      total: '&4Проверено [current]/[until] из общего [total]'
+      Stats:
+      - '&4************************************************************'
+      - '&4* &6Чанки: &4[checked]/[total]'
+      - '&4* &6Диапазон сканирования: &4[range]'
+      - '&4* &6Скорость сканирования: &4[scanspeed] &6(&4[autospeed]&6)'
+      - '&4* &6Мир: &4[world]'
+      - '&4* &6Найдено: &4[found]'
+      - '&4* &6Время: &4[time]'
+      - '&4* &6Айди: &4[id]'
+      - '&4* &6Кол-во: &4[qty] и больше'
+      - '&4* &6Имя: &4[name]'
+      - '&4* &6Значение: &4[lore]'
+      - '&4************************************************************'
+  scavenge:
+    help:
+      info: '&aRecycle item and its enchantments'
+      args: <Игрок>
+    info:
+      enchantWorth: '&4Enchantment worth: &7[price]'
+      enchantFailChance: '&4Fail chance: &7[chance]%'
+      enchantFailed: '&cFailed. &7[enchant]&c level &7[level] &cWith &7[chance]% &cfail
+        chance'
+      enchantLevelChance: '&cLevel lower chance: &7[chance]%'
+      gotIngredients: '&4You got [itemList]'
+      gotIngredientsFormat: '&6[material]&7-&6[amount]'
+      itemBroke: '&cItem broke with [chance]% break chance'
+      confirm: '&2Confirm scavenge. Cost: &c[price]'
+      itemBreakChance: '&cItem break chance: [chance]%'
+      itemBreakChanceExtra: '&c[durability]% durability adds [chance]% break chance'
+      itemBreak: '&cItem will break on click!'
+      ingredientReturnChance: '&7Ingredient return chance: [chance]%'
+      cantScavenge: '&cCan''t scavenge'
+      insertItem: '&2Insert item in a slot above'
+      scavengeCost: '&8Scavenge cost: [cost]'
+      moreTitle: 'Incorrect amount: [input]/[required]'
+      moreLore:
+      - '&4You need more of this item.'
+      - '&4Requires atleast &e[amount]'
+      title: '&2Scavenger'
+  schedule:
+    help:
+      info: '&aРасписание активации'
+      args: '[scheduleName]'
+  se:
+    help:
+      info: '&aИзменения строки текста таблички.'
+      args: '[SignLine] [Text]'
+      explanation:
+      - Используйте / n для дополнительной строки
+  search:
+    help:
+      info: '&aПоиск предметов/зачаров/полета/максимального хп/игрового режима и другие
+        вещи всех игроков'
+      args: ''
+      explanation:
+      - '&4Айди &6[id:data] '
+      - '&4Имя &6[some_custom_itemname] '
+      - '&4Значение &6[some_custom_lore] '
+      - '&4Чары &6[lowest enchant level] '
+      - '&4Зелья &6[lowest custom potion effect level] '
+      - '&4Полет &6[true or false] '
+      - '&4Игровой режим &6[0/1/2/3 or survival/creative/adventure/spectator] '
+      - '&4Максимальный ХП &6[lowest hp player have] '
+      - '&4Бог &6[true/false]'
+      - 'Пример:'
+      - /search gm 1
+      - /search id 52
+      - /search lore Uber_lore
+    info:
+      started: '&4Поиск '
+      current: '&4Найдено &4[amount] &4из &4[files] &4проверенных файлов'
+      nothingfound: '&4Ничего не найдено по вашим критериям'
+      totalfound: '&4Всего найдено &4[amount] &4из возможных &4[files] &4проверенных
+        игроков'
+      location:
+        ender: '&fЭндер-сундук'
+        inv: '&4Инвентарь'
+        invS: '&4Шалкер-бокс'
+        PlayerVault: '&4Хранилище игрока'
+      localsearch: '&4 (L search)'
+      localsearchhover: |-
+        &4Будет открыт инвентарь из локальных файлов
+        &4Это займет больше времени
+      reglist: '&4[number]. &4[name]'
+      list: '&2[number]. [location] &6[name]'
+      listhover: '&4Кликай для открытия инвентаря'
+  seen:
+    help:
+      info: '&aПосмотреть, когда игрок заходил последний раз'
+      args: '[playerName/uuid]'
+    info:
+      feedback: '&a╔\n║ &fИнформация о игроке &a[playerName]&f:\n&a║ &fВ данный момент [offon] &fуже как &a[time]\n&a╚'
+  select:
+    help:
+      info: '&eManage selection area'
+      args: (pos1/pos2/shift/expand/contract/clear) (amount)
+  sell:
+    help:
+      info: '&aПродать предметы из инвентаря'
+      args: (all/blocks/hand)
+    info:
+      total: '&4Заработано &6[total] &путём продажи &6[amount] &предметов. Новый баланс:
+        &6[balance]'
+      close: '&8Положи предметы, которые хочешь продать.'
+      sellInfo: '&8Цена: &2[price]'
+  sendall:
+    help:
+      info: '&aОтправить всех игроков на сервер'
+      args: '[serverName]'
+  server:
+    help:
+      info: '&aПодключение к серверу bungeecord'
+      args: '[serverName] <Игрок>'
+  serverlist:
+    help:
+      info: '&aShow server list'
+      args: ''
+    info:
+      listOnline: '&7[place]. &2[serverName] &6[count]&7/&6[max]'
+      listOffline: '&7[place]. &c[serverName] &60&7/&60'
+  servertime:
+    help:
+      info: '&aПоказывает время сервера'
+      args: ''
+    info:
+      time: '&4Время сервера: [time]'
+      format: MM/dd/YYYY HH:mm:ss
+      timeZone: '&4Часовой пояс: &6[name]'
+      timeZoneId: '&4Идентификатор временной зоны: &6[id]'
+      timeZoneOffset: '&4Смещение временной зоны: &6[offset]'
+  setenchantworth:
+    help:
+      info: '&aChange enchantment worth'
+      args: ''
+  setfirstspawn:
+    help:
+      info: '&aУстанавить точку спавна'
+      args: <Игрок>
+    info:
+      feedback: '&4Первая точка появления установлена на (&6[world]&4,&6[x]&4,&6[y]&4,&6[z]&4)!'
+  sethome:
+    help:
+      info: '&aУстановить точки дома'
+      args: (homeName)
+      explanation:
+      - cmi.command.sethome.unlimited - право на бесконечное количество домов
+    info:
+      set: |
+        &a&lL&f&lC&8&L • &fВы успешно &aзарегистрировали&f себе точку дома!
+        &a&lL&f&lC&8&L • &fНазвание&7: &a[homeName]&f. &fТелепортироваться&7: &a/home [homeName]
+      setBed: '&cСоздана точка возрождения (кровать).'
+      private: ' &2(private)'
+      noMore: '&cОшибка, вы достигли максимального количества домов.'
+      noOverwrite: '&cОшибка, у вас нет права на перенос точки этого дома. Удалите
+        старый или выберите другое название дома.'
+      slotTaken: '!actionbar!&cHome slot is already been used by &7[homeName]&c, consider
+        another one'
+      setIcon: '!actionbar:3!&fИконка дома установлена!'
+  setmotd:
+    help:
+      info: Установка MOTD сервера
+      args: '[newMotd]'
+      explanation:
+      - используйте \n для следующей строки
+    info:
+      changed: '&4MOTD изменён на:'
+  setrt:
+    help:
+      info: '&aУстановка радиуса рандомной телепортации'
+      args: <Мир> <center:[x]:[z]> <min:[range]> <max:[range]> <square/circle> <enabled/disabled>
+    info:
+      list: '&6[place]. [world] [enabled] &7[centerX]:[centerZ] &4[maxDist]/[minDist]
+        [type]'
+  setspawn:
+    help:
+      info: '&aУстанавливает точку телепортации spawn'
+      args: <Игрок> (true/false)
+      explanation:
+      - Больше информации об использовании команды https://www.spigotmc.org/wiki/cmi-basic-utilities/
+    info:
+      feedback: '&fСпавн &aустановлен ([world], [x],[y],[z])&f!'
+      group: ' &4([group])'
+      rng: ' &4(Rng: [rng])'
+      respawn: '&7Нажми, чтобы установить спавн в качестве точки возрождения.'
+  setwarp:
+    help:
+      info: '&aУстановить точку варпа'
+      args: '[название]'
+      explanation:
+      - 'Пример:'
+      - /cmi setwarp spawn - простой варп на спавн
+      - /cmi setwarp spawn true - Создаёт варп для тех, у кого есть право cmi.command.warp.[warpname]
+        Только они смогут на него ТП
+      - /cmi setwarp spawn hand - создает варп с предметом в руке, чтобы отобразить
+        в графическом интерфейсе для этого варпа
+      - /cmi setwarp spawn 13 - создает варп и устанавливает gui-слот, который будет
+        использоваться в gui (1-54)
+      - /cmi setwarp spawn true hand 13 - все в одном
+    info:
+      newSet: '&A&LL&F&LC &8&L| &fВы создали варп под названием &a[warp]&f'
+      noSet: '&A&LL&F&LC &8&L| &cВарп с этим именем уже существует!'
+      noMore: '&A&LL&F&LC &8&L| &fВы не можете создавать больше &a[max] &fварпов.'
+  setworth:
+    help:
+      info: '&aИзменить цену предмета'
+      args: (itemname) [price]
+    info:
+      setSell: '&4Установить цену продажи предмета &7[amount]'
+      setBuy: '&4Установить цену покупки предмета &7[amount]'
+      notInUse: '&4В основном используется для обнаружения возможных эксплойтов'
+      sellPrice: '&fЦена продажи: &4[amount]'
+      buyPrice: '&fЦена покупкиe: &2[amount]'
+      exploit: '&4Возможно ЭКСПЛОЙТ!'
+      ingridient: '&2Ингридиенты'
+      ingridients: '&7[ingridient]&f(&7[amount]&f) = &4[price]'
+      notSet: '&4цена не установлена'
+      notSetBuy: '&7Buy price not set'
+      result: '&2Крафтится в &7[result]&f(&7[amount]&f)'
+      ingridientsPrice: '&cЦена ингридиентов: &7[price]'
+      resultPrice: '&cМожет быть продан за: &7[price]'
+      explanation: '&2Buy price is only used in detecting posible exploits'
+  shadowmute:
+    help:
+      info: '&eMute player without telling him that he is muted'
+      args: '[playerName] (time) (-s) (reason)'
+  shakeitoff:
+    help:
+      info: '&aСкинуть с себя'
+      args: ''
+    info:
+      shaked: '&4Вы сбросили: &6[entity]'
+      nothing: '&4Некого сбрасывать'
+  shoot:
+    help:
+      info: '&aЗащита от снарядов'
+      args: <Игрок> (-t:targetPlayer) (type) (speed)
+  signspy:
+    help:
+      info: '&aВключить SignSpy'
+      args: <Игрок>
+      explanation:
+      - cmi.command.signspy.hide - Прячет созданные таблички от signspy
+    info:
+      text: '&5Sign&2Spy&7[&8[senderName]&7]&7: &f[text]'
+      toggled: '&4SignSpy переключён в состояние &6[state]'
+  silence:
+    help:
+      info: '&aБлокирует публичные сообщения'
+      args: ''
+      explanation:
+      - cmi.command.silence.bypass - обход блокировки публ. сообщений
+    info:
+      enabled: '&4Режим молчания &2Включен'
+      disabled: '&4Режим молчания &cВыключен'
+      inMode: '&4Игрок находится в режиме молчания'
+  silentchest:
+    help:
+      info: '&aДелает открывание сундуков тихим'
+      args: ''
+      explanation:
+      - '&4Игроки около вас не увидят что вы открыли сундук'
+      - '&4Необходим Protocollib, чтобы эта функция работала.'
+    info:
+      feedback: '&a&lL&F&LC&7&L: &fРежим тихого открытия - &a[offon].'
+      onOpen: '&a&lL&F&LC&7&L: &FОткрываем сундук, тсс.'
+  sit:
+    help:
+      info: '&aСядьте'
+      args: <Игрок> (-s)
+    info:
+      onSit: '!actionbar!&fВы сели!'
+      onStandUp: '!actionbar!&fВы встали.'
+      accupied: '!actionbar!&fХм, тут уже кто-то сидит!'
+  skin:
+    help:
+      info: '&aИзменяет скин игрока'
+      args: '[skinName/off/update]'
+    info:
+      changed: '&a&lL&F&LC&8&L | &fВы поставили скин игрока &a[skinOwner]'
+      failed: '&a&lL&F&LC&8&L | &cНе получилось поставить скин!'
+      resetSteve: '&a&lL&F&LC&8&L | &cСкин удалён'
+      reset: '&a&lL&F&LC&8&L | &cСтоит скин по умолчанию'
+      update: '&a&lL&F&LC&8&L | &cСкин обновлён'
+  smite:
+    help:
+      info: '&aУдарить землю или игрока молнией'
+      args: <Игрок>
+    info:
+      gotSmited: §a§lLIGHT§f§LCUBE &7» &cВы ударили молнией!
+  socialspy:
+    help:
+      info: '&aПереключить шпиона'
+      args: <Игрок>
+    info:
+      msg: '&c&l[ПРОСЛУШКА] &a&l✉ &a[senderName] &a&l➝ &a[playerName]:&f [message]'
+      custom: '&c&l[ПРОСЛУШКА] &a&l✉ &a[senderName] &a&l➝ &a[place]:&f [message]'
+      toggled: '&a&lL&F&LC&8&L | &fРежим шпиона - &6[state]'
+  solve:
+    help:
+      info: '&aРешить уравнение'
+      args: <Пример>
+    info:
+      result: |
+        &a&l| &fПример&a успешно&f решен!
+        &a&l| &fРезультат&7: &a[res]
+      incorrect: '&cНеправльные данные: &4[input]'
+  sound:
+    help:
+      info: '&aВключить звук в точке назначения'
+      args: '[sound] (-p:[pitch]) (-v:[volume]) (playerName/-all) (world) (x) (y)
+        (z)'
+    info:
+      playing: "&4Проигрывние &6[sound] &4в мире [world] [x]:[y]:[z] \n&4Скорость\
+        : &6[pitch] &4Громкость: &6[volume]"
+      playingMultiple: "&4Проигрывние &6[sound] &4в мире [world] [x]:[y]:[z] \n&4С\
+        корость: &6[pitch] &4Громкость: &6[volume]"
+  spawn:
+    help:
+      info: '&aТелепортация на точку спавна'
+      args: <Игрок>
+    info:
+      notset: '&4Точка спавна не установлена!'
+      feedback: '§a§lL§f§LC&7: &fВы были телепортированы на спавн!'
+  spawner:
+    help:
+      info: '&aУстановить спавнер'
+      args: '[EntityType]'
+    info:
+      feedback: '&4Тип спавнера изменён на &6[type] &4тип'
+      wrongEntityIdName: '&cНеправильный id Существа или имя'
+      cantSet: '&cНевозможно установить этот тип для спавнера'
+      cantDetect: '&cНе удается обнаружить спавнер'
+      pickOne: '&8Выберите тип спавнера'
+  spawnereditor:
+    help:
+      info: '&aРедактировать спавнер'
+      args: ''
+  spawnmob:
+    help:
+      info: '&aСоздает моба в вашем местоположении'
+      args: '[EntityType]'
+      explanation:
+      - ' &4- Первый аргумент всегда должен быть именем существа'
+      - ' &4- Вы можете указать состояние существа: baby, adult, dumb, tamed, n-[name],
+        upwards, glow, skull-[name], helmet-[itemname], chest-[itemname], legs-[itemname],
+        boots-[itemname], mhand-[itemname], ohand-[itemname], effect-levitation/10/1-speed/10/2.
+        /nExample: horse:baby:tamed:n-Horsy, zombie:skull-Ник:n-AngryZombie:mhand-Diamond_Sword'
+      - ' &4- Некоторые мобы имеют специальные переменные: '
+      - '    &6Например овца имеет такие &4- white, brown, red, rainbow и так далее...
+        &6primed_tnt &4- [ticks], incendiary'
+      - '    &6Лошадь &4- undead, skeleton, mule, donkey, white, chestnut, creamy,
+        darkbrown, gray, black'
+      - '    &6Оцелот &4- red, siamese, wild, black &6experience_orb &4- [number]'
+      - '    &6Скелет &4- wither, &6Creeper &4- charged &6Wolf &4- angry'
+      - '    &6Зомби &4- villager, blacksmith, butcher, farmer, priest, librarian'
+      - '    &6Житель &4- blacksmith, butcher, farmer, priest, librarian'
+      - '    &6Слизень, МагмаКуб &4- можно указать размер начиная от 1. Например:
+        slime:3'
+      - '    &6Стойка для брони &4- nogravity, noplate, arms, noarms, small'
+      - '    &6Шалкер &4- [target], bounce'
+      - ' &4- Экстра Переменные:'
+      - '     &6ps:zombie:priest:baby-1 &4- наездНик'
+      - '     &6hp:20 &4- здоровье'
+      - '     &6sp:3 &4- создает случайных существ в диапазоне '
+      - '     &6s:4 &4- скорость существа'
+      - '     &6t:[playername] &4- цель для существа. Он будет атаковать только её.'
+      - '     &6q:10 &4- число существ которые вы хотите создать'
+      - '     &6[playername] &4- создать существ около определенного игрока'
+      - '     &6loc:123/13.0/-15/World &4- место появления. Имя мира необязательно,
+        если вы используете команду от лица игрока, а не консоли'
+      - 'Пример: /cmi spawnmob sheep:adult:rainbow ps:chicken:baby:n-Chick_on_Sheep
+        q:10 sp:10 hp:50 s:2'
+    info:
+      wrongEntityName: '&a&lL&F&LC&7&L: &fНеправильное имя существа!'
+      wrongPlayerName: '&a&lL&F&LC&7&L: &fНеправильное имя игрока!'
+      spawnedEntities: '&a&lL&F&LC&7&L: &fСоздано &a[entities] &fсуществ '
+      spawnedPasangers: '&fи &a[passengers] &fнаездников'
+      nothingSpawned: '&a&lL&F&LC&7&L: &fСущества не были созданы. &cError #604'
+      cantSpawn: '&a&lL&F&LC&7&L: &aТакое заспавнить нельзя!'
+  staffmsg:
+    help:
+      info: '&aЧат для персонала'
+      args: <Сообщение>
+    info:
+      message: '&8&l[&c&lСТАФФ-ЧАТ&8&l] &0&k[senderPrefix] &7[senderName] &a➥ &f[message]'
+      toggledOn: '&a&lL&F&LC &8&l| &fСтафф чат &aактивирован&f.'
+      toggledOff: '&a&lL&F&LC &8&l| &fСтафф чат &cвыключен&f.'
+  stats:
+    help:
+      info: '&aПроверить статистику игроков'
+      args: <Игрок>
+    info:
+      distanceCM: '&4[value]&6см'
+      distanceM: '&4[value]&6м'
+      distanceKm: '&4[value]&6км'
+      list: '&a[name]:&a[amount]'
+      listCover: '&a([list]&a)'
+      Quit: '&fВыходил из игры: &a[value]'
+      PlayTime: '&fНаиграно времени: &a[value]'
+      SneakTime: '&fВремя сна: &a[value]'
+      Sleep: '&fСпал на кровати: &a[value]'
+      Joined: '&4Входы в игру: &6[time]'
+      Jumps: '&4Прыжки: &6[value]'
+      SinceDeath: '&4Последняя смерть: &6[value]'
+      Deaths: '&4Умирал: &6[value]'
+      DeathsByMonsters: '&4Убил мобов: &6[value]'
+      TotalDistance: '&4Общая пройденная дистанция: &6[value]'
+      Walk: '&4Ходил: &6[value]'
+      Crouch: '&4Крался: &6[value]'
+      Sprint: '&4Бежал: &6[value]'
+      Swim: '&4Плавал: &6[value]'
+      Fall: '&4Падал: &6[value]'
+      Climb: '&4Залазил: &6[value]'
+      Fly: '&4Летал: &6[value]'
+      Dive: '&4Пикировал: &6[value]'
+      Minecart: '&4На транспорте: &6[value]'
+      Boat: '&4На лодке: &6[value]'
+      Pig: '&4На свинье: &6[value]'
+      Horse: '&4На лошади: &6[value]'
+      Elytra: '&4На элитрах: &6[value]'
+      Damage: '&4Повреждения &6[dealt] [taken]'
+      DamageDealt: '&4Наносил: &6[value]'
+      DamageTaken: '&4Получал: &6[value]'
+      JUMP: '&4Прыжок: &6[value]'
+      Kills: '&4Убийства &6'
+      KillsMob: '&4Моб: &6[value]'
+      KillsPlayer: ' &4Игрок: &6[value]'
+      Blocks: '&4Блоки &6'
+      BlocksMined: '&4Добыл: &6[value]'
+      BlocksPlaced: ' &4Установил: &6[value]'
+      Items: '&4Предметы &6'
+      ItemsUsed: '&4Использовал:&6[value]'
+      ItemsDrop: '&4Потерял:&6[value]'
+      ItemsPicked: '&4Поднял:&6[value]'
+      ItemsBroken: '&4Сломал:&6[value]'
+      ItemsCrafted: ' &4Скрафтил:&6[value]'
+      ItemsEnchanted: ' &4Зачаровал:&6[value]'
+      Opened: '&4Открыто &6[list]'
+      OpenChest: '&4Сундуки:&6[value]'
+      OpenEnder: '&4Эндер-сундуки:&6[value]'
+      OpenShulker: '&4Шалкер-боксы:&6[value]'
+      Interacted: '&4Взаимодействовал &6[list]'
+      InteractBeacon: '&4Маяк:&6[value]'
+      InteractBrewingStand: '&4Стойка для брони:&6[value]'
+      InteractCraftTable: '&4Верстак:&6[value]'
+      InteractFurnace: '&4Печь:&6[value]'
+      Inspected: '&4Осмотрел &6[list]'
+      InspectDispenser: '&4Раздатчик:&6[value]'
+      InspectDropper: '&4Выбрасыватель:&6[value]'
+      InspectHopper: '&4Воронка:&6[value]'
+      Statistics:
+        LEAVE_GAME: Покидал игру
+        PLAY_ONE_TICK: Наиграл времени
+        TIME_SINCE_DEATH: Последняя смерть
+        TIME_SINCE_REST: С последнего отдыха
+        SNEAK_TIME: Спал
+        ACOUNT_AGE: Возраст аккаунта
+        TRAVEL: Путешествовал
+        WALK_ONE_CM: Пешком
+        CROUCH_ONE_CM: Крался
+        SPRINT_ONE_CM: Бежал
+        SWIM_ONE_CM: Плавал
+        FALL_ONE_CM: Падал
+        CLIMB_ONE_CM: Поднимался
+        FLY_ONE_CM: Летал
+        DIVE_ONE_CM: Пикировал
+        WALK_UNDER_WATER_ONE_CM: Ходил под водой
+        WALK_ON_WATER_ONE_CM: Ходил по воде
+        MINECART_ONE_CM: На транспорте
+        BOAT_ONE_CM: На лодке
+        PIG_ONE_CM: На свинье
+        HORSE_ONE_CM: На лошади
+        AVIATE_ONE_CM: На элитрах
+        JUMP: Прыжок
+        DAMAGE_DEALT: Нанесенный ущерб
+        DAMAGE_TAKEN: Получаемый урон
+        DAMAGE_DEALT_ABSORBED: Поглотил нанесённого урона
+        DAMAGE_DEALT_RESISTED: Сдержал нанесённого урона
+        DAMAGE_BLOCKED_BY_SHIELD: Заблокировал урона щитом
+        DAMAGE_ABSORBED: Поглотил урона
+        DAMAGE_RESISTED: Сдержал урона
+        DEATHS: Смерти
+        ENTITY_KILLED_BY: Убил
+        MOB_KILLS: Убил мобов
+        PLAYER_KILLS: Убил игроков
+        ITEM_ENCHANTED: Зачарил вещей
+        ANIMALS_BRED: Развел животных
+        FISH_CAUGHT: Словил рыб
+        TALKED_TO_VILLAGER: Поговорили с жителем
+        TRADED_WITH_VILLAGER: Торговал с жителем
+        CAKE_SLICES_EATEN: Съел тортов
+        CAULDRON_FILLED: Котел заполнял
+        CAULDRON_USED: Котел использовал
+        ARMOR_CLEANED: Очистил броню
+        BANNER_CLEANED: Баннер очистил
+        BREWINGSTAND_INTERACTION: Взаимодействовал с варочной стойкой
+        BEACON_INTERACTION: Взаимодействовал с маяком
+        CRAFTING_TABLE_INTERACTION: Взаимодействовал с верстаком
+        FURNACE_INTERACTION: Взаимодействовал с печью
+        DISPENSER_INSPECTED: Проверял выбрасыватель
+        DROPPER_INSPECTED: Проверял раздатчик
+        HOPPER_INSPECTED: Проверял воронку
+        CHEST_OPENED: Открывал сундук
+        TRAPPED_CHEST_TRIGGERED: Открывал сундук-ловушку
+        ENDERCHEST_OPENED: Открывал эндер-сундук
+        NOTEBLOCK_PLAYED: Играл на нотном блоке
+        NOTEBLOCK_TUNED: Играл на проигрывателе пластинок
+        FLOWER_POTTED: Цветочный горшок
+        RECORD_PLAYED: Проигрывал пластинок
+        SLEEP_IN_BED: Спал на кровати
+        SHULKER_BOX_OPENED: Открывал шалкер-сундук
+        CLEAN_SHULKER_BOX: Очистил шалкеров
+        DROP: Выбросил предметов
+        MINE_BLOCK: Добыл блоков
+        PLACE_BLOCK: Blocks placed
+        BREAK_ITEM: Сломал предметов
+        CRAFT_ITEM: Скрафтил предметов
+        USE_ITEM: Использовал предметов
+        PICKUP: Поднял предметов
+        KILL_ENTITY: Убил мобов
+  statsedit:
+    help:
+      info: '&aИзменить статистику игроков'
+      args: <Игрок> [add/take/set] [statistic] (subType) [amount] (-s)
+    info:
+      cantSet: '&cНевозможно установить этот тип статистики'
+      reqSubType: '&cЭта статистика требует определенного подтипа &6[type]'
+      set: '&4Изменено &6[old] &4на&6[new] &4значение для &6[statistic] &4(&6[extra]&4)'
+  status:
+    help:
+      info: '&aСтатус сервера'
+      args: ''
+    info:
+      Platform: '§a§lLIGHT§f§LCUBE &7» &fПлатформа&7: &a0.2%'
+      Tps: '§a§lLIGHT§f§LCUBE &7» &fTPS&7: &a[tps]'
+      CpuUsage: '§a§lLIGHT§f§LCUBE &7» &fНагрузка процессора&7: &a[cpuusage]%'
+      Uptime:
+        main: ' &fВремя работы&7: '
+        weeks: '&a[weeks] &fнедель '
+        days: '&a[days] &fдней '
+        hours: '&a[hours] &fчасов '
+        mins: '&a[mins] &fмин '
+        secs: '&a[secs]&f сек '
+      MemoryUsage: '§a§lLIGHT§f§LCUBE &7» &fПамять&7: &a[percent]% &fMB'
+      MemoryUsageHover: '§a§lLIGHT§f§LCUBE &7» &fРежим&7: &a▪ GRIEF-1'
+      Java: '§a§lLIGHT§f§LCUBE &7» &fРестарт&7: &fв &a6 &fутра по МСК'
+      DiskUsage: '§a§lLIGHT§f§LCUBE &7» &fДиск&7: &a[percent]%'
+      Worlds: '§a§lLIGHT§f§LCUBE &7» &f&a[number]%&7. &a[world]: &f[chunks] чанков.'
+  sudo:
+    help:
+      info: '&aЗаставить другого игрока выполнить команду'
+      args: <Игрок> (command/c:[text])
+      explanation:
+      - cmi.command.sudo.bypass - защищает игрока от 'troled'
+    info:
+      performed: '&4Выполнена ''&6[command]&4'' игроку &6[playerName]'
+  suicide:
+    help:
+      info: '&aУбить себя'
+      args: <Игрок> (-s)
+    info:
+      feedback: §a§lLIGHT§f§LCUBE &7» &cПрощай, жестокий мир...
+      message: §a§lLIGHT§f§LCUBE &7» &4[playerName] &fпокончил с собой.
+  switchplayerdata:
+    help:
+      info: '&aПеренести все данные от одногоигрока к другому'
+      args: '[sourcePlayerName/uuid] [targetPlayerName/uuid]'
+      explanation:
+      - Используйте UUID Для более точных переводов, особенно если имена совпадают.
+    info:
+      same: '&4Цель и источНик совпадают'
+      transferred: '&6[sourceName] &4данные были перенесены &6[Name]'
+      failed: '&cFailed to switch player data'
+  tablistupdate:
+    help:
+      info: '&aОбновление таб-листа для всех или конкретного игрока'
+      args: <Игрок>
+    info:
+      updated: '&4Таблист обновлен'
+  tagtoggle:
+    help:
+      info: '&aПереключение звуков тегов'
+      args: <Игрок>
+    info:
+      feedbackDisabled: '&4Звук отключен'
+      feedbackEnabled: '&4Звук включен'
+  tempban:
+    help:
+      info: '&aВременный бан игрока'
+      args: <Игрок> [Время] (Причина)
+      explanation:
+      - Диапазон бана зависит от cmi.command.tempban.max.[amount]
+      - Если игрок не имеет право, 60 секунд будет максимальным значением
+    info:
+      messageToAll: '&7╔\n&7║ &fИгрок &c[senderDisplayName] &fзабанил игрока &c[playerDisplayName]
+        &fна &c[time]\n&7║ &fПричина блокировки: &c[reason]\n&7╚'
+      banedSilent: '&7[&8Silent&7]&6[playerDisplayName] &4получил временный бан от
+        игрока &6[senderDisplayName] &4for: &6[time] &4причина: &6[reason]'
+      time: '&cВы будете разбанены через &6[time]'
+      badTime: '&cВремя определено неверно'
+      badTimeRanges: '&cYou can''t ban for longer than [time] &6([seconds])'
+  tempipban:
+    help:
+      info: '&aВременно забанить по ip'
+      args: '[ip/playerName] [time] (reason) (-s)'
+      explanation:
+      - cmi.command.banip.bypass - для обходов бана
+    info:
+      message: '&cПолучи по голове великим молотом бана!'
+      reason: '&6Причина: &4[reason]'
+      defaultReason: '&4Нарушение правил сервера'
+      messageToAll: '&6[playerDisplayName] &7получил банхаммером по голове и своему
+        ip на &7[time]&7от &6[senderDisplayName]&7: &6[reason]'
+      banedSilent: '&7[&8Silent&7]&6[playerDisplayName] &7был забанен на &7[time]&7:
+        &6[reason]'
+  tfly:
+    help:
+      info: '&aУстановить временные режимы полета игроков до тех пор, пока они не
+        перезайдут или не закончится время'
+      args: <Игрок> (timeInSec) (-s)
+      explanation:
+      - 'Пример:'
+      - tfly Ник 30 - режим полета в течение следующих 30 секунд
+      - tfly Ник +30 - добавить 30 секунд
+      - tfly Ник 0 - летать до перегрузки
+      - tfly Ник - проверить, включен ли у игрока режим временного полета
+    info:
+      setTimedFly: §a§lLIGHT§f§LCUBE &7» &fВключен временный полет игроку &4[playerDisplayName]&f
+        на &d[time]
+      addTimedFly: §a§lLIGHT§f§LCUBE &7» &fВы добавили игроку &4[playerDisplayName]&f
+        временный полет на [addTime] &8([time]&8)
+      setUntilRelogFly: §a§lLIGHT§f§LCUBE &7» &fВы установили &4[playerDisplayName]&f
+        временный полет до &cперегрузки&f.
+      targetTimedEnabled: §a§lLIGHT§f§LCUBE &7» &fВам &dвключил&f временный полет
+        игрок &4[senderDisplayName]&f на время &d[time]&f.
+      targetTimedEnabledAdd: §a§lLIGHT§f§LCUBE &7» &fУ вас есть дополнительное время
+        для режима &cFly&d [addTime] &8([time]&8)&f.
+      targetUntilRelogEnabled: §a§lLIGHT§f§LCUBE &7» &fИгрок &4[senderDisplayName]
+        &fдал вам временный полёт, он действует до перезагрузки
+      setFor: §a§lLIGHT§f§LCUBE &7» &fРежим временного полета включен на &d[time]
+      setForRelog: §a§lLIGHT§f§LCUBE &7» &fРежим временного полета включен до &cперегрузки
+      notSet: §a§lLIGHT§f§LCUBE &7» &fРежим временного полета &cвыключен&f.
+      willBeDisabled: §a§lLIGHT§f§LCUBE &7» &fРежим Fly будет отключен через &d[time]
+      disabled: §a§lLIGHT§f§LCUBE &7» &cВременный полет выключен!
+  tgod:
+    help:
+      info: '&aУстановить игроку временный режим бога до его перезахода или по истечению
+        времени'
+      args: <Игрок> &4(timeInSec) (-s)
+      explanation:
+      - 'Пример:'
+      - tgod Ник 30 - режим бога на следующие 30 секунд
+      - tgod Ник 0 - режим бога до перезахода
+      - tgod Ник - проверить включен ли режим бога у игрока
+    info:
+      setTimedGod: '&4Вы установили игроку &6[playerDisplayName]&4 временный режим
+        бога на [time]'
+      setUntilRelogGod: '&4Вы установили игроку &6[playerDisplayName]&4 временный
+        режим бога до перезахода.'
+      targetTimedEnabled: '&4[senderDisplayName]&4 включил вам временный режим бога
+        на [time].'
+      targetUntilRelogEnabled: '&4[senderDisplayName]&4 включил вам временный режим
+        бога до перезахода'
+      setFor: '&4Временный режим бога включён на [time]'
+      setForRelog: '&4Временный режим бога включён до перезахода'
+      notSet: '&4Временный режим бога не включён для этого игрока'
+      willBeDisabled: '&4Временный режим бога будет отключён через [time]'
+      disabled: '&4Временный режим бога выключён!'
+  time:
+    help:
+      info: '&aУстанавливает время сервера'
+      args: ''
+      explanation:
+      - 'Пример:'
+      - /day
+      - /night
+      - /time 13:00:00
+      - /time 1pm
+      - /time 13
+      - /time 7000ticks
+      - /time 1pm СЕРВЕР
+      - /time 1pm all
+      - /time add 0:30
+      - /time take 0:30
+      - /time freeze
+      - /time unfreeze
+      - /time realtime
+      - /time autorealtime start/stop
+    info:
+      check: '&fВремя: &a[24h] &fили &a[12h] &fили &a[ticks] тиков &fв мире &a[world]'
+      frozen: ''
+      frozenTime: '&fЗастывшее время'
+      real: ' &6(+)'
+      realTime: '&aАвтоматически реальное время'
+      autorealstart: '&fАвтоматическая настройка времени для мира &a[world] &fначата'
+      autorealstop: '&fАвтоматическая настройка времени для мира &a[world] &fостановлена'
+      gotfrozen: §a§lLIGHT§f§LCUBE &7» &fДля мира &a[world] &fвремя теперь заморожено
+      gotunfrozen: §a§lLIGHT§f§LCUBE &7» &fДля мира &a[world] &fвремя теперь разморожено
+      cantset: §a§lLIGHT§f§LCUBE &7» &fНевозможно установить время на данное значение
+      setto: §a§lLIGHT§f§LCUBE &7» &fВремя установлено на &a[24h] &fдля мира &a[world]
+      am: '&a утра'
+      pm: '&a вечера'
+  titlemsg:
+    help:
+      info: '&aОтправить ТАЙТЛ (сообщение на весь экран) для игрока'
+      args: <Игрок> [title %subtitle% subtitle]
+    info:
+      message: '&f[messsage]'
+  toast:
+    help:
+      info: '&aОтправляет сообщение игроку'
+      args: '[playerName/all] (-t:[advType]) (-icon:[material]) [message]'
+    info:
+      message: '&f[messsage]'
+  togglecompass:
+    help:
+      info: '&aВключить\выключить компасс в BOSS-BAR'
+      args: ''
+    info:
+      ToggleOff: §a§lLIGHT§f§LCUBE &7» &fКомпасс сверху успешно &cвыключен&f.
+      ToggleOn: §a§lLIGHT§f§LCUBE &7» &fКомпасс сверху успешно &aвключен&f.
+  toggleshiftedit:
+    help:
+      info: '&aПереключает редактирование табличек'
+      args: ''
+    info:
+      feedbackDisabled: '&4Отключено редактирование'
+      feedbackEnabled: '&4Включено редактирование'
+  toggletotem:
+    help:
+      info: '&aПоказать или скрыть кулдаун тотема'
+      args: ''
+    info:
+      toggle: '&4Totem cooldown bar toggled ([state]&4)'
+  top:
+    help:
+      info: '&aТелепортируйтесь в самую высокую точку в своем местоположении'
+      args: <Игрок> (-s)
+  tp:
+    help:
+      info: '&aТелепортация к игроку'
+      args: <Игрок> <Игрок>
+    info:
+      feedback: §a§lLIGHT§f§LCUBE &7» &aУспешная&f телепортация к &a[playerName]&f.
+      bad:
+        msg: '§a§lL§f§LC&7&l: &fМесто телепортации небезопасно, или игрок находится
+          в режиме боя!'
+        extraMsg: §a§lLIGHT§f§LCUBE &7» &fИспользуйте &a/tpbypass&f, чтобы обойти
+          это &cпредупреждение&f. У вас есть &a[time]
+        lava: §a§lLIGHT§f§LCUBE &7» &cВнизу лава
+        void: §a§lLIGHT§f§LCUBE &7» &cВнизу пустота
+        suffocation: §a§lLIGHT§f§LCUBE &7» &cРиск удушенья
+        unknown: §a§lLIGHT§f§LCUBE &7» &cНеизвестно
+        plugin: §a§lLIGHT§f§LCUBE &7» &fДругой плагин.
+      notAllowed: §a§lLIGHT§f§LCUBE &7» &fУ этого игрока отключены телепортации.
+      prevented: '&fДругой плагин мешает телепортации'
+  tpa:
+    help:
+      info: '&aЗапросить у игрока разрешение на телепортацию'
+      args: <Игрок>
+    info:
+      requestSent: |
+        &f                 &f&a&l
+        &a&l| &fВы &aотправили&f запрос на ТП к [playerName]&f.
+        &a&l| &cНе двигайтесь!&f Иначе запрос может сброситься!
+        &a&l&f                 &f
+      gotRequest: |
+        &4&l| &r[senderName]&f хочет к вам &aтелепортироваться&f.
+        &4&l| &fВыберите одно из действий написанных ниже.
+      time: '&fУ вас есть &a1&f минута, чтобы принять запрос!'
+      canceled: '&a&lL&F&LC&7&L: &FВы &cотменили &fтелепортацию к игроку!'
+      senderFeedbackMessageFormat: '[message][cancelButton]'
+      alreadyRequesting: §a§lLIGHT§f§LCUBE &7» &cВы уже отправляли [playerName] запрос!
+      banned: §a§lLIGHT§f§LCUBE &7» &fВы сможете отправить запрос игроку &a[playerName]
+        &fповторно только через &a[time]
+  tpaall:
+    help:
+      info: '&aПопросите всех онлайн-игроков телепортироваться в ваше местоположение'
+      args: ''
+    info:
+      requestSent: '&fЗапрос, отправлен всем игрокам'
+  tpaccept:
+    help:
+      info: '&aПринять запрос на телепортацию'
+      args: <Игрок>
+    info:
+      noRequest: §a§lLIGHT§f§LCUBE &7» &fЗапросов на телепортацию не найдено.
+      NotOnline: §a§lLIGHT§f§LCUBE &7» &cИгрок не в сети!
+      accepted: §a§lLIGHT§f§LCUBE &7» &r[playerName] &aпринял&f запрос, телепортируем...
+      youAccepted: §a§lLIGHT§f§LCUBE &7» &aВы успешно приняли запрос!
+  tpahere:
+    help:
+      info: '&aПросит игрока принять телепортацию.'
+      args: <Игрок>
+    info:
+      gotRequest: §a§lLIGHT§f§LCUBE &7» &4[senderName] &fзапрашивает телепортацию
+        к себе!
+      accept: §a§lLIGHT§f§LCUBE &7» &fНажмите, чтобы принять.
+  tpall:
+    help:
+      info: '&aТелепортирует все онлайн-игроков в ваше местоположение'
+      args: <Игрок>
+    info:
+      feedback: '&4Вы телепортированы ([world],[x],[y],[z]) в &4[playerName] &4местоположение.'
+  tpallworld:
+    help:
+      info: '&aТелепортировать всех игроков в указанный мир'
+      args: '[worldname]'
+      explanation:
+      - -a variable will teleport everyone who are in no longer existing world to
+        target location
+    info:
+      started: '&4Телепортация началась!'
+      current: '&4В данный момент телепортировано &4[amount] &4и &4[files] &4всего
+        должно быть телепортировано'
+      total: '&4Всего телепортировано &4[amount] &4из &4[files] &4проверенных пользователей'
+      WorldNotFound: '&4World by given &7[name] &4name is not loaded. Make sure its
+        correct one. We will use as it is.'
+  tpbypass:
+    help:
+      info: '&aОбход предупреждения о небезопасности места телепортации'
+      args: <Игрок>
+    info:
+      noSavedTp: §a§lLIGHT§f§LCUBE &7» &cЭто позволит обойти предупреждение о небезопасности
+        места телепортации
+      feedback: '&4Телепортироваться в небезопасное место'
+  tpdeny:
+    help:
+      info: '&aОтклонить запрос телепортации'
+      args: <Игрок>
+    info:
+      noRequest: §a§lLIGHT§f§LCUBE &7» &fЗапросов на телепортацию не найдено.
+      youDenied: §a§lLIGHT§f§LCUBE &7» &aЗапрос на телепортацию отклонён.
+      denied: §a§lLIGHT§f§LCUBE &7» &a[senderName] &fотклонил ваш запрос на телепортацию.
+  tphere:
+    help:
+      info: '&aТелепортирует игрока к вам'
+      args: <Игрок> <Игрок>
+    info:
+      feedback:
+        offline: '&4Вы установили спавн для игрока &4[playerName] &4в точке ([world],[x],[y],[z])
+          (&4[offon]&4).'
+        online: §a§lLIGHT§f§LCUBE &7» &fВы телепортировали игрока &a[playerName] &fк
+          себе
+        player: §a§lLIGHT§f§LCUBE &7» &fВы были телепортированы к игроку &a[sourceName]
+      notAllowed: '&4Can''t teleport this player'
+  tpo:
+    help:
+      info: '&aТелепортация к игроку (без разрешения)'
+      args: <Игрок> <Игрок>
+  tpohere:
+    help:
+      info: '&aНасильная телепортация игрока к вам'
+      args: <Игрок> <Игрок>
+  tpopos:
+    help:
+      info: '&aТелепортация по координатам(в обход запретов)'
+      args: (-p:playerName) [x] [y] [z] (world) (pitch) (yaw) (-rng:[range])
+    info:
+      feedback: '&4Вы были телепортированы на: ([world],[x],[y],[z]).'
+      feedbackOther: '&4[playerName] был телепортирован ([world],[x],[y],[z]).'
+  tppos:
+    help:
+      info: '&aТелепортироваться на координаты'
+      args: <Игрок> [x] [y] [z] (world) (pitch) (yaw)
+    info:
+      feedback: '&4Вы были телепортированы на ([world],[x],[y],[z]).'
+      feedbackOther: '&4[playerName] телепортирован ([world],[x],[y],[z]).'
+  tps:
+    help:
+      info: '&aПроверить статус сервера TPS'
+      args: ''
+    info:
+      tps: '&eTPS: '
+      tpsList: '&e[3] [10] [30] [60] [600]'
+      explanation: '&7One block &e60 &7seconds. Max &e600 &7seconds'
+      minMax: '&7Max: [max] &7Min: [min]'
+      hover:
+      - '[tpscolor][tps]'
+      - '&7[time]'
+  tptoggle:
+    help:
+      info: '&aЗапрещает любые телепортации к игроку'
+      args: <Игрок>
+    info:
+      feedbackNoTp: §a§lLIGHT§f§LCUBE &7» &fЗапросы на телепортацию &cвыключены&f.
+      feedbackTp: §a§lLIGHT§f§LCUBE &7» &fЗапросы на телепортацию &aвключены&f.
+  tree:
+    help:
+      info: '&aСоздает дерево на месте, куда вы смотрите'
+      args: (TreeType)
+    info:
+      feedback: '&6[tree] &4создано.'
+      cantSpawn: '&cНевозможно создать дерево (&4[tree]&c) на этом блоке.'
+  unban:
+    help:
+      info: '&aРазбанить игрока'
+      args: <Игрок> (-s)
+    info:
+      unBaned: '!broadcast!&7╔\n&7║ &fИгрок &c[senderDisplayName] &fразбанил игрока
+        &c[playerDisplayName]\n&7╚'
+      unBanedSilent: '&7[&8Silent&7]&6[playerDisplayName] &4разбанен'
+      notBanned: '&cИгрок не забанен!'
+  unbreakable:
+    help:
+      info: '&aДелает предмет неразрушаемым'
+      args: <Игрок> (true/false)
+    info:
+      feedback: '&a&lL&F&LC&7&L: &fВы успешно сделали предмет [state]&f!'
+      breakable: '&aРазрушаемым'
+      unbreakable: '&aНеразрушаемым'
+  uncondense:
+    help:
+      info: '&aРазбивает вещи на составляющие'
+      args: (itemName)
+    info:
+      converted: '&4Конвертированы &7[blocks] &4блоков в &7[items] &4вещей'
+      nothing: '&cВ вашем инвентаре нет подходящих предметов.'
+  unjail:
+    help:
+      info: '&aВызволить из тюрьмы'
+      args: <Игрок>
+    info:
+      notInJail: '&cДанный игрок не в тюрьме'
+      unjailed: '&4Вы помогли сбежать &6[playerDisplayName] &4из тюрьмы'
+      unjailedTarget: '&4Вас выпустили на свободу.'
+  unloadchunks:
+    help:
+      info: '&aВыгрузить чанки из памяти сервера'
+      args: (-f)
+      explanation:
+      - -f переменная будет принудительно выгружать все чанки за один раз.
+    info:
+      removed: '&4Удалено -[list]'
+      startScanning: '&4Найдено &6[amount] &4чанков для выгрузки. Старт!'
+      InfoShow: '&6TPS: &4[tps] &6Осталось &4[left] &6(&4[min]m:[sec]s&6) &6Скорость:
+        &4[speed] &6Unloaded: &4[found]'
+      Finished: '&4Финиш!!! Выгружено: &6[amount] &4чанков! За &6[minutes] &4минут
+        &6[seconds] &4sсекунд.'
+  unmute:
+    help:
+      info: '&aРазмутить игрока'
+      args: <Игрок> (-s)
+    info:
+      notMuted: '&cНа игрока не наложен мут.'
+      unmuted: '&cИгрок успешно размучен.'
+      unmutedTarget: '&cВы были размучены.'
+  unmutechat:
+    help:
+      info: '&aUnmute public chat'
+      args: (-s)
+    info:
+      unmuted: '&4Unmuted public chat'
+  usermeta:
+    help:
+      info: '&aУправлять данными игрока'
+      args: <Игрок> [add/remove/clear/list/increment] (key) (value) (-s)
+      explanation:
+      - Любые данные игрока можно вывести при помощи %cmi_user_meta_[key]% владельцем
+        плагина
+    info:
+      added: '&4Добавлены данные для &6[playerDisplayName] &4с ключом &6[key] &4и
+        величиной &6[value]'
+      cleared: '&4Очищенны данные &6[playerDisplayName]'
+      removed: '&4Удалены &6[key] &4данные у &6[playerDisplayName]'
+      changed: '&4Изменены &6[key] &4данные из &6[oldValue] &4в новую величину &6[newValue]'
+      list: '&4[place]. &6[key]&4: [value]   '
+  util:
+    help:
+      info: '&dАдминистративные возможности'
+      args: (removeseats/testtarget)
+    info:
+      removedSits: '&4Удалено &6[count] &4пустных сидений.'
+  vanish:
+    help:
+      info: '&aНевидимка'
+      args: (playerName/list) (on/off)
+    info:
+      vanished: §A§LL§F§LC &8&l| &fРежим &aневидимости&f успешно &aвключен&f.
+      unvanish: §A§LL§F§LC &8&l| &fРежим &aневидимости&f успешно &cвыключен&f.
+      targetVanished: §a§lLIGHT§f§LCUBE &7» &fДля &a[playerName] &aвключен&f режим
+        &aневидимости&f.
+      targetUnvanish: §a§lLIGHT§f§LCUBE &7» &fДля &a[playerName] &cвыключен&f режим
+        &aневидимости&f.
+      list: §a§lLIGHT§f§LCUBE &7» &d[place]#&7. &4[playerName] &8(&r[offon]&8)
+      noVanished: §a§lLIGHT§f§LCUBE &7» &fИгроков с &dвключеным&f режимом &4невидемости&f
+        не найдено.
+      noMsg: '&cCant send messages while vanished. Update this in vanishedit'
+  vanishedit:
+    help:
+      info: '&aИзменение режима улучшенной невидимости для игрока'
+      args: <Игрок>
+    info:
+      isVanished: '&4Невидимка'
+      damageToEntity: '&4Может наносить урон другим'
+      playerDamage: '&4Может нанести урон'
+      itemPickup: '&4Можно поднимать предметы'
+      mobAggro: '&4Мобы вас видят'
+      interaction: '&4Могут физически взаимодействовать'
+      noisyChest: '&eNoisy chest''s'
+      informOnLeave: '&4Показывает сообщение о выходе'
+      informOnJoin: '&4Показывает сообщение о входе'
+      nightVision: '&4Ночное видение'
+      bossbar: '&4Показывать панель здоровья босса пока в режиме улучшенной невидимости'
+      afkcommands: '&4Включить пока в режиме улучшенной невидимости'
+      PrivateMessages: '&4Личные сообшения'
+      relogDisable: '&4Disable vanish on relog'
+      noMessages: '&eNo public messages'
+      fakeJoinLeave: '&eShow fake join/leave messages on vanish state change'
+      bossbarTitle: '&fВы в режиме невидимости'
+  version:
+    help:
+      info: '&aВерсия плагина'
+      args: ''
+    info:
+      cmiVersion: §a§lLIGHT§f§LCUBE &7» &4StrikeElements &7- &fтекущая версия &dv2.4
+      cmiVersionNew: ''
+      dbType: ' &7[db]'
+      newServer: '&eServer: &6[version]'
+      Economy: '&eCMI economy: &6[state] '
+      Chat: '&eCMI Chat: &6[state] '
+      CMIB: '&7CMIB '
+      newVault: '&eVault: &6[version] '
+      Modules: '&eModules -> &a[enabled] enabled &7[disabled] disabled&e: &c[list]'
+      Bungee: ''
+  viewrange:
+    help:
+      info: '&aИзменяет дальность прорисовки'
+      args: '[range]'
+    info:
+      changed: §a§lLIGHT§f§LCUBE &7» &fРадиус &7прорисовки&f изменен на &a[range]
+      NoProtocolLib: §a§lLIGHT§f§LCUBE &7» &cЭта функция требует наличие ProtocolLib!
+      NoMore: §a§lLIGHT§f§LCUBE &7» &cРадиус обзора не может быть больше 32!
+  voteedit:
+    help:
+      info: '&aУправление голосами'
+      args: <Игрок> [add/set/take/clear] [amount] (-s)
+      explanation:
+      - 'Например:'
+      - /voteedit Zrips
+      - /voteedit add 10
+      - /voteedit take 10
+      - /voteedit Zrips clear
+      - /voteedit Zrips add 10
+    info:
+      currentVotes: §a§lLIGHT§f§LCUBE &7» &4[playerDisplayName] &fимеет &c[votes]
+        &fголосов.
+      selfFeedback: '§a§lLIGHT§f§LCUBE &7» &fКол-во репутация &4[playerDisplayName]&7:
+        &c[votes] &8(&4[offon]&8)&f.'
+      targetFeedback: §a§lLIGHT§f§LCUBE &7» &fКол-во вашей &dрепутации&f изменено
+        на &c[votes]&f игроком &4[senderDisplayName]&f.
+  votes:
+    help:
+      info: '&aПроверить количество голосов'
+      args: <Игрок>
+    info:
+      currentVoteSelf: §a§lLIGHT§f§LCUBE &7» &fВы сделали &c[votes] &fрепутации.
+      currentVotes: §a§lLIGHT§f§LCUBE &7» &4[playerDisplayName] &fимеет &c[votes]
+        &fрепутации.
+      voteCooldown: §a§lLIGHT§f§LCUBE &7» &cВам нужно подождать ещё [time], чтобы
+        проголосовать снова.
+      voteLimit: §a§lLIGHT§f§LCUBE &7» &cВы достигли дневного лимита на голоса. Подождите
+        ещё [time], чтобы голосовать снова
+  votetop:
+    help:
+      info: '&aТоп по голосам'
+      args: <Игрок>
+    info:
+      topLine: '&4----- Топ по голосам &4-----'
+      list: '&4[place]. &6[playerDisplayName]: &4[votes]'
+      ownLine: '&2[place]. &2[playerDisplayName]: &2[votes]'
+  walkspeed:
+    help:
+      info: '&aУстановить скорость передвижения от 0 до 10'
+      args: <Игрок> [amount]
+    info:
+      feedback: '&4Вы установили скорость передвижения на &4[amount]&4 для &4[playerName]&4
+        (&4[offon]&4).'
+      targetfeedback: '&4Ваша скорость передвижения изменена на &4[amount]&4, это
+        сделал &4[senderDisplayName]&4.'
+      max: '&4Максимальная скорость передвижения для вас &6[max]&4.'
+  warn:
+    help:
+      info: '&aВыдать предупреждение'
+      args: <Игрок> (category) (reason) (-s)
+    info:
+      noSelfWarning: '&cНельзя выдать предупреждение самому себе.'
+      cantBan: '&cЭтому игроку нельзя выдать предупреждение.'
+      messageToAll: '&cИгроку &6[playerDisplayName] &cбыло выдано предупреждение от
+        игрока &6[senderDisplayName] &cПричина: &6[reason]'
+      banedSilent: '&cИгроку &6[playerDisplayName] &cбыло выдано предупреждение от
+        игрока &6[senderDisplayName] &cПричина: &6[reason]'
+  warnings:
+    help:
+      info: '&aПроверить предупреждения'
+      args: <Игрок>
+    info:
+      totalPoints: '&7---- &4[playerDisplayName] &4всего предупреждений: &6[totalPoints]
+        &7----'
+      noWarnings: '&4У игрока нет предупреждений.'
+      list: '&7[place]. &4[time] &6Выдал [warnedBy] &cза: &7[warnedFor]'
+      hover:
+      - '&7До истечения срока давности: &4[time]'
+      - '&7Очки предупреждений: &4[points]'
+  warp:
+    help:
+      info: '&aТелепортироваться на варп'
+      args: (warpName) <Игрок>
+    info:
+      list: '&fВарпы: &6'
+      click: '&fНажмите чтобы телепортироваться на &a[warp]'
+      teleported: §a§lLIGHT§f§LCUBE &7» &fВы телепортировались на варп &a[warp]&f
+      noWarps: §a§lLIGHT§f§LCUBE &7» &cУ вас нет варпов!
+      autoLoreName: '&f[warpName]'
+      autoLoreFormat:
+      - '&8• &fНаходится в мире &a[worldName]'
+      - '&8• &fКоординаты: &a[x], [y], [z]'
+      - ''
+      - '&8• &fСоздатель варпа: &a[creator]'
+      - ''
+      - '&a➥ Нажмите, для телепортации'
+      creator: '&fСоздатель варпа: &a[creator]'
+      noWarpByName: §a§lLIGHT§f§LCUBE &7» &cДанный варп не найден.
+      noAccess: §a§lLIGHT§f§LCUBE &7» &cУ вас нет доступа к этому варпу.
+      guiTitle: '&aВарпы'
+      pageTitles:
+      - '         &0&lВарпы сервера'
+      - '         &0&lВарпы сервера'
+      - '         &0&lВарпы сервера'
+  warpgroups:
+    help:
+      info: '&eLists warp groups'
+      args: ''
+    info:
+      list: '&e[number]. &7[group] &6(&e[amount]&6)'
+  weather:
+    help:
+      info: '&aКонтроль погоды на сервере'
+      args: (sun/rain/storm) (lock/duration) (worldName/all)
+      explanation:
+      - 'Пример:'
+      - /sun
+      - /rain
+      - /storm
+      - /sun lock
+      - /sun 120
+      - /sun STM-Vanilla
+    info:
+      setTo: '&a&lL&F&LC&8&L | &fПогода в мире &a[world] &fизменена на &a[weather]&f'
+      currentState: |
+        &f                  &f
+        &a&l╔
+        &a&l║ &fПогода изменена на &a[weather]
+        &a&l║ &fВремя действия&7: &a[time]
+        &a&l╚
+      sunny: Солнечную
+      rainy: Дождливую
+      thundering: Грозную
+  whowas:
+    help:
+      info: '&aПоказывает старые имена игрока'
+      args: <Игрок>
+    info:
+      list: ' &4[place]. &6[name] - &4[date]'
+      info: ' &e[playerName] &6[uuid]'
+      original: '&4Настоящее имя'
+  workbench:
+    help:
+      info: '&aОткрыть верстак'
+      args: <Игрок>
+    info:
+      feedback: §a§lLIGHT§f§LCUBE &7» &fВы открыли &aвиртуальный верстак&f.
+      targetfeedback: '&a[senderName]&f открыл для вас верстак.'
+  world:
+    help:
+      info: '&aТелепортация в какой-либо мир'
+      args: (normal/nether/end/1/2/3...) <Игрок> (-s)
+      explanation:
+      - Необходимо cmi.command.world.[worldName] , кроме стандартного права
+    info:
+      here: '&4Вы уже находитесь в этом мире.'
+  worth:
+    help:
+      info: '&aПроверить ценность предмета'
+      args: (all/blocks/hand)
+    info:
+      worthless: '&4Не стоит ничего.'
+      basePrice: '&6[itemName]&4(&7[amount]&4) -> &f[price]'
+      fullPrice: '&7[price]'
+      total: '&4Итоговая цена: &7[total]'
+  worthlist:
+    help:
+      info: '&eCheck list of items with set sell prices'
+      args: (playerName)
+    info:
+      type: '&7[type]'
+      worth: '&7Worth: &e[price]'

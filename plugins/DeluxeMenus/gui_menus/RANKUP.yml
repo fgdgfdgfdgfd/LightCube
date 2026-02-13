@@ -1,0 +1,859 @@
+menu_title: '§8§nЗвания'
+open_command: 
+- rankup
+- rank
+- ranks
+- profile
+- rang
+- rangs
+open_commands:
+  - '[sound] BLOCK_NOTE_BELL'
+size: 54
+items:
+  'krit1':
+    material: paper
+    slots:
+    - 18
+    - 26
+    display_name: '§c§lВАШИ КРИТЕРИИ'
+    lore:
+    - '' 
+    - ' §a▸ §fЗвание: &7%javascript_rankup%'
+    - ''
+    - ' §a▸ §fУбийств: §c%statistic_player_kills%'
+    - ' §a▸ §fУбийств мобов: §a%statistic_mob_kills%'
+    - ' §a▸ §fПрыжков: §a%statistic_jump%'
+    - ''
+    left_click_commands:
+    - ''
+    right_click_commands:
+    - ''
+  'rankup1_yes':
+    material: basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYTY0MDdhMmRkMTM5YTU0NmRlNTYyNTFmYjY4NzIyYWVjYzAxZTk2YmNiNzJjMDNjZmUyMmRhYzM0NDFjYzQ1YyJ9fX0=
+    slot: 12
+    priority: 2
+    display_name: '§c§lЗВАНИЕ #1'
+    lore:
+    - ' §a▸ §fНазвание: §8[Ефрейтор]'
+    - ''
+    - ' §a▸ §fДля звания нужно:'
+    - ' §a▸ §fУбийств: §c10'
+    - ' §a▸ §fУбийств мобов: §a15'
+    - ' §a▸ §fПрыжков: §a1000'
+    - ''
+    - ' §a▸ §fНаграда:'
+    - ' §a▸ §aλ30 лайтов'
+    - ' §a▸ §a$1.200 долларов'
+    
+    - ''
+    - '§a➥ &fНажмите, чтобы прокачать'
+    left_click_requirement:
+      requirements:
+        onecheck:
+          type: '>='
+          input: '%statistic_player_kills%'
+          output: 10 
+        twocheck:
+          type: '>='
+          input: '%statistic_mob_kills%'
+          output: 15 
+        threecheck:
+          type: '>='
+          input: '%statistic_jump%'
+          output: 1000 
+      deny_commands:
+      - '[close]'
+      - '[message] §A§LL§F§LC§7§l: §fВы не выполнили условия!'
+    left_click_commands:
+    - '[console] p give %player_name% 30'
+    - '[console] money give %player_name% 1200'
+    - '[console] lp user %player_name% permission set rankup1 false'
+    - '[console] lp user %player_name% permission set rankup2 true'
+    - '[console] lp user %player_name% permission set rank2.success true'
+    - '[close]'
+    right_click_commands:
+    - ''
+  'rankup1_no':
+    material: basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYTY0MDdhMmRkMTM5YTU0NmRlNTYyNTFmYjY4NzIyYWVjYzAxZTk2YmNiNzJjMDNjZmUyMmRhYzM0NDFjYzQ1YyJ9fX0=
+    slot: 12
+    priority: 1
+    display_name: '§c[Звание уже получено] §a➟ §8[Ефрейтор]'
+    view_requirement:
+      requirements:
+        permission:
+          type: has permission
+          permission: rank2.success    
+    left_click_commands:
+    - ''
+    right_click_commands:
+    - ''
+    
+    #
+    #
+    #
+    #
+    #
+  'rankup2_barrier':
+    slot: 13
+    material: basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvN2QyMmFkNGEyMTY1YTlhMDI5ZjI5NTYwMDhlMGVmMjQ2NmYyNDMwNzdhNzgxZTY3MGUzNmFjOWY0OGRjNmU3NiJ9fX0=
+    priority: 3
+    display_name: '§c§lЗВАНИЕ #2'
+    lore:
+    - ' §a▸ §fНазвание: §3[Мл.Сержант]'
+    - ''
+    - ' §a▸ §fРазблокируйте прошлое звание, для того,'
+    - ' §a▸ §fЧтобы начать прохождения данного звания'
+    - ''
+    left_click_commands:
+    - ''
+    right_click_commands:
+    - ''
+  'rankup2_yes':
+    material: basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvN2QyMmFkNGEyMTY1YTlhMDI5ZjI5NTYwMDhlMGVmMjQ2NmYyNDMwNzdhNzgxZTY3MGUzNmFjOWY0OGRjNmU3NiJ9fX0=
+    slot: 13
+    priority: 2
+    display_name: '§c§lЗВАНИЕ #2'
+    lore:
+    - ' §a▸ §fНазвание: §3[Мл.Сержант]'
+    - ''
+    - ' §a▸ §7Условия:'
+    - ' §a▸ §fУбийств: §c20'
+    - ' §a▸ §fУбийств мобов: §a35'
+    - ' §a▸ §fПрыжков: §a5000'
+    - ''
+    - ' §a▸ §fНаграда:'
+    - ' §a▸ §aλ50 лайтов'
+    - ' §a▸ §a$3.500 долларов'
+    - ''
+    - '§a➥ &fНажмите, чтобы прокачать'
+    left_click_requirement:
+      requirements:
+        onecheck:
+          type: '>='
+          input: '%statistic_player_kills%'
+          output: 20 
+        twocheck:
+          type: '>='
+          input: '%statistic_mob_kills%'
+          output: 35 
+        threecheck:
+          type: '>='
+          input: '%statistic_jump%'
+          output: 5000 
+      deny_commands:
+      - '[close]'
+      - '[message] §A§LL§F§LC§7§l: §fВы не выполнили условия!'
+    view_requirement:
+      requirements:
+        permission:
+          type: has permission
+          permission: rankup2   
+    left_click_commands:
+    - '[console] p give %player_name% 50'
+    - '[console] money give %player_name% 3500'
+    - '[console] lp user %player_name% permission set rankup2 false'
+    - '[console] lp user %player_name% permission set rankup3 true'
+    - '[console] lp user %player_name% permission set rank3.success true'
+    - '[close]'
+    right_click_commands:
+    - ''
+  'rankup2_no':
+    material: basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvN2QyMmFkNGEyMTY1YTlhMDI5ZjI5NTYwMDhlMGVmMjQ2NmYyNDMwNzdhNzgxZTY3MGUzNmFjOWY0OGRjNmU3NiJ9fX0=
+    slot: 13
+    priority: 1
+    display_name: '§c[Звание уже получено] §a➟ §3[Мл.Сержант]'
+    view_requirement:
+      requirements:
+        permission:
+          type: has permission
+          permission: rank3.success   
+    left_click_commands:
+    - ''
+    right_click_commands:
+    - ''
+    
+    #
+    #
+    #
+    #
+    #
+    
+  'rankup3_barrier':
+    slot: 14
+    material: basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZWJiYTczM2M5YmU5MmJlYmVmNTBhM2FkZDhiMmE0OTc5MTdkMTliM2MyYWVlZGYzNmEzNDNkMDNjYTE2M2M2YyJ9fX0=
+    priority: 3
+    display_name: '§c§lЗВАНИЕ #3'
+    lore: 
+    - ' §a▸ §fНазвание: §e[Сержант]'
+    - ''
+    - ' §a▸ §fРазблокируйте прошлое звание, для того,'
+    - ' §a▸ §fЧтобы начать прохождения данного звания'
+    - ''
+    left_click_commands:
+    - ''
+    right_click_commands:
+    - ''
+  'rankup3_yes':
+    material: basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZWJiYTczM2M5YmU5MmJlYmVmNTBhM2FkZDhiMmE0OTc5MTdkMTliM2MyYWVlZGYzNmEzNDNkMDNjYTE2M2M2YyJ9fX0=
+    slot: 14
+    priority: 2
+    display_name: '§c§lЗВАНИЕ #3'
+    lore:
+    - ' §a▸ §fНазвание: §e[Сержант]'
+    - ''
+    - ' §a▸ §7Условия:'
+    - ' §a▸ §fУбийств: §c45'
+    - ' §a▸ §fУбийств мобов: §a100'
+    - ' §a▸ §fПрыжков: §a35000'
+    - ''
+    - ' §a▸ §fНаграда:'
+    - ' §a▸ λ100 лайтов'
+    - ' §a▸ $8.000 долларов'
+    - ''
+    - '§a➥ &fНажмите, чтобы прокачать'
+    left_click_requirement:
+      requirements:
+        onecheck:
+          type: '>='
+          input: '%statistic_player_kills%'
+          output: 45 
+        twocheck:
+          type: '>='
+          input: '%statistic_mob_kills%'
+          output: 100 
+        threecheck:
+          type: '>='
+          input: '%statistic_jump%'
+          output: 35000 
+      deny_commands:
+      - '[close]'
+      - '[message] §A§LL§F§LC§7§l: §fВы не выполнили условия!'
+    view_requirement:
+      requirements:
+        permission:
+          type: has permission
+          permission: rankup3   
+    left_click_commands:
+    - '[console] p give %player_name% 100'
+    - '[console] money give %player_name% 8000'
+    - '[console] lp user %player_name% permission set rankup3 false'
+    - '[console] lp user %player_name% permission set rankup4 true'
+    - '[console] lp user %player_name% permission set rank4.success true'
+    - '[close]'
+    right_click_commands:
+    - ''
+  'rankup3_no':
+    material: basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZWJiYTczM2M5YmU5MmJlYmVmNTBhM2FkZDhiMmE0OTc5MTdkMTliM2MyYWVlZGYzNmEzNDNkMDNjYTE2M2M2YyJ9fX0=
+    slot: 14
+    priority: 1
+    display_name: '§c[Звание уже получено] §a➟ §e[Сержант]'
+    view_requirement:
+      requirements:
+        permission:
+          type: has permission
+          permission: rank4.success   
+    left_click_commands:
+    - ''
+    right_click_commands:
+    - ''
+    
+    #
+    #
+    #
+    #
+    #
+
+
+  'rankup4_barrier':
+    slot: 20
+    material: basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZWYwZDg5ZjhkYTI3NjFkOWFhYWYzZGJlNzBmZWEyYWIxZWJkZGEzODY2MThkNTU5OGVkYTFiZmQ5NjQ4MTUwNSJ9fX0=
+    priority: 3
+    display_name: '§c§lЗВАНИЕ #4'
+    lore:
+    - ' §a▸ §fНазвание: §6[Ст.Сержант]'
+    - ''
+    - ' §a▸ §fРазблокируйте прошлое звание, для того,'
+    - ' §a▸ §fЧтобы начать прохождения данного звания'
+    - ''
+    left_click_commands:
+    - ''
+    right_click_commands:
+    - ''
+  'rankup4_yes':
+    material: basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZWYwZDg5ZjhkYTI3NjFkOWFhYWYzZGJlNzBmZWEyYWIxZWJkZGEzODY2MThkNTU5OGVkYTFiZmQ5NjQ4MTUwNSJ9fX0=
+    slot: 20
+    priority: 2
+    display_name: '§c§lЗВАНИЕ #4'
+    lore:
+    - ' §a▸ §fНазвание: §6[Ст.Сержант]'
+    - ''
+    - ' §a▸ §7Условия:'
+    - ' §a▸ §fУбийств: §c100'
+    - ' §a▸ §fУбийств мобов: §a500'
+    - ' §a▸ §fПрыжков: §a50000'
+    - ''
+    - ' §a▸ §fНаграда:'
+    - ' §a▸ λ150 лайтов'
+    - ' §a▸ $15.000 долларов'
+    - ''
+    - '§a➥ &fНажмите, чтобы прокачать'
+    left_click_requirement:
+      requirements:
+        onecheck:
+          type: '>='
+          input: '%statistic_player_kills%'
+          output: 100 
+        twocheck:
+          type: '>='
+          input: '%statistic_mob_kills%'
+          output: 500 
+        threecheck:
+          type: '>='
+          input: '%statistic_jump%'
+          output: 50000 
+      deny_commands:
+      - '[close]'
+      - '[message] §A§LL§F§LC§7§l: §fВы не выполнили условия!'
+    view_requirement:
+      requirements:
+        permission:
+          type: has permission
+          permission: rankup4   
+    left_click_commands:
+    - '[console] p give %player_name% 150'
+    - '[console] money give %player_name% 15000'
+    - '[console] lp user %player_name% permission set rankup4 false'
+    - '[console] lp user %player_name% permission set rankup5 true'
+    - '[console] lp user %player_name% permission set rank5.success true'
+    - '[close]'
+    right_click_commands:
+    - ''
+  'rankup4_no':
+    material: basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZWYwZDg5ZjhkYTI3NjFkOWFhYWYzZGJlNzBmZWEyYWIxZWJkZGEzODY2MThkNTU5OGVkYTFiZmQ5NjQ4MTUwNSJ9fX0=
+    slot: 20
+    priority: 1
+    display_name: '§c[Звание уже получено] §a➟ §6[Ст.Сержант]'
+    view_requirement:
+      requirements:
+        permission:
+          type: has permission
+          permission: rank5.success   
+    left_click_commands:
+    - ''
+    right_click_commands:
+    - ''
+    
+    #
+    #
+    #
+    #
+    #
+
+
+  'rankup5_barrier':
+    slot: 21
+    material: basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMmZjNGE3NTQyYjc1NDQyMGIxYjE5ZjlhMjhlYTAwMDQwNTU1YTllODc2MDUyYjk3ZjY1ODQwMzA4YTkzMzQ4ZCJ9fX0=
+    priority: 3
+    display_name: '§c§lЗВАНИЕ #5'
+    lore:
+    - ' §a▸ §fНазвание: §5[Старшина]'
+    - ''
+    - ' §a▸ §fРазблокируйте прошлое звание, для того,'
+    - ' §a▸ §fЧтобы начать прохождения данного звания'
+    - ''
+    left_click_commands:
+    - ''
+    right_click_commands:
+    - ''
+  'rankup5_yes':
+    material: basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMmZjNGE3NTQyYjc1NDQyMGIxYjE5ZjlhMjhlYTAwMDQwNTU1YTllODc2MDUyYjk3ZjY1ODQwMzA4YTkzMzQ4ZCJ9fX0=
+    slot: 21
+    priority: 2
+    display_name: '§c§lЗВАНИЕ #5'
+    lore:
+    - ' §a▸ §fНазвание: §5[Старшина]'
+    - ''
+    - ' §a▸ §7Условия:'
+    - ' §a▸ §fУбийств: §c250'
+    - ' §a▸ §fУбийств мобов: §a1000'
+    - ' §a▸ §fПрыжков: §a100000'
+    - ''
+    - ' §a▸ §fНаграда:'
+    - ' §a▸ λ200 лайтов'
+    - ' §a▸ $20.000 долларов'
+    - ''
+    - '§a➥ &fНажмите, чтобы прокачать'
+    left_click_requirement:
+      requirements:
+        onecheck:
+          type: '>='
+          input: '%statistic_player_kills%'
+          output: 250 
+        twocheck:
+          type: '>='
+          input: '%statistic_mob_kills%'
+          output: 1000 
+        threecheck:
+          type: '>='
+          input: '%statistic_jump%'
+          output: 100000 
+      deny_commands:
+      - '[close]'
+      - '[message] §A§LL§F§LC§7§l: §fВы не выполнили условия!'
+    view_requirement:
+      requirements:
+        permission:
+          type: has permission
+          permission: rankup5   
+    left_click_commands:
+    - '[console] p give %player_name% 200'
+    - '[console] money give %player_name% 20000'
+    - '[console] lp user %player_name% permission set rankup5 false'
+    - '[console] lp user %player_name% permission set rankup6 true'
+    - '[console] lp user %player_name% permission set rank6.success true'
+    - '[close]'
+    right_click_commands:
+    - ''
+  'rankup5_no':
+    material: basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMmZjNGE3NTQyYjc1NDQyMGIxYjE5ZjlhMjhlYTAwMDQwNTU1YTllODc2MDUyYjk3ZjY1ODQwMzA4YTkzMzQ4ZCJ9fX0=
+    slot: 21
+    priority: 1
+    display_name: '§c[Звание уже получено] §a➟ §5[Старшина]'
+    view_requirement:
+      requirements:
+        permission:
+          type: has permission
+          permission: rank6.success   
+    left_click_commands:
+    - ''
+    right_click_commands:
+    - ''
+    
+    #
+    #
+    #
+    #
+    #
+
+  'rankup6_barrier':
+    slot: 22
+    material: basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvM2QyODAwODZkMDlkZDRkZjY4M2NlMzU1ZDIwZTczZGFmMzQ2ZTMzOWYzNzQxMjE2MjkxNmMxZjM0OGY0Zjk4MCJ9fX0=
+    priority: 3
+    display_name: '§c§lЗВАНИЕ #6'
+    lore:
+    - ' §a▸ §fНазвание: §b[Прапорщик]'
+    - ''
+    - ' §a▸ §fРазблокируйте прошлое звание, для того,'
+    - ' §a▸ §fЧтобы начать прохождения данного звания'
+    - ''
+    left_click_commands:
+    - ''
+    right_click_commands:
+    - ''
+  'rankup6_yes':
+    material: basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvM2QyODAwODZkMDlkZDRkZjY4M2NlMzU1ZDIwZTczZGFmMzQ2ZTMzOWYzNzQxMjE2MjkxNmMxZjM0OGY0Zjk4MCJ9fX0=
+    slot: 22
+    priority: 2
+    display_name: '§c§lЗВАНИЕ #6'
+    lore:
+    - ' §a▸ §fНазвание: §b[Прапорщик]'
+    - ''
+    - ' §a▸ §7Условия:'
+    - ' §a▸ §fУбийств: §c550'
+    - ' §a▸ §fУбийств мобов: §a2000'
+    - ' §a▸ §fПрыжков: §a200000'
+    - ''
+    - ' §a▸ §fНаграда:'
+    - ' §a▸ λ320 лайтов'
+    - ' §a▸ $35.000 долларов'
+    - ''
+    - '§a➥ &fНажмите, чтобы прокачать'
+    left_click_requirement:
+      requirements:
+        onecheck:
+          type: '>='
+          input: '%statistic_player_kills%'
+          output: 550 
+        twocheck:
+          type: '>='
+          input: '%statistic_mob_kills%'
+          output: 2000 
+        threecheck:
+          type: '>='
+          input: '%statistic_jump%'
+          output: 200000 
+      deny_commands:
+      - '[close]'
+      - '[message] §A§LL§F§LC§7§l: §fВы не выполнили условия!'
+    view_requirement:
+      requirements:
+        permission:
+          type: has permission
+          permission: rankup6   
+    left_click_commands:
+    - '[console] p give %player_name% 320'
+    - '[console] money give %player_name% 35000'
+    - '[console] lp user %player_name% permission set rankup6 false'
+    - '[console] lp user %player_name% permission set rankup7 true'
+    - '[console] lp user %player_name% permission set rank7.success true'
+    - '[close]'
+    right_click_commands:
+    - ''
+  'rankup6_no':
+    material: basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvM2QyODAwODZkMDlkZDRkZjY4M2NlMzU1ZDIwZTczZGFmMzQ2ZTMzOWYzNzQxMjE2MjkxNmMxZjM0OGY0Zjk4MCJ9fX0=
+    slot: 22
+    priority: 1
+    display_name: '§c[Звание уже получено] §a➟ §b[Прапорщик]'
+    view_requirement:
+      requirements:
+        permission:
+          type: has permission
+          permission: rank7.success   
+    left_click_commands:
+    - ''
+    right_click_commands:
+    - ''
+    
+    #
+    #
+    #
+    #
+    #
+
+  'rankup7_barrier':
+    slot: 23
+    material: basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZTNjYWQ2MGZlODBjYWVjMWE1NmNmMzgwODQ5ZTU4NmE2ZWJjYzUxMmRjMWRhMGU3Y2YxODBhYzA3ODQyMWQyMiJ9fX0=
+    priority: 3
+    display_name: '§c§lЗВАНИЕ #7'
+    lore:
+    - ' §a▸ §fНазвание: §a[Ст.Прапорщик]'
+    - ''
+    - ' §a▸ §fРазблокируйте прошлое звание, для того,'
+    - ' §a▸ §fЧтобы начать прохождения данного звания'
+    - ''
+    left_click_commands:
+    - ''
+    right_click_commands:
+    - ''
+  'rankup7_yes':
+    material: basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZTNjYWQ2MGZlODBjYWVjMWE1NmNmMzgwODQ5ZTU4NmE2ZWJjYzUxMmRjMWRhMGU3Y2YxODBhYzA3ODQyMWQyMiJ9fX0=
+    slot: 23
+    priority: 2
+    display_name: '§c§lЗВАНИЕ #7'
+    lore:
+    - ' §a▸ §fНазвание: §a[Ст.Прапорщик]'
+    - ''
+    - ' §a▸ §7Условия:'
+    - ' §a▸ §fУбийств: §c700'
+    - ' §a▸ §fУбийств мобов: §a4000'
+    - ' §a▸ §fПрыжков: §a500000'
+    - ''
+    - ' §a▸ §fНаграда:'
+    - ' §a▸ λ400 лайтов'
+    - ' §a▸ $50.000 долларов'
+    - ''
+    - '§a➥ &fНажмите, чтобы прокачать'
+    left_click_requirement:
+      requirements:
+        onecheck:
+          type: '>='
+          input: '%statistic_player_kills%'
+          output: 700 
+        twocheck:
+          type: '>='
+          input: '%statistic_mob_kills%'
+          output: 4000 
+        threecheck:
+          type: '>='
+          input: '%statistic_jump%'
+          output: 500000
+      deny_commands:
+      - '[close]'
+      - '[message] §A§LL§F§LC§7§l: §fВы не выполнили условия!'
+    view_requirement:
+      requirements:
+        permission:
+          type: has permission
+          permission: rankup7   
+    left_click_commands:
+    - '[console] p give %player_name% 400'
+    - '[console] money give %player_name% 50000'
+    - '[console] lp user %player_name% permission set rankup7 false'
+    - '[console] lp user %player_name% permission set rankup8 true'
+    - '[console] lp user %player_name% permission set rank8.success true'
+    - '[close]'
+    right_click_commands:
+    - ''
+  'rankup7_no':
+    material: basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZTNjYWQ2MGZlODBjYWVjMWE1NmNmMzgwODQ5ZTU4NmE2ZWJjYzUxMmRjMWRhMGU3Y2YxODBhYzA3ODQyMWQyMiJ9fX0=
+    slot: 23
+    priority: 1
+    display_name: '§c[Звание уже получено] §a➟ §a[Ст.Прапорщик]'
+    view_requirement:
+      requirements:
+        permission:
+          type: has permission
+          permission: rank8.success   
+    left_click_commands:
+    - ''
+    right_click_commands:
+    - ''
+    
+    #
+    #
+    #
+    #
+    #
+
+
+  'rankup8_barrier':
+    slot: 24
+    material: basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNDVjOGVkNDE3YmNkYjJiNjY1Y2NiZGJlMjlhY2JlNmEwNmY2Y2I3OWQ2Y2VmYzkwNzU0NjQ0ZGRkN2YxYzJhMyJ9fX0=
+    priority: 3
+    display_name: '§c§lЗВАНИЕ #8'
+    lore:
+    - ' §a▸ §fНазвание: §1[Мл.Лейтенант]'
+    - ''
+    - ' §a▸ §fРазблокируйте прошлое звание, для того,'
+    - ' §a▸ §fЧтобы начать прохождения данного звания'
+    - ''
+    left_click_commands:
+    - ''
+    right_click_commands:
+    - ''
+  'rankup8_yes':
+    material: basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNDVjOGVkNDE3YmNkYjJiNjY1Y2NiZGJlMjlhY2JlNmEwNmY2Y2I3OWQ2Y2VmYzkwNzU0NjQ0ZGRkN2YxYzJhMyJ9fX0=
+    slot: 24
+    priority: 2
+    display_name: '§c§lЗВАНИЕ #8'
+    lore:
+    - ' §a▸ §fНазвание: §1[Мл.Лейтенант]'
+    - ''
+    - ' §a▸ §7Условия:'
+    - ' §a▸ §fУбийств: §c1000'
+    - ' §a▸ §fУбийств мобов: §a5000'
+    - ' §a▸ §fПрыжков: §a1000000'
+    - ''
+    - ' §a▸ §fНаграда:'
+    - ' §a▸ λ600 лайтов'
+    - ' §a▸ $80.000 долларов'
+    - ''
+    - '§a➥ &fНажмите, чтобы прокачать'
+    left_click_requirement:
+      requirements:
+        onecheck:
+          type: '>='
+          input: '%statistic_player_kills%'
+          output: 1500 
+        twocheck:
+          type: '>='
+          input: '%statistic_mob_kills%'
+          output: 5000
+        threecheck:
+          type: '>='
+          input: '%statistic_jump%'
+          output: 5000000 
+      deny_commands:
+      - '[close]'
+      - '[message] §A§LL§F§LC§7§l: §fВы не выполнили условия!'
+    view_requirement:
+      requirements:
+        permission:
+          type: has permission
+          permission: rankup8   
+    left_click_commands:
+    - '[console] p give %player_name% 600'
+    - '[console] money give %player_name% 80000'
+    - '[console] lp user %player_name% permission set rankup8 false'
+    - '[console] lp user %player_name% permission set rank9.success true'
+    - '[close]'
+    right_click_commands:
+    - ''
+  'rankup8_no':
+    material: basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNDVjOGVkNDE3YmNkYjJiNjY1Y2NiZGJlMjlhY2JlNmEwNmY2Y2I3OWQ2Y2VmYzkwNzU0NjQ0ZGRkN2YxYzJhMyJ9fX0=
+    slot: 24
+    priority: 1
+    display_name: '§c[Звание уже получено] §a➟ §1[Мл.Лейтенант]'
+    view_requirement:
+      requirements:
+        permission:
+          type: has permission
+          permission: rank9.success   
+    left_click_commands:
+    - ''
+    right_click_commands:
+    - ''
+    
+    #
+    #
+    #
+    #
+    #
+
+
+
+
+
+
+
+    
+  'rankup9_barrier':
+    slot: 31
+    material: basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMTFkZmQ1NjIzM2U5OWQ2MzAyZDU4YjU3ZWZlMzRkYWU1NzEwY2EyMzQ3NzA2ZGI4YmM4ZDI1YjdlM2RhZjQ2MiJ9fX0=
+    priority: 3
+    display_name: '§c§lЗВАНИЕ #9'
+    lore:
+    - ' §a▸ §fНазвание: §4[Лейтенант]'
+    - ''
+    - ' §a▸ §fРазблокируйте прошлое звание, для того,'
+    - ' §a▸ §fЧтобы начать прохождения данного звания'
+    - ''
+    left_click_commands:
+    - ''
+    right_click_commands:
+    - ''
+  'rankup9_yes':
+    material: basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMTFkZmQ1NjIzM2U5OWQ2MzAyZDU4YjU3ZWZlMzRkYWU1NzEwY2EyMzQ3NzA2ZGI4YmM4ZDI1YjdlM2RhZjQ2MiJ9fX0=
+    slot: 31
+    priority: 2
+    display_name: '§c§lЗВАНИЕ #9'
+    lore:
+    - ' §a▸ §fНазвание: §4[Лейтенант]'
+    - ''
+    - ' §a▸ §7Условия:'
+    - ' §a▸ §fУбийств: §c1500'
+    - ' §a▸ §fУбийств мобов: §a10000'
+    - ' §a▸ §fПрыжков: §a2000000'
+    - ''
+    - ' §a▸ §fНаграда:'
+    - ' §a▸ λ860 лайтов'
+    - ' §a▸ $120.000 долларов'
+    - ''
+    - '§a➥ &fНажмите, чтобы прокачать'
+    left_click_requirement:
+      requirements:
+        onecheck:
+          type: '>='
+          input: '%statistic_player_kills%'
+          output: 1500 
+        twocheck:
+          type: '>='
+          input: '%statistic_mob_kills%'
+          output: 10000
+        threecheck:
+          type: '>='
+          input: '%statistic_jump%'
+          output: 5000000 
+      deny_commands:
+      - '[close]'
+      - '[message] §A§LL§F§LC§7§l: §fВы не выполнили условия!'
+    view_requirement:
+      requirements:
+        permission:
+          type: has permission
+          permission: rankup9   
+    left_click_commands:
+    - '[console] p give %player_name% 860'
+    - '[console] money give %player_name% 120000'
+    - '[console] lp user %player_name% permission set rankup9 false'
+    - '[console] lp user %player_name% permission set rank10.success true'
+    - '[close]'
+    right_click_commands:
+    - ''
+  'rankup9_no':
+    material: basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMTFkZmQ1NjIzM2U5OWQ2MzAyZDU4YjU3ZWZlMzRkYWU1NzEwY2EyMzQ3NzA2ZGI4YmM4ZDI1YjdlM2RhZjQ2MiJ9fX0=
+    slot: 31
+    priority: 1
+    display_name: '§c[Звание уже получено] §a➟ §4[Лейтенант]'
+    view_requirement:
+      requirements:
+        permission:
+          type: has permission
+          permission: rank10.success   
+    left_click_commands:
+    - ''
+    right_click_commands:
+    - ''
+    
+  '1slot':
+    material: basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvOWM5NmJlNzg4NmViN2RmNzU1MjVhMzYzZTVmNTQ5NjI2YzIxMzg4ZjBmZGE5ODhhNmU4YmY0ODdhNTMifX19
+    slot: 49
+    display_name: '§c§lМАГАЗИН'
+    lore:
+    - ""
+    - " §a▸ §fУникальные &aдонат ресурсы &fкоторые"
+    - " §a▸ §fТочно &aпомогут тебе&f в пвп и пве"
+    - ""
+    - "§a➥ §fНажмите, чтобы открыть"
+    left_click_commands:
+    - '[console] animatedmenu open shop %player_name%'
+    right_click_commands:
+    - '[console] animatedmenu open shop %player_name%'
+  '2slot':
+    material: name_tag
+    slot: 50
+    display_name: '§c§lТИТУЛЫ'
+    lore:
+    - ""
+    - " §a▸ §fВыделяйтесь и станьте &aуникальным"
+    - " §a▸ §fС помощью &aтитулов&f в чате и табе"
+    - ""
+    - "§a➥ §fНажмите, чтобы открыть"
+    left_click_commands:
+    - '[console] animatedmenu open titles %player_name%'
+    right_click_commands:
+    - '[console] animatedmenu open titles %player_name%'    
+  '3slot':
+    material: diamond
+    slot: 48
+    display_name: '§c§lДОНАТ'
+    lore:
+    - ""
+    - " §a▸ §fУникальные &aдонат привилегии"
+    - " §a▸ §fА также &aкейсы&f и &aлайты&f вы сможете"
+    - " §a▸ §fНайти только в этом меню"
+    - ""
+    - "§a➥ §fНажмите, чтобы открыть"
+    left_click_commands:
+    - '[console] animatedmenu open donate %player_name%'  
+    right_click_commands:
+    - '[console] animatedmenu open donate %player_name%'  
+  'glass':
+    material: stained_glass_pane
+    display_name: '§9'
+    data: 5
+    slots:
+    - 0
+    - 1
+    - 2
+    - 3
+    - 4
+    - 5
+    - 6
+    - 7
+    - 8
+    - 9
+    - 17
+    - 27
+    - 35
+    - 36
+    - 44
+    - 45
+    - 46
+    - 47
+    - 51
+    - 52
+    - 53
+  'glass2':
+    material: stained_glass_pane
+    display_name: '§9'
+    lore:
+    data: 5
+    slots:
+    - 37
+    - 38
+    - 39
+    - 40
+    - 41
+    - 42
+    - 43

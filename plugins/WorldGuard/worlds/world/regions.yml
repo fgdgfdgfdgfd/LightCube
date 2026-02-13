@@ -1,0 +1,30 @@
+#
+# Файл регионов WorldGuard
+#
+# ПРЕДУПРЕЖДЕНИЕ: ЭТОТ ФАЙЛ АВТОМАТИЧЕСКИ СГЕНЕРИРОВАН. Если изменить этот файл
+# вручную, имейте в виду, ЧТО ОДИН НЕПРАВИЛЬНО ВВЕДЕННЫЙ СИМВОЛ МОЖЕТ ПОВЕРЕДИТЬ ФАЙЛ. Если
+# WorldGuard будет неспособен разобрать файл, ваши регионы НЕ ЗАГРУЗЯТСЯ, и
+# содержимое этого файла будет сброшено. Пожалуйста, используйте валидатор YAML, такой как
+# http://yaml-online-parser.appspot.com (для небольших файлов).
+#
+# НЕ ЗАБУДЬТЕ ПЕРИОДИЧЕСКИ ДЕЛАТЬ РЕЗЕРВНЫЕ КОПИИ.
+#
+regions:
+    49442b21-1ab4-4510-aab9-509ea11bbd6e:
+        min: {x: 1289.0, y: 66.0, z: 1204.0}
+        max: {x: 1300.0, y: 80.0, z: 1215.0}
+        members: {}
+        flags: {other-explosion: deny, creeper-explosion: deny, build: deny, use: allow,
+            block-break: deny, chest-access: allow}
+        owners: {}
+        type: cuboid
+        priority: 0
+    94fbc6a5-2f81-4182-9b08-2311f30659c6:
+        min: {x: 1403.0, y: 71.0, z: -1276.0}
+        max: {x: 1414.0, y: 85.0, z: -1265.0}
+        members: {}
+        flags: {other-explosion: deny, creeper-explosion: deny, build: deny, use: allow,
+            block-break: deny, chest-access: allow}
+        owners: {}
+        type: cuboid
+        priority: 0

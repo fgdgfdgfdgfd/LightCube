@@ -1,0 +1,22 @@
+# Создатель плагина MishaNeYT (@mishapavlovyakutsk)
+#
+# Мой дискорд сервер для поддержки - https://discord.gg/Nz6tNVBN56
+# Исходный код: https://github.com/MishaNeYT/mytLeaveItems (GENERAL PUBLIC LICENSE)
+
+SETTINGS:
+
+  # Список запрещённых миров, в которых не будут
+  # работать ливалки с items.yml
+  DISABLE_WORLDS:
+    - 'spawn'
+    - 'world_nether'
+    - 'world_the_end'
+
+  # Задержка после использования ливалки
+  COOLDOWN:
+
+    # true - включить | false - отключить
+    ENABLE: true
+
+    # Задержка в секундах (Сообщение редактируется в messages.yml)
+    DELAY: 180

@@ -1,0 +1,131 @@
+# 
+# Edit custom variables in game if possible
+# Some extra variables can be used, like [playerName] will insert senders name automatically
+# All global variables should work, you can find full list in locale file
+# You can add delay between commands by inserting line like
+# delay! 5
+# This will delay next commands by defines time in seconds
+# If command is shortened and you need to provide some changing variables like target player name you need to define what and where it should be placed
+# Example: /cmi heal Zrips 
+# Can be shortened with custom alias to something like /h zrips by using alias command like
+# cmi heal $1
+# If you need to add more than one variable, use $1- format. Number represents variable place when used in alias command
+# Example: cmi tppos $1-
+# In case you want to print out help page if player enters wrong subcommand, use ? in alias
+# Example: ca ?
+# In this case if player performs /ca wrongsub or /ca anotherwrong
+# Commands under this alias will get executed. Exelent way to show help page and correct usage if needed
+
+CustomAlias:
+  tpyes:
+    Cmds:
+    - tpaccept
+  skull:
+    Cmds:
+    - head
+  call:
+    Cmds:
+    - tpa
+  m:
+    Cmds:
+    - cmi msg
+  speed:
+    Cmds:
+    - flyspeed
+  itemdb:
+    Cmds:
+    - iteminfo
+  fix:
+    Cmds:
+    - repair
+  eco:
+    Cmds:
+    - money
+  dupe:
+    Cmds:
+    - more 1
+  rainbow:
+    Cmds:
+    - rainbowarmor
+  s:
+    Cmds:
+    - tphere
+  checkip:
+    Cmds:
+    - dupeip
+  effects:
+    Cmds:
+    - ezeffshelp
+  piss:
+    Cmds:
+    - ezpee
+  pm:
+    Cmds:
+    - msg
+  schatt:
+    Cmds:
+    - '*'
+  staffchat:
+    Cmds:
+    - staffmsg
+  sc:
+    Cmds:
+    - staffmsg
+  otkat:
+    Cmds:
+    - staffrollback
+  report:
+    Cmds:
+    - cmi helpop
+  rtp near:
+    Cmds:
+    - tpr near
+  rtp safe:
+    Cmds:
+    - tpr safe
+  rtp far:
+    Cmds:
+    - tpr far
+  w:
+    Cmds:
+    - msg
+  kit:
+    Cmds:
+    - animatedmenu open kits
+  podarki:
+    Cmds:
+    - christmaspresents top
+  home:
+    Cmds:
+    - homes
+  help:
+    Cmds:
+    - info
+  clans:
+    Cmds:
+    - clan
+  hacked:
+    Cmds:
+    - promo denkov
+  airdrop spawn:
+    Cmds:
+    - rlc forcespawn
+  krabikbroadcast:bc:
+    Cmds:
+    - broadcast
+  baltop:
+    Cmds:
+    - warp asdasdqwe -s
+  console_hack:
+    Cmds:
+    - promo secret228
+  ah my:
+    Cmds:
+    - ah listed
+  nikeron:
+    Cmds:
+    - promo nikeron
+  menu:
+    Cmds:
+    - animatedmenu open menu
+    Perm: true

@@ -1,0 +1,1906 @@
+Chests:
+  Chest0:
+    World: world
+    X: -2673
+    Y: 69
+    Z: -1000
+    TimeToDelete: 2733
+LocationDatabase: {}
+ItemDatabase:
+  '0':
+    item:
+      ==: org.bukkit.inventory.ItemStack
+      type: TIPPED_ARROW
+      amount: 17
+      meta:
+        ==: ItemMeta
+        meta-type: POTION
+        potion-type: minecraft:harming
+    chance: 50
+  '1':
+    item:
+      ==: org.bukkit.inventory.ItemStack
+      type: GOLDEN_APPLE
+      amount: 64
+    chance: 50
+  '2':
+    item:
+      ==: org.bukkit.inventory.ItemStack
+      type: TOTEM
+    chance: 50
+  '3':
+    item:
+      ==: org.bukkit.inventory.ItemStack
+      type: EXP_BOTTLE
+      amount: 64
+      meta:
+        ==: ItemMeta
+        meta-type: UNSPECIFIC
+        display-name: §c§lБУТЫЛКА С ОПЫТОМ
+    chance: 50
+  '4':
+    item:
+      ==: org.bukkit.inventory.ItemStack
+      type: BLAZE_ROD
+      amount: 16
+    chance: 50
+  '5':
+    item:
+      ==: org.bukkit.inventory.ItemStack
+      type: NAME_TAG
+    chance: 50
+  '6':
+    item:
+      ==: org.bukkit.inventory.ItemStack
+      type: RED_SHULKER_BOX
+    chance: 50
+  '7':
+    item:
+      ==: org.bukkit.inventory.ItemStack
+      type: FIREWORK
+      amount: 32
+    chance: 50
+  '8':
+    item:
+      ==: org.bukkit.inventory.ItemStack
+      type: DIAMOND_PICKAXE
+      meta:
+        ==: ItemMeta
+        meta-type: UNSPECIFIC
+        display-name: §7§lШАХТЁР
+        lore:
+        - ''
+        - '§fСпособность:'
+        - §a> §aПри разрушении любой руды, автоматически переплавит её
+        - ''
+        enchants:
+          DIG_SPEED: 5
+          DURABILITY: 3
+        internal: H4sIAAAAAAAAAONiYOBgEEguLS7Jz80sSc0t1i0tzUxhUDE3MjUyMEk217UwSU3TNUm2NNa1MEs10jVKNk9NNU9OTjM1TGIAAB73+Xs9AAAA
+    chance: 50
+  '9':
+    item:
+      ==: org.bukkit.inventory.ItemStack
+      type: DIAMOND_PICKAXE
+      meta:
+        ==: ItemMeta
+        meta-type: UNSPECIFIC
+        display-name: §b§lКИРКА ПОСЕЙДОНА
+        enchants:
+          DIG_SPEED: 5
+          DURABILITY: 10
+          LOOT_BONUS_BLOCKS: 3
+          MENDING: 1
+          VANISHING_CURSE: 1
+    chance: 50
+  '10':
+    item:
+      ==: org.bukkit.inventory.ItemStack
+      type: POTION
+      meta:
+        ==: ItemMeta
+        meta-type: POTION
+        display-name: §e§lЗЕЛЬЕ ГЕРОЯ
+        internal: H4sIAAAAAAAAAONiYGBmEHQuLS7Jzw3IL8nMz3POz8kvYnj22JYBAGft03IcAAAA
+        custom-color:
+          ==: Color
+          RED: 230
+          BLUE: 61
+          GREEN: 227
+        custom-effects:
+        - ==: PotionEffect
+          effect: 2
+          duration: 1200
+          amplifier: 1
+          ambient: false
+          has-particles: false
+        - ==: PotionEffect
+          effect: 11
+          duration: 1200
+          amplifier: 2
+          ambient: false
+          has-particles: false
+    chance: 50
+  '11':
+    item:
+      ==: org.bukkit.inventory.ItemStack
+      type: FURNACE
+      meta:
+        ==: ItemMeta
+        meta-type: TILE_ENTITY
+        display-name: §c§lЭКОНОМНАЯ ПЕЧКА§1§4§0§5
+        lore:
+        - ''
+        - §a> Тратит в 2 раза меньше топлива
+        - ''
+        enchants:
+          FIRE_ASPECT: 1
+        ItemFlags:
+        - HIDE_ENCHANTS
+        blockMaterial: FURNACE
+    chance: 50
+  '12':
+    item:
+      ==: org.bukkit.inventory.ItemStack
+      type: EMERALD
+      amount: 32
+    chance: 50
+  '13':
+    item:
+      ==: org.bukkit.inventory.ItemStack
+      type: NETHER_STAR
+    chance: 50
+  '14':
+    item:
+      ==: org.bukkit.inventory.ItemStack
+      type: GOLDEN_CARROT
+      amount: 64
+    chance: 50
+  '15':
+    item:
+      ==: org.bukkit.inventory.ItemStack
+      type: DIAMOND
+      amount: 32
+    chance: 50
+  '16':
+    item:
+      ==: org.bukkit.inventory.ItemStack
+      type: COAL
+      amount: 32
+    chance: 50
+  '17':
+    item:
+      ==: org.bukkit.inventory.ItemStack
+      type: GOLD_INGOT
+      amount: 32
+    chance: 50
+  '18':
+    item:
+      ==: org.bukkit.inventory.ItemStack
+      type: REDSTONE
+      amount: 32
+    chance: 50
+  '19':
+    item:
+      ==: org.bukkit.inventory.ItemStack
+      type: DRAGONS_BREATH
+      amount: 32
+    chance: 50
+  '20':
+    item:
+      ==: org.bukkit.inventory.ItemStack
+      type: SULPHUR
+      amount: 32
+    chance: 50
+  '21':
+    item:
+      ==: org.bukkit.inventory.ItemStack
+      type: EYE_OF_ENDER
+      amount: 16
+    chance: 50
+  '22':
+    item:
+      ==: org.bukkit.inventory.ItemStack
+      type: EXP_BOTTLE
+      amount: 64
+    chance: 50
+  '23':
+    item:
+      ==: org.bukkit.inventory.ItemStack
+      type: ENCHANTED_BOOK
+      meta:
+        ==: ItemMeta
+        meta-type: ENCHANTED
+        stored-enchants:
+          ARROW_DAMAGE: 5
+    chance: 50
+  '24':
+    item:
+      ==: org.bukkit.inventory.ItemStack
+      type: ENCHANTED_BOOK
+      meta:
+        ==: ItemMeta
+        meta-type: ENCHANTED
+        stored-enchants:
+          DAMAGE_UNDEAD: 5
+    chance: 50
+  '25':
+    item:
+      ==: org.bukkit.inventory.ItemStack
+      type: ENCHANTED_BOOK
+      meta:
+        ==: ItemMeta
+        meta-type: ENCHANTED
+        stored-enchants:
+          PROTECTION_ENVIRONMENTAL: 4
+    chance: 50
+  '26':
+    item:
+      ==: org.bukkit.inventory.ItemStack
+      type: ENCHANTED_BOOK
+      meta:
+        ==: ItemMeta
+        meta-type: ENCHANTED
+        stored-enchants:
+          PROTECTION_EXPLOSIONS: 4
+    chance: 50
+  '27':
+    item:
+      ==: org.bukkit.inventory.ItemStack
+      type: ENCHANTED_BOOK
+      meta:
+        ==: ItemMeta
+        meta-type: ENCHANTED
+        stored-enchants:
+          WATER_WORKER: 1
+    chance: 50
+  '28':
+    item:
+      ==: org.bukkit.inventory.ItemStack
+      type: TIPPED_ARROW
+      amount: 9
+      meta:
+        ==: ItemMeta
+        meta-type: POTION
+        display-name: §c§lСТРЕЛА ВРЕДА
+        lore:
+        - §cМоментальный урон III
+        ItemFlags:
+        - HIDE_ENCHANTS
+        - HIDE_ATTRIBUTES
+        - HIDE_UNBREAKABLE
+        - HIDE_DESTROYS
+        - HIDE_PLACED_ON
+        - HIDE_POTION_EFFECTS
+        internal: H4sIAAAAAAAAAONiYGBmEHQuLS7Jzw3IL8nMz3POz8kvYohTVmQAAA9Azd0cAAAA
+        custom-color:
+          ==: Color
+          RED: 94
+          BLUE: 33
+          GREEN: 35
+        custom-effects:
+        - ==: PotionEffect
+          effect: 7
+          duration: 1
+          amplifier: 2
+          ambient: false
+          has-particles: false
+    chance: 50
+  '29':
+    item:
+      ==: org.bukkit.inventory.ItemStack
+      type: WOOD_PICKAXE
+      meta:
+        ==: ItemMeta
+        meta-type: UNSPECIFIC
+        display-name: §a§lПЕРЕНОСЧИК
+        lore:
+        - §f
+        - §a> Способен сломать любой блок
+        - §a> Нажми ПКМ/ЛКМ чтобы получить блок
+        - §a> Переносчик имеет 1 использование
+        internal: H4sIAAAAAAAAAONiYOBgEC9PLEktik8uSqyqjC8pSkwBcgpSi7IZuNLzUwoyk7MTK1IZADSlengqAAAA
+    chance: 50
+  '30':
+    item:
+      ==: org.bukkit.inventory.ItemStack
+      type: DIAMOND_HELMET
+      meta:
+        ==: ItemMeta
+        meta-type: UNSPECIFIC
+        display-name: §c§lШЛЕМ ФОБОСА
+        enchants:
+          PROTECTION_ENVIRONMENTAL: 5
+          DURABILITY: 3
+          MENDING: 1
+    chance: 50
+  '31':
+    item:
+      ==: org.bukkit.inventory.ItemStack
+      type: DIAMOND_CHESTPLATE
+      meta:
+        ==: ItemMeta
+        meta-type: UNSPECIFIC
+        display-name: §c§lНАГРУДНИК ФОБОСА
+        enchants:
+          PROTECTION_ENVIRONMENTAL: 5
+          PROTECTION_FIRE: 5
+          DURABILITY: 3
+          MENDING: 1
+    chance: 50
+  '32':
+    item:
+      ==: org.bukkit.inventory.ItemStack
+      type: DIAMOND_LEGGINGS
+      meta:
+        ==: ItemMeta
+        meta-type: UNSPECIFIC
+        display-name: §c§lШТАНЫ ФОБОСА
+        enchants:
+          PROTECTION_ENVIRONMENTAL: 5
+          DURABILITY: 3
+          MENDING: 1
+    chance: 50
+  '33':
+    item:
+      ==: org.bukkit.inventory.ItemStack
+      type: DIAMOND_BOOTS
+      meta:
+        ==: ItemMeta
+        meta-type: UNSPECIFIC
+        display-name: §c§lБОТИНКИ ФОБОСА
+        enchants:
+          PROTECTION_ENVIRONMENTAL: 5
+          DURABILITY: 3
+          MENDING: 1
+    chance: 50
+  '34':
+    item:
+      ==: org.bukkit.inventory.ItemStack
+      type: DIAMOND_SPADE
+      meta:
+        ==: ItemMeta
+        meta-type: UNSPECIFIC
+        display-name: §b§lМЕГА-ЛОПАТА
+        enchants:
+          DIG_SPEED: 5
+          DURABILITY: 2
+        repair-cost: 1
+    chance: 50
+  '35':
+    item:
+      ==: org.bukkit.inventory.ItemStack
+      type: DIAMOND_SWORD
+      meta:
+        ==: ItemMeta
+        meta-type: UNSPECIFIC
+        display-name: §c§lМЕЧ ФОБОСА
+        enchants:
+          DAMAGE_ALL: 5
+          DURABILITY: 3
+          FIRE_ASPECT: 2
+          LOOT_BONUS_MOBS: 3
+        repair-cost: 31
+    chance: 50
+  '36':
+    item:
+      ==: org.bukkit.inventory.ItemStack
+      type: COOKED_BEEF
+      amount: 64
+    chance: 50
+  '37':
+    item:
+      ==: org.bukkit.inventory.ItemStack
+      type: SHIELD
+      meta:
+        ==: ItemMeta
+        meta-type: TILE_ENTITY
+        enchants:
+          DURABILITY: 1
+        blockMaterial: SHIELD
+    chance: 50
+  '38':
+    item:
+      ==: org.bukkit.inventory.ItemStack
+      type: LOG
+      amount: 64
+    chance: 50
+  '39':
+    item:
+      ==: org.bukkit.inventory.ItemStack
+      type: END_CRYSTAL
+      amount: 10
+    chance: 50
+  '40':
+    item:
+      ==: org.bukkit.inventory.ItemStack
+      type: POTION
+      amount: 2
+      meta:
+        ==: ItemMeta
+        meta-type: POTION
+        display-name: §c§lОТВАР МУДРОСТИ
+        custom-effects:
+        - ==: PotionEffect
+          effect: 10
+          duration: 3000
+          amplifier: 2
+          ambient: false
+          has-particles: false
+        - ==: PotionEffect
+          effect: 14
+          duration: 3000
+          amplifier: 2
+          ambient: false
+          has-particles: false
+        - ==: PotionEffect
+          effect: 12
+          duration: 3000
+          amplifier: 2
+          ambient: false
+          has-particles: false
+        - ==: PotionEffect
+          effect: 13
+          duration: 3000
+          amplifier: 2
+          ambient: false
+          has-particles: false
+        - ==: PotionEffect
+          effect: 1
+          duration: 3000
+          amplifier: 2
+          ambient: false
+          has-particles: false
+        - ==: PotionEffect
+          effect: 3
+          duration: 3000
+          amplifier: 2
+          ambient: false
+          has-particles: false
+    chance: 50
+  '41':
+    item:
+      ==: org.bukkit.inventory.ItemStack
+      type: POTION
+      amount: 2
+      meta:
+        ==: ItemMeta
+        meta-type: POTION
+        display-name: §c§lОТВАР АИДА
+        internal: H4sIAAAAAAAAAONiYGBmEHQuLS7Jzw3IL8nMz3POz8kvYijTaGMAABECWFUcAAAA
+        custom-color:
+          ==: Color
+          RED: 118
+          BLUE: 134
+          GREEN: 40
+        custom-effects:
+        - ==: PotionEffect
+          effect: 2
+          duration: 2400
+          amplifier: 1
+          ambient: false
+          has-particles: false
+        - ==: PotionEffect
+          effect: 5
+          duration: 2400
+          amplifier: 2
+          ambient: false
+          has-particles: false
+    chance: 50
+  '42':
+    item:
+      ==: org.bukkit.inventory.ItemStack
+      type: POTION
+      amount: 2
+      meta:
+        ==: ItemMeta
+        meta-type: POTION
+        display-name: §6§lБУР
+        internal: H4sIAAAAAAAAAONiYGBmEHQuLS7Jzw3IL8nMz3POz8kvYvh/qpUBAK2sQkQcAAAA
+        custom-color:
+          ==: Color
+          RED: 255
+          BLUE: 133
+          GREEN: 202
+        custom-effects:
+        - ==: PotionEffect
+          effect: 1
+          duration: 1200
+          amplifier: 2
+          ambient: false
+          has-particles: false
+        - ==: PotionEffect
+          effect: 3
+          duration: 1200
+          amplifier: 2
+          ambient: false
+          has-particles: false
+    chance: 50
+  '43':
+    item:
+      ==: org.bukkit.inventory.ItemStack
+      type: MONSTER_EGG
+      meta:
+        ==: ItemMeta
+        meta-type: SPAWN_EGG
+        internal: H4sIAAAAAAAAAONiYOBi4HTNK8ksqQxJTOdgYMpMYRDIzcxLTS5KTCuxqsrPTcpMZWAAADz7vV8oAAAA
+        id: zombie
+    chance: 50
+  '44':
+    item:
+      ==: org.bukkit.inventory.ItemStack
+      type: MONSTER_EGG
+      meta:
+        ==: ItemMeta
+        meta-type: SPAWN_EGG
+        internal: H4sIAAAAAAAAAONiYOBi4HTNK8ksqQxJTOdgYMpMYeDPzcxLTS5KTCuxKs5ITS1gYAAAYb2CQScAAAA=
+        id: sheep
+    chance: 50
+  '45':
+    item:
+      ==: org.bukkit.inventory.ItemStack
+      type: MONSTER_EGG
+      meta:
+        ==: ItemMeta
+        meta-type: SPAWN_EGG
+        internal: H4sIAAAAAAAAAONiYOBi4HTNK8ksqQxJTOdgYMpMYeDNzcxLTS5KTCuxSs4vZ2AAACcOilwlAAAA
+        id: cow
+    chance: 50
+  '46':
+    item:
+      ==: org.bukkit.inventory.ItemStack
+      type: FURNACE
+      meta:
+        ==: ItemMeta
+        meta-type: TILE_ENTITY
+        display-name: §c§lРЕСУРСНАЯ ПЕЧКА§1§4§0§5
+        lore:
+        - ''
+        - §a> Выдаёт в 2 раза больше ресурсов
+        - ''
+        enchants:
+          FIRE_ASPECT: 1
+        ItemFlags:
+        - HIDE_ENCHANTS
+        blockMaterial: FURNACE
+    chance: 50
+  '47':
+    item:
+      ==: org.bukkit.inventory.ItemStack
+      type: BREWING_STAND_ITEM
+      meta:
+        ==: ItemMeta
+        meta-type: TILE_ENTITY
+        display-name: §c§lРЕСУРСНАЯ ЗЕЛЬЕВАРКА§1§4§0§5
+        lore:
+        - ''
+        - §a> Использованный ингридиент сохраняется
+        - §a> С шансом 50%
+        - ''
+        enchants:
+          FIRE_ASPECT: 1
+        ItemFlags:
+        - HIDE_ENCHANTS
+        blockMaterial: BREWING_STAND_ITEM
+    chance: 50
+  '48':
+    item:
+      ==: org.bukkit.inventory.ItemStack
+      type: DIAMOND_PICKAXE
+      meta:
+        ==: ItemMeta
+        meta-type: UNSPECIFIC
+        display-name: §b§lКИРКА ПОСЕЙДОНА
+        enchants:
+          DIG_SPEED: 5
+          DURABILITY: 10
+          LOOT_BONUS_BLOCKS: 3
+          MENDING: 1
+          VANISHING_CURSE: 1
+    chance: 50
+  '49':
+    item:
+      ==: org.bukkit.inventory.ItemStack
+      type: SHIELD
+      meta:
+        ==: ItemMeta
+        meta-type: TILE_ENTITY
+        display-name: §e§lЩИТ СКОРОСТИ
+        lore:
+        - ''
+        - '§fКогда во второй руке:'
+        - §a> Скорость II
+        - ''
+        enchants:
+          PROTECTION_ENVIRONMENTAL: 1
+        ItemFlags:
+        - HIDE_ENCHANTS
+        internal: H4sIAAAAAAAAAONiYOBgEEguLS7Jz80sSc0t1i0tzUxhUElJTkszSzRK1E0yMTXUNUlOTtK1NE+x0DW0SEszSLMwS7JINmUAAGlJorE9AAAA
+        blockMaterial: SHIELD
+    chance: 50
+  '50':
+    item:
+      ==: org.bukkit.inventory.ItemStack
+      type: TIPPED_ARROW
+      amount: 16
+      meta:
+        ==: ItemMeta
+        meta-type: POTION
+        display-name: §f§lСТРЕЛА ЛЕВИТАЦИИ
+        lore:
+        - §cЛевитация III (0:05)
+        ItemFlags:
+        - HIDE_ENCHANTS
+        - HIDE_ATTRIBUTES
+        - HIDE_UNBREAKABLE
+        - HIDE_DESTROYS
+        - HIDE_PLACED_ON
+        - HIDE_POTION_EFFECTS
+        internal: H4sIAAAAAAAAAONiYGBmEHQuLS7Jzw3IL8nMz3POz8kvYvj//z8DAKoaMrMcAAAA
+        custom-color:
+          ==: Color
+          RED: 255
+          BLUE: 255
+          GREEN: 255
+        custom-effects:
+        - ==: PotionEffect
+          effect: 25
+          duration: 100
+          amplifier: 2
+          ambient: false
+          has-particles: false
+    chance: 49
+  '51':
+    item:
+      ==: org.bukkit.inventory.ItemStack
+      type: SHIELD
+      meta:
+        ==: ItemMeta
+        meta-type: TILE_ENTITY
+        display-name: §c§lЩИТ СИЛЫ
+        lore:
+        - ''
+        - '§fКогда во второй руке:'
+        - §a> Сила II
+        - ''
+        enchants:
+          PROTECTION_ENVIRONMENTAL: 1
+        ItemFlags:
+        - HIDE_ENCHANTS
+        internal: H4sIAAAAAAAAAONiYOBgEEguLS7Jz80sSc0t1i0tzUxhULFIMzU2TjMw1000skjUNTE1TNO1NDRN0zU3NzBJNElJtEhJNWQAAFIr0ps9AAAA
+        blockMaterial: SHIELD
+    chance: 50
+  '52':
+    item:
+      ==: org.bukkit.inventory.ItemStack
+      type: MONSTER_EGG
+      meta:
+        ==: ItemMeta
+        meta-type: SPAWN_EGG
+        internal: H4sIAAAAAAAAAONiYOBi4HTNK8ksqQxJTOdgYMpMYRDKzcxLTS5KTCuxSi9NLErJTMxjYAAA8d3znyoAAAA=
+        id: guardian
+    chance: 50
+  '53':
+    item:
+      ==: org.bukkit.inventory.ItemStack
+      type: POTION
+      meta:
+        ==: ItemMeta
+        meta-type: POTION
+        display-name: §6§lБУР
+        internal: H4sIAAAAAAAAAONiYGBmEHQuLS7Jzw3IL8nMz3POz8kvYvh/qpUBAK2sQkQcAAAA
+        custom-color:
+          ==: Color
+          RED: 255
+          BLUE: 133
+          GREEN: 202
+        custom-effects:
+        - ==: PotionEffect
+          effect: 1
+          duration: 1200
+          amplifier: 2
+          ambient: false
+          has-particles: false
+        - ==: PotionEffect
+          effect: 3
+          duration: 1200
+          amplifier: 2
+          ambient: false
+          has-particles: false
+    chance: 50
+  '54':
+    item:
+      ==: org.bukkit.inventory.ItemStack
+      type: DIAMOND_AXE
+      meta:
+        ==: ItemMeta
+        meta-type: UNSPECIFIC
+        display-name: §c§lТОПОР ЗЕВСА
+        enchants:
+          DAMAGE_ALL: 8
+          DURABILITY: 6
+          FIRE_ASPECT: 3
+          LOOT_BONUS_MOBS: 5
+          MENDING: 1
+          VANISHING_CURSE: 1
+    chance: 50
+  '55':
+    item:
+      ==: org.bukkit.inventory.ItemStack
+      type: BOW
+      meta:
+        ==: ItemMeta
+        meta-type: UNSPECIFIC
+        display-name: §c§lЛУК ЗЕВСА
+        enchants:
+          ARROW_DAMAGE: 10
+          DURABILITY: 6
+          ARROW_FIRE: 2
+          ARROW_INFINITE: 1
+          MENDING: 1
+          VANISHING_CURSE: 1
+    chance: 50
+  '56':
+    item:
+      ==: org.bukkit.inventory.ItemStack
+      type: DIAMOND_PICKAXE
+      meta:
+        ==: ItemMeta
+        meta-type: UNSPECIFIC
+        display-name: §c§lКИРКА ЗЕВСА
+        enchants:
+          DIG_SPEED: 10
+          DURABILITY: 6
+          LOOT_BONUS_BLOCKS: 4
+          MENDING: 1
+          VANISHING_CURSE: 1
+    chance: 50
+  '57':
+    item:
+      ==: org.bukkit.inventory.ItemStack
+      type: POTION
+      meta:
+        ==: ItemMeta
+        meta-type: POTION
+        display-name: §e§lЗЕЛЬЕ ГЕРОЯ
+        internal: H4sIAAAAAAAAAONiYGBmEHQuLS7Jzw3IL8nMz3POz8kvYnj22JYBAGft03IcAAAA
+        custom-color:
+          ==: Color
+          RED: 230
+          BLUE: 61
+          GREEN: 227
+        custom-effects:
+        - ==: PotionEffect
+          effect: 2
+          duration: 1200
+          amplifier: 1
+          ambient: false
+          has-particles: false
+        - ==: PotionEffect
+          effect: 11
+          duration: 1200
+          amplifier: 2
+          ambient: false
+          has-particles: false
+    chance: 50
+  '58':
+    item:
+      ==: org.bukkit.inventory.ItemStack
+      type: POTION
+      meta:
+        ==: ItemMeta
+        meta-type: POTION
+        display-name: §c§lОТВАР МУДРОСТИ
+        custom-effects:
+        - ==: PotionEffect
+          effect: 10
+          duration: 3000
+          amplifier: 2
+          ambient: false
+          has-particles: false
+        - ==: PotionEffect
+          effect: 14
+          duration: 3000
+          amplifier: 2
+          ambient: false
+          has-particles: false
+        - ==: PotionEffect
+          effect: 12
+          duration: 3000
+          amplifier: 2
+          ambient: false
+          has-particles: false
+        - ==: PotionEffect
+          effect: 13
+          duration: 3000
+          amplifier: 2
+          ambient: false
+          has-particles: false
+        - ==: PotionEffect
+          effect: 1
+          duration: 3000
+          amplifier: 2
+          ambient: false
+          has-particles: false
+        - ==: PotionEffect
+          effect: 3
+          duration: 3000
+          amplifier: 2
+          ambient: false
+          has-particles: false
+    chance: 50
+  '59':
+    item:
+      ==: org.bukkit.inventory.ItemStack
+      type: POTION
+      meta:
+        ==: ItemMeta
+        meta-type: POTION
+        display-name: §e§lЗЕЛЬЕ ГЕРОЯ
+        internal: H4sIAAAAAAAAAONiYGBmEHQuLS7Jzw3IL8nMz3POz8kvYnj22JYBAGft03IcAAAA
+        custom-color:
+          ==: Color
+          RED: 230
+          BLUE: 61
+          GREEN: 227
+        custom-effects:
+        - ==: PotionEffect
+          effect: 2
+          duration: 1200
+          amplifier: 1
+          ambient: false
+          has-particles: false
+        - ==: PotionEffect
+          effect: 11
+          duration: 1200
+          amplifier: 2
+          ambient: false
+          has-particles: false
+    chance: 50
+  '60':
+    item:
+      ==: org.bukkit.inventory.ItemStack
+      type: POTION
+      meta:
+        ==: ItemMeta
+        meta-type: POTION
+        display-name: §c§lОТВАР ДИОНИСА
+        internal: H4sIAAAAAAAAAONiYGBmEHQuLS7Jzw3IL8nMz3POz8kvYvjvZMsAACXCeIccAAAA
+        custom-color:
+          ==: Color
+          RED: 255
+          BLUE: 61
+          GREEN: 66
+        custom-effects:
+        - ==: PotionEffect
+          effect: 1
+          duration: 2400
+          amplifier: 2
+          ambient: false
+          has-particles: false
+        - ==: PotionEffect
+          effect: 2
+          duration: 240
+          amplifier: 0
+          ambient: false
+          has-particles: false
+        - ==: PotionEffect
+          effect: 5
+          duration: 2400
+          amplifier: 2
+          ambient: false
+          has-particles: false
+        - ==: PotionEffect
+          effect: 10
+          duration: 2400
+          amplifier: 1
+          ambient: false
+          has-particles: false
+        - ==: PotionEffect
+          effect: 11
+          duration: 2400
+          amplifier: 0
+          ambient: false
+          has-particles: false
+        - ==: PotionEffect
+          effect: 15
+          duration: 240
+          amplifier: 0
+          ambient: false
+          has-particles: false
+    chance: 50
+  '61':
+    item:
+      ==: org.bukkit.inventory.ItemStack
+      type: END_CRYSTAL
+      damage: 1
+      amount: 8
+      meta:
+        ==: ItemMeta
+        meta-type: UNSPECIFIC
+        display-name: §c§lКРИСТАЛЛ
+    chance: 50
+  '62':
+    item:
+      ==: org.bukkit.inventory.ItemStack
+      type: POTION
+      meta:
+        ==: ItemMeta
+        meta-type: POTION
+        display-name: §c§lВЕРА В ЖИЗНЬ
+        custom-effects:
+        - ==: PotionEffect
+          effect: 21
+          duration: 2400
+          amplifier: 2
+          ambient: false
+          has-particles: false
+        - ==: PotionEffect
+          effect: 11
+          duration: 1200
+          amplifier: 0
+          ambient: false
+          has-particles: false
+        - ==: PotionEffect
+          effect: 10
+          duration: 2400
+          amplifier: 2
+          ambient: false
+          has-particles: false
+    chance: 50
+  '63':
+    item:
+      ==: org.bukkit.inventory.ItemStack
+      type: POTION
+      meta:
+        ==: ItemMeta
+        meta-type: POTION
+        display-name: §c§lОТВАР МУДРОСТИ
+        custom-effects:
+        - ==: PotionEffect
+          effect: 10
+          duration: 3000
+          amplifier: 2
+          ambient: false
+          has-particles: false
+        - ==: PotionEffect
+          effect: 14
+          duration: 3000
+          amplifier: 2
+          ambient: false
+          has-particles: false
+        - ==: PotionEffect
+          effect: 12
+          duration: 3000
+          amplifier: 2
+          ambient: false
+          has-particles: false
+        - ==: PotionEffect
+          effect: 13
+          duration: 3000
+          amplifier: 2
+          ambient: false
+          has-particles: false
+        - ==: PotionEffect
+          effect: 1
+          duration: 3000
+          amplifier: 2
+          ambient: false
+          has-particles: false
+        - ==: PotionEffect
+          effect: 3
+          duration: 3000
+          amplifier: 2
+          ambient: false
+          has-particles: false
+    chance: 50
+  '64':
+    item:
+      ==: org.bukkit.inventory.ItemStack
+      type: POTION
+      meta:
+        ==: ItemMeta
+        meta-type: POTION
+        display-name: §d§l§nОТВАР САКУРЫ§r
+        internal: H4sIAAAAAAAAAONiYGBmEHQuLS7Jzw3IL8nMz3POz8kvYvj//RADAKwDydccAAAA
+        custom-color:
+          ==: Color
+          RED: 255
+          BLUE: 194
+          GREEN: 247
+        custom-effects:
+        - ==: PotionEffect
+          effect: 1
+          duration: 2400
+          amplifier: 1
+          ambient: false
+          has-particles: false
+        - ==: PotionEffect
+          effect: 5
+          duration: 2400
+          amplifier: 1
+          ambient: false
+          has-particles: false
+        - ==: PotionEffect
+          effect: 10
+          duration: 2400
+          amplifier: 0
+          ambient: false
+          has-particles: false
+        - ==: PotionEffect
+          effect: 11
+          duration: 2400
+          amplifier: 0
+          ambient: false
+          has-particles: false
+        - ==: PotionEffect
+          effect: 12
+          duration: 9600
+          amplifier: 0
+          ambient: false
+          has-particles: false
+    chance: 50
+  '65':
+    item:
+      ==: org.bukkit.inventory.ItemStack
+      type: POTION
+      meta:
+        ==: ItemMeta
+        meta-type: POTION
+        display-name: §c§lОТВАР АИДА
+        internal: H4sIAAAAAAAAAONiYGBmEHQuLS7Jzw3IL8nMz3POz8kvYijTaGMAABECWFUcAAAA
+        custom-color:
+          ==: Color
+          RED: 118
+          BLUE: 134
+          GREEN: 40
+        custom-effects:
+        - ==: PotionEffect
+          effect: 2
+          duration: 2400
+          amplifier: 1
+          ambient: false
+          has-particles: false
+        - ==: PotionEffect
+          effect: 5
+          duration: 2400
+          amplifier: 2
+          ambient: false
+          has-particles: false
+    chance: 50
+  '66':
+    item:
+      ==: org.bukkit.inventory.ItemStack
+      type: ENCHANTMENT_TABLE
+      meta:
+        ==: ItemMeta
+        meta-type: TILE_ENTITY
+        display-name: §c§lСТОЛ ЗАЧАРОВАНИЙ
+        blockMaterial: ENCHANTMENT_TABLE
+    chance: 50
+  '67':
+    item:
+      ==: org.bukkit.inventory.ItemStack
+      type: ENDER_PEARL
+      damage: 16
+      amount: 16
+      meta:
+        ==: ItemMeta
+        meta-type: UNSPECIFIC
+        display-name: §c§lЭНДЕР ЖЕМЧУГ
+    chance: 50
+  '68':
+    item:
+      ==: org.bukkit.inventory.ItemStack
+      type: OBSIDIAN
+      amount: 32
+      meta:
+        ==: ItemMeta
+        meta-type: UNSPECIFIC
+        display-name: §c§lОБСИДИАН
+    chance: 50
+  '69':
+    item:
+      ==: org.bukkit.inventory.ItemStack
+      type: TIPPED_ARROW
+      amount: 24
+      meta:
+        ==: ItemMeta
+        meta-type: POTION
+        potion-type: minecraft:harming
+    chance: 50
+  '70':
+    item:
+      ==: org.bukkit.inventory.ItemStack
+      type: ENDER_PEARL
+      amount: 32
+    chance: 50
+  '71':
+    item:
+      ==: org.bukkit.inventory.ItemStack
+      type: BEACON
+    chance: 50
+  '72':
+    item:
+      ==: org.bukkit.inventory.ItemStack
+      type: MONSTER_EGG
+      meta:
+        ==: ItemMeta
+        meta-type: SPAWN_EGG
+        internal: H4sIAAAAAAAAAONiYOBi4HTNK8ksqQxJTOdgYMpMYRDIzcxLTS5KTCuxSsnPy06tZGAAAFYt4uIoAAAA
+        id: donkey
+    chance: 50
+  '73':
+    item:
+      ==: org.bukkit.inventory.ItemStack
+      type: MONSTER_EGG
+      meta:
+        ==: ItemMeta
+        meta-type: SPAWN_EGG
+        internal: H4sIAAAAAAAAAONiYOBi4HTNK8ksqQxJTOdgYMpMYRDIzcxLTS5KTCuxyk9OzckvYWAAAJAEqscoAAAA
+        id: ocelot
+    chance: 50
+  '74':
+    item:
+      ==: org.bukkit.inventory.ItemStack
+      type: MONSTER_EGG
+      meta:
+        ==: ItemMeta
+        meta-type: SPAWN_EGG
+        internal: H4sIAAAAAAAAAONiYOBi4HTNK8ksqQxJTOdgYMpMYRDIzcxLTS5KTCuxKkpMSsosYWAAAEbg1TAoAAAA
+        id: rabbit
+    chance: 50
+  '75':
+    item:
+      ==: org.bukkit.inventory.ItemStack
+      type: MONSTER_EGG
+      meta:
+        ==: ItemMeta
+        meta-type: SPAWN_EGG
+        internal: H4sIAAAAAAAAAONiYOBi4HTNK8ksqQxJTOdgYMpMYRDIzcxLTS5KTCuxKkgsKsovYWAAAP4trTQoAAAA
+        id: parrot
+    chance: 50
+  '76':
+    item:
+      ==: org.bukkit.inventory.ItemStack
+      type: MONSTER_EGG
+      meta:
+        ==: ItemMeta
+        meta-type: SPAWN_EGG
+        internal: H4sIAAAAAAAAAONiYOBi4HTNK8ksqQxJTOdgYMpMYRDJzcxLTS5KTCuxKs7MKUstSssszmBgAAA4ai5jLAAAAA==
+        id: silverfish
+    chance: 50
+  '77':
+    item:
+      ==: org.bukkit.inventory.ItemStack
+      type: MONSTER_EGG
+      meta:
+        ==: ItemMeta
+        meta-type: SPAWN_EGG
+        internal: H4sIAAAAAAAAAONiYOBi4HTNK8ksqQxJTOdgYMpMYRDKzcxLTS5KTCuxKs5OzUktyc9jYAAATHvs1SoAAAA=
+        id: skeleton
+    chance: 50
+  '78':
+    item:
+      ==: org.bukkit.inventory.ItemStack
+      type: MONSTER_EGG
+      meta:
+        ==: ItemMeta
+        meta-type: SPAWN_EGG
+        internal: H4sIAAAAAAAAAONiYOBi4HTNK8ksqQxJTOdgYMpMYRDIzcxLTS5KTCuxKi7ITEktYmAAAMuxCpYoAAAA
+        id: spider
+    chance: 50
+  '79':
+    item:
+      ==: org.bukkit.inventory.ItemStack
+      type: MONSTER_EGG
+      meta:
+        ==: ItemMeta
+        meta-type: SPAWN_EGG
+        internal: H4sIAAAAAAAAAONiYOBi4HTNK8ksqQxJTOdgYMpMYeDPzcxLTS5KTCuxKs7JzE1lYAAAAlu6wCcAAAA=
+        id: slime
+    chance: 50
+  '80':
+    item:
+      ==: org.bukkit.inventory.ItemStack
+      type: MONSTER_EGG
+      meta:
+        ==: ItemMeta
+        meta-type: SPAWN_EGG
+        internal: H4sIAAAAAAAAAONiYOBi4HTNK8ksqQxJTOdgYMpMYZDIzcxLTS5KTCuxKs5OzUktyc+Lz8gvKk5lYAAASLhSNjAAAAA=
+        id: skeleton_horse
+    chance: 50
+  '81':
+    item:
+      ==: org.bukkit.inventory.ItemStack
+      type: SPONGE
+      damage: 1
+      meta:
+        ==: ItemMeta
+        meta-type: UNSPECIFIC
+        display-name: §c§lГУБКА
+    chance: 50
+  '82':
+    item:
+      ==: org.bukkit.inventory.ItemStack
+      type: WHITE_SHULKER_BOX
+    chance: 50
+  '83':
+    item:
+      ==: org.bukkit.inventory.ItemStack
+      type: POTION
+      amount: 6
+      meta:
+        ==: ItemMeta
+        meta-type: POTION
+        potion-type: minecraft:strong_swiftness
+    chance: 50
+  '84':
+    item:
+      ==: org.bukkit.inventory.ItemStack
+      type: POTION
+      amount: 6
+      meta:
+        ==: ItemMeta
+        meta-type: POTION
+        potion-type: minecraft:strong_strength
+    chance: 50
+  '85':
+    item:
+      ==: org.bukkit.inventory.ItemStack
+      type: TNT
+      amount: 16
+      meta:
+        ==: ItemMeta
+        meta-type: UNSPECIFIC
+        display-name: §c§lДИНАМИТ
+    chance: 50
+  '86':
+    item:
+      ==: org.bukkit.inventory.ItemStack
+      type: TIPPED_ARROW
+      amount: 32
+      meta:
+        ==: ItemMeta
+        meta-type: POTION
+        display-name: §c§lСТРЕЛА ВРЕДА
+        lore:
+        - §cМоментальный урон III
+        ItemFlags:
+        - HIDE_ENCHANTS
+        - HIDE_ATTRIBUTES
+        - HIDE_UNBREAKABLE
+        - HIDE_DESTROYS
+        - HIDE_PLACED_ON
+        - HIDE_POTION_EFFECTS
+        internal: H4sIAAAAAAAAAONiYGBmEHQuLS7Jzw3IL8nMz3POz8kvYohTVmQAAA9Azd0cAAAA
+        custom-color:
+          ==: Color
+          RED: 94
+          BLUE: 33
+          GREEN: 35
+        custom-effects:
+        - ==: PotionEffect
+          effect: 7
+          duration: 1
+          amplifier: 2
+          ambient: false
+          has-particles: false
+    chance: 50
+  '87':
+    item:
+      ==: org.bukkit.inventory.ItemStack
+      type: DRAGONS_BREATH
+      damage: 1
+      amount: 24
+      meta:
+        ==: ItemMeta
+        meta-type: UNSPECIFIC
+        display-name: §c§lДРАКОНЬЕ ДЫХАНИЕ
+    chance: 50
+  '88':
+    item:
+      ==: org.bukkit.inventory.ItemStack
+      type: CHORUS_FRUIT
+      amount: 64
+      meta:
+        ==: ItemMeta
+        meta-type: UNSPECIFIC
+        display-name: §c§lХОРУС
+    chance: 50
+  '89':
+    item:
+      ==: org.bukkit.inventory.ItemStack
+      type: FIREWORK
+      amount: 64
+      meta:
+        ==: ItemMeta
+        meta-type: FIREWORK
+        display-name: §c§lФЕЙЕРВЕРК
+    chance: 50
+  '90':
+    item:
+      ==: org.bukkit.inventory.ItemStack
+      type: TOTEM
+      meta:
+        ==: ItemMeta
+        meta-type: UNSPECIFIC
+        display-name: §c§lТОТЕМ
+    chance: 50
+  '91':
+    item:
+      ==: org.bukkit.inventory.ItemStack
+      type: BEACON
+      meta:
+        ==: ItemMeta
+        meta-type: TILE_ENTITY
+        display-name: §c§lМАЯК
+        blockMaterial: BEACON
+    chance: 50
+  '92':
+    item:
+      ==: org.bukkit.inventory.ItemStack
+      type: DIAMOND_PICKAXE
+      meta:
+        ==: ItemMeta
+        meta-type: UNSPECIFIC
+        display-name: §7§lШАХТЁР
+        lore:
+        - ''
+        - '§fСпособность:'
+        - §a> §aПри разрушении любой руды, автоматически переплавит её
+        - ''
+        enchants:
+          DIG_SPEED: 5
+          DURABILITY: 3
+        internal: H4sIAAAAAAAAAONiYOBgEEguLS7Jz80sSc0t1i0tzUxhUDE3MjUyMEk217UwSU3TNUm2NNa1MEs10jVKNk9NNU9OTjM1TGIAAB73+Xs9AAAA
+    chance: 50
+  '93':
+    item:
+      ==: org.bukkit.inventory.ItemStack
+      type: BREWING_STAND_ITEM
+      meta:
+        ==: ItemMeta
+        meta-type: TILE_ENTITY
+        display-name: §c§lСУПЕР ЗЕЛЬЕВАРКА§1§4§0§5
+        lore:
+        - ''
+        - §a> Тратит в 2 раза меньше ингридиентов чем обычная
+        - §a> Использованный ингридиент сохраняется
+        - §a> С шансом 30%
+        - ''
+        enchants:
+          FIRE_ASPECT: 1
+        ItemFlags:
+        - HIDE_ENCHANTS
+        blockMaterial: BREWING_STAND_ITEM
+    chance: 50
+  '94':
+    item:
+      ==: org.bukkit.inventory.ItemStack
+      type: BREWING_STAND_ITEM
+      meta:
+        ==: ItemMeta
+        meta-type: TILE_ENTITY
+        display-name: §c§lЭКОНОМНАЯ ЗЕЛЬЕВАРКА§1§4§0§5
+        lore:
+        - ''
+        - §a> Тратит в 4 раза меньше ингридиентов чем обычная
+        - ''
+        enchants:
+          FIRE_ASPECT: 1
+        ItemFlags:
+        - HIDE_ENCHANTS
+        blockMaterial: BREWING_STAND_ITEM
+    chance: 50
+  '95':
+    item:
+      ==: org.bukkit.inventory.ItemStack
+      type: SKULL_ITEM
+      damage: 3
+      meta:
+        ==: ItemMeta
+        meta-type: SKULL
+        display-name: §c§lМАСКА ПОТРОШИТЕЛЯ
+        enchants:
+          PROTECTION_ENVIRONMENTAL: 5
+          PROTECTION_FIRE: 3
+          DURABILITY: 3
+          PROTECTION_EXPLOSIONS: 3
+          PROTECTION_PROJECTILE: 3
+        internal: H4sIAAAAAAAAAE2PzW6CQBhFvzZpQkkfo1uS4VdYuGhq1TEOVpTBYYcwZhhmrFEwwnP1Acuyy5tzzuKaACa87ZpOqe/rz6lW3IBnXMF7EBURsovQcqqqsjyv9KyoKB3L8atg4haBG5ahCeYYXfi1rfntFYyWP9ruym8mADwZ8EIL1XH45f0K5QeBqsNKlT0Oxr3fIbXB8jLBZ9ofP3GA9ciXH8G6j/65fltkvmLuSuTnbXfUFK3dRPFlYpc6ved7qlhGbCaFJANtctk8yII5TFORZ6kdy9SLF6nPhi+0yRJJ9FzFci7igdbxDCM24IE42CczoZlUgmhi47MdnbbT6fgA/gAqteZ9HAEAAA==
+    chance: 50
+  '96':
+    item:
+      ==: org.bukkit.inventory.ItemStack
+      type: TIPPED_ARROW
+      amount: 32
+      meta:
+        ==: ItemMeta
+        meta-type: POTION
+        display-name: §f§lСТРЕЛА ЛЕВИТАЦИИ
+        lore:
+        - §cЛевитация III (0:05)
+        ItemFlags:
+        - HIDE_ENCHANTS
+        - HIDE_ATTRIBUTES
+        - HIDE_UNBREAKABLE
+        - HIDE_DESTROYS
+        - HIDE_PLACED_ON
+        - HIDE_POTION_EFFECTS
+        internal: H4sIAAAAAAAAAONiYGBmEHQuLS7Jzw3IL8nMz3POz8kvYvj//z8DAKoaMrMcAAAA
+        custom-color:
+          ==: Color
+          RED: 255
+          BLUE: 255
+          GREEN: 255
+        custom-effects:
+        - ==: PotionEffect
+          effect: 25
+          duration: 100
+          amplifier: 2
+          ambient: false
+          has-particles: false
+    chance: 50
+  '97':
+    item:
+      ==: org.bukkit.inventory.ItemStack
+      type: POTION
+      meta:
+        ==: ItemMeta
+        meta-type: POTION
+        display-name: §c§lОТВАР МУДРОСТИ
+        custom-effects:
+        - ==: PotionEffect
+          effect: 10
+          duration: 3000
+          amplifier: 2
+          ambient: false
+          has-particles: false
+        - ==: PotionEffect
+          effect: 14
+          duration: 3000
+          amplifier: 2
+          ambient: false
+          has-particles: false
+        - ==: PotionEffect
+          effect: 12
+          duration: 3000
+          amplifier: 2
+          ambient: false
+          has-particles: false
+        - ==: PotionEffect
+          effect: 13
+          duration: 3000
+          amplifier: 2
+          ambient: false
+          has-particles: false
+        - ==: PotionEffect
+          effect: 1
+          duration: 3000
+          amplifier: 2
+          ambient: false
+          has-particles: false
+        - ==: PotionEffect
+          effect: 3
+          duration: 3000
+          amplifier: 2
+          ambient: false
+          has-particles: false
+    chance: 50
+  '98':
+    item:
+      ==: org.bukkit.inventory.ItemStack
+      type: ELYTRA
+    chance: 50
+  '99':
+    item:
+      ==: org.bukkit.inventory.ItemStack
+      type: POTION
+      meta:
+        ==: ItemMeta
+        meta-type: POTION
+        display-name: §c§lВЕРА В ЖИЗНЬ
+        custom-effects:
+        - ==: PotionEffect
+          effect: 21
+          duration: 2400
+          amplifier: 2
+          ambient: false
+          has-particles: false
+        - ==: PotionEffect
+          effect: 11
+          duration: 1200
+          amplifier: 0
+          ambient: false
+          has-particles: false
+        - ==: PotionEffect
+          effect: 10
+          duration: 2400
+          amplifier: 2
+          ambient: false
+          has-particles: false
+    chance: 50
+  '100':
+    item:
+      ==: org.bukkit.inventory.ItemStack
+      type: WOOD_PICKAXE
+      meta:
+        ==: ItemMeta
+        meta-type: UNSPECIFIC
+        display-name: §a§lПЕРЕНОСЧИК
+        lore:
+        - §f
+        - §a> Способен сломать любой блок
+        - §a> Нажми ПКМ/ЛКМ чтобы получить блок
+        - §a> Переносчик имеет 1 использование
+        internal: H4sIAAAAAAAAAONiYOBgEC9PLEktik8uSqyqjC8pSkwBcgpSi7IZuNLzUwoyk7MTK1IZADSlengqAAAA
+    chance: 50
+  '101':
+    item:
+      ==: org.bukkit.inventory.ItemStack
+      type: RECORD_8
+      damage: 3
+      meta:
+        ==: ItemMeta
+        meta-type: UNSPECIFIC
+        display-name: §c§lУДАЧА СТРАННИКА
+        lore:
+        - ''
+        - '§fКогда во второй руке:'
+        - §a> Свечение
+        - §a> Скорость V
+        - ''
+        enchants:
+          PROTECTION_ENVIRONMENTAL: 1
+        ItemFlags:
+        - HIDE_ENCHANTS
+        internal: H4sIAAAAAAAAAONiYOBgEEguLS7Jz80sSc0t1i0tzUxhUDExTk5LTUy01DU2Sk7SNTExM9C1SLYw1DVMMTZNTTQ1MDZONGMAAGhW6lE9AAAA
+    chance: 50
+  '102':
+    item:
+      ==: org.bukkit.inventory.ItemStack
+      type: FEATHER
+      meta:
+        ==: ItemMeta
+        meta-type: UNSPECIFIC
+        display-name: §c§lКРЫЛО УРАНА
+        lore:
+        - ''
+        - '§fКогда во второй руке:'
+        - §a> Левитация
+        - §c> Иссушение
+        - §c> Слепота II
+        - ''
+        internal: H4sIAAAAAAAAAONiYOBgEEguLS7Jz80sSc0t1i0tzUxhUElLMzRJMbU00k1KMUvWNTEwSdG1SEw01rW0SDQyMkpOMzA0NWQAAEzEGFE9AAAA
+    chance: 50
+  '103':
+    item:
+      ==: org.bukkit.inventory.ItemStack
+      type: GOLD_PICKAXE
+      meta:
+        ==: ItemMeta
+        meta-type: UNSPECIFIC
+        display-name: §c§lСЛАВА ШАХТЁРА
+        lore:
+        - ''
+        - '§fКогда во второй руке:'
+        - §a> Ночное зрение II
+        - §a> Спешка II
+        - §a> Замедление I
+        - ''
+        enchants:
+          PROTECTION_ENVIRONMENTAL: 1
+        ItemFlags:
+        - HIDE_ENCHANTS
+        internal: H4sIAAAAAAAAAONiYOBgEEguLS7Jz80sSc0t1i0tzUxhUDGwMDExMzBN0U1JNTXQNUkyMtK1TEpL1E1MS0kxTjI1NzAzNWAAAPxyVHA9AAAA
+    chance: 50
+  '104':
+    item:
+      ==: org.bukkit.inventory.ItemStack
+      type: BLAZE_POWDER
+      meta:
+        ==: ItemMeta
+        meta-type: UNSPECIFIC
+        display-name: §c§lПОРОШОК ФЕНИКСА
+        lore:
+        - ''
+        - §a> При нажатии убирает все эффекты с вас
+        - '§a> Задержка на использование: 2м'
+        - ''
+        ItemFlags:
+        - HIDE_ENCHANTS
+        internal: H4sIAAAAAAAAAONiYGBm4HDOz89JyS/PY2BgqGBm4IJxPVN4OrvtOBm4/ZxCnPNzcxPzUoo5gGoYGXRCC52ScwzLs8rKylOLfIOdnXNSAvQtQ72ztbPTzEwNIpMjfJIDCszcDbINbDkYBJJLi0vyczNLUnOLdUtLM1MYVFITky3M05KMdZNMTFN0TSwtDXWTklJTdA0sUo2NjU3NzC3MDRkAB2zIQJ4AAAA=
+    chance: 50
+  '105':
+    item:
+      ==: org.bukkit.inventory.ItemStack
+      type: GOLDEN_CARROT
+      amount: 48
+    chance: 50
+  '106':
+    item:
+      ==: org.bukkit.inventory.ItemStack
+      type: TOTEM
+      amount: 2
+    chance: 50
+  '107':
+    item:
+      ==: org.bukkit.inventory.ItemStack
+      type: FIREWORK
+      amount: 16
+    chance: 50
+  '108':
+    item:
+      ==: org.bukkit.inventory.ItemStack
+      type: TOTEM
+      amount: 3
+    chance: 50
+  '109':
+    item:
+      ==: org.bukkit.inventory.ItemStack
+      type: ENDER_PEARL
+      amount: 48
+    chance: 50
+  '110':
+    item:
+      ==: org.bukkit.inventory.ItemStack
+      type: FURNACE
+      meta:
+        ==: ItemMeta
+        meta-type: TILE_ENTITY
+        display-name: §c§lСУПЕР ПЕЧКА§1§4§0§5
+        lore:
+        - ''
+        - §a> Ресурсы плавятся в 2 раза быстрее
+        - §a> Топливо плавится в 2 раза дольше
+        - §a> Выдаёт в 2 раза больше ресурсов
+        - ''
+        enchants:
+          FIRE_ASPECT: 1
+        ItemFlags:
+        - HIDE_ENCHANTS
+        blockMaterial: FURNACE
+    chance: 50
+  '111':
+    item:
+      ==: org.bukkit.inventory.ItemStack
+      type: FURNACE
+      meta:
+        ==: ItemMeta
+        meta-type: TILE_ENTITY
+        display-name: §c§lРЕСУРСНАЯ ПЕЧКА§1§4§0§5
+        lore:
+        - ''
+        - §a> Выдаёт в 2 раза больше ресурсов
+        - ''
+        enchants:
+          FIRE_ASPECT: 1
+        ItemFlags:
+        - HIDE_ENCHANTS
+        blockMaterial: FURNACE
+    chance: 50
+  '112':
+    item:
+      ==: org.bukkit.inventory.ItemStack
+      type: EXP_BOTTLE
+      amount: 48
+      meta:
+        ==: ItemMeta
+        meta-type: UNSPECIFIC
+        display-name: §c§lБУТЫЛКА С ОПЫТОМ
+    chance: 50
+  '113':
+    item:
+      ==: org.bukkit.inventory.ItemStack
+      type: STORAGE_MINECART
+      meta:
+        ==: ItemMeta
+        meta-type: UNSPECIFIC
+        display-name: §c§lРЕМОНТНЫЙ НАБОР
+        lore:
+        - ''
+        - §a> При нажатии чинит все ваши вещи в инвентаре
+        - §a> Имеет всего 3 использования
+        - ''
+        - '§a> Осталось использований: 3'
+        ItemFlags:
+        - HIDE_ENCHANTS
+        internal: H4sIAAAAAAAAAFXMMQ6CMBQA0G9YUBcGj+BoY0WalMFB0RgTcUECjG0pCTEthNJYb6+Mrm94C4A5LB+nZ9IpxXRtfACYweZ6zNuqehmS7YqYuFxkue6dLvcf1lfbc0Gyt0ldfykFPXgQJOnt3qp2lHVuZMrcL/F8CIQ1YzexMsjatoY1CRvMMNmhmGOGIi4IohJHKGw4wZzXcUOpB6u/L7HDIPU4nfAFBWLqeLAAAAA=
+    chance: 50
+  '114':
+    item:
+      ==: org.bukkit.inventory.ItemStack
+      type: STORAGE_MINECART
+      meta:
+        ==: ItemMeta
+        meta-type: UNSPECIFIC
+        display-name: §c§lРЕМОНТНЫЙ НАБОР
+        lore:
+        - ''
+        - §a> При нажатии чинит все ваши вещи в инвентаре
+        - §a> Имеет всего 3 использования
+        - ''
+        - '§a> Осталось использований: 3'
+        ItemFlags:
+        - HIDE_ENCHANTS
+        internal: H4sIAAAAAAAAAFXMMQ6CMBQA0G9YUBcGj+BoY0WalMFB0RgTcUECjG0pCTEthNJYb6+Mrm94C4A5LB+nZ9IpxXRtfACYweZ6zNuqehmS7YqYuFxkue6dLvcf1lfbc0Gyt0ldfykFPXgQJOnt3qp2lHVuZMrcL/F8CIQ1YzexMsjatoY1CRvMMNmhmGOGIi4IohJHKGw4wZzXcUOpB6u/L7HDIPU4nfAFBWLqeLAAAAA=
+    chance: 50
+  '115':
+    item:
+      ==: org.bukkit.inventory.ItemStack
+      type: SEA_LANTERN
+      amount: 16
+    chance: 50
+  '116':
+    item:
+      ==: org.bukkit.inventory.ItemStack
+      type: BOOKSHELF
+      amount: 20
+    chance: 50
+  '117':
+    item:
+      ==: org.bukkit.inventory.ItemStack
+      type: CAKE
+      amount: 4
+    chance: 50
+  '118':
+    item:
+      ==: org.bukkit.inventory.ItemStack
+      type: FIREWORK
+      amount: 12
+    chance: 50
+  '119':
+    item:
+      ==: org.bukkit.inventory.ItemStack
+      type: ELYTRA
+    chance: 50
+  '120':
+    item:
+      ==: org.bukkit.inventory.ItemStack
+      type: GOLDEN_APPLE
+      amount: 16
+    chance: 50
+  '121':
+    item:
+      ==: org.bukkit.inventory.ItemStack
+      type: POTION
+      meta:
+        ==: ItemMeta
+        meta-type: POTION
+        display-name: §c§lЗЕЛЬЕ МАРСА
+        lore:
+        - '§9Регенерация IV (0:30) '
+        - '§9Сопротивление II (1:00) '
+        - '§9Прилив здоровья II (0:30) '
+        ItemFlags:
+        - HIDE_POTION_EFFECTS
+        internal: H4sIAAAAAAAAAONiYGBmEHQuLS7Jzw3IL8nMz3POz8kvYrjNcIwBAJSbfiwcAAAA
+        custom-color:
+          ==: Color
+          RED: 219
+          BLUE: 198
+          GREEN: 0
+        custom-effects:
+        - ==: PotionEffect
+          effect: 10
+          duration: 600
+          amplifier: 3
+          ambient: false
+          has-particles: false
+        - ==: PotionEffect
+          effect: 11
+          duration: 1200
+          amplifier: 1
+          ambient: false
+          has-particles: false
+        - ==: PotionEffect
+          effect: 21
+          duration: 1200
+          amplifier: 2
+          ambient: false
+          has-particles: false
+    chance: 50
+  '122':
+    item:
+      ==: org.bukkit.inventory.ItemStack
+      type: SPLASH_POTION
+      meta:
+        ==: ItemMeta
+        meta-type: POTION
+        display-name: §c§lОТВАР ВЕДЬМЫ
+        internal: H4sIAAAAAAAAAONiYGBmEHQuLS7Jzw3IL8nMz3POz8kvYuBdwMcAAPd9GvUcAAAA
+        custom-color:
+          ==: Color
+          RED: 13
+          BLUE: 14
+          GREEN: 160
+        custom-effects:
+        - ==: PotionEffect
+          effect: 2
+          duration: 600
+          amplifier: 1
+          ambient: false
+          has-particles: true
+        - ==: PotionEffect
+          effect: 17
+          duration: 900
+          amplifier: 1
+          ambient: false
+          has-particles: true
+        - ==: PotionEffect
+          effect: 20
+          duration: 100
+          amplifier: 2
+          ambient: false
+          has-particles: true
+        - ==: PotionEffect
+          effect: 24
+          duration: 1200
+          amplifier: 0
+          ambient: false
+          has-particles: true
+    chance: 50
+  '123':
+    item:
+      ==: org.bukkit.inventory.ItemStack
+      type: SPLASH_POTION
+      meta:
+        ==: ItemMeta
+        meta-type: POTION
+        display-name: §c§lОТВАР КИЛЛЕРА
+        internal: H4sIAAAAAAAAAONiYGBmEHQuLS7Jzw3IL8nMz3POz8kvYvj/n4EBANjnFiAcAAAA
+        custom-color:
+          ==: Color
+          RED: 255
+          BLUE: 0
+          GREEN: 255
+        custom-effects:
+        - ==: PotionEffect
+          effect: 5
+          duration: 3600
+          amplifier: 1
+          ambient: true
+          has-particles: true
+        - ==: PotionEffect
+          effect: 1
+          duration: 3600
+          amplifier: 1
+          ambient: true
+          has-particles: true
+        - ==: PotionEffect
+          effect: 12
+          duration: 6000
+          amplifier: 0
+          ambient: true
+          has-particles: true
+    chance: 50
+  '124':
+    item:
+      ==: org.bukkit.inventory.ItemStack
+      type: FIREWORK_CHARGE
+      meta:
+        ==: ItemMeta
+        meta-type: FIREWORK_EFFECT
+        display-name: §c§lРУНА УРАНА
+        enchants:
+          PROTECTION_ENVIRONMENTAL: 1
+        ItemFlags:
+        - HIDE_ENCHANTS
+        - HIDE_UNBREAKABLE
+        - HIDE_DESTROYS
+        - HIDE_PLACED_ON
+        - HIDE_POTION_EFFECTS
+        internal: H4sIAAAAAAAAAONiYOBkEHIsKSnKTCotSfXNT8lMy0wtKuZiYGBgYmHgCA31dPHNLy7xeGLOdEDSYxMLAydIyCc1sbhkwe3vxRmuAhJsDGyOufmleSUOJgxgwMHAEpyTX8LAnp+WlpGYl8LBwAu3wS8xN5VBMD01L7UoM1kvN7HCIzUxpySDmYHTvyC1KLEkMz8PagQOlQxIropd8uas1WlXRWRXTcyUTcue8vsf3FX2J2eCwCyCrhKB2ZVYUpKYnO2SmJuYnormMEaYw7AqZmAAAGyZoMZQAQAA
+        firework-effect:
+          ==: Firework
+          flicker: false
+          trail: false
+          colors:
+          - ==: Color
+            RED: 255
+            BLUE: 255
+            GREEN: 255
+          fade-colors: []
+          type: BALL
+    chance: 50

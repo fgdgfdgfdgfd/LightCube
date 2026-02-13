@@ -1,0 +1,3019 @@
+start:
+  CommandName: start
+  Enabled: true
+  DropOnGround: true
+  ShowDespiteWeight: false
+  Delay: 86399
+  MaxUsages: -1
+  Items:
+    '1':
+      type: LOG
+      amount: 16
+    '2':
+      type: LOG
+      damage: 1
+      amount: 16
+    '3':
+      type: STAINED_GLASS_PANE
+      damage: 7
+      amount: 16
+    '4':
+      type: COBBLESTONE
+      amount: 32
+    '5':
+      type: TORCH
+      amount: 16
+    '28':
+      type: IRON_SWORD
+      meta:
+        ==: ItemMeta
+        meta-type: UNSPECIFIC
+        display-name: §fНабор §7§lИГРОКА
+        enchants:
+          DAMAGE_ALL: 3
+          DURABILITY: 3
+        repair-cost: 3
+    '29':
+      type: BOW
+    '30':
+      type: ARROW
+      amount: 12
+    '31':
+      type: SHIELD
+    '32':
+      type: IRON_AXE
+      meta:
+        ==: ItemMeta
+        meta-type: UNSPECIFIC
+        display-name: §fНабор §7§lИГРОКА
+        enchants:
+          DIG_SPEED: 2
+          DURABILITY: 2
+        repair-cost: 1
+    '33':
+      type: IRON_PICKAXE
+      meta:
+        ==: ItemMeta
+        meta-type: UNSPECIFIC
+        display-name: §fНабор §7§lИГРОКА
+        enchants:
+          DIG_SPEED: 3
+          DURABILITY: 3
+        repair-cost: 3
+    '34':
+      type: IRON_SPADE
+      meta:
+        ==: ItemMeta
+        meta-type: UNSPECIFIC
+        display-name: §fНабор §7§lИГРОКА
+        enchants:
+          DIG_SPEED: 3
+          DURABILITY: 3
+        repair-cost: 3
+    '35':
+      type: COOKED_BEEF
+      amount: 16
+    '36':
+      type: GOLDEN_APPLE
+      amount: 2
+    Helmet:
+      type: LEATHER_HELMET
+      meta:
+        ==: ItemMeta
+        meta-type: LEATHER_ARMOR
+        display-name: §fНабор §7§lИГРОКА
+        enchants:
+          PROTECTION_ENVIRONMENTAL: 4
+          DURABILITY: 3
+        repair-cost: 3
+    Chest:
+      type: IRON_CHESTPLATE
+      meta:
+        ==: ItemMeta
+        meta-type: UNSPECIFIC
+        display-name: §fНабор §7§lИГРОКА
+        enchants:
+          PROTECTION_ENVIRONMENTAL: 3
+          DURABILITY: 3
+        repair-cost: 3
+    Legs:
+      type: IRON_LEGGINGS
+      meta:
+        ==: ItemMeta
+        meta-type: UNSPECIFIC
+        display-name: §fНабор §7§lИГРОКА
+        enchants:
+          PROTECTION_ENVIRONMENTAL: 3
+          DURABILITY: 3
+        repair-cost: 3
+    Boots:
+      type: IRON_BOOTS
+      meta:
+        ==: ItemMeta
+        meta-type: UNSPECIFIC
+        display-name: §fНабор §7§lИГРОКА
+        enchants:
+          PROTECTION_ENVIRONMENTAL: 3
+          DURABILITY: 3
+        repair-cost: 3
+yt:
+  CommandName: yt
+  Enabled: true
+  DropOnGround: true
+  ShowDespiteWeight: false
+  Delay: 176900
+  MaxUsages: -1
+  Items:
+    '1':
+      type: GOLDEN_APPLE
+      damage: 1
+    '2':
+      type: COBBLESTONE
+      amount: 64
+    '3':
+      type: LOG
+      amount: 64
+    '4':
+      type: STAINED_GLASS_PANE
+      damage: 7
+      amount: 64
+    '5':
+      type: TORCH
+      amount: 64
+    '6':
+      type: ARROW
+      amount: 64
+    '7':
+      type: ENDER_PEARL
+      amount: 32
+    '8':
+      type: TOTEM
+      meta:
+        ==: ItemMeta
+        meta-type: UNSPECIFIC
+        display-name: §fНабор §f§lY§c§lT
+    '9':
+      type: TOTEM
+      meta:
+        ==: ItemMeta
+        meta-type: UNSPECIFIC
+        display-name: §fНабор §f§lY§c§lT
+    '10':
+      type: EXP_BOTTLE
+      amount: 64
+    '11':
+      type: END_CRYSTAL
+      amount: 4
+    '12':
+      type: OBSIDIAN
+      amount: 16
+    '13':
+      type: STONE
+      amount: 64
+    '14':
+      type: CHORUS_FRUIT
+      amount: 64
+    '15':
+      type: POTION
+      amount: 2
+      meta:
+        ==: ItemMeta
+        meta-type: POTION
+        display-name: §c§lВЕРА В ЖИЗНЬ
+        custom-effects:
+        - ==: PotionEffect
+          effect: 21
+          duration: 2400
+          amplifier: 2
+          ambient: false
+          has-particles: false
+        - ==: PotionEffect
+          effect: 11
+          duration: 1200
+          amplifier: 0
+          ambient: false
+          has-particles: false
+        - ==: PotionEffect
+          effect: 10
+          duration: 2400
+          amplifier: 2
+          ambient: false
+          has-particles: false
+    '16':
+      type: POTION
+      amount: 2
+      meta:
+        ==: ItemMeta
+        meta-type: POTION
+        display-name: §d§l§nОТВАР САКУРЫ§r
+        internal: H4sIAAAAAAAAAONiYGBmEHQuLS7Jzw3IL8nMz3POz8kvYvj//RADAKwDydccAAAA
+        custom-color:
+          ==: Color
+          RED: 255
+          BLUE: 194
+          GREEN: 247
+        custom-effects:
+        - ==: PotionEffect
+          effect: 1
+          duration: 2400
+          amplifier: 1
+          ambient: false
+          has-particles: false
+        - ==: PotionEffect
+          effect: 5
+          duration: 2400
+          amplifier: 1
+          ambient: false
+          has-particles: false
+        - ==: PotionEffect
+          effect: 10
+          duration: 2400
+          amplifier: 0
+          ambient: false
+          has-particles: false
+        - ==: PotionEffect
+          effect: 11
+          duration: 2400
+          amplifier: 0
+          ambient: false
+          has-particles: false
+        - ==: PotionEffect
+          effect: 12
+          duration: 9600
+          amplifier: 0
+          ambient: false
+          has-particles: false
+    '18':
+      type: TOTEM
+      meta:
+        ==: ItemMeta
+        meta-type: UNSPECIFIC
+        display-name: §fНабор §f§lY§c§lT
+    '27':
+      type: TOTEM
+      meta:
+        ==: ItemMeta
+        meta-type: UNSPECIFIC
+        display-name: §fНабор §f§lY§c§lT
+    '28':
+      type: DIAMOND_SWORD
+      meta:
+        ==: ItemMeta
+        meta-type: UNSPECIFIC
+        display-name: §fНабор §f§lY§c§lT
+        enchants:
+          DAMAGE_ALL: 6
+          FIRE_ASPECT: 2
+          LOOT_BONUS_MOBS: 3
+          DURABILITY: 3
+        repair-cost: 7
+    '29':
+      type: BOW
+      meta:
+        ==: ItemMeta
+        meta-type: UNSPECIFIC
+        display-name: §fНабор §f§lY§c§lT
+        enchants:
+          DURABILITY: 3
+          ARROW_DAMAGE: 5
+          ARROW_FIRE: 1
+          ARROW_INFINITE: 1
+        repair-cost: 1
+    '30':
+      type: TIPPED_ARROW
+      amount: 32
+      meta:
+        ==: ItemMeta
+        meta-type: POTION
+        potion-type: minecraft:strong_harming
+    '31':
+      type: SHIELD
+      meta:
+        ==: ItemMeta
+        meta-type: TILE_ENTITY
+        enchants:
+          DURABILITY: 1
+        blockMaterial: SHIELD
+    '32':
+      type: DIAMOND_AXE
+      meta:
+        ==: ItemMeta
+        meta-type: UNSPECIFIC
+        display-name: §fНабор §f§lY§c§lT
+        enchants:
+          DAMAGE_ALL: 5
+          LOOT_BONUS_MOBS: 3
+          DIG_SPEED: 5
+          DURABILITY: 3
+        repair-cost: 7
+    '33':
+      type: DIAMOND_PICKAXE
+      meta:
+        ==: ItemMeta
+        meta-type: UNSPECIFIC
+        display-name: §fНабор §f§lY§c§lT
+        enchants:
+          DIG_SPEED: 5
+          DURABILITY: 3
+        repair-cost: 1
+    '34':
+      type: DIAMOND_SPADE
+      meta:
+        ==: ItemMeta
+        meta-type: UNSPECIFIC
+        display-name: §fНабор §f§lY§c§lT
+        enchants:
+          DIG_SPEED: 5
+          DURABILITY: 3
+        repair-cost: 1
+    '35':
+      type: COOKED_BEEF
+      amount: 64
+    '36':
+      type: GOLDEN_APPLE
+      amount: 64
+    Helmet:
+      type: DIAMOND_HELMET
+      meta:
+        ==: ItemMeta
+        meta-type: UNSPECIFIC
+        display-name: §fНабор §f§lY§c§lT
+        enchants:
+          PROTECTION_ENVIRONMENTAL: 5
+          PROTECTION_FIRE: 2
+          PROTECTION_EXPLOSIONS: 1
+          PROTECTION_PROJECTILE: 2
+          DURABILITY: 3
+    Chest:
+      type: DIAMOND_CHESTPLATE
+      meta:
+        ==: ItemMeta
+        meta-type: UNSPECIFIC
+        display-name: §fНабор §f§lY§c§lT
+        enchants:
+          PROTECTION_ENVIRONMENTAL: 5
+          PROTECTION_FIRE: 2
+          PROTECTION_EXPLOSIONS: 1
+          PROTECTION_PROJECTILE: 2
+          DURABILITY: 3
+    Legs:
+      type: DIAMOND_LEGGINGS
+      meta:
+        ==: ItemMeta
+        meta-type: UNSPECIFIC
+        display-name: §fНабор §f§lY§c§lT
+        enchants:
+          PROTECTION_ENVIRONMENTAL: 4
+          PROTECTION_FIRE: 2
+          PROTECTION_EXPLOSIONS: 1
+          PROTECTION_PROJECTILE: 2
+          DURABILITY: 3
+    Boots:
+      type: DIAMOND_BOOTS
+      meta:
+        ==: ItemMeta
+        meta-type: UNSPECIFIC
+        display-name: §fНабор §f§lY§c§lT
+        enchants:
+          PROTECTION_ENVIRONMENTAL: 4
+          PROTECTION_FIRE: 2
+          PROTECTION_EXPLOSIONS: 1
+          PROTECTION_PROJECTILE: 2
+          DURABILITY: 3
+epic:
+  CommandName: epic
+  Enabled: true
+  DropOnGround: true
+  ShowDespiteWeight: false
+  Delay: 190780
+  MaxUsages: -1
+  Items:
+    '1':
+      type: LOG
+      amount: 32
+    '2':
+      type: LOG
+      damage: 1
+      amount: 32
+    '3':
+      type: COBBLESTONE
+      amount: 48
+    '4':
+      type: STAINED_GLASS_PANE
+      damage: 7
+      amount: 28
+    '5':
+      type: TORCH
+      amount: 20
+    '6':
+      type: ENDER_PEARL
+      amount: 4
+    '7':
+      type: CHORUS_FRUIT
+      amount: 8
+    '28':
+      type: DIAMOND_SWORD
+      meta:
+        ==: ItemMeta
+        meta-type: UNSPECIFIC
+        display-name: §fНабор §d§lEPIC
+        enchants:
+          DAMAGE_ALL: 2
+          DURABILITY: 1
+    '29':
+      type: BOW
+      meta:
+        ==: ItemMeta
+        meta-type: UNSPECIFIC
+        display-name: §fНабор §d§lEPIC
+        enchants:
+          DURABILITY: 1
+          ARROW_DAMAGE: 1
+    '30':
+      type: ARROW
+      amount: 16
+    '31':
+      type: SHIELD
+    '32':
+      type: DIAMOND_AXE
+      meta:
+        ==: ItemMeta
+        meta-type: UNSPECIFIC
+        display-name: §fНабор §d§lEPIC
+        enchants:
+          DIG_SPEED: 1
+          DURABILITY: 1
+    '33':
+      type: DIAMOND_PICKAXE
+      meta:
+        ==: ItemMeta
+        meta-type: UNSPECIFIC
+        display-name: §fНабор §d§lEPIC
+        enchants:
+          DIG_SPEED: 1
+          DURABILITY: 1
+    '34':
+      type: DIAMOND_SPADE
+      meta:
+        ==: ItemMeta
+        meta-type: UNSPECIFIC
+        display-name: §fНабор §d§lEPIC
+        enchants:
+          DIG_SPEED: 1
+          DURABILITY: 1
+    '35':
+      type: COOKED_BEEF
+      amount: 24
+    '36':
+      type: GOLDEN_APPLE
+      amount: 4
+    Helmet:
+      type: DIAMOND_HELMET
+      meta:
+        ==: ItemMeta
+        meta-type: UNSPECIFIC
+        display-name: §fНабор §d§lEPIC
+        enchants:
+          PROTECTION_ENVIRONMENTAL: 2
+          DURABILITY: 1
+        repair-cost: 3
+    Chest:
+      type: DIAMOND_CHESTPLATE
+      meta:
+        ==: ItemMeta
+        meta-type: UNSPECIFIC
+        display-name: §fНабор §d§lEPIC
+        enchants:
+          PROTECTION_ENVIRONMENTAL: 2
+          DURABILITY: 1
+        repair-cost: 3
+    Legs:
+      type: DIAMOND_LEGGINGS
+      meta:
+        ==: ItemMeta
+        meta-type: UNSPECIFIC
+        display-name: §fНабор §d§lEPIC
+        enchants:
+          PROTECTION_ENVIRONMENTAL: 1
+          DURABILITY: 1
+        repair-cost: 1
+    Boots:
+      type: DIAMOND_BOOTS
+      meta:
+        ==: ItemMeta
+        meta-type: UNSPECIFIC
+        display-name: §fНабор §d§lEPIC
+        enchants:
+          PROTECTION_ENVIRONMENTAL: 1
+          DURABILITY: 1
+        repair-cost: 1
+star:
+  CommandName: star
+  Enabled: true
+  DropOnGround: true
+  ShowDespiteWeight: false
+  Delay: 176870
+  MaxUsages: -1
+  Items:
+    '1':
+      type: LOG
+      amount: 32
+    '2':
+      type: LOG
+      damage: 1
+      amount: 32
+    '3':
+      type: COBBLESTONE
+      amount: 48
+    '4':
+      type: STAINED_GLASS_PANE
+      damage: 7
+      amount: 24
+    '5':
+      type: TORCH
+      amount: 16
+    '6':
+      type: ENDER_PEARL
+      amount: 2
+    '7':
+      type: CHORUS_FRUIT
+      amount: 6
+    '28':
+      type: DIAMOND_SWORD
+      meta:
+        ==: ItemMeta
+        meta-type: UNSPECIFIC
+        display-name: §fНабор §e§lSTAR
+        enchants:
+          DAMAGE_ALL: 1
+          DURABILITY: 1
+    '29':
+      type: BOW
+      meta:
+        ==: ItemMeta
+        meta-type: UNSPECIFIC
+        display-name: §fНабор §e§lSTAR
+        enchants:
+          ARROW_DAMAGE: 1
+    '30':
+      type: ARROW
+      amount: 16
+    '31':
+      type: SHIELD
+    '32':
+      type: IRON_AXE
+      meta:
+        ==: ItemMeta
+        meta-type: UNSPECIFIC
+        display-name: §fНабор §e§lSTAR
+        enchants:
+          DIG_SPEED: 2
+          DURABILITY: 1
+    '33':
+      type: IRON_PICKAXE
+      meta:
+        ==: ItemMeta
+        meta-type: UNSPECIFIC
+        display-name: §fНабор §e§lSTAR
+        enchants:
+          DIG_SPEED: 2
+          DURABILITY: 1
+    '34':
+      type: IRON_SPADE
+      meta:
+        ==: ItemMeta
+        meta-type: UNSPECIFIC
+        display-name: §fНабор §e§lSTAR
+        enchants:
+          DIG_SPEED: 2
+          DURABILITY: 1
+    '35':
+      type: COOKED_BEEF
+      amount: 18
+    '36':
+      type: GOLDEN_APPLE
+      amount: 2
+    Helmet:
+      type: DIAMOND_HELMET
+      meta:
+        ==: ItemMeta
+        meta-type: UNSPECIFIC
+        display-name: §fНабор §e§lSTAR
+        enchants:
+          PROTECTION_ENVIRONMENTAL: 1
+          DURABILITY: 1
+    Chest:
+      type: DIAMOND_CHESTPLATE
+      meta:
+        ==: ItemMeta
+        meta-type: UNSPECIFIC
+        display-name: §fНабор §e§lSTAR
+        enchants:
+          PROTECTION_ENVIRONMENTAL: 1
+          DURABILITY: 1
+    Legs:
+      type: DIAMOND_LEGGINGS
+      meta:
+        ==: ItemMeta
+        meta-type: UNSPECIFIC
+        display-name: §fНабор §e§lSTAR
+        enchants:
+          PROTECTION_ENVIRONMENTAL: 1
+          DURABILITY: 1
+    Boots:
+      type: DIAMOND_BOOTS
+      meta:
+        ==: ItemMeta
+        meta-type: UNSPECIFIC
+        display-name: §fНабор §e§lSTAR
+        enchants:
+          PROTECTION_ENVIRONMENTAL: 1
+          DURABILITY: 1
+hero:
+  CommandName: hero
+  Enabled: true
+  DropOnGround: true
+  ShowDespiteWeight: false
+  Delay: 176900
+  MaxUsages: -1
+  Items:
+    '1':
+      type: LOG
+      amount: 48
+    '2':
+      type: LOG
+      damage: 1
+      amount: 48
+    '3':
+      type: COBBLESTONE
+      amount: 48
+    '4':
+      type: STAINED_GLASS_PANE
+      damage: 7
+      amount: 28
+    '5':
+      type: TORCH
+      amount: 20
+    '6':
+      type: ENDER_PEARL
+      amount: 8
+    '7':
+      type: CHORUS_FRUIT
+      amount: 12
+    '28':
+      type: DIAMOND_SWORD
+      meta:
+        ==: ItemMeta
+        meta-type: UNSPECIFIC
+        display-name: §fНабор §9§lHERO
+        enchants:
+          DAMAGE_ALL: 3
+          DURABILITY: 3
+        repair-cost: 3
+    '29':
+      type: BOW
+      meta:
+        ==: ItemMeta
+        meta-type: UNSPECIFIC
+        display-name: §fНабор §9§lHERO
+        enchants:
+          DURABILITY: 1
+          ARROW_DAMAGE: 2
+    '30':
+      type: ARROW
+      amount: 16
+    '31':
+      type: SHIELD
+      meta:
+        ==: ItemMeta
+        meta-type: TILE_ENTITY
+        enchants:
+          DURABILITY: 1
+        blockMaterial: SHIELD
+    '32':
+      type: DIAMOND_AXE
+      meta:
+        ==: ItemMeta
+        meta-type: UNSPECIFIC
+        display-name: §fНабор §9§lHERO
+        enchants:
+          DIG_SPEED: 2
+          DURABILITY: 1
+    '33':
+      type: DIAMOND_PICKAXE
+      meta:
+        ==: ItemMeta
+        meta-type: UNSPECIFIC
+        display-name: §fНабор §9§lHERO
+        enchants:
+          DIG_SPEED: 2
+          DURABILITY: 1
+    '34':
+      type: DIAMOND_SPADE
+      meta:
+        ==: ItemMeta
+        meta-type: UNSPECIFIC
+        display-name: §fНабор §9§lHERO
+        enchants:
+          DIG_SPEED: 2
+          DURABILITY: 1
+    '35':
+      type: COOKED_BEEF
+      amount: 32
+    '36':
+      type: GOLDEN_APPLE
+      amount: 6
+    Helmet:
+      type: DIAMOND_HELMET
+      meta:
+        ==: ItemMeta
+        meta-type: UNSPECIFIC
+        display-name: §fНабор §9§lHERO
+        enchants:
+          PROTECTION_ENVIRONMENTAL: 3
+          DURABILITY: 1
+        repair-cost: 7
+    Chest:
+      type: DIAMOND_CHESTPLATE
+      meta:
+        ==: ItemMeta
+        meta-type: UNSPECIFIC
+        display-name: §fНабор §9§lHERO
+        enchants:
+          PROTECTION_ENVIRONMENTAL: 3
+          DURABILITY: 1
+        repair-cost: 7
+    Legs:
+      type: DIAMOND_LEGGINGS
+      meta:
+        ==: ItemMeta
+        meta-type: UNSPECIFIC
+        display-name: §fНабор §9§lHERO
+        enchants:
+          PROTECTION_ENVIRONMENTAL: 2
+          DURABILITY: 1
+        repair-cost: 3
+    Boots:
+      type: DIAMOND_BOOTS
+      meta:
+        ==: ItemMeta
+        meta-type: UNSPECIFIC
+        display-name: §fНабор §9§lHERO
+        enchants:
+          PROTECTION_ENVIRONMENTAL: 2
+          DURABILITY: 2
+        repair-cost: 7
+prince:
+  CommandName: prince
+  Enabled: true
+  DropOnGround: true
+  ShowDespiteWeight: false
+  Delay: 176900
+  MaxUsages: -1
+  Items:
+    '1':
+      type: LOG
+      amount: 48
+    '2':
+      type: LOG
+      damage: 1
+      amount: 48
+    '3':
+      type: COBBLESTONE
+      amount: 48
+    '4':
+      type: STAINED_GLASS_PANE
+      damage: 7
+      amount: 28
+    '5':
+      type: TORCH
+      amount: 20
+    '6':
+      type: ENDER_PEARL
+      amount: 8
+    '7':
+      type: CHORUS_FRUIT
+      amount: 16
+    '28':
+      type: DIAMOND_SWORD
+      meta:
+        ==: ItemMeta
+        meta-type: UNSPECIFIC
+        display-name: §fНабор §c§lPRINCE
+        enchants:
+          DAMAGE_ALL: 4
+          DURABILITY: 2
+        repair-cost: 3
+    '29':
+      type: BOW
+      meta:
+        ==: ItemMeta
+        meta-type: UNSPECIFIC
+        display-name: §fНабор §c§lPRINCE
+        enchants:
+          DURABILITY: 1
+          ARROW_DAMAGE: 3
+    '30':
+      type: ARROW
+      amount: 48
+    '31':
+      type: SHIELD
+      meta:
+        ==: ItemMeta
+        meta-type: TILE_ENTITY
+        enchants:
+          DURABILITY: 1
+        blockMaterial: SHIELD
+    '32':
+      type: DIAMOND_AXE
+      meta:
+        ==: ItemMeta
+        meta-type: UNSPECIFIC
+        display-name: §fНабор §c§lPRINCE
+        enchants:
+          DIG_SPEED: 3
+          DURABILITY: 1
+    '33':
+      type: DIAMOND_PICKAXE
+      meta:
+        ==: ItemMeta
+        meta-type: UNSPECIFIC
+        display-name: §fНабор §c§lPRINCE
+        enchants:
+          DIG_SPEED: 3
+          DURABILITY: 1
+    '34':
+      type: DIAMOND_SPADE
+      meta:
+        ==: ItemMeta
+        meta-type: UNSPECIFIC
+        display-name: §fНабор §c§lPRINCE
+        enchants:
+          DIG_SPEED: 3
+          DURABILITY: 1
+    '35':
+      type: COOKED_BEEF
+      amount: 40
+    '36':
+      type: GOLDEN_APPLE
+      amount: 12
+    Helmet:
+      type: DIAMOND_HELMET
+      meta:
+        ==: ItemMeta
+        meta-type: UNSPECIFIC
+        display-name: §fНабор §c§lPRINCE
+        enchants:
+          PROTECTION_ENVIRONMENTAL: 3
+          DURABILITY: 2
+        repair-cost: 3
+    Chest:
+      type: DIAMOND_CHESTPLATE
+      meta:
+        ==: ItemMeta
+        meta-type: UNSPECIFIC
+        display-name: §fНабор §c§lPRINCE
+        enchants:
+          PROTECTION_ENVIRONMENTAL: 4
+          DURABILITY: 2
+        repair-cost: 7
+    Legs:
+      type: DIAMOND_LEGGINGS
+      meta:
+        ==: ItemMeta
+        meta-type: UNSPECIFIC
+        display-name: §fНабор §c§lPRINCE
+        enchants:
+          PROTECTION_ENVIRONMENTAL: 3
+          DURABILITY: 2
+        repair-cost: 3
+    Boots:
+      type: DIAMOND_BOOTS
+      meta:
+        ==: ItemMeta
+        meta-type: UNSPECIFIC
+        display-name: §fНабор §c§lPRINCE
+        enchants:
+          PROTECTION_ENVIRONMENTAL: 3
+          DURABILITY: 2
+        repair-cost: 3
+elite:
+  CommandName: elite
+  Enabled: true
+  DropOnGround: true
+  ShowDespiteWeight: false
+  Delay: 176900
+  MaxUsages: -1
+  Items:
+    '1':
+      type: LOG
+      amount: 48
+    '2':
+      type: LOG
+      damage: 1
+      amount: 48
+    '3':
+      type: COBBLESTONE
+      amount: 48
+    '4':
+      type: STAINED_GLASS_PANE
+      damage: 7
+      amount: 28
+    '5':
+      type: TORCH
+      amount: 20
+    '6':
+      type: COOKED_BEEF
+      amount: 48
+    '7':
+      type: ENDER_PEARL
+      amount: 12
+    '8':
+      type: CHORUS_FRUIT
+      amount: 24
+    '28':
+      type: DIAMOND_SWORD
+      meta:
+        ==: ItemMeta
+        meta-type: UNSPECIFIC
+        display-name: §fНабор §a§lELITE
+        enchants:
+          DAMAGE_ALL: 4
+          FIRE_ASPECT: 1
+          DURABILITY: 2
+        repair-cost: 7
+    '29':
+      type: BOW
+      meta:
+        ==: ItemMeta
+        meta-type: UNSPECIFIC
+        display-name: §fНабор §a§lELITE
+        enchants:
+          DURABILITY: 1
+          ARROW_DAMAGE: 4
+          ARROW_FIRE: 1
+    '30':
+      type: ARROW
+      amount: 48
+    '31':
+      type: SHIELD
+      meta:
+        ==: ItemMeta
+        meta-type: TILE_ENTITY
+        enchants:
+          DURABILITY: 1
+        blockMaterial: SHIELD
+    '32':
+      type: DIAMOND_AXE
+      meta:
+        ==: ItemMeta
+        meta-type: UNSPECIFIC
+        display-name: §fНабор §a§lELITE
+        enchants:
+          DIG_SPEED: 4
+          DURABILITY: 1
+    '33':
+      type: DIAMOND_PICKAXE
+      meta:
+        ==: ItemMeta
+        meta-type: UNSPECIFIC
+        display-name: §fНабор §a§lELITE
+        enchants:
+          DIG_SPEED: 4
+          DURABILITY: 1
+    '34':
+      type: DIAMOND_SPADE
+      meta:
+        ==: ItemMeta
+        meta-type: UNSPECIFIC
+        display-name: §fНабор §a§lELITE
+        enchants:
+          DIG_SPEED: 4
+          DURABILITY: 1
+    '35':
+      type: GOLDEN_APPLE
+      amount: 16
+    '36':
+      type: TOTEM
+      meta:
+        ==: ItemMeta
+        meta-type: UNSPECIFIC
+        display-name: §fНабор §a§lELITE
+    Helmet:
+      type: DIAMOND_HELMET
+      meta:
+        ==: ItemMeta
+        meta-type: UNSPECIFIC
+        display-name: §fНабор §a§lELITE
+        enchants:
+          PROTECTION_ENVIRONMENTAL: 3
+          DURABILITY: 1
+        repair-cost: 7
+    Chest:
+      type: DIAMOND_CHESTPLATE
+      meta:
+        ==: ItemMeta
+        meta-type: UNSPECIFIC
+        display-name: §fНабор §a§lELITE
+        enchants:
+          PROTECTION_ENVIRONMENTAL: 4
+          DURABILITY: 2
+    Legs:
+      type: DIAMOND_LEGGINGS
+      meta:
+        ==: ItemMeta
+        meta-type: UNSPECIFIC
+        display-name: §fНабор §a§lELITE
+        enchants:
+          PROTECTION_ENVIRONMENTAL: 4
+          DURABILITY: 2
+    Boots:
+      type: DIAMOND_BOOTS
+      meta:
+        ==: ItemMeta
+        meta-type: UNSPECIFIC
+        display-name: §fНабор §a§lELITE
+        enchants:
+          PROTECTION_ENVIRONMENTAL: 4
+          DURABILITY: 2
+legend:
+  CommandName: legend
+  Enabled: true
+  DropOnGround: true
+  ShowDespiteWeight: false
+  Delay: 176900
+  MaxUsages: -1
+  Items:
+    '1':
+      type: LOG
+      amount: 64
+    '2':
+      type: LOG
+      damage: 1
+      amount: 64
+    '3':
+      type: COBBLESTONE
+      amount: 64
+    '4':
+      type: STAINED_GLASS_PANE
+      damage: 7
+      amount: 64
+    '5':
+      type: TORCH
+      amount: 64
+    '6':
+      type: ENDER_PEARL
+      amount: 16
+    '7':
+      type: CHORUS_FRUIT
+      amount: 32
+    '18':
+      type: TOTEM
+      meta:
+        ==: ItemMeta
+        meta-type: UNSPECIFIC
+        display-name: §fНабор §b§lLEGEND
+    '27':
+      type: TOTEM
+      meta:
+        ==: ItemMeta
+        meta-type: UNSPECIFIC
+        display-name: §fНабор §b§lLEGEND
+    '28':
+      type: DIAMOND_SWORD
+      meta:
+        ==: ItemMeta
+        meta-type: UNSPECIFIC
+        display-name: §fНабор §b§lLEGEND
+        enchants:
+          DAMAGE_ALL: 4
+          FIRE_ASPECT: 2
+          LOOT_BONUS_MOBS: 3
+          DURABILITY: 3
+        repair-cost: 15
+    '29':
+      type: BOW
+      meta:
+        ==: ItemMeta
+        meta-type: UNSPECIFIC
+        display-name: §fНабор §b§lLEGEND
+        enchants:
+          DURABILITY: 1
+          ARROW_DAMAGE: 5
+          ARROW_FIRE: 1
+          ARROW_INFINITE: 1
+    '30':
+      type: ARROW
+      amount: 48
+    '31':
+      type: SHIELD
+      meta:
+        ==: ItemMeta
+        meta-type: TILE_ENTITY
+        enchants:
+          DURABILITY: 1
+        blockMaterial: SHIELD
+    '32':
+      type: DIAMOND_AXE
+      meta:
+        ==: ItemMeta
+        meta-type: UNSPECIFIC
+        display-name: §fНабор §b§lLEGEND
+        enchants:
+          DAMAGE_ALL: 4
+          LOOT_BONUS_MOBS: 1
+          SWEEPING_EDGE: 2
+          DIG_SPEED: 5
+          DURABILITY: 1
+    '33':
+      type: DIAMOND_PICKAXE
+      meta:
+        ==: ItemMeta
+        meta-type: UNSPECIFIC
+        display-name: §fНабор §b§lLEGEND
+        enchants:
+          DIG_SPEED: 5
+          DURABILITY: 1
+    '34':
+      type: DIAMOND_SPADE
+      meta:
+        ==: ItemMeta
+        meta-type: UNSPECIFIC
+        display-name: §fНабор §b§lLEGEND
+        enchants:
+          DIG_SPEED: 5
+          DURABILITY: 1
+    '35':
+      type: COOKED_BEEF
+      amount: 64
+    '36':
+      type: GOLDEN_APPLE
+      amount: 32
+    Helmet:
+      type: DIAMOND_HELMET
+      meta:
+        ==: ItemMeta
+        meta-type: UNSPECIFIC
+        display-name: §fНабор §b§lLEGEND
+        enchants:
+          PROTECTION_ENVIRONMENTAL: 4
+          WATER_WORKER: 1
+          DEPTH_STRIDER: 3
+          DURABILITY: 3
+        repair-cost: 15
+    Chest:
+      type: DIAMOND_CHESTPLATE
+      meta:
+        ==: ItemMeta
+        meta-type: UNSPECIFIC
+        display-name: §fНабор §b§lLEGEND
+        enchants:
+          PROTECTION_ENVIRONMENTAL: 4
+          WATER_WORKER: 1
+          DEPTH_STRIDER: 3
+          DURABILITY: 3
+        repair-cost: 15
+    Legs:
+      type: DIAMOND_LEGGINGS
+      meta:
+        ==: ItemMeta
+        meta-type: UNSPECIFIC
+        display-name: §fНабор §b§lLEGEND
+        enchants:
+          PROTECTION_ENVIRONMENTAL: 4
+          WATER_WORKER: 1
+          DEPTH_STRIDER: 3
+          DURABILITY: 3
+        repair-cost: 15
+    Boots:
+      type: DIAMOND_BOOTS
+      meta:
+        ==: ItemMeta
+        meta-type: UNSPECIFIC
+        display-name: §fНабор §b§lLEGEND
+        enchants:
+          PROTECTION_ENVIRONMENTAL: 4
+          WATER_WORKER: 1
+          DEPTH_STRIDER: 3
+          DURABILITY: 3
+        repair-cost: 15
+phantom:
+  CommandName: phantom
+  Enabled: true
+  DropOnGround: true
+  ShowDespiteWeight: false
+  Delay: 176900
+  MaxUsages: -1
+  Items:
+    '1':
+      type: LOG
+      amount: 64
+    '2':
+      type: LOG
+      damage: 1
+      amount: 64
+    '3':
+      type: COBBLESTONE
+      amount: 64
+    '4':
+      type: STAINED_GLASS_PANE
+      damage: 7
+      amount: 64
+    '5':
+      type: TORCH
+      amount: 64
+    '6':
+      type: ENDER_PEARL
+      amount: 16
+    '7':
+      type: CHORUS_FRUIT
+      amount: 48
+    '9':
+      type: TOTEM
+      meta:
+        ==: ItemMeta
+        meta-type: UNSPECIFIC
+        display-name: §fНабор §4§lPHANTOM
+    '18':
+      type: TOTEM
+      meta:
+        ==: ItemMeta
+        meta-type: UNSPECIFIC
+        display-name: §fНабор §4§lPHANTOM
+    '26':
+      type: ARROW
+      amount: 64
+    '27':
+      type: TOTEM
+      meta:
+        ==: ItemMeta
+        meta-type: UNSPECIFIC
+        display-name: §fНабор §4§lPHANTOM
+    '28':
+      type: DIAMOND_SWORD
+      meta:
+        ==: ItemMeta
+        meta-type: UNSPECIFIC
+        display-name: §fНабор §4§lPHANTOM
+        enchants:
+          DAMAGE_ALL: 5
+          FIRE_ASPECT: 2
+          LOOT_BONUS_MOBS: 3
+          DURABILITY: 3
+        repair-cost: 31
+    '29':
+      type: BOW
+      meta:
+        ==: ItemMeta
+        meta-type: UNSPECIFIC
+        display-name: §fНабор §4§lPHANTOM
+        enchants:
+          DURABILITY: 3
+          ARROW_DAMAGE: 5
+          ARROW_FIRE: 1
+          ARROW_INFINITE: 1
+        repair-cost: 1
+    '30':
+      type: TIPPED_ARROW
+      amount: 16
+      meta:
+        ==: ItemMeta
+        meta-type: POTION
+        potion-type: minecraft:harming
+    '31':
+      type: SHIELD
+      meta:
+        ==: ItemMeta
+        meta-type: TILE_ENTITY
+        enchants:
+          DURABILITY: 1
+        blockMaterial: SHIELD
+    '32':
+      type: DIAMOND_AXE
+      meta:
+        ==: ItemMeta
+        meta-type: UNSPECIFIC
+        display-name: §fНабор §4§lPHANTOM
+        enchants:
+          DAMAGE_ALL: 4
+          LOOT_BONUS_MOBS: 1
+          SWEEPING_EDGE: 2
+          DIG_SPEED: 5
+          DURABILITY: 2
+        repair-cost: 1
+    '33':
+      type: DIAMOND_PICKAXE
+      meta:
+        ==: ItemMeta
+        meta-type: UNSPECIFIC
+        display-name: §fНабор §4§lPHANTOM
+        enchants:
+          DIG_SPEED: 5
+          DURABILITY: 2
+        repair-cost: 1
+    '34':
+      type: DIAMOND_SPADE
+      meta:
+        ==: ItemMeta
+        meta-type: UNSPECIFIC
+        display-name: §fНабор §4§lPHANTOM
+        enchants:
+          DIG_SPEED: 5
+          DURABILITY: 2
+        repair-cost: 1
+    '35':
+      type: COOKED_BEEF
+      amount: 64
+    '36':
+      type: GOLDEN_APPLE
+      amount: 48
+    Helmet:
+      type: DIAMOND_HELMET
+      meta:
+        ==: ItemMeta
+        meta-type: UNSPECIFIC
+        display-name: §fНабор §4§lPHANTOM
+        enchants:
+          PROTECTION_ENVIRONMENTAL: 4
+          OXYGEN: 3
+          WATER_WORKER: 1
+          DURABILITY: 3
+        repair-cost: 63
+    Chest:
+      type: DIAMOND_CHESTPLATE
+      meta:
+        ==: ItemMeta
+        meta-type: UNSPECIFIC
+        display-name: §fНабор §4§lPHANTOM
+        enchants:
+          PROTECTION_ENVIRONMENTAL: 4
+          OXYGEN: 3
+          WATER_WORKER: 1
+          DURABILITY: 3
+        repair-cost: 15
+    Legs:
+      type: DIAMOND_LEGGINGS
+      meta:
+        ==: ItemMeta
+        meta-type: UNSPECIFIC
+        display-name: §fНабор §4§lPHANTOM
+        enchants:
+          PROTECTION_ENVIRONMENTAL: 4
+          PROTECTION_FIRE: 2
+          PROTECTION_EXPLOSIONS: 1
+          PROTECTION_PROJECTILE: 2
+          DURABILITY: 3
+    Boots:
+      type: DIAMOND_BOOTS
+      meta:
+        ==: ItemMeta
+        meta-type: UNSPECIFIC
+        display-name: §fНабор §4§lPHANTOM
+        enchants:
+          PROTECTION_ENVIRONMENTAL: 4
+          PROTECTION_FIRE: 2
+          PROTECTION_EXPLOSIONS: 1
+          PROTECTION_PROJECTILE: 2
+          DURABILITY: 3
+king:
+  CommandName: king
+  Enabled: true
+  DropOnGround: true
+  ShowDespiteWeight: false
+  Delay: 176900
+  MaxUsages: -1
+  Items:
+    '1':
+      type: LOG
+      amount: 64
+    '2':
+      type: LOG
+      damage: 1
+      amount: 64
+    '3':
+      type: COBBLESTONE
+      amount: 64
+    '4':
+      type: STAINED_GLASS_PANE
+      damage: 7
+      amount: 64
+    '5':
+      type: TORCH
+      amount: 64
+    '6':
+      type: ENDER_PEARL
+      amount: 32
+    '7':
+      type: CHORUS_FRUIT
+      amount: 64
+    '9':
+      type: TOTEM
+      meta:
+        ==: ItemMeta
+        meta-type: UNSPECIFIC
+        display-name: §fНабор §e§l§nKING
+    '10':
+      type: POTION
+      amount: 2
+      meta:
+        ==: ItemMeta
+        meta-type: POTION
+        display-name: §c§lВЕРА В ЖИЗНЬ
+        custom-effects:
+        - ==: PotionEffect
+          effect: 21
+          duration: 2400
+          amplifier: 2
+          ambient: false
+          has-particles: false
+        - ==: PotionEffect
+          effect: 11
+          duration: 1200
+          amplifier: 0
+          ambient: false
+          has-particles: false
+        - ==: PotionEffect
+          effect: 10
+          duration: 2400
+          amplifier: 2
+          ambient: false
+          has-particles: false
+    '11':
+      type: POTION
+      amount: 2
+      meta:
+        ==: ItemMeta
+        meta-type: POTION
+        display-name: §d§l§nОТВАР САКУРЫ§r
+        internal: H4sIAAAAAAAAAONiYGBmEHQuLS7Jzw3IL8nMz3POz8kvYvj//RADAKwDydccAAAA
+        custom-color:
+          ==: Color
+          RED: 255
+          BLUE: 194
+          GREEN: 247
+        custom-effects:
+        - ==: PotionEffect
+          effect: 1
+          duration: 2400
+          amplifier: 1
+          ambient: false
+          has-particles: false
+        - ==: PotionEffect
+          effect: 5
+          duration: 2400
+          amplifier: 1
+          ambient: false
+          has-particles: false
+        - ==: PotionEffect
+          effect: 10
+          duration: 2400
+          amplifier: 0
+          ambient: false
+          has-particles: false
+        - ==: PotionEffect
+          effect: 11
+          duration: 2400
+          amplifier: 0
+          ambient: false
+          has-particles: false
+        - ==: PotionEffect
+          effect: 12
+          duration: 9600
+          amplifier: 0
+          ambient: false
+          has-particles: false
+    '18':
+      type: TOTEM
+      meta:
+        ==: ItemMeta
+        meta-type: UNSPECIFIC
+        display-name: §fНабор §e§l§nKING
+    '19':
+      type: COOKED_BEEF
+      amount: 64
+    '20':
+      type: ARROW
+      amount: 64
+    '27':
+      type: TOTEM
+      meta:
+        ==: ItemMeta
+        meta-type: UNSPECIFIC
+        display-name: §fНабор §e§l§nKING
+    '28':
+      type: DIAMOND_SWORD
+      meta:
+        ==: ItemMeta
+        meta-type: UNSPECIFIC
+        display-name: §fНабор §e§l§nKING
+        enchants:
+          DAMAGE_ALL: 6
+          FIRE_ASPECT: 2
+          LOOT_BONUS_MOBS: 3
+          DURABILITY: 3
+        repair-cost: 7
+    '29':
+      type: BOW
+      meta:
+        ==: ItemMeta
+        meta-type: UNSPECIFIC
+        display-name: §fНабор §e§l§nKING
+        enchants:
+          DURABILITY: 3
+          ARROW_DAMAGE: 5
+          ARROW_FIRE: 1
+          ARROW_INFINITE: 1
+        repair-cost: 1
+    '30':
+      type: TIPPED_ARROW
+      amount: 32
+      meta:
+        ==: ItemMeta
+        meta-type: POTION
+        potion-type: minecraft:harming
+    '31':
+      type: SHIELD
+      meta:
+        ==: ItemMeta
+        meta-type: TILE_ENTITY
+        enchants:
+          DURABILITY: 1
+        blockMaterial: SHIELD
+    '32':
+      type: DIAMOND_AXE
+      meta:
+        ==: ItemMeta
+        meta-type: UNSPECIFIC
+        display-name: §fНабор §e§l§nKING
+        enchants:
+          DAMAGE_ALL: 5
+          LOOT_BONUS_MOBS: 3
+          DIG_SPEED: 5
+          DURABILITY: 3
+        repair-cost: 7
+    '33':
+      type: DIAMOND_PICKAXE
+      meta:
+        ==: ItemMeta
+        meta-type: UNSPECIFIC
+        display-name: §fНабор §e§l§nKING
+        enchants:
+          DIG_SPEED: 5
+          DURABILITY: 3
+        repair-cost: 1
+    '34':
+      type: DIAMOND_SPADE
+      meta:
+        ==: ItemMeta
+        meta-type: UNSPECIFIC
+        display-name: §fНабор §e§l§nKING
+        enchants:
+          DIG_SPEED: 5
+          DURABILITY: 3
+        repair-cost: 1
+    '35':
+      type: GOLDEN_APPLE
+      amount: 64
+    '36':
+      type: TOTEM
+      meta:
+        ==: ItemMeta
+        meta-type: UNSPECIFIC
+        display-name: §fНабор §e§l§nKING
+    Helmet:
+      type: DIAMOND_HELMET
+      meta:
+        ==: ItemMeta
+        meta-type: UNSPECIFIC
+        display-name: §fНабор §e§l§nKING
+        enchants:
+          PROTECTION_ENVIRONMENTAL: 5
+          PROTECTION_FIRE: 1
+          PROTECTION_EXPLOSIONS: 1
+          PROTECTION_PROJECTILE: 1
+          DURABILITY: 3
+    Chest:
+      type: DIAMOND_CHESTPLATE
+      meta:
+        ==: ItemMeta
+        meta-type: UNSPECIFIC
+        display-name: §fНабор §e§l§nKING
+        enchants:
+          PROTECTION_ENVIRONMENTAL: 5
+          PROTECTION_EXPLOSIONS: 1
+          PROTECTION_PROJECTILE: 1
+          DURABILITY: 3
+    Legs:
+      type: DIAMOND_LEGGINGS
+      meta:
+        ==: ItemMeta
+        meta-type: UNSPECIFIC
+        display-name: §fНабор §e§l§nKING
+        enchants:
+          PROTECTION_ENVIRONMENTAL: 4
+          PROTECTION_FIRE: 2
+          PROTECTION_EXPLOSIONS: 1
+          PROTECTION_PROJECTILE: 2
+          WATER_WORKER: 1
+          DURABILITY: 3
+        repair-cost: 1
+    Boots:
+      type: DIAMOND_BOOTS
+      meta:
+        ==: ItemMeta
+        meta-type: UNSPECIFIC
+        display-name: §fНабор §e§l§nKING
+        enchants:
+          PROTECTION_ENVIRONMENTAL: 4
+          PROTECTION_FIRE: 2
+          PROTECTION_EXPLOSIONS: 1
+          PROTECTION_PROJECTILE: 2
+          WATER_WORKER: 1
+          DURABILITY: 3
+        repair-cost: 1
+kirka:
+  CommandName: kirka
+  Enabled: false
+  DropOnGround: true
+  ShowDespiteWeight: false
+  Delay: 10
+  MaxUsages: -1
+  Items:
+    '1':
+      type: DIAMOND_PICKAXE
+      meta:
+        ==: ItemMeta
+        meta-type: UNSPECIFIC
+        display-name: §b§lКИРКА ПОСЕЙДОНА
+        enchants:
+          DIG_SPEED: 5
+          DURABILITY: 10
+          LOOT_BONUS_BLOCKS: 3
+          MENDING: 1
+          VANISHING_CURSE: 1
+topor:
+  CommandName: topor
+  Enabled: false
+  DropOnGround: true
+  ShowDespiteWeight: false
+  Delay: 10
+  MaxUsages: -1
+  Items:
+    '1':
+      type: DIAMOND_AXE
+      meta:
+        ==: ItemMeta
+        meta-type: UNSPECIFIC
+        display-name: §b§lТОПОР ПОСЕЙДОНА
+        enchants:
+          DIG_SPEED: 5
+          DURABILITY: 10
+          LOOT_BONUS_BLOCKS: 3
+          MENDING: 1
+          VANISHING_CURSE: 1
+free:
+  CommandName: free
+  Enabled: true
+  DropOnGround: true
+  ShowDespiteWeight: false
+  Delay: 159644
+  MaxUsages: -1
+  Items:
+    '1':
+      type: ARROW
+      amount: 24
+    '2':
+      type: LOG
+      amount: 48
+    '3':
+      type: COBBLESTONE
+      amount: 48
+    '4':
+      type: STAINED_GLASS_PANE
+      damage: 7
+      amount: 28
+    '5':
+      type: TORCH
+      amount: 20
+    '28':
+      type: DIAMOND_SWORD
+      meta:
+        ==: ItemMeta
+        meta-type: UNSPECIFIC
+        display-name: §fНабор §a§lФРИ
+        enchants:
+          DAMAGE_ALL: 3
+          DURABILITY: 2
+        repair-cost: 3
+    '29':
+      type: DIAMOND_AXE
+      meta:
+        ==: ItemMeta
+        meta-type: UNSPECIFIC
+        display-name: §fНабор §a§lФРИ
+        enchants:
+          DIG_SPEED: 2
+          DURABILITY: 1
+    '30':
+      type: BOW
+      meta:
+        ==: ItemMeta
+        meta-type: UNSPECIFIC
+        display-name: §fНабор §a§lФРИ
+        enchants:
+          DURABILITY: 1
+          ARROW_DAMAGE: 2
+    '31':
+      type: GOLDEN_APPLE
+      amount: 6
+    '32':
+      type: ENDER_PEARL
+      amount: 4
+    '33':
+      type: CHORUS_FRUIT
+      amount: 8
+    '34':
+      type: COOKED_BEEF
+      amount: 24
+    '35':
+      type: DIAMOND_PICKAXE
+      meta:
+        ==: ItemMeta
+        meta-type: UNSPECIFIC
+        display-name: §fНабор §a§lФРИ
+        enchants:
+          DIG_SPEED: 2
+          DURABILITY: 1
+    '36':
+      type: DIAMOND_SPADE
+      meta:
+        ==: ItemMeta
+        meta-type: UNSPECIFIC
+        display-name: §fНабор §a§lФРИ
+        enchants:
+          DIG_SPEED: 2
+          DURABILITY: 1
+    Helmet:
+      type: DIAMOND_HELMET
+      meta:
+        ==: ItemMeta
+        meta-type: UNSPECIFIC
+        display-name: §fНабор §a§lФРИ
+        enchants:
+          PROTECTION_ENVIRONMENTAL: 2
+          DURABILITY: 1
+        repair-cost: 3
+    Chest:
+      type: DIAMOND_CHESTPLATE
+      meta:
+        ==: ItemMeta
+        meta-type: UNSPECIFIC
+        display-name: §fНабор §a§lФРИ
+        enchants:
+          PROTECTION_ENVIRONMENTAL: 2
+          DURABILITY: 1
+        repair-cost: 7
+    Legs:
+      type: DIAMOND_LEGGINGS
+      meta:
+        ==: ItemMeta
+        meta-type: UNSPECIFIC
+        display-name: §fНабор §a§lФРИ
+        enchants:
+          PROTECTION_ENVIRONMENTAL: 2
+          DURABILITY: 1
+        repair-cost: 3
+    Boots:
+      type: DIAMOND_BOOTS
+      meta:
+        ==: ItemMeta
+        meta-type: UNSPECIFIC
+        display-name: §fНабор §a§lФРИ
+        enchants:
+          PROTECTION_ENVIRONMENTAL: 2
+          DURABILITY: 1
+        repair-cost: 3
+    OffHand:
+      type: SHIELD
+      meta:
+        ==: ItemMeta
+        meta-type: TILE_ENTITY
+        enchants:
+          DURABILITY: 1
+        blockMaterial: SHIELD
+zelie:
+  CommandName: zelie
+  Enabled: false
+  DropOnGround: true
+  ShowDespiteWeight: false
+  Delay: 10
+  MaxUsages: -1
+  Items:
+    '28':
+      type: POTION
+      meta:
+        ==: ItemMeta
+        meta-type: POTION
+        display-name: §e§lЗЕЛЬЕ ГЕРОЯ
+        internal: H4sIAAAAAAAAAONiYGBmEHQuLS7Jzw3IL8nMz3POz8kvYmD4JsMAAPuHtRccAAAA
+        custom-color:
+          ==: Color
+          RED: 0
+          BLUE: 28
+          GREEN: 246
+        custom-effects:
+        - ==: PotionEffect
+          effect: 2
+          duration: 1200
+          amplifier: 1
+          ambient: false
+          has-particles: false
+        - ==: PotionEffect
+          effect: 11
+          duration: 1200
+          amplifier: 2
+          ambient: false
+          has-particles: false
+strela:
+  CommandName: strela
+  Enabled: false
+  DropOnGround: true
+  ShowDespiteWeight: false
+  Delay: 10
+  MaxUsages: -1
+  Items:
+    '28':
+      type: TIPPED_ARROW
+      amount: 8
+      meta:
+        ==: ItemMeta
+        meta-type: POTION
+        display-name: §7§lСТРЕЛА ЛЕВИТАЦИИ
+        internal: H4sIAAAAAAAAAONiYGBmEHQuLS7Jzw3IL8nMz3POz8kvYvj06RMDAGkvLvwcAAAA
+        custom-color:
+          ==: Color
+          RED: 242
+          BLUE: 242
+          GREEN: 242
+        custom-effects:
+        - ==: PotionEffect
+          effect: 25
+          duration: 160
+          amplifier: 2
+          ambient: false
+          has-particles: false
+hranitel1:
+  CommandName: hranitel1
+  Enabled: true
+  DropOnGround: true
+  ShowDespiteWeight: false
+  Delay: 10
+  MaxUsages: -1
+  Items:
+    '28':
+      type: DIAMOND_HELMET
+      meta:
+        ==: ItemMeta
+        meta-type: UNSPECIFIC
+        display-name: §d§l§nШЛЕМ ХРАНИТЕЛЯ
+        enchants:
+          PROTECTION_ENVIRONMENTAL: 5
+          PROTECTION_FIRE: 3
+          PROTECTION_EXPLOSIONS: 4
+          PROTECTION_PROJECTILE: 4
+          WATER_WORKER: 1
+          DURABILITY: 3
+        Unbreakable: true
+hranitel2:
+  CommandName: hranitel2
+  Enabled: true
+  DropOnGround: true
+  ShowDespiteWeight: false
+  Delay: 10
+  MaxUsages: -1
+  Items:
+    '28':
+      type: DIAMOND_CHESTPLATE
+      meta:
+        ==: ItemMeta
+        meta-type: UNSPECIFIC
+        display-name: §d§l§nНАГРУДНИК ХРАНИТЕЛЯ
+        enchants:
+          PROTECTION_ENVIRONMENTAL: 5
+          PROTECTION_FIRE: 3
+          PROTECTION_EXPLOSIONS: 4
+          PROTECTION_PROJECTILE: 4
+          WATER_WORKER: 1
+          DURABILITY: 3
+        Unbreakable: true
+hranitel3:
+  CommandName: hranitel3
+  Enabled: true
+  DropOnGround: true
+  ShowDespiteWeight: false
+  Delay: 10
+  MaxUsages: -1
+  Items:
+    '28':
+      type: DIAMOND_LEGGINGS
+      meta:
+        ==: ItemMeta
+        meta-type: UNSPECIFIC
+        display-name: §d§l§nПОНОЖИ ХРАНИТЕЛЯ
+        enchants:
+          PROTECTION_ENVIRONMENTAL: 5
+          PROTECTION_FIRE: 3
+          PROTECTION_EXPLOSIONS: 4
+          PROTECTION_PROJECTILE: 4
+          WATER_WORKER: 1
+          DURABILITY: 3
+        repair-cost: 1
+        Unbreakable: true
+hranitel4:
+  CommandName: hranitel4
+  Enabled: true
+  DropOnGround: true
+  ShowDespiteWeight: false
+  Delay: 10
+  MaxUsages: -1
+  Items:
+    '28':
+      type: DIAMOND_BOOTS
+      meta:
+        ==: ItemMeta
+        meta-type: UNSPECIFIC
+        display-name: §d§l§nБОТИНКИ ХРАНИТЕЛЯ
+        enchants:
+          PROTECTION_ENVIRONMENTAL: 5
+          PROTECTION_FIRE: 3
+          PROTECTION_EXPLOSIONS: 4
+          PROTECTION_PROJECTILE: 4
+          WATER_WORKER: 1
+          DURABILITY: 3
+        repair-cost: 1
+        Unbreakable: true
+aristocrat:
+  CommandName: aristocrat
+  Enabled: true
+  DropOnGround: true
+  ShowDespiteWeight: false
+  Delay: 173939
+  MaxUsages: -1
+  Items:
+    '1':
+      type: GOLDEN_APPLE
+      damage: 1
+    '2':
+      type: COBBLESTONE
+      amount: 64
+    '3':
+      type: LOG
+      amount: 64
+    '4':
+      type: STAINED_GLASS_PANE
+      damage: 7
+      amount: 64
+    '5':
+      type: TORCH
+      amount: 64
+    '6':
+      type: ARROW
+      amount: 64
+    '7':
+      type: ENDER_PEARL
+      amount: 48
+    '8':
+      type: TOTEM
+      meta:
+        ==: ItemMeta
+        meta-type: UNSPECIFIC
+        display-name: §fНабор §d§l§nАРИСТОКРАТ§r
+    '9':
+      type: TOTEM
+      meta:
+        ==: ItemMeta
+        meta-type: UNSPECIFIC
+        display-name: §fНабор §d§l§nАРИСТОКРАТ§r
+    '10':
+      type: EXP_BOTTLE
+      amount: 64
+    '11':
+      type: END_CRYSTAL
+      amount: 8
+    '12':
+      type: OBSIDIAN
+      amount: 24
+    '13':
+      type: STONE
+      amount: 64
+    '14':
+      type: CHORUS_FRUIT
+      amount: 64
+    '15':
+      type: TOTEM
+      meta:
+        ==: ItemMeta
+        meta-type: UNSPECIFIC
+        display-name: §fНабор §d§l§nАРИСТОКРАТ§r
+    '16':
+      type: TOTEM
+      meta:
+        ==: ItemMeta
+        meta-type: UNSPECIFIC
+        display-name: §fНабор §d§l§nАРИСТОКРАТ§r
+    '17':
+      type: POTION
+      amount: 2
+      meta:
+        ==: ItemMeta
+        meta-type: POTION
+        display-name: §c§lВЕРА В ЖИЗНЬ
+        custom-effects:
+        - ==: PotionEffect
+          effect: 21
+          duration: 2400
+          amplifier: 2
+          ambient: false
+          has-particles: false
+        - ==: PotionEffect
+          effect: 11
+          duration: 1200
+          amplifier: 0
+          ambient: false
+          has-particles: false
+        - ==: PotionEffect
+          effect: 10
+          duration: 2400
+          amplifier: 2
+          ambient: false
+          has-particles: false
+    '18':
+      type: POTION
+      amount: 2
+      meta:
+        ==: ItemMeta
+        meta-type: POTION
+        display-name: §d§l§nОТВАР САКУРЫ§r
+        internal: H4sIAAAAAAAAAONiYGBmEHQuLS7Jzw3IL8nMz3POz8kvYvj//RADAKwDydccAAAA
+        custom-color:
+          ==: Color
+          RED: 255
+          BLUE: 194
+          GREEN: 247
+        custom-effects:
+        - ==: PotionEffect
+          effect: 1
+          duration: 2400
+          amplifier: 1
+          ambient: false
+          has-particles: false
+        - ==: PotionEffect
+          effect: 5
+          duration: 2400
+          amplifier: 1
+          ambient: false
+          has-particles: false
+        - ==: PotionEffect
+          effect: 10
+          duration: 2400
+          amplifier: 0
+          ambient: false
+          has-particles: false
+        - ==: PotionEffect
+          effect: 11
+          duration: 2400
+          amplifier: 0
+          ambient: false
+          has-particles: false
+        - ==: PotionEffect
+          effect: 12
+          duration: 9600
+          amplifier: 0
+          ambient: false
+          has-particles: false
+    '28':
+      type: DIAMOND_SWORD
+      meta:
+        ==: ItemMeta
+        meta-type: UNSPECIFIC
+        display-name: §fНабор §d§l§nАРИСТОКРАТ§r
+        enchants:
+          DAMAGE_ALL: 6
+          FIRE_ASPECT: 2
+          LOOT_BONUS_MOBS: 3
+          DURABILITY: 3
+        repair-cost: 7
+    '29':
+      type: BOW
+      meta:
+        ==: ItemMeta
+        meta-type: UNSPECIFIC
+        display-name: §fНабор §d§l§nАРИСТОКРАТ§r
+        enchants:
+          DURABILITY: 3
+          ARROW_DAMAGE: 5
+          ARROW_FIRE: 1
+          ARROW_INFINITE: 1
+        repair-cost: 1
+    '30':
+      type: TIPPED_ARROW
+      amount: 64
+      meta:
+        ==: ItemMeta
+        meta-type: POTION
+        potion-type: minecraft:strong_harming
+    '31':
+      type: SHIELD
+      meta:
+        ==: ItemMeta
+        meta-type: TILE_ENTITY
+        enchants:
+          DURABILITY: 1
+        blockMaterial: SHIELD
+    '32':
+      type: DIAMOND_AXE
+      meta:
+        ==: ItemMeta
+        meta-type: UNSPECIFIC
+        display-name: §fНабор §d§l§nАРИСТОКРАТ§r
+        enchants:
+          DAMAGE_ALL: 5
+          LOOT_BONUS_MOBS: 3
+          DIG_SPEED: 5
+          DURABILITY: 3
+        repair-cost: 7
+    '33':
+      type: DIAMOND_PICKAXE
+      meta:
+        ==: ItemMeta
+        meta-type: UNSPECIFIC
+        display-name: §fНабор §d§l§nАРИСТОКРАТ§r
+        enchants:
+          DIG_SPEED: 5
+          DURABILITY: 3
+        repair-cost: 1
+    '34':
+      type: DIAMOND_SPADE
+      meta:
+        ==: ItemMeta
+        meta-type: UNSPECIFIC
+        display-name: §fНабор §d§l§nАРИСТОКРАТ§r
+        enchants:
+          DIG_SPEED: 5
+          DURABILITY: 3
+        repair-cost: 1
+    '35':
+      type: COOKED_BEEF
+      amount: 64
+    '36':
+      type: GOLDEN_APPLE
+      amount: 64
+    Helmet:
+      type: DIAMOND_HELMET
+      meta:
+        ==: ItemMeta
+        meta-type: UNSPECIFIC
+        display-name: §fНабор §d§l§nАРИСТОКРАТ§r
+        enchants:
+          PROTECTION_ENVIRONMENTAL: 5
+          PROTECTION_FIRE: 2
+          PROTECTION_EXPLOSIONS: 1
+          PROTECTION_PROJECTILE: 2
+          DURABILITY: 3
+    Chest:
+      type: DIAMOND_CHESTPLATE
+      meta:
+        ==: ItemMeta
+        meta-type: UNSPECIFIC
+        display-name: §fНабор §d§l§nАРИСТОКРАТ§r
+        enchants:
+          PROTECTION_ENVIRONMENTAL: 5
+          PROTECTION_FIRE: 2
+          PROTECTION_EXPLOSIONS: 1
+          PROTECTION_PROJECTILE: 2
+          DURABILITY: 3
+    Legs:
+      type: DIAMOND_LEGGINGS
+      meta:
+        ==: ItemMeta
+        meta-type: UNSPECIFIC
+        display-name: §fНабор §d§l§nАРИСТОКРАТ§r
+        enchants:
+          PROTECTION_ENVIRONMENTAL: 5
+          PROTECTION_FIRE: 2
+          PROTECTION_EXPLOSIONS: 1
+          PROTECTION_PROJECTILE: 2
+          DURABILITY: 3
+    Boots:
+      type: DIAMOND_BOOTS
+      meta:
+        ==: ItemMeta
+        meta-type: UNSPECIFIC
+        display-name: §fНабор §d§l§nАРИСТОКРАТ§r
+        enchants:
+          PROTECTION_ENVIRONMENTAL: 5
+          PROTECTION_FIRE: 2
+          PROTECTION_EXPLOSIONS: 1
+          PROTECTION_PROJECTILE: 2
+          DURABILITY: 3
+perenos:
+  CommandName: perenos
+  Enabled: false
+  DropOnGround: true
+  ShowDespiteWeight: false
+  Delay: 10
+  MaxUsages: -1
+  Items:
+    '28':
+      type: WOOD_PICKAXE
+      meta:
+        ==: ItemMeta
+        meta-type: UNSPECIFIC
+        display-name: §a§lПЕРЕНОСЧИК
+        lore:
+        - §f
+        - §a> Способен сломать любой блок
+        - §a> Нажми ПКМ/ЛКМ чтобы получить блок
+        - §a> Переносчик имеет 1 использование
+        internal: H4sIAAAAAAAAAONiYOBgEC9PLEktik8uSqyqjC8pSkwBcgpSi7IZuNLzUwoyk7MTK1IZADSlengqAAAA
+aida:
+  CommandName: aida
+  Enabled: false
+  DropOnGround: true
+  ShowDespiteWeight: false
+  Delay: 10
+  MaxUsages: -1
+  Items:
+    '28':
+      type: POTION
+      meta:
+        ==: ItemMeta
+        meta-type: POTION
+        display-name: §c§lОТВАР АИДА
+        internal: H4sIAAAAAAAAAONiYGBmEHQuLS7Jzw3IL8nMz3POz8kvYijTaGMAABECWFUcAAAA
+        custom-color:
+          ==: Color
+          RED: 118
+          BLUE: 134
+          GREEN: 40
+        custom-effects:
+        - ==: PotionEffect
+          effect: 2
+          duration: 2400
+          amplifier: 1
+          ambient: false
+          has-particles: false
+        - ==: PotionEffect
+          effect: 5
+          duration: 2400
+          amplifier: 2
+          ambient: false
+          has-particles: false
+geroy:
+  CommandName: geroy
+  Enabled: false
+  DropOnGround: true
+  ShowDespiteWeight: false
+  Delay: 10
+  MaxUsages: -1
+  Items:
+    '28':
+      type: POTION
+      meta:
+        ==: ItemMeta
+        meta-type: POTION
+        display-name: §e§lЗЕЛЬЕ ГЕРОЯ
+        internal: H4sIAAAAAAAAAONiYGBmEHQuLS7Jzw3IL8nMz3POz8kvYnj22JYBAGft03IcAAAA
+        custom-color:
+          ==: Color
+          RED: 230
+          BLUE: 61
+          GREEN: 227
+        custom-effects:
+        - ==: PotionEffect
+          effect: 2
+          duration: 1200
+          amplifier: 1
+          ambient: false
+          has-particles: false
+        - ==: PotionEffect
+          effect: 11
+          duration: 1200
+          amplifier: 2
+          ambient: false
+          has-particles: false
+mudrosti:
+  CommandName: mudrosti
+  Enabled: false
+  DropOnGround: true
+  ShowDespiteWeight: false
+  Delay: 10
+  MaxUsages: -1
+  Items:
+    '30':
+      type: POTION
+      meta:
+        ==: ItemMeta
+        meta-type: POTION
+        display-name: §c§lОТВАР МУДРОСТИ
+        custom-effects:
+        - ==: PotionEffect
+          effect: 10
+          duration: 3000
+          amplifier: 2
+          ambient: false
+          has-particles: false
+        - ==: PotionEffect
+          effect: 14
+          duration: 3000
+          amplifier: 2
+          ambient: false
+          has-particles: false
+        - ==: PotionEffect
+          effect: 12
+          duration: 3000
+          amplifier: 2
+          ambient: false
+          has-particles: false
+        - ==: PotionEffect
+          effect: 13
+          duration: 3000
+          amplifier: 2
+          ambient: false
+          has-particles: false
+        - ==: PotionEffect
+          effect: 1
+          duration: 3000
+          amplifier: 2
+          ambient: false
+          has-particles: false
+        - ==: PotionEffect
+          effect: 3
+          duration: 3000
+          amplifier: 2
+          ambient: false
+          has-particles: false
+bur:
+  CommandName: bur
+  Enabled: false
+  DropOnGround: true
+  ShowDespiteWeight: false
+  Delay: 10
+  MaxUsages: -1
+  Items:
+    '31':
+      type: POTION
+      meta:
+        ==: ItemMeta
+        meta-type: POTION
+        display-name: §6§lБУР
+        internal: H4sIAAAAAAAAAONiYGBmEHQuLS7Jzw3IL8nMz3POz8kvYvh/qpUBAK2sQkQcAAAA
+        custom-color:
+          ==: Color
+          RED: 255
+          BLUE: 133
+          GREEN: 202
+        custom-effects:
+        - ==: PotionEffect
+          effect: 1
+          duration: 1200
+          amplifier: 2
+          ambient: false
+          has-particles: false
+        - ==: PotionEffect
+          effect: 3
+          duration: 1200
+          amplifier: 2
+          ambient: false
+          has-particles: false
+dionisa:
+  CommandName: dionisa
+  Enabled: false
+  DropOnGround: true
+  ShowDespiteWeight: false
+  Delay: 10
+  MaxUsages: -1
+  Items:
+    '29':
+      type: POTION
+      meta:
+        ==: ItemMeta
+        meta-type: POTION
+        display-name: §c§lОТВАР ДИОНИСА
+        internal: H4sIAAAAAAAAAONiYGBmEHQuLS7Jzw3IL8nMz3POz8kvYvjvZMsAACXCeIccAAAA
+        custom-color:
+          ==: Color
+          RED: 255
+          BLUE: 61
+          GREEN: 66
+        custom-effects:
+        - ==: PotionEffect
+          effect: 1
+          duration: 2400
+          amplifier: 2
+          ambient: false
+          has-particles: false
+        - ==: PotionEffect
+          effect: 2
+          duration: 240
+          amplifier: 0
+          ambient: false
+          has-particles: false
+        - ==: PotionEffect
+          effect: 5
+          duration: 2400
+          amplifier: 2
+          ambient: false
+          has-particles: false
+        - ==: PotionEffect
+          effect: 10
+          duration: 2400
+          amplifier: 1
+          ambient: false
+          has-particles: false
+        - ==: PotionEffect
+          effect: 11
+          duration: 2400
+          amplifier: 0
+          ambient: false
+          has-particles: false
+        - ==: PotionEffect
+          effect: 15
+          duration: 240
+          amplifier: 0
+          ambient: false
+          has-particles: false
+nerushimki123:
+  CommandName: nerushimki123
+  Enabled: false
+  DropOnGround: true
+  ShowDespiteWeight: false
+  Delay: 10
+  MaxUsages: -1
+  Items:
+    '28':
+      type: ELYTRA
+      meta:
+        ==: ItemMeta
+        meta-type: UNSPECIFIC
+        display-name: §c§lНЕРАЗРУШАЕМЫЕ ЭЛИТРЫ
+        lore:
+        - §c⚔ Неразрушаемые ⚔
+        enchants:
+          PROTECTION_ENVIRONMENTAL: 3
+        Unbreakable: true
+apollon:
+  CommandName: apollon
+  Enabled: false
+  DropOnGround: true
+  ShowDespiteWeight: false
+  Delay: 10
+  MaxUsages: -1
+  Items:
+    '28':
+      type: TOTEM
+      meta:
+        ==: ItemMeta
+        meta-type: UNSPECIFIC
+        display-name: §c§lТОТЕМ АПОЛЛОНА
+        lore:
+        - §cПроклятие утраты
+        - §r
+        - '§7Когда в ведущей руке:'
+        - §r§a> Добавляет 6 сердец к Вашему здоровью
+        enchants:
+          PROTECTION_ENVIRONMENTAL: 0
+        ItemFlags:
+        - HIDE_ENCHANTS
+        - HIDE_ATTRIBUTES
+        - HIDE_UNBREAKABLE
+        - HIDE_DESTROYS
+        - HIDE_PLACED_ON
+        - HIDE_POTION_EFFECTS
+        internal: H4sIAAAAAAAAAONiYOBkEHIsKSnKTCotSfXNT8lMy0wtKuZiYGBgZGbgCA31dPHNLy5hYO1VY2bgBHF9UhOBfH75OmYGNsfc/NK8EqBaHg4GXrgpfom5qQyC6al5qUWZyXq5iRUeqYk5JRlA/f4FqUWJJZn5eUAtDBwMLDhUMjAAAD7ET3mYAAAA
+totemzevsa:
+  CommandName: totemzevsa
+  Enabled: false
+  DropOnGround: true
+  ShowDespiteWeight: false
+  Delay: 10
+  MaxUsages: -1
+  Items:
+    '28':
+      type: TOTEM
+      meta:
+        ==: ItemMeta
+        meta-type: UNSPECIFIC
+        display-name: §c§lТОТЕМ ЗЕВСА
+        lore:
+        - §cПроклятие утраты
+        - §a
+        - '§7Когда в ведущей руке:'
+        - §a> Добавляет 6 единиц к урону
+        - §a> Но снижает скорость на 25%
+        enchants:
+          PROTECTION_ENVIRONMENTAL: 0
+        ItemFlags:
+        - HIDE_ENCHANTS
+        - HIDE_ATTRIBUTES
+        - HIDE_UNBREAKABLE
+        - HIDE_DESTROYS
+        - HIDE_PLACED_ON
+        - HIDE_POTION_EFFECTS
+        internal: H4sIAAAAAAAAAONiYOBkEHIsKSnKTCotSfXNT8lMy0wtKuZiYGBgZGHgCA31dPHNLy5hAAF++ToWBk6QkE9qIlSMtVeNjYHNMTe/NK9k/82ZIDCLg4EXbqJfYm4qg2h6al5qUWayXm5+WWpual5JcEFqagozA6d/QWpRYklmfh7QJCZuBhaQ2UAmC8w6mBUcDCx4DGJgAAAyYZJwxwAAAA==
+sakuri1:
+  CommandName: sakuri1
+  Enabled: false
+  DropOnGround: true
+  ShowDespiteWeight: false
+  Delay: 10
+  MaxUsages: -1
+  Items:
+    '28':
+      type: POTION
+      meta:
+        ==: ItemMeta
+        meta-type: POTION
+        display-name: §d§l§nОТВАР САКУРЫ§r
+        internal: H4sIAAAAAAAAAONiYGBmEHQuLS7Jzw3IL8nMz3POz8kvYvj//RADAKwDydccAAAA
+        custom-color:
+          ==: Color
+          RED: 255
+          BLUE: 194
+          GREEN: 247
+        custom-effects:
+        - ==: PotionEffect
+          effect: 1
+          duration: 2400
+          amplifier: 1
+          ambient: false
+          has-particles: false
+        - ==: PotionEffect
+          effect: 5
+          duration: 2400
+          amplifier: 1
+          ambient: false
+          has-particles: false
+        - ==: PotionEffect
+          effect: 10
+          duration: 2400
+          amplifier: 0
+          ambient: false
+          has-particles: false
+        - ==: PotionEffect
+          effect: 11
+          duration: 2400
+          amplifier: 0
+          ambient: false
+          has-particles: false
+        - ==: PotionEffect
+          effect: 12
+          duration: 9600
+          amplifier: 0
+          ambient: false
+          has-particles: false
+vera1:
+  CommandName: vera1
+  Enabled: false
+  DropOnGround: true
+  ShowDespiteWeight: false
+  Delay: 10
+  MaxUsages: -1
+  Items:
+    '28':
+      type: POTION
+      meta:
+        ==: ItemMeta
+        meta-type: POTION
+        display-name: §c§lВЕРА В ЖИЗНЬ
+        custom-effects:
+        - ==: PotionEffect
+          effect: 21
+          duration: 2400
+          amplifier: 2
+          ambient: false
+          has-particles: false
+        - ==: PotionEffect
+          effect: 11
+          duration: 1200
+          amplifier: 0
+          ambient: false
+          has-particles: false
+        - ==: PotionEffect
+          effect: 10
+          duration: 2400
+          amplifier: 2
+          ambient: false
+          has-particles: false
+maska1:
+  CommandName: maska1
+  Enabled: false
+  DropOnGround: true
+  ShowDespiteWeight: false
+  Delay: 10
+  MaxUsages: -1
+  Items:
+    '28':
+      type: SKULL_ITEM
+      damage: 3
+      meta:
+        ==: ItemMeta
+        meta-type: SKULL
+        display-name: §c§lМАСКА ПОТРОШИТЕЛЯ
+        enchants:
+          PROTECTION_ENVIRONMENTAL: 5
+          PROTECTION_FIRE: 3
+          PROTECTION_EXPLOSIONS: 3
+          PROTECTION_PROJECTILE: 3
+          DURABILITY: 3
+        internal: H4sIAAAAAAAAAE2PzW6CQBhFvzZpQkkfo1uS4VdYuGhq1TEOVpTBYYcwZhhmrFEwwnP1Acuyy5tzzuKaACa87ZpOqe/rz6lW3IBnXMF7EBURsovQcqqqsjyv9KyoKB3L8atg4haBG5ahCeYYXfi1rfntFYyWP9ruym8mADwZ8EIL1XH45f0K5QeBqsNKlT0Oxr3fIbXB8jLBZ9ofP3GA9ciXH8G6j/65fltkvmLuSuTnbXfUFK3dRPFlYpc6ved7qlhGbCaFJANtctk8yII5TFORZ6kdy9SLF6nPhi+0yRJJ9FzFci7igdbxDCM24IE42CczoZlUgmhi47MdnbbT6fgA/gAqteZ9HAEAAA==
+maska2:
+  CommandName: maska2
+  Enabled: false
+  DropOnGround: true
+  ShowDespiteWeight: false
+  Delay: 10
+  MaxUsages: -1
+  Items:
+    '28':
+      type: SKULL_ITEM
+      damage: 3
+      meta:
+        ==: ItemMeta
+        meta-type: SKULL
+        display-name: §c§lМАСКА СТРАШИЛЫ
+        enchants:
+          PROTECTION_ENVIRONMENTAL: 5
+          PROTECTION_FIRE: 3
+          PROTECTION_EXPLOSIONS: 3
+          PROTECTION_PROJECTILE: 3
+          DURABILITY: 3
+        internal: H4sIAAAAAAAAAE2Py26CQBhG/zZpQkkfo1uSUS7Cogurtc5EoCqCMzsuY2X4sUahBZ+rD1iWXZ5851scHUCHp23VIn5cvg4lSg3uaQHPmZfL1CWuIVPTMqwic4zMLDzDzEeuleaT3PVMHfThdJaXppTXR9Aa2TXtRV51ALjT4CFOsZXwK3tGxP5Iij3DvKfOwNGWYEjVeUJPcZ/NqEPrYV9OnVXv/XPtJk1s5CY7itO6zeqYrMwNyuVmlNe772C+toV6rcL5W8eTneXfChWoTxK+BxgkDPl4gTxiNb9Nf0Sy60SEta9o50cL9BNW+mNWCUVvXMWDN+2FCioxY95hT16GAvgDHFWEsxwBAAA=
+maska3:
+  CommandName: maska3
+  Enabled: false
+  DropOnGround: true
+  ShowDespiteWeight: false
+  Delay: 10
+  MaxUsages: -1
+  Items:
+    '28':
+      type: SKULL_ITEM
+      damage: 3
+      meta:
+        ==: ItemMeta
+        meta-type: SKULL
+        display-name: §c§lМАСКА ДЬЯВОЛА
+        enchants:
+          PROTECTION_ENVIRONMENTAL: 5
+          PROTECTION_FIRE: 3
+          PROTECTION_EXPLOSIONS: 3
+          PROTECTION_PROJECTILE: 3
+          DURABILITY: 3
+        internal: H4sIAAAAAAAAAE2PzU6DQBhFP01MkPgYbkmGn6GwcIFV6ZAySAsU2EFnkOJMbVqwpc/lA4o7lyfn3MVVAVR4WH8OQrwfv5qd4ArcEgaPBqsbnVkzzcK1rlnIYVpV667WOI3lYoxc5mAV1Gl04Md+x0/3oPT80g9HflIB4EaBu6wSA4cfPgaozFvE8kBsR2JPnKyRiEh3mJF9NtZzYhM5+YVnL0f3X4v7aoNFYQZtuY+HWmZoaa4EX6z0rUy/qYxH2pFzkbSiSLxr5Kdj6Bc48smZdh8m9QNJE88sJZWR/4qiFyYLIzWpEV6jzZsIu2cRJp5B/Vin3Z8LL+U8cJscPU0P4BfCIT5+HAEAAA==
+maska4:
+  CommandName: maska4
+  Enabled: false
+  DropOnGround: true
+  ShowDespiteWeight: false
+  Delay: 10
+  MaxUsages: -1
+  Items:
+    '28':
+      type: SKULL_ITEM
+      damage: 3
+      meta:
+        ==: ItemMeta
+        meta-type: SKULL
+        display-name: §c§lМАСКА АРИСТОКРАТА
+        enchants:
+          PROTECTION_ENVIRONMENTAL: 5
+          PROTECTION_FIRE: 3
+          PROTECTION_EXPLOSIONS: 3
+          PROTECTION_PROJECTILE: 3
+          DURABILITY: 3
+        internal: H4sIAAAAAAAAAE3Py26CQBgF4L9NmlDSx+iWZBiH28KFaY0OcaAgVWd2XEZxHKxRMOBz9QHLsssv55zFMQFMeFufOq2/rj/7o5YGPNMK3j2HEJ+4nuXuCbGIP6ms3LZ9i6AyIHlQej4qTDDH0UVe26O8vYLRyr7trvJmAsCTAS+bXHcSfuUQIrGrUbULdTlQd3S2Rjqm6uLR82YoPqhLmzFfztzVEPzrOm2+dTSfhLU4J13RbNBqkmq5TO2y+b5HD4bjbWLzbNbzjGPWJA+mDkOEGR7tiIWo2eccC3UgUSNUlM370YNo0iPHQjNV1WxLEVfRKV6EiuO5Tc92sE+m0/EB/AFh7oeLHAEAAA==
+maska5:
+  CommandName: maska5
+  Enabled: false
+  DropOnGround: true
+  ShowDespiteWeight: false
+  Delay: 10
+  MaxUsages: -1
+  Items:
+    '28':
+      type: SKULL_ITEM
+      damage: 3
+      meta:
+        ==: ItemMeta
+        meta-type: SKULL
+        display-name: §c§lМАСКА ПРИНЦА
+        enchants:
+          PROTECTION_ENVIRONMENTAL: 5
+          PROTECTION_FIRE: 3
+          PROTECTION_EXPLOSIONS: 3
+          PROTECTION_PROJECTILE: 3
+          DURABILITY: 3
+        internal: H4sIAAAAAAAAAE2PwW6CQBiE/zZpQkkfo1cSEAE99GCs1iXutuAW3L0hLMF11xqFluW5+oDl2DnN5Js5jA1gw9Pu1Cn1cf2qj0pYcI8qeA7qUVEtnMgvA2daHSZO4QcTR8zqqBDTIJwWMxvscXQR1/Yobo9gtaJvu6u42QBwZ8FDVqhOwK8wscv3jVvtY1UaFI6Z7lz1juQlQufMHJYoRHrkm0W4NfN/3aAt8kAxP274OekOOnO3fqrEJvVK/fmNKTP8dTHwnJzwwAY8eiJThXXyg/O1ZvnK4zQxXKKey6rhsuwZXWs8rCUZVoa8JYZRrplEHqbkyCXryTKe13v3ZXwAf8P6WFAcAQAA
+maska6:
+  CommandName: maska6
+  Enabled: false
+  DropOnGround: true
+  ShowDespiteWeight: false
+  Delay: 10
+  MaxUsages: -1
+  Items:
+    '28':
+      type: SKULL_ITEM
+      damage: 3
+      meta:
+        ==: ItemMeta
+        meta-type: SKULL
+        display-name: §c§lМАСКА МЕДВЕДЯ
+        enchants:
+          PROTECTION_ENVIRONMENTAL: 5
+          PROTECTION_FIRE: 3
+          PROTECTION_EXPLOSIONS: 3
+          PROTECTION_PROJECTILE: 3
+          DURABILITY: 3
+        internal: H4sIAAAAAAAAAE2PS0+DQBzE/5qYIPFjeCXhXTl4sEIomy5IoRT2xmORx25tKDTQz+UHlKOnmclv5jAigAgvUT8x9jX81C2jAjx6FbzqVZlbarmRrELRJV2tqFRYtJZooZVWlSuG+aaIIK6jCx3Gll6fQRjpPE4DvYoA8CDAU5KzicIvXZBM0kauUsTKxTPXHEcyC7zusvHOyVJ8eqbHV777MPeL9a9rjPnJYJmGGnIOp4In8l47MLo7KCU/3vxT0gd2NhM31LHq6IEbzr7tzNg+GkH8vWrDcdff8X3LMHd0v0Md5tjA3Zb5Lmmwu/oYtYSjzuekDdxMCyJk1an8vj6AP/jmXfEcAQAA
+maska7:
+  CommandName: maska7
+  Enabled: false
+  DropOnGround: true
+  ShowDespiteWeight: false
+  Delay: 10
+  MaxUsages: -1
+  Items:
+    '29':
+      type: SKULL_ITEM
+      damage: 3
+      meta:
+        ==: ItemMeta
+        meta-type: SKULL
+        display-name: §c§lМАСКА ЛАЙТА
+        enchants:
+          PROTECTION_ENVIRONMENTAL: 5
+          PROTECTION_FIRE: 3
+          PROTECTION_EXPLOSIONS: 3
+          PROTECTION_PROJECTILE: 3
+          DURABILITY: 3
+        internal: H4sIAAAAAAAAAE2PwU6DQBiEf01MKvExvJIsS4Fy8GAE6ZKySKG07A3oEiq7taHQuDyXDyjePM7M9x1GA9DgKe1GIT76r+Yk+ALuyRGeDW42x7ppdF5XK31ZuSvd5WapL0tniXHpuk5VaqDN0oX3w4lfH2Ex8O9h7PlVA4C7BTzkpRg5/HAVInZo0fEQiloRe85ZikRMPi8OOeeqeiM2kfO+frU3yv3HWkO5t0Rhhi07J2Mlc7Qxt4Kvt0YtdzcavLc0I5h5vhlnHY6DUMQBsejUmcxLVOxFFsU7RDMm5x6xva8KTFQhk4liJv7caF8YkfQn6nUWDSIrSkO3OaCX+QH8AjUgdcEcAQAA
+maska8:
+  CommandName: maska8
+  Enabled: false
+  DropOnGround: true
+  ShowDespiteWeight: false
+  Delay: 10
+  MaxUsages: -1
+  Items:
+    '30':
+      type: SKULL_ITEM
+      damage: 3
+      meta:
+        ==: ItemMeta
+        meta-type: SKULL
+        display-name: §c§lМАСКА ОПГ 059
+        enchants:
+          PROTECTION_ENVIRONMENTAL: 5
+          PROTECTION_FIRE: 3
+          PROTECTION_EXPLOSIONS: 3
+          PROTECTION_PROJECTILE: 3
+          DURABILITY: 3
+        internal: H4sIAAAAAAAAAE2PzU6DQBhFP01MkPgYbkkGKLQsXFSNdEgZbMvv7GAYAuNMbSi00ufyAWXp8uacs7g6gA5Ph69Rys/+u+kk1+Ae1/BsolVT21ZtmKVrGgtW2UbpcdtgS8TKclUh5jQ66HN04v3Q8fMjaAP/Gcaen3UAuNPgIS3lyOGXTwGieYvqPJBswu684wOSERanJT6mU/WGXaxmvlm728n75zpDmTmysIOWHndjpVK0tfeSb/YmU8klVFQSUasoKxaF+OgKVSxCPzSJn1xDQTqq8I3Euyt5X1vEIm0UMytUGJGMttSngopXRbNAFlZoExG0RCQ30gVek6OX+QH8AQ0G9BocAQAA
+oskolok:
+  CommandName: oskolok
+  Enabled: false
+  DropOnGround: true
+  ShowDespiteWeight: false
+  Delay: 10
+  MaxUsages: -1
+  Items:
+    '28':
+      type: FLINT
+      meta:
+        ==: ItemMeta
+        meta-type: UNSPECIFIC
+        display-name: §c§lОСКОЛОК БЕССМЕРТИЯ
+        lore:
+        - ''
+        - §a> При нажатии выдает вам режим бессмертия на 3с
+        - '§a> Задержка на использование: 3м'
+        - ''
+        enchants:
+          PROTECTION_ENVIRONMENTAL: 1
+          VANISHING_CURSE: 1
+        ItemFlags:
+        - HIDE_ENCHANTS
+        internal: H4sIAAAAAAAAAONiYGBm4HDOz89JyS/PY2Bg2MLMwAXjeqYkO08o5GTg9nMKcc7PzU3MSynmAKphZNBxLg9NKwnRTvapMiuJqgzLq8xLzkmzyPfzzSv38vN3Likv0NcOM7JwDc1yteVgEEguLS7Jz80sSc0t1i0tzUxhUElKTjFLNDU007U0N0jVNUkxNNe1BArpmhlbJhsYWSZbJJpZMgAA4OHo154AAAA=
+poroshok:
+  CommandName: poroshok
+  Enabled: false
+  DropOnGround: true
+  ShowDespiteWeight: false
+  Delay: 10
+  MaxUsages: -1
+  Items:
+    '28':
+      type: BLAZE_POWDER
+      meta:
+        ==: ItemMeta
+        meta-type: UNSPECIFIC
+        display-name: §c§lПОРОШОК ФЕНИКСА
+        lore:
+        - ''
+        - §a> При нажатии убирает все эффекты с вас
+        - '§a> Задержка на использование: 2м'
+        - ''
+        ItemFlags:
+        - HIDE_ENCHANTS
+        internal: H4sIAAAAAAAAAONiYGBm4HDOz89JyS/PY2BgqGBm4IJxPVN4OrvtOBm4/ZxCnPNzcxPzUoo5gGoYGXRCC52ScwzLs8rKylOLfIOdnXNSAvQtQ72ztbPTzEwNIpMjfJIDCszcDbINbDkYBJJLi0vyczNLUnOLdUtLM1MYVFITky3M05KMdZNMTFN0TSwtDXWTklJTdA0sUo2NjU3NzC3MDRkAB2zIQJ4AAAA=
+remont:
+  CommandName: remont
+  Enabled: false
+  DropOnGround: true
+  ShowDespiteWeight: false
+  Delay: 10
+  MaxUsages: -1
+  Items:
+    '28':
+      type: STORAGE_MINECART
+      meta:
+        ==: ItemMeta
+        meta-type: UNSPECIFIC
+        display-name: §c§lРЕМОНТНЫЙ НАБОР
+        lore:
+        - ''
+        - §a> При нажатии чинит все ваши вещи в инвентаре
+        - §a> Имеет всего 3 использования
+        - ''
+        - '§a> Осталось использований: 3'
+        ItemFlags:
+        - HIDE_ENCHANTS
+        internal: H4sIAAAAAAAAAFXMMQ6CMBQA0G9YUBcGj+BoY0WalMFB0RgTcUECjG0pCTEthNJYb6+Mrm94C4A5LB+nZ9IpxXRtfACYweZ6zNuqehmS7YqYuFxkue6dLvcf1lfbc0Gyt0ldfykFPXgQJOnt3qp2lHVuZMrcL/F8CIQ1YzexMsjatoY1CRvMMNmhmGOGIi4IohJHKGw4wZzXcUOpB6u/L7HDIPU4nfAFBWLqeLAAAAA=
+turnir:
+  CommandName: turnir
+  Enabled: false
+  DropOnGround: true
+  ShowDespiteWeight: false
+  Delay: 10
+  MaxUsages: -1
+  Items:
+    '28':
+      type: DIAMOND_SWORD
+      meta:
+        ==: ItemMeta
+        meta-type: UNSPECIFIC
+        display-name: §fНабор §4§lPHANTOM
+        enchants:
+          DAMAGE_ALL: 5
+          FIRE_ASPECT: 2
+          LOOT_BONUS_MOBS: 3
+          DURABILITY: 3
+        repair-cost: 31
+    '29':
+      type: GOLDEN_APPLE
+      amount: 4
+    '30':
+      type: COOKED_BEEF
+      amount: 64
+    '31':
+      type: POTION
+      meta:
+        ==: ItemMeta
+        meta-type: POTION
+        display-name: §d§l§nОТВАР САКУРЫ§r
+        internal: H4sIAAAAAAAAAONiYGBmEHQuLS7Jzw3IL8nMz3POz8kvYvj//RADAKwDydccAAAA
+        custom-color:
+          ==: Color
+          RED: 255
+          BLUE: 194
+          GREEN: 247
+        custom-effects:
+        - ==: PotionEffect
+          effect: 1
+          duration: 2400
+          amplifier: 1
+          ambient: false
+          has-particles: false
+        - ==: PotionEffect
+          effect: 5
+          duration: 2400
+          amplifier: 1
+          ambient: false
+          has-particles: false
+        - ==: PotionEffect
+          effect: 10
+          duration: 2400
+          amplifier: 0
+          ambient: false
+          has-particles: false
+        - ==: PotionEffect
+          effect: 11
+          duration: 2400
+          amplifier: 0
+          ambient: false
+          has-particles: false
+        - ==: PotionEffect
+          effect: 12
+          duration: 9600
+          amplifier: 0
+          ambient: false
+          has-particles: false
+    '32':
+      type: POTION
+      meta:
+        ==: ItemMeta
+        meta-type: POTION
+        display-name: §d§l§nОТВАР САКУРЫ§r
+        internal: H4sIAAAAAAAAAONiYGBmEHQuLS7Jzw3IL8nMz3POz8kvYvj//RADAKwDydccAAAA
+        custom-color:
+          ==: Color
+          RED: 255
+          BLUE: 194
+          GREEN: 247
+        custom-effects:
+        - ==: PotionEffect
+          effect: 1
+          duration: 2400
+          amplifier: 1
+          ambient: false
+          has-particles: false
+        - ==: PotionEffect
+          effect: 5
+          duration: 2400
+          amplifier: 1
+          ambient: false
+          has-particles: false
+        - ==: PotionEffect
+          effect: 10
+          duration: 2400
+          amplifier: 0
+          ambient: false
+          has-particles: false
+        - ==: PotionEffect
+          effect: 11
+          duration: 2400
+          amplifier: 0
+          ambient: false
+          has-particles: false
+        - ==: PotionEffect
+          effect: 12
+          duration: 9600
+          amplifier: 0
+          ambient: false
+          has-particles: false
+    Helmet:
+      type: DIAMOND_HELMET
+      meta:
+        ==: ItemMeta
+        meta-type: UNSPECIFIC
+        display-name: §fНабор §4§lPHANTOM
+        enchants:
+          PROTECTION_ENVIRONMENTAL: 4
+          OXYGEN: 3
+          WATER_WORKER: 1
+          DURABILITY: 3
+        repair-cost: 63
+    Chest:
+      type: DIAMOND_CHESTPLATE
+      meta:
+        ==: ItemMeta
+        meta-type: UNSPECIFIC
+        display-name: §fНабор §4§lPHANTOM
+        enchants:
+          PROTECTION_ENVIRONMENTAL: 4
+          OXYGEN: 3
+          WATER_WORKER: 1
+          DURABILITY: 3
+        repair-cost: 15
+    Legs:
+      type: DIAMOND_LEGGINGS
+      meta:
+        ==: ItemMeta
+        meta-type: UNSPECIFIC
+        display-name: §fНабор §4§lPHANTOM
+        enchants:
+          PROTECTION_ENVIRONMENTAL: 4
+          PROTECTION_FIRE: 2
+          PROTECTION_EXPLOSIONS: 1
+          PROTECTION_PROJECTILE: 2
+          DURABILITY: 3
+    Boots:
+      type: DIAMOND_BOOTS
+      meta:
+        ==: ItemMeta
+        meta-type: UNSPECIFIC
+        display-name: §fНабор §4§lPHANTOM
+        enchants:
+          PROTECTION_ENVIRONMENTAL: 4
+          PROTECTION_FIRE: 2
+          PROTECTION_EXPLOSIONS: 1
+          PROTECTION_PROJECTILE: 2
+          DURABILITY: 3
+    OffHand:
+      type: TOTEM
+      meta:
+        ==: ItemMeta
+        meta-type: UNSPECIFIC
+        display-name: §fНабор §4§lPHANTOM

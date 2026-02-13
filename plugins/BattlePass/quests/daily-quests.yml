@@ -1,0 +1,185 @@
+quests:
+  1:
+    name: 'шахтер #1'
+    type: block-break
+    variable: coal_ore:0
+    required-progress: 16
+    points: 10
+    item:
+      material: wood_pickaxe:0
+      amount: 1
+      name: '&aШахтер &a#1'
+      lore:
+        - ''
+        - '&a  Цель:'
+        - '&f     Добыть &a16 угля &8(&fруда&8)'
+        - '&a'
+        - '&a  Уровень задания:'
+        - '&a     &8(&a☆&f☆☆☆☆&8) &aлегко'
+        - ''
+        - '&a ▹ &fЗа завершение задания вы'
+        - '&f   получите &a10 &aочков'
+        - ''
+        - '&a        Прогресс:'
+        - '&f%progress_bar% &f(&a%percentage_progress%&f)'
+  2:
+    name: 'шахтер #2'
+    type: block-break
+    variable: gold_ore:0
+    required-progress: 8
+    points: 10
+    item:
+      material: diamond_pickaxe:0
+      amount: 2
+      name: '&aШахтер &a#2'
+      lore:
+        - ''
+        - '&a  Цель:'
+        - '&f     Добыть &a8 слитков золота'
+        - '&a'
+        - '&a  Уровень задания:'
+        - '&a     &8(&a☆☆&f☆☆☆&8) &aсреднее'
+        - ''
+        - '&a ▹ &fЗа завершение задания вы'
+        - '&f   получите &a15 &aочков'
+        - ''
+        - '&a        Прогресс:'
+        - '&f%progress_bar% &f(&a%percentage_progress%&f)'
+  3:
+    name: 'лесоруб'
+    type: block-break
+    variable: log:0
+    required-progress: 54
+    points: 10
+    item:
+      material: iron_axe:0
+      amount: 1
+      name: '&aЛесоруб'
+      lore:
+        - ''
+        - '&a  Цель:'
+        - '&f     Добыть &a64 блока дерева'
+        - '&a'
+        - '&a  Уровень задания:'
+        - '&a     &8(&a☆&f☆☆☆☆&8) &aлегко'
+        - ''
+        - '&a ▹ &fЗа завершение задания вы'
+        - '&f   получите &a10 &aочков'
+        - ''
+        - '&a        Прогресс:'
+        - '&f%progress_bar% &f(&a%percentage_progress%&f)'
+  4:
+    name: 'сталкер'
+    type: kill-mob
+    variable: zombie
+    required-progress: 32
+    points: 30
+    item:
+      material: iron_sword:0
+      amount: 1
+      name: '&aСталкер'
+      lore:
+        - ''
+        - '&a  Цель:'
+        - '&f     Убить &a32 зомби'
+        - '&a'
+        - '&a  Уровень задания:'
+        - '&a     &8(&a☆☆☆&f☆☆&8) &aсложно'
+        - ''
+        - '&a ▹ &fЗа завершение задания вы'
+        - '&f   получите &a30 &aочков'
+        - ''
+        - '&a        Прогресс:'
+        - '&f%progress_bar% &f(&a%percentage_progress%&f)'
+  5:
+    name: 'опытный'
+    type: gain-experience
+    variable: none
+    required-progress: 500
+    points: 30
+    item:
+      material: experience_bottle:0
+      amount: 1
+      name: '&aОпытый'
+      lore:
+        - ''
+        - '&a  Цель:'
+        - '&f     Заработать &a500 опыта'
+        - '&a'
+        - '&a  Уровень задания:'
+        - '&a     &8(&a☆☆☆&f☆☆&8) &aсложно'
+        - ''
+        - '&a ▹ &fЗа завершение задания вы'
+        - '&f   получите &a30 &aочков'
+        - ''
+        - '&a        Прогресс:'
+        - '&f%progress_bar% &f(&a%percentage_progress%&f)'
+  6:
+    name: 'убийца'
+    type: kill-player
+    variable: none
+    required-progress: 10
+    points: 35
+    item:
+      material: diamond_sword:0
+      amount: 1
+      name: '&aУбийца &a#1'
+      lore:
+        - ''
+        - '&a  Цель:'
+        - '&f     Убить &a10 игроков'
+        - '&a'
+        - '&a  Уровень задания:'
+        - '&a     &8(&a☆☆☆☆&f☆&8) &aпрофи'
+        - ''
+        - '&a ▹ &fЗа завершение задания вы'
+        - '&f   получите &a35 &aочков'
+        - ''
+        - '&a        Прогресс:'
+        - '&f%progress_bar% &f(&a%percentage_progress%&f)'
+  7:
+    name: 'киллер'
+    type: kill-player
+    variable: none
+    required-progress: 30
+    points: 50
+    item:
+      material: bow:0
+      amount: 1
+      name: '&aУбийца &a#2'
+      lore:
+        - ''
+        - '&a  Цель:'
+        - '&f     Убить &a30 игроков'
+        - '&a'
+        - '&a  Уровень задания:'
+        - '&a     &8(&a☆☆☆☆☆&8) &aхард'
+        - ''
+        - '&a ▹ &fЗа завершение задания вы'
+        - '&f   получите &a50 &aочков'
+        - ''
+        - '&a        Прогресс:'
+        - '&f%progress_bar% &f(&a%percentage_progress%&f)'
+  8:
+    name: 'странник'
+    type: move
+    variable: none
+    required-progress: 5000
+    points: 30
+    item:
+      material: grass:0
+      amount: 1
+      name: '&aСтранник'
+      lore:
+        - ''
+        - '&a  Цель:'
+        - '&f     Пройти &a5000 метров'
+        - '&a'
+        - '&a  Уровень задания:'
+        - '&a     &8(&a☆☆☆&f☆☆&8) &aсложно'
+        - ''
+        - '&a ▹ &fЗа завершение задания вы'
+        - '&f   получите &a30 &aочков'
+        - ''
+        - '&a        Прогресс:'
+        - '&f%progress_bar% &f(&a%percentage_progress%&f)'

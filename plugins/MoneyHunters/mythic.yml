@@ -1,0 +1,6 @@
+List:
+  SkeletonKing:
+    Enabled: false
+    Chance: 100.0
+    MinMoney: 50.0
+    MaxMoney: 125.0

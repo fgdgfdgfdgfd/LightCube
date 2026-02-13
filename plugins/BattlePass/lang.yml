@@ -1,0 +1,39 @@
+# start new
+
+give-points: '§A§LL§F§LC§7§L: §f&fВы &Aуспешно выдали&f игроку&A %player% &lпоинты&f!'
+set-points: '§A§LL§F§LC§7§L: §f&fВы &Aуспешно установили&A игроку&A %player% &lпоинты&f!'
+new-season: '§A§LL§F§LC§7§L: §f&fВы &Aуспешно &fначали &Aновый сезон&f.'
+confirm-new-season: '§A§LL§F§LC§7§L: §f&AПодтвердите &fначала нового сезона'
+successful-refresh-daily: '§A§LL§F§LC§7§L: §f&fВы &Aуспешно перезагрузили &fквесты дня!'
+cooldown-has-seconds: '§A§LL§F§LC§7§L: §f&fПодождите &Aнесколько &lсекунд&f!'
+invalid-pass-id: '§A§LL§F§LC§7§L: §f&cНеверный тип &Abattlepass&f.'
+failed-set-pass: '§A§LL§F§LC§7§L: §f&fВы &cне можете установить&f игроку тип battlepass.'
+set-pass: '§A§LL§F§LC§7§L: §f&fВы &Aуспешно сменили&f игроку&A %player%&f тип battlepass'
+
+# end new
+could-not-find-user: "§A§LL§F§LC§7§L: §f&fИгрок &A%player%&f не найден!"
+no-permission: "§A§LL§F§LC§7§L: §f&fУ вас &cнет доступа&f!"
+collectable-rewards-notification: "§A§LL§F§LC§7§L: §f&fУ вас есть неоткрытые награды! &A/bp open rewards"
+daily-quest-reset: '§A§LL§F§LC§7§L: §f&fЕжедневные задания &aобновлены&f!'
+week-status-locked: '&cЗакрыт'
+week-status-unlocked: '&aОткрыт'
+week-status-claimed: '&aВыполняется'
+season-finished-message: '&aЗавершен'
+progress-bar:
+  complete-color: '&a'
+  incomplete-color: '&f'
+  symbol: '|'
+
+stats-command:
+  - '&AСтатистика BattlePass:'
+  - '&8● &fТип BattlePass: &A%pass_type%'
+  - '&8● &fУровень: &A%tier%'
+  - '&8● &fКоличество поинтов: &a%total_points%'
+
+quests:
+  base-message-progressed: "§A§LL§F§LC§7§L: §f&fВыполнение задания: &a%quest_name% &8(&A%progress%&f/&8&A%required_progress%&8)"
+  base-message-completed: "§A§LL§F§LC§7§L: §f&fВы &Aвыполнили&f задание: &A%quest_name%&f!"
+
+daily-quests:
+  base-message-progressed: "§A§LL§F§LC§7§L: §f&fВыполнение ежедневного задания: &A%quest_name% &8(&A%progress%&f/&8&A%required_progress%&8)"
+  base-message-completed: "§A§LL§F§LC§7§L: §f&fВы &Aвыполнили&f ежедневное задание: &A%quest_name%&f!"

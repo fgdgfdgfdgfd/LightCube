@@ -1,0 +1,551 @@
+# This determines the command prefix when there are conflicts (/name:home, /name:help, etc.)
+name: Essentials
+main: com.earth2me.essentials.Essentials
+# Note to developers: This next line cannot change, or the automatic versioning system will break.
+version: 2.16.1.125
+website: http://tiny.cc/EssentialsCommands
+description: Предоставляет необходимый основной набор команд для Bukkit.
+softdepend: [Vault]
+authors: [Zenexer, ementalo, Aelux, Brettflan, KimKandor, snowleo, ceulemans, Xeology, KHobbits, md_5, Iaccidentally, drtshock, vemacs, SupaHam, md678685]
+api-version: 1.13
+commands:
+  afk:
+    description: '§b>> §fРежим AFK'
+    usage: /<command> [player/message...]
+    aliases: [eafk,away,eaway]
+  antioch:
+    description: '§b>> §fНебольшой сюрприз для операторов.'
+    usage: /<command> [message]
+    aliases: [eantioch,grenade,egrenade,tnt,etnt]
+  back:
+    description: '§b>> §fТелепортирует вас в ваше местоположение к tp/spawn/warp.'
+    usage: /<command> [player]
+    aliases: [eback,return,ereturn]
+  backup:
+    description: '§b>> §fЗапускает резервное копирование, если настроено.'
+    usage: /<command>
+    aliases: [ebackup]
+  balance:
+    description: '§b>> §fСостояние текущего баланса игрока.'
+    usage: /<command> [player]
+    aliases: [bal,ebal,ebalance,money,emoney]
+  balancetop:
+    description: '§b>> §fПоказать верхние значения баланса.'
+    usage: /<command> <page>
+    aliases: [ebalancetop,baltop,ebaltop]
+  ban:
+    description: '§b>> §fЗабанить игрока.'
+    usage: /<command> <player> [reason]
+    aliases: [eban]
+  banip:
+    description: '§b>> §fЗабанить игрока по IP.'
+    usage: /<command> <address>
+    aliases: [ebanip]
+  book:
+    description: '§b>> §fПозволяет открывать и редактировать завершенные книги.'
+    usage: /<command> [title|author [name]]
+    aliases: [ebook]
+  break:
+    description: '§b>> §fЛомает блок, на который Вы смотрите.'
+    usage: /<command>
+    aliases: [ebreak]
+  broadcast:
+    description: '§b>> §fОтправить сообщение всему серверу.'
+    usage: /<command> <msg>
+    aliases: [bc,ebc,bcast,ebcast,ebroadcast,shout,eshout]
+  broadcastworld:
+    description: '§b>> §fОтправить сообщение всему миру.'
+    usage: /<command> <world> <msg>
+    aliases: [bcw,ebcw,bcastw,ebcastw,ebroadcastworld,shoutworld,eshoutworld]
+  bigtree:
+    description: '§b>> §fСоздать большое дерево там, куда Вы смотрите.'
+    usage: /<command> <tree|redwood|jungle>
+    aliases: [ebigtree,largetree,elargetree]
+  burn:
+    description: '§b>> §fПоджечь игрока.'
+    usage: /<command> <player> <seconds>
+    aliases: [eburn]
+  clearinventory:
+    description: '§b>> §fОчистить все предметы в вашем инвентаре.'
+    usage: /<command> [player|*] [item[:<data>]|*|**] [amount]
+    aliases: [ci,eci,clean,eclean,clear,eclear,clearinvent,eclearinvent,eclearinventory]
+  clearinventoryconfirmtoggle:
+    description: '§b>> §fПереключить, будет ли вам предложено подтвердить очистку инвентаря.'
+    usage: /<command>
+    aliases: [eclearinventoryconfirmtoggle, clearinventoryconfirmoff, eclearinventoryconfirmoff, clearconfirmoff, eclearconfirmoff, clearconfirmon, eclearconfirmon, clearconfirm, eclearconfirm]
+  condense:
+    description: '§b>> §fСжимает предметы в более компактные блоки.'
+    usage: /<command> [<itemname>|<id>|hand|inventory]
+    aliases: [econdense,compact,ecompact,blocks,eblocks,toblocks,etoblocks]
+  compass:
+    description: '§b>> §fОписание текущего поведения.'
+    usage: /<command>
+    aliases: [ecompass,direction,edirection]
+  createkit:
+    description: '§b>> §fСоздать набор в игре!'
+    usage: /<command> <kitname> <delay>
+    aliases: [kitcreate,createk,kc,ck]
+  customtext:
+    description: '§b>> §fСоздать пользовательские текстовые команды.'
+    usage: /<alias> - Define in bukkit.yml
+  delhome:
+    description: '§b>> §fУдалить точку дома.'
+    usage: /<command> [player:]<name>
+    aliases: [edelhome,remhome,eremhome,rmhome,ermhome]
+  deljail:
+    description: '§b>> §fУдалить тюрьму.'
+    usage: /<command> <jailname>
+    aliases: [edeljail,remjail,eremjail,rmjail,ermjail]
+  delwarp:
+    description: '§b>> §fУдалить указанный варп.'
+    usage: /<command> <warp>
+    aliases: [edelwarp,remwarp,eremwarp,rmwarp,ermwarp]
+  depth:
+    description: '§b>> §fУказать текущую глубину относительно уровня моря.'
+    usage: /depth
+    aliases: [edepth,height,eheight]
+  disposal:
+    description: '§b>> §fОткрыть переносное меню утилизации.'
+    usage: /<command>
+    aliases: [edisposal,trash,etrash]
+  eco:
+    description: '§b>> §fУправление экономикой сервера.'
+    usage: /<command> <give|take|set|reset> <player> <amount>
+    aliases: [eeco,economy,eeconomy]
+  enchant:
+    description: '§b>> §fЗачаровать предмет, который держит игрок.'
+    usage: /<command> <enchantmentname> [level]
+    aliases: [eenchant,enchantment,eenchantment]
+  enderchest:
+    description: '§b>> §fОткрыть сундук эндера.'
+    usage: /<command> [player]
+    aliases: [echest,eechest,eenderchest,endersee,eendersee,ec,eec]
+  essentials:
+    description: '§b>> §fПерезагрузить плагин.'
+    usage: /<command>
+    aliases: [eessentials, ess, eess, essversion]
+  exp:
+    description: '§b>> §fВыдать, установить или посмотреть опыт игрока.'
+    usage: /<command> [show|set|give] [playername [amount]]
+    aliases: [eexp,xp]
+  ext:
+    description: '§b>> §fПотушить игрока.'
+    usage: /<command> [player]
+    aliases: [eext,extinguish,eextinguish]
+  feed:
+    description: '§b>> §fУтолить голод.'
+    usage: /<command> [player]
+    aliases: [eat,eeat,efeed]
+  fly:
+    description: '§b>> §fПереключить полет!'
+    usage: /<command> [player] [on|off]
+    aliases: [efly]
+  fireball:
+    description: '§b>> §fБросить огненный шар.'
+    usage: /<command> [small|skull]
+    aliases: [efireball,fireentity,efireentity,fireskull,efireskull]
+  firework:
+    description: '§b>> §fМодифицировать стак фейерверков.'
+    usage: /<command> <<meta param>|power [amount]|clear|fire [amount]>
+    aliases: [efirework]
+  gamemode:
+    description: '§b>> §fИзменить режим игры игрока.'
+    usage: /<command> <survival|creative|adventure|spectator> [player]
+    aliases: [adventure,eadventure,adventuremode,eadventuremode,creative,eecreative,creativemode,ecreativemode,egamemode,gm,egm,gma,egma,gmc,egmc,gms,egms,gmt,egmt,survival,esurvival,survivalmode,esurvivalmode,gmsp,sp,egmsp,spec,spectator]
+  gc:
+    description: '§b>> §fОтчеты о памяти, времени бесперебойной работы и тиковой информации.'
+    usage: /<command> [all]
+    aliases: [lag,elag,egc,mem,emem,memory,ememory,uptime,euptime,tps,etps,entities,eentities]
+  getpos:
+    description: '§b>> §fПолучить ваши текущие координаты или игрока.'
+    usage: /<command> [player]
+    aliases: [coords,egetpos,position,eposition,whereami,ewhereami,getlocation,egetlocation,getloc,egetloc]
+  give:
+    description: '§b>> §fВыдать предмет игроку.'
+    usage: /<command> <player> <item|numeric> [amount [itemmeta...]]
+    aliases: [egive]
+  god:
+    description: '§b>> §fПереключить режим Бога.'
+    usage: /<command> [player] [on|off]
+    aliases: [egod,godmode,egodmode,tgm,etgm]
+  hat:
+    description: '§b>> §fПолучить новый крутой головной убор.'
+    usage: /<command> [remove]
+    aliases: [ehat,head,ehead]
+  heal:
+    description: '§b>> §fВылечить себя или указанного игрока.'
+    usage: /<command> [player]
+    aliases: [eheal]
+  help:
+    description: '§b>> §fПаказать список доступных команд.'
+    usage: /<command> [search term] [page]
+    aliases: [ehelp]
+  helpop:
+    description: '§b>> §fСообщение онлайн-админам.'
+    usage: /<command> <message>
+    aliases: [ac,eac,amsg,eamsg,ehelpop]
+  home:
+    description: '§b>> §fТелепортация домой.'
+    usage: /<command> [player:][name]
+    aliases: [ehome,homes,ehomes]
+  ignore:
+    description: '§b>> §fИгнорирование других игроков.'
+    usage: /<command> <player>
+    aliases: [eignore,unignore,eunignore,delignore,edelignore,remignore,eremignore,rmignore,ermignore]
+  info:
+    description: '§b>> §fПоказать информацию, установленную владельцем сервера.'
+    usage: /<command> [chapter] [page]
+    aliases: [about,eabout,ifo,eifo,einfo,inform,einform,news,enews]
+  invsee:
+    description: '§b>> §fПосмотреть инвентарь других игроков.'
+    usage: /<command> <player>
+    aliases: [einvsee]
+  item:
+    description: '§b>> §fСоздать предмет.'
+    usage: /<command> <item|numeric> [amount [itemmeta...]]
+    aliases: [i,eitem,ei]
+  itemdb:
+    description: '§b>> §fНайти предмет.'
+    usage: /<command> <item>
+    aliases: [dura,edura,durability,edurability,eitemdb,itemno,eitemno]
+  jails:
+    description: '§b>> §fСписок всех тюрем.'
+    usage: /<command>
+    aliases: [ejails]
+  jump:
+    description: '§b>> §fПерейти к ближайшему блоку в зоне прямой видимости.'
+    usage: /<command>
+    aliases: [j,ej,ejump,jumpto,ejumpto]
+  kick:
+    description: '§b>> §fКикнуть указанного игрока с причиной.'
+    usage: /<command> <player> [reason]
+    aliases: [ekick]
+  kickall:
+    description: '§b>> §fКикнуть всех игроков с сервера, кроме эмитента.'
+    usage: /<command> [reason]
+    aliases: [ekickall]
+  kill:
+    description: '§b>> §fУбить указанного игрока.'
+    usage: /<command> <player>
+    aliases: [ekill]
+  kit:
+    description: '§b>> §fПолучает указанный набор или просматривает все доступные наборы.'
+    usage: /<command> [kit] [player]
+    aliases: [ekit,kits,ekits]
+  kittycannon:
+    description: '§b>> §fБросить взрывающегося котенка в своего противника.'
+    usage: /<command>
+    aliases: [ekittycannon]
+  lightning:
+    description: '§b>> §fСила Тора. Удар по курсору или игроку.'
+    usage: /<command> [player] [power]
+    aliases: [elightning,shock,eshock,smite,esmite,strike,estrike,thor,ethor]
+  list:
+    description: '§b>> §fСписок всех онлайн игроков.'
+    usage: /<command> [group]
+    aliases: [elist,online,eonline,playerlist,eplayerlist,plist,eplist,who,ewho]
+  mail:
+    description: '§b>> §fУправление почтой между игроками, внутри сервера.'
+    usage: /<command> [read|clear|send [to] [message]|sendall [message]]
+    aliases: [email,eemail,memo,ememo]
+  me:
+    description: '§b>> §fОписывает действие в контексте игрока.'
+    usage: /<command> <description>
+    aliases: [action,eaction,describe,edescribe,eme]
+  more:
+    description: '§b>> §fЗаполнить стак предметов в руке до максимального размера.'
+    usage: /<command>
+    aliases: [emore]
+  motd:
+    description: '§b>> §fПросмотреть сообщение дня.'
+    usage: /<command> [chapter] [page]
+    aliases: [emotd]
+  msg:
+    description: '§b>> §fОтправить личное сообщение указанному игроку.'
+    usage: /<command> <to> <message>
+    aliases: [w,m,t,pm,emsg,epm,tell,etell,whisper,ewhisper]
+  msgtoggle:
+    description: '§b>> §fЗаблокировать получение всех личных сообщений.'
+    usage: /<command> [player] [on|off]
+    aliases: [emsgtoggle]
+  mute:
+    description: '§b>> §fМут игрока.'
+    usage: /<command> <player> [datediff] [reason]
+    aliases: [emute,silence,esilence]
+  near:
+    description: '§b>> §fПеречисление игроков рядом или вокруг игрока.'
+    usage: /<command> [playername] [radius]
+    aliases: [enear,nearby,enearby]
+  nick:
+    description: '§b>> §fИзмени свой ник или ник другого игрока.'
+    usage: /<command> [player] <nickname|off>
+    aliases: [enick,nickname,enickname]
+  nuke:
+    description: '§b>> §fПусть смерть обрушится на них.'
+    usage: /<command> [player]
+    aliases: [enuke]
+  pay:
+    description: '§b>> §fЗаплатить другому игроку с вашего баланса.'
+    usage: /<command> <player> <amount>
+    aliases: [epay]
+  paytoggle:
+    description: '§b>> §fПереключение, принимаете ли вы платежи.'
+    usage: /<command>
+    aliases: [epaytoggle, payoff, epayoff, payon, epayon]
+  payconfirmtoggle:
+    description: '§b>> §fПереключение, будет ли запрошено подтверждение платежей.'
+    usage: /<command>
+    aliases: [epayconfirmtoggle, payconfirmoff, epayconfirmoff, payconfirmon, epayconfirmon, payconfirm, epayconfirm]
+  ping:
+    description: '§b>> §fПонг!'
+    usage: /<command>
+    aliases: [echo,eecho,eping,pong,epong]
+  potion:
+    description: '§b>> §fДобавление собственные эффекты зелья.'
+    usage: /<command> <clear|apply|effect:<effect> power:<power> duration:<duration>>
+    aliases: [epotion,elixer,eelixer]
+  powertool:
+    description: '§b>> §fНазначение команду предмету в руке.'
+    usage: /<command> [l:|a:|r:|c:|d:][command] [arguments] - {player} можно заменить на имя игрока, который нажал на кнопку.
+    aliases: [epowertool,pt,ept]
+  powertooltoggle:
+    description: '§b>> §fВключение или отключение все текущие powertools.'
+    usage: /<command>
+    aliases: [epowertooltoggle,ptt,eptt,pttoggle,epttoggle]
+  ptime:
+    description: '§b>> §fОтрегулировать время клиента игрока. Добавьте префикс @ длярегулировки.'
+    usage: /<command> [list|reset|day|night|dawn|17:30|4pm|4000ticks] [player|*]
+    aliases: [playertime,eplayertime,eptime]
+  pweather:
+    description: '§b>> §fОтрегулировать погоду игрока.'
+    usage: /<command> [list|reset|storm|sun|clear] [player|*]
+    aliases: [playerweather,eplayerweather,epweather]
+  r:
+    description: '§b>> §fБыстро ответьте последнему игроку на сообщение.'
+    usage: /<command> <message>
+    aliases: [er,reply,ereply]
+  rtoggle:
+    description: '§b>> §fПереключение, является ли получатель ответа последним получателем или последним отправителем.'
+    usage: /<command> [player] [on|off]
+    aliases: [ertoggle, replytoggle, ereplytoggle]
+  realname:
+    description: '§b>> §fОтображение реального ника игрока.'
+    usage: /<command> <nickname>
+    aliases: [erealname]
+  recipe:
+    description: '§b>> §fОтобразить рецепт крафта предмета.'
+    usage: /<command> <item> [number]
+    aliases: [formula,eformula,method,emethod,erecipe,recipes,erecipes]
+  remove:
+    description: '§b>> §fУдаление сущности в вашем мире.'
+    usage: /<command> <all|tamed|named|drops|arrows|boats|minecarts|xp|paintings|itemframes|endercrystals|monsters|animals|ambient|mobs|[mobType]> [radius|world]
+    aliases: [eremove,butcher,ebutcher,killall,ekillall,mobkill,emobkill]
+  repair:
+    description: '§b>> §fВосстановление прочность одного или всех предметов.'
+    usage: /<command> [hand|all]
+    aliases: [fix,efix,erepair]
+  rules:
+    description: '§b>> §fПросмотр правил сервера.'
+    usage: /<command> [chapter] [page]
+    aliases: [erules]
+  seen:
+    description: '§b>> §fПоказать время последнего выхода игрока.'
+    usage: /<command> <playername>
+    aliases: [eseen]
+  sell:
+    description: '§b>> §fПродать предмет в вашей руке.'
+    usage: /<command> <<itemname>|<id>|hand|inventory|blocks> [-][amount]
+    aliases: [esell]
+  sethome:
+    description: '§b>> §fУстановить точку дома в вашем текущем местоположении.'
+    usage: /<command> [[player:]name]
+    aliases: [esethome,createhome,ecreatehome]
+  setjail:
+    description: '§b>> §fСоздать тюрьму, в которой указано имя [jailname].'
+    usage: /<command> <jailname>
+    aliases: [esetjail,createjail,ecreatejail]
+  setwarp:
+    description: '§b>> §fСоздать новый варп.'
+    usage: /<command> <warp>
+    aliases: [createwarp,ecreatewarp,esetwarp]
+  setworth:
+    description: '§b>> §fУстановить стоимость продажи предмета.'
+    usage: /<command> [itemname|id] <price>
+    aliases: [esetworth]
+  showkit:
+    description: '§b>> §fПоказать содержимое набора.'
+    usage: /<command> <kitname>
+    aliases: [kitpreview,preview,kitshow]
+  skull:
+    description: '§b>> §fУстановить владельца черепа игрока.'
+    usage: /<command> [owner]
+    aliases: [eskull, playerskull, eplayerskull, head, ehead]
+  socialspy:
+    description: '§b>> §fПереключение, видите ли Вы команды msg/mail в чате.'
+    usage: /<command> [player] [on|off]
+    aliases: [esocialspy]
+  spawner:
+    description: '§b>> §fИзменить тип мобов в спавнере.'
+    usage: /<command> <mob> [delay]
+    aliases: [changems,echangems,espawner,mobspawner,emobspawner]
+  spawnmob:
+    description: '§b>> §fСпавн моба.'
+    usage: /<command> <mob>[:data][,<mount>[:data]] [amount] [player]
+    aliases: [mob,emob,spawnentity,espawnentity,espawnmob]
+  speed:
+    description: '§b>> §fИзменить свои ограничения скорости.'
+    usage: /<command> [type] <speed> [player]
+    aliases: [flyspeed,eflyspeed,fspeed,efspeed,espeed,walkspeed,ewalkspeed,wspeed,ewspeed]
+  sudo:
+    description: '§b>> §fПринудительно выполнить команду от имени другого игрока.'
+    usage: /<command> <player> <command [args]>
+    aliases: [esudo]
+  suicide:
+    description: '§b>> §fСуицид.'
+    usage: /<command>
+    aliases: [esuicide]
+  tempban:
+    description: '§b>> §fВременно забанить игрока.'
+    usage: /<command> <playername> <datediff> <reason>
+    aliases: [etempban]
+  thunder:
+    description: '§b>> §fВключить/отключить гром.'
+    usage: /<command> <true/false> [duration]
+    aliases: [ethunder]
+  time:
+    description: '§b>> §fПоказать/изменить мировое время. По умолчанию текущий мир.'
+    usage: /<command> [day|night|dawn|17:30|4pm|4000ticks] [worldname|all]
+    aliases: [day,eday,night,enight,etime]
+  togglejail:
+    description: '§b>> §fПереключение тюрем.'
+    usage: /<command> <player> <jailname> [datediff]
+    aliases: [jail,ejail,tjail,etjail,etogglejail,unjail,eunjail]
+  top:
+    description: '§b>> §fТелепортация на самый высокий блок в вашей текущей позиции.'
+    usage: /<command>
+    aliases: [etop]
+  tp:
+    description: '§b>> §fТелепортация к игроку.'
+    usage: /<command> <player> [otherplayer]
+    aliases: [tele,etele,teleport,eteleport,etp,tp2p,etp2p]
+  tpa:
+    description: '§b>> §fЗапрос телепортироваться к указанному игроку.'
+    usage: /<command> <player>
+    aliases: [call,ecall,etpa,tpask,etpask]
+  tpaall:
+    description: '§b>> §fЗапрос всем игрокам онлайн телепортироваться к вам.'
+    usage: /<command> <player>
+    aliases: [etpaall]
+  tpaccept:
+    description: '§b>> §fПринять запрос на телепортацию.'
+    usage: /<command> [otherplayer]
+    aliases: [etpaccept,tpyes,etpyes]
+  tpahere:
+    description: '§b>> §fЗапрос, чтобы указанный игрок телепортировался к вам.'
+    usage: /<command> <player>
+    aliases: [etpahere]
+  tpall:
+    description: '§b>> §fТелепортация всех игроков онлайн другому игроку.'
+    usage: /<command> <player>
+    aliases: [etpall]
+  tpauto:
+    description: '§b>> §fАвтоматически принимать запросы на телепортацию.'
+    usage: /<command> <player>
+    aliases: [etpauto]
+  tpacancel:
+    description: '§b>> §fОтменить все невыполненные запросы на телепортацию. Укажите [player], чтобы отменить запросы.'
+    usage: /<command> [player]
+    aliases: [etpacancel]
+  tpdeny:
+    description: '§b>> §fОтклонить запрос на телепортацию.'
+    usage: /<command>
+    aliases: [etpdeny,tpno,etpno]
+  tphere:
+    description: '§b>> §fТелепортировать игрока к вам.'
+    usage: /<command> <player>
+    aliases: [s,etphere]
+  tpo:
+    description: '§b>> §fПереопределение телепортации для tptoggle.'
+    usage: /<command> <player> [otherplayer]
+    aliases: [etpo]
+  tpohere:
+    description: '§b>> §fПереопределение телепортации сюда для tptoggle.'
+    usage: /<command> <player>
+    aliases: [etpohere]
+  tppos:
+    description: '§b>> §fТелепортация по координатам.'
+    usage: /<command> <x> <y> <z> [yaw] [pitch] [world]
+    aliases: [etppos]
+  tptoggle:
+    description: '§b>> §fБлокирует все формы телепортации.'
+    usage: /<command> [player] [on|off]
+    aliases: [etptoggle]
+  tree:
+    description: '§b>> §fСоздайте дерево там, где вы смотрите.'
+    usage: /<command> <tree|birch|redwood|redmushroom|brownmushroom|jungle|junglebush|swamp>
+    aliases: [etree]
+  unban:
+    description: '§b>> §fРазбанить указанного игрока.'
+    usage: /<command> <player>
+    aliases: [pardon,eunban,epardon]
+  unbanip:
+    description: '§b>> §fРазбанить указанного игрока по IP.'
+    usage: /<command> <address>
+    aliases: [eunbanip,pardonip,epardonip]
+  unlimited:
+    description: '§b>> §fПозволяет неограниченное размещение предметов.'
+    usage: /<command> <list|item|clear> [player]
+    aliases: [eunlimited,ul,unl,eul,eunl]
+  vanish:
+    description: '§b>> §fСпрятаться от других игроков.'
+    usage: /<command> [player] [on|off]
+    aliases: [v,ev,evanish]
+  warp:
+    description: '§b>> §fСписок всех варпов в указанном месте.'
+    usage: /<command> <pagenumber|warp> [player]
+    aliases: [ewarp,warps,ewarps]
+  weather:
+    description: '§b>> §fУстановить погоду.'
+    usage: /<command> <storm/sun> [duration]
+    aliases: [rain,erain,sky,esky,storm,estorm,sun,esun,eweather]
+  whois:
+    description: '§b>> §fОпределение ника.'
+    usage: /<command> <nickname>
+    aliases: [ewhois]
+  workbench:
+    description: '§b>> §fОткрыть верстак.'
+    usage: /<command>
+    aliases: [craft,ecraft,wb,ewb,wbench,ewbench,eworkbench]
+  world:
+    description: '§b>> §fПереход между мирами.'
+    usage: /<command> [world]
+    aliases: [eworld]
+  worth:
+    description: '§b>> §fРассчт стоимость предметов в руке или как указано.'
+    usage: /<command> <<itemname>|<id>|hand|inventory|blocks> [-][amount]
+    aliases: [eprice,price,eworth]
+
+permissions:
+  essentials.*:
+    default: op
+    description: По умолчанию выдан игрокам с OP
+    children:
+      essentials.gamemode.*: true
+  # These permissions can't be assigned from player-commands for compatibility reasons
+  essentials.teleport.cooldown.bypass.tpa:
+    default: true
+    description: Если у игрока нет этого разрешения, /tpa будет иметь задержку даже с обходом
+  essentials.teleport.cooldown.bypass.back:
+    default: true
+    description: Если у игрока нет этого разрешения, /back будет иметь задержку даже с обходом
+  essentials.gamemode.*:
+    default: op
+    children:
+      essentials.gamemode: true
+      essentials.gamemode.others: true
+      essentials.gamemode.all: true
+  essentials.seen.extra:
+    default: op
+    children:
+      essentials.seen.ip: true
+      essentials.seen.location: true

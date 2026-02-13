@@ -1,0 +1,26 @@
+region:
+  name: "svyatayavoda"
+settings:
+  time: 1800
+  money: 25
+  command: "p give %player %money"
+  world: "spawn"
+  placeholders:
+    enable: true
+    sizePlayer: true
+    lastPlayer: true
+    sizeMoney: true
+    sp:
+      format: "%size"
+    sm:
+      format: "%size"
+    lp:
+      format: "%player"
+      non: "Не найден"
+messages:
+  say: |-
+    &r&a╔
+    &r&a╠ &fИгрок &a%player &fполучил &a%money &fлайтов!
+    &r&a╠ &fЗа то что находился &a30 &fминут в &c&lСВЯТОЙ ВОДЕ!
+    &r&a╠ &fХочешь так-же? Пиши &a/warp saint
+    &r&a╚

@@ -1,0 +1,24 @@
+General:
+  ProtectDrop: false
+  DisabledInMobArena: true
+MoneyItem:
+  Name: '&a$%money%'
+  Material: SKULL_ITEM:3
+  Enchanted: true
+  SkullHash: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNjBmZmFkMzNkMjkzYjYxNzY1ZmM4NmFiNTU2MDJiOTU1YjllMWU3NTdhOGU4ODVkNTAyYjNkYmJhNTQyNTUxNyJ9fX0=
+PlayerDrop:
+  Enabled: false
+  inPvE: false
+  inPvP: false
+  AsPercentFromBalance: false
+  Min: 30.0
+  Max: 109.0
+  Chance: 100.0
+Sounds:
+  Pickup: ENTITY_PLAYER_LEVELUP
+Multipliers:
+  default: 1
+Messages:
+  Chat: true
+  ActionBar: false
+  Titles: false

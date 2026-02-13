@@ -1,0 +1,146 @@
+Enable: yes
+Menu-Name: '§8§nНабор§r'
+Rows: 6
+Command: 'kitstart'
+Items:
+- Slot: 12
+  Material: 267
+  NAME: ''
+  # Hide-Flags: unbreakable, attributes
+  enchantments:
+  - damage_all:3
+  - durability:3
+- Slot: 13
+  Material: BOW
+  NAME: ''
+- Slot: 14
+  Material: arrow:12
+  NAME: ''
+- Slot: 15
+  Material: SHIELD
+  NAME: ''
+  # Hide-Flags: unbreakable, attributes
+- Slot: 16
+  Material: 258
+  NAME: ''
+  # Hide-Flags: unbreakable, attributes
+  enchantments:
+  - efficiency:2
+  - durability:2
+- Slot: 20
+  Material: 257
+  NAME: ''
+  enchantments:
+  - efficiency:3
+  - durability:3
+- Slot: 21
+  Material: 256
+  NAME: ''
+  enchantments:
+  - efficiency:3
+  - durability:3
+- Slot: 22
+  Material: 298
+  NAME: ''
+  enchantments:
+  - protection:4
+  - durability:3
+- Slot: 23
+  Material: 307
+  NAME: ''
+  enchantments:
+  - protection:3
+  - durability:3
+- Slot: 24
+  Material: 308
+  NAME: ''
+  enchantments:
+  - protection:3
+  - durability:3
+- Slot: 25
+  Material: 309
+  NAME: ''
+  enchantments:
+  - protection:3
+  - durability:3
+- Slot: 26
+  Material: cooked_beef:16
+  NAME: ''
+- Slot: 29
+  Material: golden_apple:2
+  NAME: ''
+- Slot: 30
+  Material: log:16
+  NAME: ''
+- Slot: 31
+  Material: log:16:1
+  NAME: ''
+- Slot: 32
+  Material: cobblestone:32
+  NAME: ''
+- Slot: 33
+  Material: stained_glass_pane:16:7
+  NAME: ''
+- Slot: 34
+  Material: torch:16
+  NAME: ''
+- Slot: 5, 6
+  Material: chest
+  NAME: ' §a§l◊ §7§lНАБОР §7§lИГРОКА'
+  LORE:
+  - ''
+  - ' §a§l▸ §fНажмите сюда для'
+  - ' §a§l▸ §fПолучения набора §7ИГРОКА'
+  - ''
+  - ' §a§l➥ §fНабор доступен для §7§lИГРОК'
+  - ''
+  Commands:
+  - 'kit start'
+- Slot: 
+  - 1, 1
+  - 2, 1
+  - 3, 1
+  - 4, 1
+  - 5, 1
+  - 6, 1
+  - 7, 1
+  - 8, 1
+  - 9, 1
+  - 1, 2
+  - 2, 2
+  - 8, 2
+  - 9, 2
+  - 1, 3
+  - 9, 3
+  - 1, 4
+  - 9, 4
+  - 1, 5
+  - 2, 5
+  - 8, 5
+  - 9, 5
+  - 1, 6
+  - 2, 6
+  - 3, 6
+  - 4, 6
+  #- 5, 6
+  - 6, 6
+  - 7, 6
+  - 8, 6
+  - 9, 6
+  Hide-Flags: 63
+  Material: stained_glass_pane:1:0
+  Close: always
+  Name: '&7'
+  Commands:
+  - 'menu'
+- Slot:
+  - 1
+  - 9
+  - 46
+  - 54
+  Hide-Flags: 63
+  Material: stained_glass_pane:1:0
+  Close: always
+  Name: ''
+  Commands:
+  - 'menu'

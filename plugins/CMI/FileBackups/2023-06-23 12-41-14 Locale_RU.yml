@@ -1,0 +1,685 @@
+# Full color code support and some variables
+# Keep in mind that variables wont work for some lines, when it will for anothers :)
+# Just keep them where there are now and everything will be ok :)
+# Some lines can have global variables set. For player who will be effected. In example /heal Zrips then Zrips data will be used
+# [serverName] to show server name
+# [playerName] to show target player name
+# [playerDisplayName] to show target player display name
+# [lvl] to show target player level
+# [exp] to show target player total exp
+# [hp] to show target player health
+# [maxHp] to show target player max health
+# [hunger] to show target player hunger level
+# [gameMode] to show target player gamemode
+# [prefix] to show target player prefix if possible
+# [suffix] to show target player suffix if possible
+# Sender is console or player who performs command. In example Zrips performs /heal Zhax then Zrips data will be used
+# [senderName] to show Sender player name
+# [senderDisplayName] to show Sender player display name
+# [senderLvl] to show Sender player level
+# [senderExp] to show Sender player total exp
+# [senderHp] to show Sender player health
+# [senderMaxHp] to show Sender player max health
+# [senderHunger] to show Sender player hunger level
+# [senderGameMode] to show Sender player gamemode
+# [senderPrefix] to show Sender player prefix if possible
+# [senderSuffix] to show Sender player suffix if possible
+# Source is player which is being used for extra info. In example Zrips performs /tp Zhax Zrips then Zhax data will be used as its location is being taken for new player location
+# [sourceName] to show source player name
+# [sourceDisplayName] to show source player display name
+# [sourceLvl] to show source player level
+# [sourceExp] to show source player total exp
+# [sourceHp] to show source player health
+# [sourceMaxHp] to show source player max health
+# [sourceHunger] to show source player hunger level
+# [sourceGameMode] to show source player gamemode
+# [sourcePrefix] to show source player prefix if possible
+# [sourceSuffix] to show source player suffix if possible
+# ***********************************************
+# Some lines supports option to send them to custom places, like action bar, title, sub title or even create JSON/clickable messages
+# If line starts with !toast! then player will get toast message (advancement popup, only 1.12 and up). Some extra variables can be used to define type and icon. example: !toast! -t:goal -icon:paper Hello world!
+# If line starts with !actionbar! then player will get action bar message defined after this variable
+# If line starts with !actionbar:[seconds]! then player will get action bar message for defined amount of time
+# If line starts with !broadcast! then everyone will receive message. You can add extra !toast! !actionbar! or !title! to send message for everyone to specific place, in example !broadcast!!title!
+# If line starts with !customtext:[cTextName]! then custom text will be taken by name provided and shown for player. In case its used after !broadcast! then everyone who is online will get this custom text message
+# If line starts with !title! then player will get title message defined after this variable, in addition it can contain !subtitle! which will add subtitle message
+# If line starts with !bosbar:[name]-[timer]! then player will get bossbar message defined after this variable, in addition you can define how long this message will be visible. You need to define bossbar name which can be anything you want, but lines with same name will override each other to prevent stacking
+# To include clickable messages: <T>Text</T><H>Hover text</H><C>command</C><SC>Suggested text</SC>
+# <T> and </T> required, other is optional
+# Use /n to break line
+# To have more than one JSON message use <Next>
+# <C> performs command as a player who clicked
+# <CC> performs command from console once
+# <CCI> performs command from console every time player clicks text
+# <URL> includes url
+info:
+  # Use !prefix! in any locale line to automatically include this prefix
+  prefix: ''
+  NoPermission: '&A&LL&F&LC&7&l: &fУ вас недостаточно прав!'
+  CantHavePermission: §a§lLIGHT§f§LCUBE &7» &fУ вас не может быть прав на это!
+  WrongGroup: '&cYou are in wrong group for this!'
+  NoPlayerPermission: '§a§lLIGHT§f§LCUBE &7» &f[playerName] не имеет права: [permission]'
+  Ingame: §a§lLIGHT§f§LCUBE &7» &f&cВы можете использовать это только в игре
+  NoInformation: §a§lLIGHT§f§LCUBE &7» &f&cНе могу найти какую-либо информацию
+  Console: Rcon
+  FromConsole: '&cОшибка, данная команда доступно только для консоли!'
+  NotOnline: '§a§lL§f§LC&7&l: &fИгрок не в сети!'
+  NobodyOnline: '§a§lL§f§LC&7&l: &fНикто не в сети!'
+  Same: '§a&lL&F&LC&7&L: &f&fВы не можете посмотреть свой инвентарь!'
+  cantLoginWithDifCap: '&cНе можете войти в систему с другим именем. Старое имя: &4[oldName]&c.
+    Текущее: &4[currentName]'
+  Searching: '&4Поиск данных игрока, подожди, так как это может занять некоторое время'
+  NoPlayer: '§a§lL§f§LC&7&l: &fИгрок не найден!'
+  NoCommand: '§a§lL§f§LC&7&l: &fКоманда не найдена или введена неправильно!'
+  NoCommandWhileSleeping: '&cCan''t perform commands while sleeping!'
+  cantFindCommand: '&5Couldn''t find &7[%1]&5 command, did you mean &7[%2]&5?'
+  nolocation: '&4Can''t find suitable location'
+  PurgeNotEnabled: '&cФункция очистки не включена в файле конфигурации.'
+  FeatureNotEnabled: '&cЭта функция не включена'
+  TeamManagementDisabled: '&7This feature will have limited functionalaty while DisableTeamManagement
+    is set to true!'
+  ModuleNotEnabled: '&cЭтот модуль не активирован.'
+  versionNotSupported: '&cВерсия сервера не поддерживает эту функцию.'
+  bungeeNoGo: '&cThis feature will not work on bungee network based servers'
+  clickToTeleport: '&fКликни, чтобы тепепортироватьяс'
+  UseMaterial: '&fИспользуйте имена материалов!'
+  UseInteger: '&fПожалуйста, используйте цифры.'
+  UseBoolean: '&fИспользуйте &aTrue &fили &cFalse'
+  NoLessThan: '&fЧисло не может быть меньше [amount]!'
+  NoMoreThan: §a§lLIGHT§f§LCUBE &7» &fЗначение не может быть больше &a[amount]
+  NoGameMode: §a§lLIGHT§f§LCUBE &7» &cИспользуйте 0/1/2/3 или Survival/Creative/Adventure/Spectator
+  NoWorld: §a§lLIGHT§f§LCUBE &7» &cМир с таким именем не найден.
+  IncorrectLocation: §a§lLIGHT§f§LCUBE &7» &fНеверное местоположение.
+  NameChange: '§a§lLIGHT§f§LCUBE &7» &a[playerDisplayName] &fвошел, также известный
+    как&7: &a[namelist]'
+  Cooldowns: '§a§lL§f§LC&7&l: &fВы сможете выполнить эту команду через &a[time]'
+  specializedCooldowns: '&a&lL&F&LC&7&L: &fДля этой команды действует задержка, подожди
+    &a[time]'
+  CooldownOneTime: §a§lLIGHT§f§LCUBE &7» &fЭта команда используется только 1 раз.
+  WarmUp:
+    canceled: §a§lLIGHT§f§LCUBE &7» &cОшибка, действие отменено из-за того, что вы
+      двигались.
+    counter: §a§lLIGHT§f§LCUBE &7» &fПодождите &a[time] &fсек. &8(&c&lНЕ ДВИГАЙТЕСЬ!&8)
+    DontMove: '!title!!subtitle!&aНе двигайся!'
+    Boss:
+      DontMove: '&4Don''t move for &7[autoTimeLeft] &4seconds!'
+      WaitFor: '&4Wait for &7[autoTimeLeft] &4seconds!'
+  Spawner: '&r[type] Спавнер'
+  FailedSpawnerMine: '!actionbar!&cFailed to mine spawner. &7[percent]% &cdrop chance'
+  ClickSpawner: '!actionbar!&7[percent]% &eDrop chance'
+  Elevator:
+    created: '&4Лифт успешно создан.'
+  CantPlaceSpawner: '&cНевозможно разместить спавнер настолько близко к другому спавнеру.
+    Минимальное расстояние: (&6[range]&4)'
+  ChunksLoading: '&4Данные мира все еще загружаются. Подождите немного и повторите
+    попытку.'
+  ShulkerBox: Шалкеровый ящик
+  CantuseShulkerBox: '&cВы не можете использовать шалкер во время ПВП. Подождите ещё:
+    [time]'
+  CantUseNonEncrypted: '!actionbar!&cCommands on this item are not encrypted. Can''t
+    use them!'
+  CantDecode: '!actionbar!&cCan''t decode message/command. Key file contains wrong
+    key for this task. Inform server administration about this'
+  Show: '&aПоказать ◐'
+  Remove: '&cУбрать'
+  Back: '&4Назад'
+  Forward: '&4Вперед'
+  Update: '&4Обновить'
+  Save: '&4Сохранить'
+  Delete: '&cУдалить'
+  Click: '&4Клик'
+  Preview: '&ePreview'
+  PasteOld: '&4Вставить старое'
+  ClickToPaste: '&4Нажми, чтобы вставить в чат.'
+  CantTeleportWorld: '&4Вы не можете телепортироваться в этот мир.'
+  CantTeleportNoWorld: '&cTarget world doesn''t exist. Teleportation canceled'
+  CantTeleport: '&4Вы не можете телепортироваться, ибо у вас слишком много предметов.
+    Используйте скролл мыши на этом сообщении, чтобы ознакомиться с допустимыми лимитами.'
+  teleported: '&4Вы были успешно телепортированы.'
+  BlackList: '&4[material] [amount] &6Максимум: [max]'
+  PlayerSpliter: '&4----- &6[playerName] &4-----'
+  Spliter: '&d'
+  ListSpliter: ', '
+  ProgressBarFill: '&2▏'
+  ProgressBarEmpty: '&4▏'
+  nothingInHand: '&A&lL&F&LC&7&l: &fВы должны держать предмет в руке'
+  nothingInHandLeather: '§a§lL§F§LC§7§L: &fВозьмите кожу в руку.'
+  nothingToShow: '&A&lL&F&LC&7&l:| &fНечего показать'
+  noItem: '§a§lL§F§LC§7§L: &fНе могу найти предмет'
+  dontHaveItem: '&cУ вас нет &a[itemName] x[amount] &fв инвентаре'
+  wrongWorld: '&A&lL&F&LC&7&l: &fВ данном мире это недоступно.'
+  wrongPortal: '&cYou are in incorrect area of effect'
+  differentWorld: '&cDifferent worlds'
+  HaveItem: '&A&lL&F&LC&7&l: &cУ вас есть &a[amount]x [itemName] &fв инвентаре.'
+  ItemWillBreak: '!actionbar!&4Ваш предмет (&6[itemName]&4) скоро сломается! &4[current]&6/&4[max]'
+  ArmorWillBreak: '!actionbar!&eYour [itemName] will break soon! &e[current]&6/&e[max]'
+  cantDoInGamemode: '&A&lL&F&LC&7&l: &fОтключите режим &cкреатива&f!'
+  cantDoForPlayer: '&A&lL&F&LC&7&l: &fВы не можете сделать это с этим игроком!'
+  cantDoForYourSelf: '&A&lL&F&LC&7&l: &fВы не можете сделать это с собой.'
+  cantDetermineMobType: '§a§lL§F§LC§7§L: &fНевозможно определить тип моба из слова
+    &a[type]'
+  cantRename: '!actionbar!§a§lL§F§LC§7§L: &fВы не можете переименовать предмет этим
+    именем'
+  wrongName: '&cНеправильное имя'
+  unknown: unknown
+  invalidName: '&cНеверное имя'
+  alreadyexist: '§a§lL§F§LC§7§L: &fЭто имя занято'
+  dontexist: '§a§lL§F§LC§7§L: &cНичего не найдено по этому имени'
+  worldDontExist: '§a§lL§F§LC§7§L: &cУказанный мир не найден. Телепоратация невозможна.'
+  flyingToHigh: '§a§lL§F§LC§7§L: &cВы не можете летать так высоко, максимальная высота
+    &c[max]&c!'
+  specializedItemFail: '&cНевозможно определить требуемое значение элемента команды
+    по значению: &7[value]'
+  sunSpeeding: Сон [count] на протяжении [total] [hour] часов со скоростью [speed]X
+  sleepersRequired: ''
+  sunSpeedingTitle: '&7[hour]'
+  skippingNight: '!title!&7'
+  sunSpeedingSubTitle: '&f[count]&7/&f[total] &8(&f[speed]X&8)'
+  repairConfirm: '&4Click to confirm &7[items] &4item repair for &7[cost]'
+  bookDate: '&7Written at &f[date]'
+  maintenance: '&fРежим тех. работ'
+  notSet: Не задано
+  mapLimit: '&cCant go beyond 30 000 000 blocks'
+  startedEditingPainting: '&4Вы включили режим редактирования. Нажмите на любой другой
+    блок, чтобы отменить.'
+  canceledEditingPainting: '&4Вы выключили режим редактирования'
+  changedPainting: '!actionbar!&4Изменить картину &6[name] &4с id &6[id]'
+  noSpam: '!title!&cНе нужно спамить!'
+  noCmdSpam: '!title!&cНе спамьте командами!'
+  spamConsoleInform: '&cPlayer (&7[playerName]&c) triggered (&7[rules]&c) chat filter
+    with:&r [message]'
+  lookAtSign: '&4Посмотрите на табличку'
+  lookAtBlock: '&4Посмотрите на блок'
+  lookAtEntity: '&4Посмотрите на сущность'
+  notOnGround: '§a§lL§F§LC§7§L: &cВы не можете выполнить это во время полета!'
+  # This line can have extra variables: [totalUsers] [onlinePlayers]
+  FirstJoin: '&4Добро пожаловать,&6[playerDisplayName] &4.'
+  LogoutCustom: ' &6[playerDisplayName] &4вышел'
+  LoginCustom: ' &6[playerDisplayName] &4присоединился'
+  deathlocation: '&a&lL&F&LC&7&L: &fВы умерли на координатах &a[x]&f, &a[y]&f, &a[z]&f
+    в мире &a[world]'
+  bungee:
+    Online: '&aОнлайн'
+    Offline: '&cОффлайн'
+    not: '&cСервер не подключен к BungeeCord.'
+    noserver: '&cНе удается найти сервер с этим именем!'
+    server: '&4Server: &7[name]'
+  variables:
+    Online: '&aОнлайн'
+    Offline: '&cОффлайн'
+    TrueColor: '&a'
+    FalseColor: '&c'
+    'True': '&aВключено'
+    'False': '&cВыключено'
+    Enabled: '&6Включено'
+    Disabled: '&cВыключено'
+    survival: '&cВыживание'
+    creative: '&aКреатив'
+    adventure: '&4Приключение'
+    spectator: '&4Наблюдатель'
+    flying: '&aЛетает'
+    notflying: '&cНе летает'
+  noSchedule: '&cДанный шаблон не найден.'
+  totem:
+    cooldown: '&4Кулдаун тотема: [time]'
+    warmup: '&4Эффект тотема: [time]'
+    cantConsume: '&4Использование тотема невозможно, пока идёт кулдаун.'
+  Inventory:
+    FullDrop: '&a&lL&F&LC&7&L: &fВаш инвентарь &aзаполнен&f! &fПредметы были сброшены
+      вокруг Вас.'
+  InventorySave:
+    info: '&8Инвентарь игрока &8[playerName]'
+    saved: '&4[time] &4Инвентарь сохранён с идентификатором: &4[id]'
+    NoSavedInv: '&4У этого игрока нет сохраненных инвентарей'
+    NoEntries: '&4Файл существует, но Никаких инвентарей не найдено!'
+    CantFind: '&4Нет инвентаря с этим идентификатором'
+    TopLine: '&4*************** [playerDisplayName] сохраненный инвентарь ***************'
+    List: '&4Идентификатор: &6[id]&4. &6[time]'
+    KillerSymbol: '&c ☠'
+    Click: '&4Нажми, чтобы проверить ([id]) сохраненных ресурсов'
+    IdDontExist: '&4Данный идентификатор не существует!'
+    Deleted: '&4Сохраненный инвентарь успешно удален!'
+    Restored: '&4Вы восстановили инвентарь &4[sourcename] &4для игрока &4[targetname]
+      &4.'
+    GotRestored: '&4Ваш инвентарь был восстановлен из &4[sourcename] &4сохранения
+      инвентаря &4[time]'
+    LoadForSelf: '&4Загрузить этот инвентарь для себя'
+    LoadForOwner: '&4Загрузить этот инвентарь для владельца'
+    NextInventory: '&4Следующий инвентарь'
+    PreviousInventory: '&4Предыдущий инвентарь'
+    Editable: '&4Режим редактирования включен'
+    NonEditable: '&4Режим редактирования выключен'
+  TimeNotRecorded: '&e-No record-'
+  years: '[years] лет '
+  oneYear: '[years] год '
+  day: '[days]дн '
+  oneDay: '[days]дн '
+  hour: '[hours]ч '
+  oneHour: '[hours]ч '
+  min: '[mins]м '
+  sec: '[secs]с'
+  vanishSymbolOn: '&8[&7H&8]&r'
+  vanishSymbolOff: ''
+  afkSymbolOn: '&8[&7Afk&8]&r'
+  afkSymbolOff: ''
+  nextPageConsole: '&fFor next page perform &5[command]'
+  prevPage: '&c← &cПредыдущая '
+  prevPageGui: '&6Предыдущая страница '
+  prevPageClean: '&c ← Предыдущая'
+  prevPageOff: '&c← &cПредыдущая '
+  prevPageHover: '&7<<<'
+  firstPageHover: '&7|<'
+  nextPage: ' &aСледующая →'
+  nextPageGui: '&aСледующая страница'
+  nextPageClean: '&a Следующая →'
+  nextPageOff: '&a Следующая → '
+  nextPageHover: '&7>>>'
+  lastPageHover: '&7>|'
+  pageCount: '&f[current]&7/&f[total]'
+  pageCountHover: '&f• Всего&7: &a[totalEntries]'
+  skullOwner: '!actionbar!&7'
+  beeinfo: '!actionbar!&7Honey level: &e[level]&7/&e[maxlevel] &7Bees inside: &e[count]&7/&e[maxcount]'
+  circle: '&4Крут'
+  square: '&5Квадрат'
+  protectedArea: '&cДанная территория защищена. Вам запрещено делать это.'
+  valueToLong: '§a§lL§F§LC§7§L: &cЗначение слишком велико. Максимум: [max]'
+  valueToShort: '§a§lL§F§LC§7§L: &cЗначение слишком мало. Минимум: [min]'
+  pvp:
+    noGodDamage: '!actionbar!&cВы не можете наносить урон в режиме бога!'
+  InvEmpty:
+    armor: '§a§lL§F§LC§7§L: &cНа вас не должно быть брони.'
+    hand: '§a§lL§F§LC§7§L: &cВ руке не должно ничего быть.'
+    maininv: '&4Your main inventory should be empty!'
+    maininvslots: '&4Your main inventory should have atleast &6[count] &4empty slots!'
+    inv: '§a§lL§F§LC§7§L: &fВаш инвентарь должен быть пуст.'
+    offhand: '§a§lL§F§LC§7§L: &fВаша вторая рука должна быть пуста.'
+    quickbar: '&сПанель быстрого доступа к предметам должна быть пуста.'
+    quickbarslots: '&4Your quick bar should have atleast &6[count] &4empty slots!'
+    subinv: '&4Ваш суб-инвентарь долже быть пуст.'
+    subinvslots: '&4Your  sub inventory should have atleast &6[count] &4empty slots!'
+  pickIcon: '&8Выберите иконку дома'
+  DamageCause:
+    block_explosion: Взрыв
+    contact: Повреждение_блока
+    cramming: Переполняющий
+    custom: Неизвестный
+    dragon_breath: Дыхание_дракона
+    drowning: Утопление
+    entity_attack: Атака_мобов
+    entity_explosion: Взрыв
+    entity_sweep_attack: Атака_стрел
+    fall: Падение
+    falling_block: Падающий_блок
+    fire: Огонь
+    fire_tick: Огонь
+    fly_into_wall: Полёт_в_стену
+    hot_floor: Куб_магмы
+    lava: Лава
+    lightning: Молния
+    magic: Магия
+    melting: Плавление
+    poison: Отравление
+    projectile: Метательный
+    starvation: Голодание
+    suffocation: Удушение
+    suicide: Суицид
+    thorns: Шипы
+    void: Пустота
+    wither: Иссушение
+  Biomes:
+    BEACHES: Beaches
+    BIRCH_FOREST: Берёзовый_лес
+    BIRCH_FOREST_HILLS: Холмы_берёзового_леса
+    COLD_BEACH: Cold beach
+    DEEP_OCEAN: Глубокий_океан
+    DESERT: Пустыня
+    DESERT_HILLS: Пустынные_холмы
+    EXTREME_HILLS: Extreme hills
+    EXTREME_HILLS_WITH_TREES: Extreme hills with trees
+    FOREST: Лес
+    FOREST_HILLS: Forest hills
+    FROZEN_OCEAN: Замёрзший_океан
+    FROZEN_RIVER: Замёрзшая_река
+    HELL: Hell
+    ICE_FLATS: Ice flats
+    ICE_MOUNTAINS: Ice mountains
+    JUNGLE: Джунгли
+    JUNGLE_EDGE: Край_джунглей
+    JUNGLE_HILLS: Холмы_в_Джунглях
+    MESA: Mesa
+    MESA_CLEAR_ROCK: Mesa clear rock
+    MESA_ROCK: Mesa rock
+    MUSHROOM_ISLAND: Mushroom island
+    MUSHROOM_ISLAND_SHORE: Mushroom island shore
+    MUTATED_BIRCH_FOREST: Mutated birch forest
+    MUTATED_BIRCH_FOREST_HILLS: Mutated birch forest hills
+    MUTATED_DESERT: Mutated desert
+    MUTATED_EXTREME_HILLS: Mutated extreme hills
+    MUTATED_EXTREME_HILLS_WITH_TREES: Mutated extreme hills with trees
+    MUTATED_FOREST: Mutated forest
+    MUTATED_ICE_FLATS: Mutated ice flats
+    MUTATED_JUNGLE: Mutated jungle
+    MUTATED_JUNGLE_EDGE: Mutated jungle edge
+    MUTATED_MESA: Mutated mesa
+    MUTATED_MESA_CLEAR_ROCK: Mutated mesa clear rock
+    MUTATED_MESA_ROCK: Mutated mesa rock
+    MUTATED_PLAINS: Mutated plains
+    MUTATED_REDWOOD_TAIGA: Mutated redwood taiga
+    MUTATED_REDWOOD_TAIGA_HILLS: Mutated redwood taiga hills
+    MUTATED_ROOFED_FOREST: Mutated roofed forest
+    MUTATED_SAVANNA: Mutated savanna
+    MUTATED_SAVANNA_ROCK: Mutated savanna rock
+    MUTATED_SWAMPLAND: Mutated swampland
+    MUTATED_TAIGA: Mutated taiga
+    MUTATED_TAIGA_COLD: Mutated taiga cold
+    OCEAN: Океан
+    PLAINS: Равнины
+    REDWOOD_TAIGA: Redwood taiga
+    REDWOOD_TAIGA_HILLS: Redwood taiga hills
+    RIVER: Река
+    ROOFED_FOREST: Roofed forest
+    SAVANNA: Саванна
+    SAVANNA_ROCK: Savanna rock
+    SKY: Sky
+    SMALLER_EXTREME_HILLS: Smaller extreme hills
+    STONE_BEACH: Stone beach
+    SWAMPLAND: Swampland
+    TAIGA: Тайга
+    TAIGA_COLD: Taiga cold
+    TAIGA_COLD_HILLS: Taiga cold hills
+    TAIGA_HILLS: Таёжные_холмы
+    VOID: Void
+  EntityType:
+    area_effect_cloud: Зона_частиц_эффектов
+    armor_stand: Стойка_для_брони
+    arrow: Стрела
+    bat: Летучая_мышь
+    blaze: Ифрит
+    boat: Лодка
+    cave_spider: Пещерный_паук
+    chicken: Цыплёнок
+    complex_part: Complex part
+    cow: Корова
+    creeper: Крипер
+    donkey: Осёл
+    dragon_fireball: Драконий_файербол
+    dropped_item: Выброшенный_предмет
+    egg: Яйцо
+    elder_guardian: Древний_страж
+    enderman: Эндермен
+    endermite: Чешуйница_края
+    ender_crystal: Кристалл_края
+    ender_dragon: Дракон_края
+    ender_pearl: Жемчуг_края
+    ender_signal: Сигнал_края
+    evoker: Вызыватель
+    evoker_fangs: Челюсти_вызывателя
+    experience_orb: Частица_опыта
+    falling_block: Падающий_блок
+    fireball: Файрбол
+    firework: Фейерверк
+    fishing_hook: Рыболовный_крючок
+    ghast: Гаст
+    giant: Гигант
+    guardian: Страж
+    horse: Лошадь
+    husk: Мул
+    illusioner: Иллюзионист
+    iron_golem: Железный_голем
+    item_frame: Пламя
+    leash_hitch: Поводок
+    lightning: Молния
+    lingering_potion: Lingering potion
+    llama: Лама
+    llama_spit: Плевок_ламы
+    magma_cube: Магма-куб
+    minecart: Вагонетка
+    minecart_chest: Сундук_в_вагонетке
+    minecart_command: Коммандный_блок_в_вагонетке
+    minecart_furnace: Печка_в_вагонетке
+    minecart_hopper: Воронка_в_вагонетке
+    minecart_mob_spawner: Спаунер_в_вагонетке
+    minecart_tnt: Динамит_в_вагонетке
+    mule: Мул
+    mushroom_cow: Грибная_корова
+    ocelot: Оцелот
+    painting: Картина
+    parrot: Попугай
+    pig: Свинья
+    pig_zombie: Свинозомби
+    player: Игрок
+    polar_bear: Полярный_медведь
+    primed_tnt: Зажжённый_динамит
+    rabbit: Кролик
+    sheep: Овца
+    shulker: Шалкер
+    shulker_bullet: Снаряд_шалкера
+    silverfish: Чешуйница
+    skeleton: Скелет
+    skeleton_horse: Скелетная_лошадь
+    slime: Слизень
+    small_fireball: Маленький_фаербол
+    snowball: Снежок
+    snowman: Снеговик
+    spectral_arrow: Спектральная_стрела
+    spider: Паук
+    splash_potion: Взрывное_зелье
+    squid: Спрут
+    stray: Зимогор
+    thrown_exp_bottle: Брошеная_бутылка_с_опытом
+    tipped_arrow: Tipped arrow
+    unknown: Неизвестно
+    vex: Досаждатель
+    villager: Житель
+    vindicator: ПоборНик
+    weather: Weather
+    witch: Ведьма
+    wither: Иссушитель
+    wither_skeleton: Скелет-иссушитель
+    wither_skull: Голова_иссушителя
+    wolf: Волк
+    zombie: Зомби
+    zombie_horse: Зомби-лошадь
+    zombie_villager: Зомби-житель
+  EnchantAliases:
+    protection_environmental:
+    - Защита
+    protection_fire:
+    - Защита_от_огня
+    protection_fall:
+    - Защита_от_падения
+    protection_explosions:
+    - Защита_от_взрыва
+    protection_projectile:
+    - Защита_от_снарядов
+    oxygen:
+    - Подводное_дыхание
+    water_worker:
+    - Работа_под_водой
+    mending:
+    - Починка
+    thorns:
+    - Шипы
+    vanishing_curse:
+    - Проклятье_утраты
+    depth_strider:
+    - Подводная_ходьба
+    frost_walker:
+    - Заморозка_воды
+    binding_curse:
+    - Проклятье_несъёмности
+    damage_all:
+    - Острота
+    damage_undead:
+    - Небесная_кара
+    damage_arthropods:
+    - Бич_членистоногих
+    knockback:
+    - Отдача
+    fire_aspect:
+    - Заговор_огня
+    loot_bonus_mobs:
+    - Добыча
+    sweeping_edge:
+    - Разящий_клинок
+    dig_speed:
+    - Эффективность
+    silk_touch:
+    - Шелковое_касание
+    durability:
+    - Прочность
+    loot_bonus_blocks:
+    - Удача
+    arrow_damage:
+    - Сила
+    arrow_knockback:
+    - Отталкиваение
+    arrow_fire:
+    - Огонь
+    arrow_infinite:
+    - Бесконечность
+    luck:
+    - Удача
+    lure:
+    - Приманка
+  PotionEffectAliases:
+    speed:
+    - Скорость
+    slow:
+    - Замедление
+    fast_digging:
+    - Ускоренное_копание
+    slow_digging:
+    - Замедленное_копание
+    increase_damage:
+    - Увеличенный_урон
+    heal:
+    - Лечение
+    harm:
+    - Урон
+    jump:
+    - Прыжок
+    confusion:
+    - Путаница
+    regeneration:
+    - Регенерация
+    damage_resistance:
+    - Сопротивление_урону
+    fire_resistance:
+    - Сопротивление_огню
+    water_breathing:
+    - Подводное_дыхание
+    invisibility:
+    - Невидимость
+    blindness:
+    - Слепота
+    night_vision:
+    - Ночное_зрение
+    hunger:
+    - Голод
+    weakness:
+    - Слабость
+    poison:
+    - Отравление
+    wither:
+    - Иссушение
+    health_boost:
+    - Повышение_здоровья
+    absorption:
+    - Поглощение
+    saturation:
+    - Сытость
+    glowing:
+    - Свечение
+    levitation:
+    - Левитация
+    luck:
+    - Удача
+    unluck:
+    - Неудача
+direction:
+  n: ↑
+  ne: ↗
+  e: →
+  se: ↘
+  s: ↓
+  sw: ↙
+  w: ←
+  nw: ↖
+modify:
+  middlemouse: '&8▪&7 Нажмите &dСКИ&7 для редактирования.'
+  newItem: '&7Помести здесь новый пункт'
+  newLine: '&2<Новая Линия>'
+  newLineHover: '&2Добавить линию'
+  newPage: '&2<Новая Страница>'
+  newPageHover: '&2Новая страница'
+  removePage: '&c<Удалить страницу>'
+  removePageHover: '&cУдалить страницу'
+  deleteSymbol: '&cX'
+  deleteSymbolHover: '&cУдалить &4[text]'
+  extraEditSymbol: ' &6!'
+  addSymbol: ' &2+'
+  addSymbolHover: '&2Добавить новую'
+  cancelSymbol: ' &c&l[ОТМЕНИТЬ]'
+  cancelSymbolHover: '&cОтменить'
+  acceptSymbol: '         &7(&a&lПРИНЯТЬ&7) '
+  acceptSymbolHover: '&aПринять'
+  denySymbol: ' &7(&c&lОТКЛОНИТЬ&7) '
+  denySymbolHover: '&cОтменить'
+  enabledSymbol: '&2[+]'
+  disabledSymbol: '&c[-]'
+  enabled: '&2Включено'
+  disabled: '&cВыключено'
+  running: '&2В процессе...'
+  paused: '&cПриостановленный'
+  editSymbol: '&4✎'
+  editSymbolHover: '&4Редактировать &6[text]'
+  editLineColor: '&f'
+  listUpSymbol: '&6⇑'
+  listUpSymbolHover: '&4Вверх'
+  listDownSymbol: '&6⇓'
+  listDownSymbolHover: '&4Вниз'
+  listNumber: '&e[number].'
+  ChangeHover: '&4Нажми, чтобы изменить'
+  commandTitle: ' &4--- &6[Имя] &4---'
+  commandList: ' &4[команда]  '
+  emptyLine: '&7[пустая линия]'
+  commandEdit: '&4Редактировать список'
+  lineAddInfo: '&eEnter new line. Type &6cancel &eto cancel'
+  commandAddInfo: '&eEnter new command. Type &6cancel &eto cancel'
+  commandAddInformationHover: "&4[playerName] может быть использован для получения\
+    \ имени игрока \n&4Чтобы включить задержку в командах: \n&4delay! 5 \n&4Поддер\
+    живаются специальные команды. Больше информации на \n&4www.spigotmc.org/wiki/cmi-specialized-commands/"
+  commandEditInfo: '&eClick to paste old text. Type &6cancel &eto cancel action'
+  commandEditInfoHover: '&4Кликни, чтобы вставить старый текст.'
+warp:
+  list: '&4[pos]. &6[warpName] &f- &7[worldName] ([x]:[y]:[z])'
+teleportation:
+  relocation: '!actionbar!&c'
+afk:
+  'on': '&aотошёл'
+  'off': '&aиграет'
+  left: '&a[playerName] &fне в AFK'
+  MayNotRespond: '&cИгрок в AFK.'
+  MayNotRespondStaff: '&cИгрок в AFK и может не отвечать. Попробуйте связаться через
+    позже.'
+BossBar:
+  hpBar: '&f[victim] &d[max]&7/&c[current] &8(&c-[damage]&8)'
+Potion:
+  Effects: '&c&lЭФФЕКТЫ'
+  List: '&a[PotionName] &a[PotionAmplifier] &8| &fПродолжительность: &a[LeftDuration]с'
+  NoPotions: '&a▸ &fИгрок &aне имеет &fэффектов'
+Information:
+  Title: '&fИнформация о игроке&7:'
+  Health: '&fЗдоровье&7: &d[Health]&7/&c[maxHealth]'
+  Hunger: '&fГолод&7: &6[Hunger]'
+  Saturation: '&fНасыщение&7: &4[Saturation]'
+  Exp: '&fОпыт&7: &d[Exp]'
+  NotEnoughExp: '&4Недостаточно опыта: &6[Exp]'
+  NotEnoughExpNeed: '&4Недостаточно опыта: &6[Exp]/[need]'
+  tooMuchExp: '&4Слишком много опыта: &6[Exp]/[need]'
+  NotEnoughVotes: '&4Недостаточно голосов: &6[votes]'
+  TooMuchVotes: '&4Слишком много голосов: &6[votes]'
+  BadGameMode: '&cВы не можете сделать это в вашем текущем игровом режиме'
+  BadArea: '&cВы не можете сделать это здесь.'
+  GameMode: '&fИгров�

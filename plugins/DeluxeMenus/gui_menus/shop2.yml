@@ -1,0 +1,477 @@
+menu_title: '&8&nМагазин за подарки'
+open_command: 
+- shop2
+- presentshop
+size: 53
+items:   
+      q1:
+        material: basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMWI0ZWFjZWRiYjEzNWZlMTEwNzcyMWZhYmFiOTFhYjZjYjc4YjBmNDM2ZTQ1YmE2OTBjMzQ5N2M3ZGU4M2U3NyJ9fX0=
+        slot: 31
+        display_name: '&dШар Здоровья 3'
+        lore:
+        - '&cПроклятие утраты'
+        - ''
+        - '&fКогда во второй руке:'
+        - '&a> +10.0 Максимальное здоровье'
+        - ''
+        - '&a• &fЦена:&a 80 подарков ✡'
+        - '&r'
+        - '&aНажмите, чтобы купить'
+        hide_enchantments: true
+        hide_attributes: true
+        hide_unbreakable: true
+        hide_effects: true
+        left_click_requirement:
+          requirements:
+            money_requirement:
+              type: '>='
+              input: '%christmaspresents_presentsfound%'
+              output: 80
+              deny_commands:
+              - '[message]'
+              - '[message] &a╔ &fУ вас недостаточно подарков!'
+              - '[message] &a╚ &fСобирайте подарки по всему спавну.'
+              - '[message]'
+        left_click_commands:
+        - '[console] usermeta %player_name% remove %christmaspresents_presentsfound% 80'
+        - '[close]'
+        - '[console] minecraft:give %player_name% skull 1 3 {SkullOwner:{Id:"d04d8fc1-e688-3308-a686-f69881803e40",Properties:{textures:[{Value:"eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMWI0ZWFjZWRiYjEzNWZlMTEwNzcyMWZhYmFiOTFhYjZjYjc4YjBmNDM2ZTQ1YmE2OTBjMzQ5N2M3ZGU4M2U3NyJ9fX0="}]}},HideFlags:63,AttributeModifiers:[{AttributeName:"generic.maxHealth",Name:"generic.maxHealth",Amount:20,Operation:0,UUIDLeast:991102,UUIDMost:363814}],display:{Name:"§dШар Здоровья 3",Lore:["§cПроклятие утраты","§7Когда во второй руке:","§r  §6+10.0 Максимальное здоровье"]}}'
+      q2:
+        material: basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMWI0ZWFjZWRiYjEzNWZlMTEwNzcyMWZhYmFiOTFhYjZjYjc4YjBmNDM2ZTQ1YmE2OTBjMzQ5N2M3ZGU4M2U3NyJ9fX0=
+        slot: 22
+        display_name: '&dШар Здоровья 2'
+        lore:
+        - '&cПроклятие утраты'
+        - ''
+        - '&fКогда во второй руке:'
+        - '&a> +6.0 Максимальное здоровье'
+        - ''
+        - '&a• &fЦена:&a 60 подарков ✡'
+        - '&r'
+        - '&aНажмите, чтобы купить'
+        hide_enchantments: true
+        hide_attributes: true
+        hide_unbreakable: true
+        hide_effects: true
+        left_click_requirement:
+          requirements:
+            money_requirement:
+              type: '>='
+              input: '%christmaspresents_presentsfound%'
+              output: 60
+              deny_commands:
+              - '[message]'
+              - '[message] &a╔ &fУ вас недостаточно подарков!'
+              - '[message] &a╚ &fСобирайте подарки по всему спавну.'
+              - '[message]'
+        left_click_commands:
+        - '[console] usermeta %player_name% remove %christmaspresents_presentsfound% 60'
+        - '[close]'
+        - '[console] minecraft:give %player_name% skull 1 3 {SkullOwner:{Id:"d04d8fc1-e688-3308-a686-f69881803e40",Properties:{textures:[{Value:"eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMWI0ZWFjZWRiYjEzNWZlMTEwNzcyMWZhYmFiOTFhYjZjYjc4YjBmNDM2ZTQ1YmE2OTBjMzQ5N2M3ZGU4M2U3NyJ9fX0="}]}},HideFlags:63,AttributeModifiers:[{AttributeName:"generic.maxHealth",Name:"generic.maxHealth",Amount:12,Operation:0,UUIDLeast:991102,UUIDMost:363814}],display:{Name:"§dШар Здоровья 2",Lore:["§cПроклятие утраты","§7Когда во второй руке:","§r  §6+6.0 Максимальное здоровье"]}}' 
+      q3:
+        material: basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMWI0ZWFjZWRiYjEzNWZlMTEwNzcyMWZhYmFiOTFhYjZjYjc4YjBmNDM2ZTQ1YmE2OTBjMzQ5N2M3ZGU4M2U3NyJ9fX0=
+        slot: 13
+        display_name: '&dШар Здоровья 1'
+        lore:
+        - '&cПроклятие утраты'
+        - ''
+        - '&fКогда во второй руке:'
+        - '&a> +3.0 Максимальное здоровье'
+        - ''
+        - '&a• &fЦена:&a 40 подарков ✡'
+        - '&r'
+        - '&aНажмите, чтобы купить'
+        hide_enchantments: true
+        hide_attributes: true
+        hide_unbreakable: true
+        hide_effects: true
+        left_click_requirement:
+          requirements:
+            money_requirement:
+              type: '>='
+              input: '%christmaspresents_presentsfound%'
+              output: 40
+              deny_commands:
+              - '[message]'
+              - '[message] &a╔ &fУ вас недостаточно подарков!'
+              - '[message] &a╚ &fСобирайте подарки по всему спавну.'
+              - '[message]'
+        left_click_commands:
+        - '[console] usermeta %player_name% remove %christmaspresents_presentsfound% 40'
+        - '[close]'
+        - '[console] minecraft:give %player_name% skull 1 3 {SkullOwner:{Id:"d04d8fc1-e688-3308-a686-f69881803e40",Properties:{textures:[{Value:"eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMWI0ZWFjZWRiYjEzNWZlMTEwNzcyMWZhYmFiOTFhYjZjYjc4YjBmNDM2ZTQ1YmE2OTBjMzQ5N2M3ZGU4M2U3NyJ9fX0="}]}},HideFlags:63,AttributeModifiers:[{AttributeName:"generic.maxHealth",Name:"generic.maxHealth",Amount:6,Operation:0,UUIDLeast:991102,UUIDMost:363814}],display:{Name:"§dШар Здоровья 1",Lore:["§cПроклятие утраты","§7Когда во второй руке:","§r  §6+3.0 Максимальное здоровье"]}}'     
+      q4:
+        material: basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNDYzYTRlOTg4MmYxODkyMzNmOWJmMTEyMWI5NmI3OTliYjNmZDM3NzA1NGYzOWRkMTlhNWQ4M2JlMDFmZjYifX19
+        slot: 32
+        display_name: '&fШар Удара'
+        lore:
+        - '&cПроклятие утраты'
+        - ''
+        - '&fКогда во второй руке:'
+        - '&a> +0.4 Скорость атаки'
+        - ''
+        - '&a• &fЦена:&a 40 подарков ✡'
+        - '&r'
+        - '&aНажмите, чтобы купить'
+        hide_enchantments: true
+        hide_attributes: true
+        hide_unbreakable: true
+        hide_effects: true
+        left_click_requirement:
+          requirements:
+            money_requirement:
+              type: '>='
+              input: '%christmaspresents_presentsfound%'
+              output: 40
+              deny_commands:
+              - '[message]'
+              - '[message] &a╔ &fУ вас недостаточно подарков!'
+              - '[message] &a╚ &fСобирайте подарки по всему спавну.'
+              - '[message]'
+        left_click_commands:
+        - '[console] usermeta %player_name% remove %christmaspresents_presentsfound% 40'
+        - '[close]'
+        - '[console] minecraft:give %player_name% skull 1 3 {SkullOwner:{Id:"372c81ef-d33f-334a-802f-83f38bd473c0",Properties:{textures:[{Value:"eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNDYzYTRlOTg4MmYxODkyMzNmOWJmMTEyMWI5NmI3OTliYjNmZDM3NzA1NGYzOWRkMTlhNWQ4M2JlMDFmZjYifX19"}]}},HideFlags:63,AttributeModifiers:[{AttributeName:"generic.attackSpeed",Name:"generic.attackSpeed",Amount:0.40,Operation:0,UUIDLeast:991102,UUIDMost:363814}],display:{Name:"§fШар Удара",Lore:["§cПроклятие утраты","§7Когда во второй руке:","§r  §6+0.4 Скорость атаки"]}}' 
+      q5:
+        material: basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvN2RiMTc5YWUyYmZkOGRlNjdiZmIyYmMzMDhhMjEzNGJkNzUxOTQyZDM0Mjg3NGY4NmI1NzQ3ZDE2ZWVkNzIifX19
+        slot: 12
+        display_name: '&3Шар Скорости 1'
+        lore:
+        - '&cПроклятие утраты'
+        - ''
+        - '&fКогда во второй руке:'
+        - '&a> +15% Скорость'
+        - ''
+        - '&a• &fЦена:&a 40 подарков ✡'
+        - '&r'
+        - '&aНажмите, чтобы купить'
+        hide_enchantments: true
+        hide_attributes: true
+        hide_unbreakable: true
+        hide_effects: true
+        left_click_requirement:
+          requirements:
+            money_requirement:
+              type: '>='
+              input: '%christmaspresents_presentsfound%'
+              output: 40
+              deny_commands:
+              - '[message]'
+              - '[message] &a╔ &fУ вас недостаточно подарков!'
+              - '[message] &a╚ &fСобирайте подарки по всему спавну.'
+              - '[message]'
+        left_click_commands:
+        - '[console] usermeta %player_name% remove %christmaspresents_presentsfound% 40'
+        - '[close]'
+        - '[console] minecraft:give %player_name% skull 1 3 {SkullOwner:{Id:"89a85d78-d003-60d8-db26-6ddf97fac9f6",Properties:{textures:[{Value:"eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvN2RiMTc5YWUyYmZkOGRlNjdiZmIyYmMzMDhhMjEzNGJkNzUxOTQyZDM0Mjg3NGY4NmI1NzQ3ZDE2ZWVkNzIifX19"}]}},HideFlags:63,AttributeModifiers:[{AttributeName:"generic.movementSpeed",Name:"generic.movementSpeed",Amount:0.15,Operation:2,UUIDLeast:991102,UUIDMost:363814}],display:{Name:"§3Шар Скорости 1",Lore:["§cПроклятие утраты","§7Когда во второй руке:","§r  §6+15% Скорость"]}}'  
+      q6:
+        material: basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvN2RiMTc5YWUyYmZkOGRlNjdiZmIyYmMzMDhhMjEzNGJkNzUxOTQyZDM0Mjg3NGY4NmI1NzQ3ZDE2ZWVkNzIifX19
+        slot: 21
+        display_name: '&3Шар Скорости 2'
+        lore:
+        - '&cПроклятие утраты'
+        - ''
+        - '&fКогда во второй руке:'
+        - '&a> +30% Скорость'
+        - ''
+        - '&a• &fЦена:&a 60 подарков ✡'
+        - '&r'
+        - '&aНажмите, чтобы купить'
+        hide_enchantments: true
+        hide_attributes: true
+        hide_unbreakable: true
+        hide_effects: true
+        left_click_requirement:
+          requirements:
+            money_requirement:
+              type: '>='
+              input: '%christmaspresents_presentsfound%'
+              output: 60
+              deny_commands:
+              - '[message]'
+              - '[message] &a╔ &fУ вас недостаточно подарков!'
+              - '[message] &a╚ &fСобирайте подарки по всему спавну.'
+              - '[message]'
+        left_click_commands:
+        - '[console] usermeta %player_name% remove %christmaspresents_presentsfound% 60'
+        - '[close]'
+        - '[console] minecraft:give %player_name% skull 1 3 {SkullOwner:{Id:"89a85d78-d003-60d8-db26-6ddf97fac9f6",Properties:{textures:[{Value:"eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvN2RiMTc5YWUyYmZkOGRlNjdiZmIyYmMzMDhhMjEzNGJkNzUxOTQyZDM0Mjg3NGY4NmI1NzQ3ZDE2ZWVkNzIifX19"}]}},HideFlags:63,AttributeModifiers:[{AttributeName:"generic.movementSpeed",Name:"generic.movementSpeed",Amount:0.30,Operation:2,UUIDLeast:991102,UUIDMost:363814}],display:{Name:"§3Шар Скорости 2",Lore:["§cПроклятие утраты","§7Когда во второй руке:","§r  §6+30% Скорость"]}}'   
+      q7:
+        material: basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZmFjNTAxM2IyMjdhNDk0ZWMxNmM0ZWFmYWIxZjg0ZGVhNTcyZWZiMmYzYzRiNWMzZmY4ODI1MmYzNTZhMDJiIn19fQ==
+        slot: 11
+        display_name: '&4Шар Силы 1'
+        lore:
+        - '&cПроклятие утраты'
+        - ''
+        - '&fКогда во второй руке:'
+        - '&a> +2.5 к урону'
+        - ''
+        - '&a• &fЦена:&a 75 подарков ✡'
+        - '&r'
+        - '&aНажмите, чтобы купить'
+        hide_enchantments: true
+        hide_attributes: true
+        hide_unbreakable: true
+        hide_effects: true
+        left_click_requirement:
+          requirements:
+            money_requirement:
+              type: '>='
+              input: '%christmaspresents_presentsfound%'
+              output: 75
+              deny_commands:
+              - '[message]'
+              - '[message] &a╔ &fУ вас недостаточно подарков!'
+              - '[message] &a╚ &fСобирайте подарки по всему спавну.'
+              - '[message]'
+        left_click_commands:
+        - '[console] usermeta %player_name% remove %christmaspresents_presentsfound% 75'
+        - '[close]'
+        - '[console] minecraft:give %player_name% skull 1 3 {SkullOwner:{Id:"24a73d0b-8dd3-640e-ef14-eb42c94cf52e",Properties:{textures:[{Value:"eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZmFjNTAxM2IyMjdhNDk0ZWMxNmM0ZWFmYWIxZjg0ZGVhNTcyZWZiMmYzYzRiNWMzZmY4ODI1MmYzNTZhMDJiIn19fQ=="}]}},HideFlags:63,AttributeModifiers:[{AttributeName:"generic.attackDamage",Name:"generic.attackDamage",Amount:0.25,Operation:2,UUIDLeast:991102,UUIDMost:363814}],display:{Name:"§4Шар Силы 1",Lore:["§cПроклятие утраты","§7Когда во второй руке:","§r  §6+2.5 к урону"]}}'    
+      q8:
+        material: basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZmFjNTAxM2IyMjdhNDk0ZWMxNmM0ZWFmYWIxZjg0ZGVhNTcyZWZiMmYzYzRiNWMzZmY4ODI1MmYzNTZhMDJiIn19fQ==
+        slot: 20
+        display_name: '&4Шар Силы 2'
+        lore:
+        - '&cПроклятие утраты'
+        - ''
+        - '&fКогда во второй руке:'
+        - '&a> +3.0 к урону'
+        - ''
+        - '&a• &fЦена:&a 90 подарков ✡'
+        - '&r'
+        - '&aНажмите, чтобы купить'
+        hide_enchantments: true
+        hide_attributes: true
+        hide_unbreakable: true
+        hide_effects: true
+        left_click_requirement:
+          requirements:
+            money_requirement:
+              type: '>='
+              input: '%christmaspresents_presentsfound%'
+              output: 90
+              deny_commands:
+              - '[message]'
+              - '[message] &a╔ &fУ вас недостаточно подарков!'
+              - '[message] &a╚ &fСобирайте подарки по всему спавну.'
+              - '[message]'
+        left_click_commands:
+        - '[console] usermeta %player_name% remove %christmaspresents_presentsfound% 90'
+        - '[close]'
+        - '[console] minecraft:give %player_name% skull 1 3 {SkullOwner:{Id:"24a73d0b-8dd3-640e-ef14-eb42c94cf52e",Properties:{textures:[{Value:"eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZmFjNTAxM2IyMjdhNDk0ZWMxNmM0ZWFmYWIxZjg0ZGVhNTcyZWZiMmYzYzRiNWMzZmY4ODI1MmYzNTZhMDJiIn19fQ=="}]}},HideFlags:63,AttributeModifiers:[{AttributeName:"generic.attackDamage",Name:"generic.attackDamage",Amount:0.30,Operation:2,UUIDLeast:991102,UUIDMost:363814}],display:{Name:"§4Шар Силы 2",Lore:["§cПроклятие утраты","§7Когда во второй руке:","§r  §6+3.0 к урону"]}}'    
+      q9:
+        material: basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMzkyMjdmY2FkYzM3NzZkNDI2ZTU2YjU3ODgyZWRjZjliMDhlYTFjZThiYTJhNmRhMmNjY2FjM2U2NWI1In19fQ==
+        slot: 14
+        display_name: '&9Шар Отбрасывания 1'
+        lore:
+        - '&cПроклятие утраты'
+        - ''
+        - '&fКогда во второй руке:'
+        - '&a> +0.2 Сопротивление отбрасывания'
+        - ''
+        - '&a• &fЦена:&a 90 подарков ✡'
+        - '&r'
+        - '&aНажмите, чтобы купить'
+        hide_enchantments: true
+        hide_attributes: true
+        hide_unbreakable: true
+        hide_effects: true
+        left_click_requirement:
+          requirements:
+            money_requirement:
+              type: '>='
+              input: '%christmaspresents_presentsfound%'
+              output: 90
+              deny_commands:
+              - '[message]'
+              - '[message] &a╔ &fУ вас недостаточно подарков!'
+              - '[message] &a╚ &fСобирайте подарки по всему спавну.'
+              - '[message]'
+        left_click_commands:
+        - '[console] usermeta %player_name% remove %christmaspresents_presentsfound% 90'
+        - '[close]'
+        - '[console] minecraft:give %player_name% skull 1 3 {SkullOwner:{Id:"70c5c9c1-bce6-cedf-bc49-6e619a345e93",Properties:{textures:[{Value:"eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMzkyMjdmY2FkYzM3NzZkNDI2ZTU2YjU3ODgyZWRjZjliMDhlYTFjZThiYTJhNmRhMmNjY2FjM2U2NWI1In19fQ=="}]}},HideFlags:63,AttributeModifiers:[{AttributeName:"generic.knockbackResistance",Name:"generic.knockbackResistance",Amount:1,Operation:0,UUIDLeast:991102,UUIDMost:363814}],display:{Name:"§9Шар Отбрасывания 1",Lore:["§cПроклятие утраты","§7Когда во второй руке:","§r  §6+0.2 Сопротивление отбрасывания"]}}'  
+      q10:
+        material: basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMzkyMjdmY2FkYzM3NzZkNDI2ZTU2YjU3ODgyZWRjZjliMDhlYTFjZThiYTJhNmRhMmNjY2FjM2U2NWI1In19fQ==
+        slot: 23
+        display_name: '&9Шар Отбрасывания 2'
+        lore:
+        - '&cПроклятие утраты'
+        - ''
+        - '&fКогда во второй руке:'
+        - '&a> +0.5 Сопротивление отбрасывания'
+        - ''
+        - '&a• &fЦена:&a 50 подарков ✡'
+        - '&r'
+        - '&aНажмите, чтобы купить'
+        hide_enchantments: true
+        hide_attributes: true
+        hide_unbreakable: true
+        hide_effects: true
+        left_click_requirement:
+          requirements:
+            money_requirement:
+              type: '>='
+              input: '%christmaspresents_presentsfound%'
+              output: 50
+              deny_commands:
+              - '[message]'
+              - '[message] &a╔ &fУ вас недостаточно подарков!'
+              - '[message] &a╚ &fСобирайте подарки по всему спавну.'
+              - '[message]'
+        left_click_commands:
+        - '[console] usermeta %player_name% remove %christmaspresents_presentsfound% 50'
+        - '[console] minecraft:give %player_name% skull 1 3 {SkullOwner:{Id:"70c5c9c1-bce6-cedf-bc49-6e619a345e93",Properties:{textures:[{Value:"eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMzkyMjdmY2FkYzM3NzZkNDI2ZTU2YjU3ODgyZWRjZjliMDhlYTFjZThiYTJhNmRhMmNjY2FjM2U2NWI1In19fQ=="}]}},HideFlags:63,AttributeModifiers:[{AttributeName:"generic.knockbackResistance",Name:"generic.knockbackResistance",Amount:1,Operation:0,UUIDLeast:991102,UUIDMost:363814}],display:{Name:"§9Шар Отбрасывания 2",Lore:["§cПроклятие утраты","§7Когда во второй руке:","§r  §6+0.5 Сопротивление отбрасывания"]}}'   
+      zaebalsya:
+        material: basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZDc4YzFiZDliMzQwZmIzODdjMTNiOGI2ZDdhNzUxYzM4NDY2OTI2MmIyNWM2NGJkMjg1YzQ2MzBlZWY0ZmEifX19
+        slot: 30
+        display_name: '&2Шар стойкости 1'
+        lore:
+        - '&cПроклятие утраты'
+        - ''
+        - '&fКогда во второй руке:'
+        - '&a> +10.0 Броня'
+        - ''
+        - '&a• &fЦена:&a 70 подарков ✡'
+        - '&r'
+        - '&aНажмите, чтобы купить'
+        hide_enchantments: true
+        hide_attributes: true
+        hide_unbreakable: true
+        hide_effects: true           
+        left_click_requirement:
+          requirements:
+            money_requirement:
+              type: '>='
+              input: '%christmaspresents_presentsfound%'
+              output: 70
+              deny_commands:
+              - '[message]'
+              - '[message] &a╔ &fУ вас недостаточно подарков!'
+              - '[message] &a╚ &fСобирайте подарки по всему спавну.'
+              - '[message]'
+        left_click_commands:
+        - '[console] usermeta %player_name% remove %christmaspresents_presentsfound% 70'
+        - '[close]'
+        - '[console] minecraft:give %player_name% skull 1 3 {SkullOwner:{Id:"2600b54a-ba40-73bb-9e60-f2c7ad301fa4",Properties:{textures:[{Value:"eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZDc4YzFiZDliMzQwZmIzODdjMTNiOGI2ZDdhNzUxYzM4NDY2OTI2MmIyNWM2NGJkMjg1YzQ2MzBlZWY0ZmEifX19"}]}},HideFlags:63,AttributeModifiers:[{AttributeName:"generic.knockbackResistance",Name:"generic.knockbackResistance",Amount:1,Operation:0,UUIDLeast:991102,UUIDMost:363814}],display:{Name:"§6Шар Стойки",Lore:["§cПроклятие утраты","§7Когда во второй руке:","§r  §6+10 броня"]}}'
+      q02:
+        material: basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZTI3MzFiOWI3YmFkZjM5ZTE1NGRmODdjNDQ0ZjQxNWQ1NTk4YmRjZmE3NDA4YzZmNjhkMGVkZWY1MGI2MzU4OSJ9fX0=
+        slot: 15
+        display_name: '&2Шар Твёрдости 1'
+        lore:
+        - '&cПроклятие утраты'
+        - ''
+        - '&fКогда во второй руке:'
+        - '&a> +3.0 Твердость брони'
+        - ''
+        - '&a• &fЦена:&a 85 подарков ✡'
+        - '&r'
+        - '&aНажмите, чтобы купить'
+        hide_enchantments: true
+        hide_attributes: true
+        hide_unbreakable: true
+        hide_effects: true   
+        left_click_commands:
+        hide_enchantments: true
+        hide_attributes: true
+        hide_unbreakable: true
+        hide_effects: true
+        left_click_requirement:
+          requirements:
+            money_requirement:
+              type: '>='
+              input: '%christmaspresents_presentsfound%'
+              output: 85
+              deny_commands:
+              - '[message]'
+              - '[message] &a╔ &fУ вас недостаточно подарков!'
+              - '[message] &a╚ &fСобирайте подарки по всему спавну.'
+              - '[message]'
+        left_click_commands:
+        - '[console] usermeta %player_name% remove %christmaspresents_presentsfound% 85'
+        - '[console] minecraft:give %player_name% skull 1 3 {SkullOwner:{Id:"ac8a03ae-0e32-4570-935a-15c72acef7bb",Properties:{textures:[{Value:"eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZTI3MzFiOWI3YmFkZjM5ZTE1NGRmODdjNDQ0ZjQxNWQ1NTk4YmRjZmE3NDA4YzZmNjhkMGVkZWY1MGI2MzU4OSJ9fX0="}]}},HideFlags:63,AttributeModifiers:[{AttributeName:"generic.knockbackResistance",Name:"generic.armor_toughness",Amount:3,Operation:0,UUIDLeast:991102,UUIDMost:363814}],display:{Name:"§2Шар твёрдости 1",Lore:["§cПроклятие утраты","§7Когда во второй руке:","§r  §6+3.0 Твердость брони"]}}'  
+      q01:
+        material: basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZTI3MzFiOWI3YmFkZjM5ZTE1NGRmODdjNDQ0ZjQxNWQ1NTk4YmRjZmE3NDA4YzZmNjhkMGVkZWY1MGI2MzU4OSJ9fX0=
+        slot: 24
+        display_name: '&2Шар Твёрдости 2'
+        lore:
+        - '&cПроклятие утраты'
+        - ''
+        - '&fКогда во второй руке:'
+        - '&a> +4.0 Твердость брони'
+        - ''
+        - '&a• &fЦена:&a 120 подарков ✡'
+        - '&r'
+        - '&aНажмите, чтобы купить'
+        hide_enchantments: true
+        hide_attributes: true
+        hide_unbreakable: true
+        hide_effects: true     
+        left_click_commands:
+        left_click_requirement:
+          requirements:
+            money_requirement:
+              type: '>='
+              input: '%christmaspresents_presentsfound%'
+              output: 120
+              deny_commands:
+              - '[message]'
+              - '[message] &a╔ &fУ вас недостаточно подарков!'
+              - '[message] &a╚ &fСобирайте подарки по всему спавну.'
+              - '[message]'
+        left_click_commands:
+        - '[console] usermeta %player_name% remove %christmaspresents_presentsfound% 120'
+        - '[console] minecraft:give %player_name% skull 1 3 {SkullOwner:{Id:"ac8a03ae-0e32-4570-935a-15c72acef7bb",Properties:{textures:[{Value:"eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZTI3MzFiOWI3YmFkZjM5ZTE1NGRmODdjNDQ0ZjQxNWQ1NTk4YmRjZmE3NDA4YzZmNjhkMGVkZWY1MGI2MzU4OSJ9fX0="}]}},HideFlags:63,AttributeModifiers:[{AttributeName:"generic.knockbackResistance",Name:"generic.armor_toughness",Amount:4,Operation:0,UUIDLeast:991102,UUIDMost:363814}],display:{Name:"§2Шар твёрдости 2",Lore:["§cПроклятие утраты","§7Когда во второй руке:","§r  §6+4.0 Твердость брони"]}}'          
+#################################### huy ####################################
+      "glass2":
+        material: stained_glass_pane
+        data: 0
+        display_name: ""
+        slots:
+        - 0
+        - 1
+        - 2
+        - 3
+        - 4
+        - 5
+        - 6  
+        - 7
+        - 8
+        - 9
+        - 18
+        - 27
+        - 36
+        - 46
+        - 52
+        - 45
+        - 53
+        - 44
+        - 35
+        - 26
+        - 17
+      "mamy_ebal_xd_lightcube_top":
+        material: stained_glass_pane
+        data: 5
+        display_name: ""
+        slots:
+        - 47
+        - 38
+        - 42
+        - 39
+        - 40
+        - 41
+        - 51
+        - 50
+        - 48
+      'skyfox_top_realno':
+        display_name: '&c&lИНФОРМАЦИЯ'
+        material: book
+        lore: 
+        - ''
+        - '&a&l• &fУ вас: &a%christmaspresents_presentsfound% подарков'   
+        - '&a&l• &fПодробная информация: &a/event'
+        - ''
+        slot: 49
+        right_click_commands:
+        left_click_commands:

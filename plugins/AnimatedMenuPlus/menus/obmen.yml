@@ -1,0 +1,183 @@
+Enable: yes
+Menu-Name: '§8§nОбменник§r'
+Rows: 6
+Command:
+  Name: obmen;obmennik
+  Fallback: '123'
+Items:
+- Slot: 14
+  Material: BOOK
+  NAME: ' §6§l◊ §a§lИНФОРМАЦИЯ'
+  LORE:
+  - ''
+  - ' §a§l▸ §fБаланс: §a§aλ%playerpoints_points%§f лайтов'
+  - ''
+  - ' §a§l▸ §fВ этом разделе &aвы можете'
+  - ' §a§l▸ §fОбменять свои &aλлайты'
+  - ' §a§l▸ §fНа §a§l$§aдоллары'
+  - ''
+  - ' §a§l➥ §fПокупка лайтов на сайте §a§lLightCube.pw'
+  - ''
+- Slot: 21
+  Material: skull:1:3
+  Skull-Owner: 'eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMTc2YmM2ODU0N2M3NmJhNDYyNTA4NTAyOTgwNDY0N2I4MmY4MTY3MDVjOGJiNjFlMzdkMTQ4NWE3NWM3MmM1ZiJ9fX0='
+  Points: 10
+  Points-message: '&a&lL&F&LC&7&L: &fУ вас недостаточно &aλлайтов&f для совершения этого обмена!'
+  NAME: ' §6§l◊ §a§lОБМЕН'
+  LORE:
+  - ''
+  - ' §a§l▸ §fВы обменяете §a§l§aλ10 лайтов §fна §a§l$§a200'
+  - ' §a§l▸ §fПо курсу §a§l§aλ1 лайт §f= §a§l$§a20'
+  - ''
+  - ' §a§l➥ §fНажмите для §aобмена'
+  - ''
+  Commands:
+  - 'console: money give %player_name% 200'
+- Slot: 22
+  Material: skull:1:3
+  Skull-Owner: 'eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMTc2YmM2ODU0N2M3NmJhNDYyNTA4NTAyOTgwNDY0N2I4MmY4MTY3MDVjOGJiNjFlMzdkMTQ4NWE3NWM3MmM1ZiJ9fX0='
+  Points: 50
+  Points-message: '&a&lL&F&LC&7&L: &fУ вас недостаточно &aλлайтов&f для совершения этого обмена!'
+  NAME: ' §6§l◊ §a§lОБМЕН'
+  LORE:
+  - ''
+  - ' §a§l▸ §fВы обменяете §a§l§aλ50 лайтов §fна §a§l$§a2.000'
+  - ' §a§l▸ §fПо курсу §a§l§aλ1 лайт §f= §a§l$§a30'
+  - ''
+  - ' §a§l➥ §fНажмите для §aобмена'
+  - ''
+  Commands:
+  - 'console: money give %player_name% 2000'
+- Slot: 23
+  Material: skull:1:3
+  Skull-Owner: 'eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMTc2YmM2ODU0N2M3NmJhNDYyNTA4NTAyOTgwNDY0N2I4MmY4MTY3MDVjOGJiNjFlMzdkMTQ4NWE3NWM3MmM1ZiJ9fX0='
+  Points: 100
+  Points-message: '&a&lL&F&LC&7&L: &fУ вас недостаточно &aλлайтов&f для совершения этого обмена!'
+  NAME: ' §6§l◊ §a§lОБМЕН'
+  LORE:
+  - ''
+  - ' §a§l▸ §fВы обменяете §a§l§aλ100 лайтов §fна §a$8.000'
+  - ' §a§l▸ §fПо курсу §a§l§aλ1 лайт §f= §a§l$§a40'
+  - ''
+  - ' §a§l➥ §fНажмите для §aобмена'
+  - ''
+  Commands:
+  - 'console: money give %player_name% 8000'
+- Slot: 24
+  Material: skull:1:3
+  Skull-Owner: 'eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMTc2YmM2ODU0N2M3NmJhNDYyNTA4NTAyOTgwNDY0N2I4MmY4MTY3MDVjOGJiNjFlMzdkMTQ4NWE3NWM3MmM1ZiJ9fX0='
+  Points: 500
+  Points-message: '&a&lL&F&LC&7&L: &fУ вас недостаточно &aλлайтов&f для совершения этого обмена!'
+  NAME: ' §6§l◊ §a§lОБМЕН'
+  LORE:
+  - ''
+  - ' §a§l▸ §fВы обменяете §a§l§aλ500 лайтов §fна §a§l$§a61.000'
+  - ' §a§l▸ §fПо курсу §a§l§aλ1 лайт §f= §a§l$§a50'
+  - ''
+  - ' §a§l➥ §fНажмите для §aобмена'
+  - ''
+  Commands:
+  - 'console: money give %player_name% 61000'
+- Slot: 25
+  Material: skull:1:3
+  Skull-Owner: 'eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMTc2YmM2ODU0N2M3NmJhNDYyNTA4NTAyOTgwNDY0N2I4MmY4MTY3MDVjOGJiNjFlMzdkMTQ4NWE3NWM3MmM1ZiJ9fX0='
+  Points: 1000
+  Points-message: '&a&lL&F&LC&7&L: &fУ вас недостаточно &aλлайтов&f для совершения этого обмена!'
+  NAME: ' §6§l◊ §a§lОБМЕН'
+  LORE:
+  - ''
+  - ' §a§l▸ §fВы обменяете §a§l§aλ1.000 лайтов §fна §a§l$§a160.000'
+  - ' §a§l▸ §fПо курсу §a§l§aλ1 лайт §f= §a§l$§a60'
+  - ''
+  - ' §a§l➥ §fНажмите для §aобмена'
+  - ''
+  Commands:
+  - 'console: money give %player_name% 160000'
+- Slot: 32
+  Material: skull:1:3
+  Skull-Owner: 'eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMTc2YmM2ODU0N2M3NmJhNDYyNTA4NTAyOTgwNDY0N2I4MmY4MTY3MDVjOGJiNjFlMzdkMTQ4NWE3NWM3MmM1ZiJ9fX0='
+  Points: 5000
+  Points-message: '&a&lL&F&LC&7&L: &fУ вас недостаточно &aλлайтов&f для совершения этого обмена!'
+  NAME: ' §6§l◊ §a§lОБМЕН'
+  LORE:
+  - ''
+  - ' §a§l▸ §fВы обменяете §a§l§aλ5.000 лайтов §fна §a§l$§a1.000.000'
+  - ' §a§l▸ §fПо курсу §a§l§aλ1 лайт §f= §a§l$§a70'
+  - ''
+  - ' §a§l➥ §fНажмите для §aобмена'
+  - ''
+  Commands:
+  - 'console: money give %player_name% 1000000'
+- Slot: 
+  - 1, 1
+  - 2, 1
+  - 3, 1
+  - 4, 1
+  - 5, 1
+  - 6, 1
+  - 7, 1
+  - 8, 1
+  - 9, 1
+  - 1, 2
+  - 2, 2
+  - 8, 2
+  - 9, 2
+  - 1, 3
+  - 9, 3
+  - 1, 4
+  - 9, 4
+  - 1, 5
+  - 2, 5
+  - 8, 5
+  - 9, 5
+  - 1, 6
+  - 2, 6
+  - 3, 6
+  - 4, 6
+  - 5, 6
+  - 6, 6
+  - 7, 6
+  - 8, 6
+  - 9, 6
+  Hide-Flags: 63
+  Material: stained_glass_pane:1:0
+  Close: always
+  Name: '&7'
+  Commands:
+  - 'menu'
+- Slot:
+  - 1
+  - 9
+  - 46
+  - 54
+  Hide-Flags: 63
+  Material: stained_glass_pane:1:0
+  Close: always
+  Name: ''
+  Commands:
+  - 'menu'
+- Slot: 
+  - 12
+  - 13
+  - 15
+  - 16
+  - 20
+  - 26
+  - 29
+  - 30
+  - 31
+  - 39
+  - 33
+  - 34
+  - 35
+  - 40
+  - 41
+  - 42
+  - 43
+  #- 41
+  Hide-Flags: 63
+  Material: stained_glass_pane:1:5
+  Close: always
+  Name: '&7'
+  Commands:
+  - 'menu'

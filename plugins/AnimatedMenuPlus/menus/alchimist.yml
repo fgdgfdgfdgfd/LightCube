@@ -1,0 +1,95 @@
+Enable: yes
+Menu-Name: '§8§nАлхимик§r'
+Rows: 5
+Command:
+  Name: alchimist 
+  Fallback: '123'
+Items:
+- Slot: 21
+  Material: splash_potion
+  Hide-Flags: 63
+  NAME: '§c§l&nСМЕШАТЬ ЗЕЛЬЯ'
+  LORE:
+  - ''
+  - ' §a§l▸ §fНажмите сюда для открытия меню'
+  - ' §a§l▸ §fЧтобы &a&nсмешать зелья'
+  - ''
+  Commands:
+  - 'trustpotion'
+- Slot: 25
+  Material: potion
+  Hide-Flags: 63
+  NAME: '§c&l&nСТАКНУТЬ ЗЕЛЬЯ'
+  LORE:
+  - ''
+  - ' §a§l▸ §fНажмите сюда для открытия меню'
+  - ' §a§l▸ §fЧтобы §a&nстакнуть зелья'
+  - ''
+  Commands:
+  - 'truststack'
+- Slot: 
+  - 2
+  - 3
+  - 4
+  - 5
+  - 6
+  - 7
+  - 8
+  - 10
+  - 22
+  - 24
+  - 11
+  - 17
+  - 18
+  - 19
+  - 27
+  - 28
+  - 29
+  - 35
+  - 36
+  - 38
+  - 39
+  - 40
+  - 41
+  - 42
+  - 43
+  - 44
+  Hide-Flags: 63
+  Material: stained_glass_pane:1:5
+  Close: always
+  Name: '&7'
+  Commands:
+  - 'menu'
+- Slot:
+  - 1
+  - 9
+  - 37
+  - 46
+  Hide-Flags: 63
+  Material: stained_glass_pane:1:0
+  Close: always
+  Name: ''
+  Commands:
+  - 'menu'
+- Slot: 
+  - 12
+  - 13
+  - 15
+  - 30
+  - 31
+  - 32
+  - 33
+  - 23
+  - 34
+  - 31
+  - 14
+  - 16
+  - 20
+  - 26
+  - 32
+  Hide-Flags: 63
+  Material: stained_glass_pane:1:0
+  Close: always
+  Name: '&7'
+  Commands:
+  - 'menu'

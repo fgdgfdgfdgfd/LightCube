@@ -1,0 +1,59 @@
+status:
+  upgraded: '&a&lПрокачено'
+  dont: '&c&lНе прокачено'
+
+items:
+  1:
+    display: '&b&lСкорость III'
+    cost:
+      coins: 1500000
+      rubles: 1079
+    lore:
+      - '&r'
+      - '&a♮ &fДает &b&lСкорость III'
+    effect: 'SPEED:3:10'
+  2:
+    display: '&c&lСила III'
+    cost:
+      coins: 3000000
+      rubles: 2149
+    lore:
+      - '&r'
+      - '&a♮ &fДает &c&lСила III'
+    effect: 'INCREASE_DAMAGE:3:10'
+  3:
+    display: '&6&lОгнестойкость II'
+    cost:
+      coins: 500000
+      rubles: 649
+    lore:
+      - '&r'
+      - '&a♮ &fДает &6&lОгнестойкость II'
+    effect: 'FIRE_RESISTANCE:2:10'
+  4:
+    display: '&a&lПрыгучесть II'
+    cost:
+      coins: 120000
+      rubles: 239
+    lore:
+      - '&r'
+      - '&a♮ &fДает &a&lПрыгучесть II'
+    effect: 'JUMP:2:10'
+  5:
+    display: '&e&lСпешка II'
+    cost:
+      coins: 120000
+      rubles: 239
+    lore:
+      - '&r'
+      - '&a♮ &fДает &e&lСпешка II'
+    effect: 'FAST_DIGGING:2:10'
+
+message:
+  already:
+    - '&A&LL&F&LC&7&L: &fВы уже купили эту функцию!'
+    - 'gui:close'
+  no-money:
+    - 'gui:close'
+    - '&A&LL&F&LC&7&L: &fУ вас не хватает средств.'
+  buy: '&A&LL&F&LC&7&L: &fВы прокачали свою броню эффектом: {effect}'

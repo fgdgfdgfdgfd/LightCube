@@ -1,0 +1,115 @@
+message:
+  successfulGiveMessage: "§a§lL§F§LC§7§L: §fВы успешно выдали игроку §c{1} §7группу {2}"
+  playerOffline: "§a§lL§F§LC§7§L: §fИгрок не в сети!"
+  groupNotAllowed: "§a§lL§F§LC§7§L: §fВаша группа не может выдавать донат!"
+  limit: "§a§lL§F§LC§7§L: §fВы больше не можете выдавать эту привилегию!"
+  priorityLow: "§a§lL§F§LC§7§L: §fВаш приоритет слишком ниже данного игрока!"
+  playerNotFound: "§a§lL§F§LC§7§L: §fИгрок не в сети!"
+  isntCanInConfig: "§a§lL§F§LC§7§L: §fВы не можете выдавать данную привилегию!"
+  notForMe: "§a§lL§F§LC§7§L: §fВы не можете сами себе выдать донат!"
+  limits: "Твои лимиты: %limits%"
+settings:
+  command: lp user %player% group set %group%
+  help:
+    - §r
+    - §a╔ §f/grant give §aник §aгруппа §f- Выдать привилегию
+    - §a╚ §f/grant limits §f- Посмотреть лимиты
+    - §r
+  titles:
+    enabled: true # отправлять ли тайтлы
+    title: §a{0} §fвыдал игроку §a{1} # текст верхней строки
+    subtitle: §fпривилегию §a{2} # текст нижней строки
+    fadeIn: 20 # время появление тайтла, в тиках (1 сек. = 20 тиков)
+    stay: 40 # время показа тайтла, в тиках (1 сек. = 20 тиков)
+    fadeOut: 20 # время исчезновения тайтла, в тиках (1 сек. = 20 тиков)
+groups_names: # названия групп
+  default: '§7§lигᴘᴏᴋ'
+  star: '§e§lsᴛᴀʀ'
+  epic: '§d§lᴇᴘɪᴄ'
+  hero: '§9§lʜᴇʀᴏ'
+  prince: '§c§lᴘʀɪɴᴄᴇ'
+  elite: '§a§lᴇʟɪᴛᴇ'
+  legend: '§b§lʟᴇɢᴇɴᴅ'
+  phantom: '§4§lᴘʜᴀɴᴛᴏᴍ'
+  king: '§e§l§nᴋɪɴɢ'
+  aristocrat: '§d§l§nᴀᴘиᴄᴛᴏᴋᴘᴀᴛ'
+  youtube: '§c§lʏᴛ'
+  helper: '§a§lxᴇлпᴇᴘ'
+  st.helper: '§6§lᴄᴛ.xᴇлпᴇᴘ'
+  moder: '§9§lᴍᴏдᴇᴘ'
+  st.moder: '§c§lᴄᴛ.ᴍᴏдᴇᴘ'
+  fakeadmin: '§4§lᴀдᴍиʜ'
+  admin: '§4§lᴀдᴍиʜ'
+priorities: # приоритеты групп (обязательно должна быть default, даже если у вас нет такой группы)
+  default: 0
+  star: 1
+  epic: 2
+  hero: 3
+  prince: 4
+  elite: 5
+  legend: 6
+  phantom: 7
+  king: 8
+  aristocrat: 9
+  staff: 10
+  youtube: 11
+  helper: 12
+  st.helper: 13
+  moder: 14
+  st.moder: 15
+  fakeadmin: 16
+  admin: 17
+
+limits: # лимиты на выдачу групп
+  phantom:
+    star: 4
+    epic: 3
+    hero: 3
+    prince: 1
+  king:
+    star: 5
+    epic: 3
+    hero: 3
+    prince: 2
+  aristocrat:
+    star: 7
+    epic: 6
+    hero: 4
+    prince: 3
+    elite: 2
+    legend: 1
+
+
+###################################################################### 
+# ©LIGHTLEAK
+#                           «LIGHTLEAK»
+#                              ©2022
+#                       Только безопасные сливы 
+#
+# • Ресурс: https://lightleak.pro/resources/granter-plagin-na-unikalnyj-grant-podari-igroku-donat.1162/
+# • Ресурс был скачан: https://lightleak.pro/members/1
+# • Website: https://lightleak.pro/
+# • Discord: https://discord.gg/yHjcW9728e
+#
+#
+#
+#
+#                                                          ©LIGHTLEAK 
+######################################################################
+
+###################################################################### 
+# ©LIGHTLEAK
+#                           «LIGHTLEAK»
+#                          © 2022-2023
+#                       Только безопасные сливы 
+#
+# • Ресурс: http://lightleak.pro/resources/granter-plagin-na-unikalnyj-grant-podari-igroku-donat.1162/
+# • Ресурс был скачан: https://lightleak.pro/members/6989
+# • Website: https://lightleak.pro/
+# • Discord: https://discord.gg/RFthgjSDc7
+#
+#
+#
+#
+#                                                          ©LIGHTLEAK 
+######################################################################

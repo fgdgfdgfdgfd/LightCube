@@ -1,0 +1,388 @@
+donate:
+  lines:
+  - '&a&l&nПРИВИЛЕГИИ СЕРВЕРА'
+  - ''
+  - '&d&l&nᴀᴘиᴄᴛᴏᴋᴘᴀᴛ&r &7- &d&l&n3.999&r &fруб. &7(&aнавсегда&7)'
+  - '&e&l&nᴋɪɴɢ&r &7- &e&l1.549 &fруб. &7(&aнавсегда&7)'
+  - '&4&lᴘʜᴀɴᴛᴏᴍ &7- &4&l719 &fруб. &7(&aнавсегда&7)'
+  - '&b&lʟᴇɢᴇɴᴅ &7- &b&l379 &fруб. &7(&aнавсегда&7)'
+  - '&a&lᴇʟɪᴛᴇ &7- &a&l199 &fруб. &7(&aнавсегда&7)'
+  - '&c&lᴘʀɪɴᴄᴇ &7- &c&l149 &fруб. &7(&aнавсегда&7)'
+  - '&9&lʜᴇʀᴏ &7- &9&l49 &fруб. &7(&aнавсегда&7)'
+  - '&d&lᴇᴘɪᴄ &7- &d&l19 &fруб. &7(&aнавсегда&7)'
+  - '&e&lsᴛᴀʀ &7- &e&l9 &fруб. &7(&aнавсегда&7)'
+  - ''
+  - '&aℹ &fПодробная информация — &a/donate'
+  - '&a⚠ &fДонат покупается на сайте — &a&nLIGHTCUBE.PW'
+  - '&a⚖ &fВсе привилегии &cсохраняются &fпосле вайпа.'
+  position:
+    world: spawn
+    x: 2.7
+    y: 73.5
+    z: -0.8
+rtp:
+  lines:
+  - '&a&l&nТЕЛЕПОРТАЦИЯ В РАНДОМНУЮ ТОЧКУ'
+  - ''
+  - '&fСамое время начать &aразвиваться'
+  - '&fВ нашем гриферском&f мире!'
+  - '&a&nНо будь крайне осторожнее!'
+  - ''
+  - '&f&nПрыгай вниз для телепортации!'
+  - icon:2
+  position:
+    world: spawn
+    x: -63.5
+    y: 70.6
+    z: -0.5
+obmen:
+  lines:
+  - '&a&lОБМЕННИК'
+  - '&a&l↳ &fНажми, чтобы открыть'
+  position:
+    world: spawn
+    x: -43.4
+    y: 70.6
+    z: -20.5
+shop:
+  lines:
+  - '&a&lДОНАТЕРСКИЙ МАГАЗИН'
+  - '&a&l↳ &fНажми, чтобы открыть'
+  position:
+    world: spawn
+    x: -8.6
+    y: 70.6
+    z: -8.6
+shop22:
+  lines:
+  - '&a&lМАГАЗИН ЗА ПОДАРКИ &8&L[&u&LNEW!&8&L]'
+  - '&a&l↳ &fНажми, чтобы открыть'
+  position:
+    world: spawn
+    x: -11.4
+    y: 70.5
+    z: -15.6
+ranks:
+  lines:
+  - '&a&lРАНГИ'
+  - '&a&l↳ &fНажми, чтобы открыть'
+  position:
+    world: spawn
+    x: -26.5
+    y: 70.5
+    z: -17.5
+donate1:
+  lines:
+  - '&a&l&nТОП 1 ДОНАТЕР ПРОЕКТА'
+  - ''
+  - '&a&l➨ &f&nОбщая сумма всех донатов:&r &a&l5.678 рублей'
+  - '&a&l➨ &fОн имеет доступ к &a&l/sponsor'
+  position:
+    world: spawn
+    x: -12.5
+    y: 70.6
+    z: 28.5
+donate2:
+  lines:
+  - '&a&l&nТОП 2 ДОНАТЕР ПРОЕКТА'
+  - ''
+  - '&a&l➨ &f&nОбщая сумма всех донатов:&r &a&33.499 рублей'
+  - '&a&l➨ &fОн имеет доступ к &a&l/sponsor'
+  position:
+    world: spawn
+    x: -14.5
+    y: 70.6
+    z: 34.5
+quests123:
+  lines:
+  - '&a&LКВЕСТЫ'
+  - '&a&l↳ &fНажми, чтобы открыть'
+  position:
+    world: spawn
+    x: -23.6
+    y: 70.6
+    z: 9.5
+kazik:
+  lines:
+  - '&a&lКРУПЬЕ'
+  - '&a&l↳ &fНажми, чтобы открыть'
+  position:
+    world: spawn
+    x: 25.5
+    y: 69.5
+    z: -23.5
+denkov:
+  lines:
+  - '&a&lВИЛДЕКС'
+  - '&a&l↳ &fНажми, чтобы открыть'
+  position:
+    world: spawn
+    x: -49.5
+    y: 70.5
+    z: -14.6
+topess:
+  lines:
+  - '&a&l&nТОПЫ&r'
+  - ''
+  - '&fЛучшие игроки'
+  - '&fПо &a&nразным показателям&r'
+  - '&fНаходятся в наших &aтопах'
+  - ''
+  - '&fЗа 1 место в &aлюбом топе'
+  - '&fВ конце вайпа вы получаете &a&nнаграду'
+  - icon:beacon
+  position:
+    world: spawn
+    x: -21.5
+    y: 69.8
+    z: -32.5
+halyava:
+  lines:
+  - '&a&lХАЛЯВА'
+  - '&a&l↳ &fНажми, чтобы открыть'
+  position:
+    world: spawn
+    x: -13.5
+    y: 70.6
+    z: -0.4
+proka4ka:
+  lines:
+  - '&a&lПРОКАЧКА БРОНИ'
+  - '&a&l↳ &fНажми, чтобы открыть'
+  position:
+    world: spawn
+    x: -42.5
+    y: 70.6
+    z: 19.5
+wood:
+  lines:
+  - '&a&lНАЧАЛЬНИК ЛЕСОПИЛКИ'
+  - '&a&l↳ &fНажми, чтобы открыть'
+  position:
+    world: spawn
+    x: -72.5
+    y: 67.6
+    z: -28.5
+mine:
+  lines:
+  - '&a&lНАЧАЛЬНИК ШАХТЫ'
+  - '&a&l↳ &fНажми, чтобы открыть'
+  position:
+    world: spawn
+    x: -135.5
+    y: 78.6
+    z: -23.6
+ah:
+  lines:
+  - '&a&lАУКЦИОН'
+  - '&a&l↳ &fНажми, чтобы открыть'
+  position:
+    world: spawn
+    x: -45.3
+    y: 70.6
+    z: -0.5
+alchimist:
+  lines:
+  - '&a&lАЛХИМИК'
+  - '&a&l↳ &fНажми, чтобы открыть'
+  position:
+    world: spawn
+    x: -50.6
+    y: 70.6
+    z: 19.5
+battlepass:
+  lines:
+  - '&a&lБОЕВОЙ ПРОПУСК'
+  - '&a&l↳ &fНажми, чтобы открыть'
+  position:
+    world: spawn
+    x: -23.5
+    y: 70.5
+    z: -9.6
+dailyrewards:
+  lines:
+  - '&a&lЕЖЕДНЕВНЫЕ НАГРАДЫ'
+  - '&a&l↳ &fНажми, чтобы открыть'
+  position:
+    world: spawn
+    x: -8.6
+    y: 70.6
+    z: 7.5
+seller:
+  lines:
+  - '&a&lСКУПЩИК'
+  - '&a&l↳ &fНажми, чтобы открыть'
+  position:
+    world: spawn
+    x: -46.5
+    y: 70.6
+    z: 19.5
+casino:
+  lines:
+  - '&a&l&nКАЗИНО'
+  - ''
+  - '&fЗаработайте денег &aазартным способом'
+  - '&fДелайте ставки с &aдругими игроками'
+  - ''
+  - '&fУ вас есть шанс &a&nсорвать куш&r'
+  - icon:gold_ingot
+  position:
+    world: spawn
+    x: 12.9
+    y: 69.3
+    z: -23.2
+pvparena:
+  lines:
+  - '&a&l&nПВП АРЕНА'
+  - ''
+  - '&fСразитесь с &a&nдругими игроками'
+  - '&fВ &aодиночку&f или &aвместе с друзьями'
+  - ''
+  - '&fИспользуйте &aлучшую броню&F и &aоружие'
+  - '&fДля &aустрашения &fВаших врагов!'
+  position:
+    world: spawn
+    x: -116.9
+    y: 37.8
+    z: -8.1
+mineholo:
+  lines:
+  - '&a&l&nШАХТА'
+  - ''
+  - '&fДобывайте ресурсы в &a&nогромной шахте'
+  - '&fСдавайте их прорабу и получайте &aденьги&f и &aопыт'
+  - ''
+  - '&7(Прокачки синхронизируются с другими работами)'
+  position:
+    world: spawn
+    x: -128.5
+    y: 70.5
+    z: -10.5
+woodholo:
+  lines:
+  - '&a&l&nЛЕСОПИЛКА'
+  - ''
+  - '&fРубите деревья и &a&nзарабатывайте деньги'
+  - '&fНе забудьте сдать &aдерево начальнику'
+  - ''
+  - '&7(Прокачки синхронизируются с другими работами)'
+  position:
+    world: spawn
+    x: -71.3
+    y: 70.4
+    z: -17.5
+svyatayavoda:
+  lines:
+  - '&a&l&nСВЯТАЯ ВОДА'
+  - ''
+  - '&fКаждые &a30 минут&f купания в &aсвятой воде'
+  - '&fРандомный игрок&f будет получать по &a&nλ25 лайтов&f на &a&nсвой баланс'
+  - ''
+  - '&f&nРазрешается просто стоять в афк!'
+  - ''
+  position:
+    world: spawn
+    x: -26.3
+    y: 69.3
+    z: 26.5
+top_kill:
+  lines:
+  - ' &a&l&nТОП ПО УБИЙСТВАМ&r '
+  - ''
+  - '&f1. &a%leaderheads_name_statistic_player_kills_alltime_1% &7- &f&n⚔ %leaderheads_value_statistic_player_kills_alltime_1%'
+  - '&f2. &a%leaderheads_name_statistic_player_kills_alltime_2% &7- &f&n⚔ %leaderheads_value_statistic_player_kills_alltime_2%'
+  - '&f3. &a%leaderheads_name_statistic_player_kills_alltime_3% &7- &f&n⚔ %leaderheads_value_statistic_player_kills_alltime_3%'
+  - '&f4. &a%leaderheads_name_statistic_player_kills_alltime_4% &7- &f&n⚔ %leaderheads_value_statistic_player_kills_alltime_4%'
+  - '&f5. &a%leaderheads_name_statistic_player_kills_alltime_5% &7- &f&n⚔ %leaderheads_value_statistic_player_kills_alltime_5%'
+  - '&f6. &a%leaderheads_name_statistic_player_kills_alltime_6% &7- &f&n⚔ %leaderheads_value_statistic_player_kills_alltime_6%'
+  - '&f7. &a%leaderheads_name_statistic_player_kills_alltime_7% &7- &f&n⚔ %leaderheads_value_statistic_player_kills_alltime_7%'
+  - '&f8. &a%leaderheads_name_statistic_player_kills_alltime_8% &7- &f&n⚔ %leaderheads_value_statistic_player_kills_alltime_8%'
+  - '&f9. &a%leaderheads_name_statistic_player_kills_alltime_9% &7- &f&n⚔ %leaderheads_value_statistic_player_kills_alltime_9%'
+  - '&f10. &a%leaderheads_name_statistic_player_kills_alltime_10% &7- &f&n⚔ %leaderheads_value_statistic_player_kills_alltime_10%'
+  - ''
+  - '&fОбновление топа раз в &a&l3 &fминуты!'
+  position:
+    world: spawn
+    x: -31.5
+    y: 72.8
+    z: -30.5
+top_balance:
+  lines:
+  - ' &a&l&nТОП ПО ДОЛЛАРАМ&r '
+  - ''
+  - '&f1. &a%cmi_baltop_name_1% &7- &f&n%cmi_baltop_money_1%'
+  - '&f2. &a%cmi_baltop_name_2% &7- &f&n%cmi_baltop_money_2%'
+  - '&f3. &a%cmi_baltop_name_3% &7- &f&n%cmi_baltop_money_3%'
+  - '&f4. &a%cmi_baltop_name_4% &7- &f&n%cmi_baltop_money_4%'
+  - '&f5. &a%cmi_baltop_name_5% &7- &f&n%cmi_baltop_money_5%'
+  - '&f6. &a%cmi_baltop_name_6% &7- &f&n%cmi_baltop_money_6%'
+  - '&f7. &a%cmi_baltop_name_7% &7- &f&n%cmi_baltop_money_7%'
+  - '&f8. &a%cmi_baltop_name_8% &7- &f&n%cmi_baltop_money_8%'
+  - '&f9. &a%cmi_baltop_name_9% &7- &f&n%cmi_baltop_money_9%'
+  - '&f10. &a%cmi_baltop_name_10% &7- &f&n%cmi_baltop_money_10%'
+  - ''
+  - '&fОбновление топа раз в &a&l3 &fминуты!'
+  position:
+    world: spawn
+    x: -31.5
+    y: 72.8
+    z: -36.5
+top_rubli:
+  lines:
+  - ' &a&l&nТОП ПО ЛАЙТАМ&r '
+  - ''
+  - '&f1. &a%leaderheads_name_playerpoints_points_alltime_1% &7- &f&nλ%leaderheads_value_playerpoints_points_alltime_1%'
+  - '&f2. &a%leaderheads_name_playerpoints_points_alltime_2% &7- &f&nλ%leaderheads_value_playerpoints_points_alltime_2%'
+  - '&f3. &a%leaderheads_name_playerpoints_points_alltime_3% &7- &f&nλ%leaderheads_value_playerpoints_points_alltime_3%'
+  - '&f4. &a%leaderheads_name_playerpoints_points_alltime_4% &7- &f&nλ%leaderheads_value_playerpoints_points_alltime_4%'
+  - '&f5. &a%leaderheads_name_playerpoints_points_alltime_5% &7- &f&nλ%leaderheads_value_playerpoints_points_alltime_5%'
+  - '&f6. &a%leaderheads_name_playerpoints_points_alltime_6% &7- &f&nλ%leaderheads_value_playerpoints_points_alltime_6%'
+  - '&f7. &a%leaderheads_name_playerpoints_points_alltime_7% &7- &f&nλ%leaderheads_value_playerpoints_points_alltime_7%'
+  - '&f8. &a%leaderheads_name_playerpoints_points_alltime_8% &7- &f&nλ%leaderheads_value_playerpoints_points_alltime_8%'
+  - '&f9. &a%leaderheads_name_playerpoints_points_alltime_9% &7- &f&nλ%leaderheads_value_playerpoints_points_alltime_9%'
+  - '&f10. &a%leaderheads_name_playerpoints_points_alltime_10% &7- &f&nλ%leaderheads_value_playerpoints_points_alltime_10%'
+  - ''
+  - '&fОбновление топа раз в &a&l3 &fминуты!'
+  position:
+    world: spawn
+    x: -31.5
+    y: 72.8
+    z: -48.5
+top_time:
+  lines:
+  - ' &a&l&nТОП ПО ВРЕМЕНИ&r '
+  - ''
+  - '&f1. &a%cmi_playtimetop_name_1% &7- &f&n⌛ %cmi_playtimetop_time_1%&r'
+  - '&f2. &a%cmi_playtimetop_name_2% &7- &f&n⌛ %cmi_playtimetop_time_2%'
+  - '&f3. &a%cmi_playtimetop_name_3% &7- &f&n⌛ %cmi_playtimetop_time_3%'
+  - '&f4. &a%cmi_playtimetop_name_4% &7- &f&n⌛ %cmi_playtimetop_time_4%'
+  - '&f5. &a%cmi_playtimetop_name_5% &7- &f&n⌛ %cmi_playtimetop_time_5%'
+  - '&f6. &a%cmi_playtimetop_name_6% &7- &f&n⌛ %cmi_playtimetop_time_6%'
+  - '&f7. &a%cmi_playtimetop_name_7% &7- &f&n⌛ %cmi_playtimetop_time_7%'
+  - '&f8. &a%cmi_playtimetop_name_8% &7- &f&n⌛ %cmi_playtimetop_time_8%'
+  - '&f9. &a%cmi_playtimetop_name_9% &7- &f&n⌛ %cmi_playtimetop_time_9%'
+  - '&f10. &a%cmi_playtimetop_name_10% &7- &f&n⌛ %cmi_playtimetop_time_10%'
+  - ''
+  - '&fОбновление топа раз в &a&l3 &fминуты!'
+  position:
+    world: spawn
+    x: -31.5
+    y: 72.8
+    z: -42.5
+hello1:
+  lines:
+  - '&a&l&nLIGHT&f&l&nCUBE'
+  - ''
+  - '&fПриветствуем Вас на сервере!'
+  - '&fСейчас действуют &a&nскидки 80%'
+  - '&fОсталось всего &a3 дня &fдо окончания!'
+  - ''
+  - '&fМеню - &a&n/menu'
+  - '&fДонат - &a&n/donate'
+  - '&fНаш сайт - &a&lLightCube.pw'
+  - '&fГруппа ВК - &a&lvk.com/lightcube_srv'
+  position:
+    world: spawn
+    x: -2.7
+    y: 72.3
+    z: -0.5

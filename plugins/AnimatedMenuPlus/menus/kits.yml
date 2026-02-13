@@ -1,0 +1,205 @@
+Enable: yes
+Menu-Name: '§nНаборы§r'
+Rows: 5
+Command:
+  Name: kits
+  Fallback: '123'
+Items:
+- Slot: 13
+  Material: chest
+  NAME: ' §f§l◊ §7§lНАБОР ИГРОКА'
+  LORE:
+  - ''
+  - ' §a§l▸ §fНажмите сюда, чтобы'
+  - ' §a§l▸ §fПосмотреть набор §7ИГРОКА'
+  - ''
+  - ' §a§l➥ §fНабор доступен для §7§lИГРОК'
+  - ''
+  Commands:
+  - 'kitstart'
+- Slot: 15
+  Material: INK_SACK:1:10
+  NAME: ' §f§l◊ §a§lНАБОР ФРИ'
+  LORE:
+  - ''
+  - ' §a§l▸ §fНажмите сюда, чтобы'
+  - ' §a§l▸ §fПосмотреть набор §a§lФРИ'
+  - ''
+  - ' §a§l➥ §fНабор доступен для §aвсех'
+  - ''
+  Commands:
+  - 'kitfree'
+- Slot: 21
+  Material: yellow_shulker_box
+  NAME: ' §f§l◊ §e§lНАБОР STAR'
+  LORE:
+  - ''
+  - ' §a§l▸ §fНажмите сюда, чтобы'
+  - ' §a§l▸ §fПосмотреть набор §eSTAR'
+  - ''
+  - ' §a§l➥ §fНабор доступен для §e§lSTAR'
+  - ''
+  Commands:
+  - 'kitstar'
+- Slot: 22
+  Material: pink_shulker_box
+  NAME: ' §f§l◊ §d§lНАБОР EPIC'
+  LORE:
+  - ''
+  - ' §a§l▸ §fНажмите сюда, чтобы'
+  - ' §a§l▸ §fПосмотреть набор §dEPIC'
+  - ''
+  - ' §a§l➥ §fНабор доступен для §d§lEPIC'
+  - ''
+  Commands:
+  - 'kitepic'
+- Slot: 23
+  Material: blue_shulker_box
+  NAME: ' §f§l◊ §9§lНАБОР HERO'
+  LORE:
+  - ''
+  - ' §a§l▸ §fНажмите сюда, чтобы'
+  - ' §a§l▸ §fПосмотреть набор §9HERO'
+  - ''
+  - ' §a§l➥ §fНабор доступен для §9§lHERO§f, §a§lХЕЛПЕР'
+  - ''
+  Commands:
+  - 'kithero'
+- Slot: 24
+  Material: red_shulker_box
+  NAME: ' §f§l◊ §c§lНАБОР PRINCE'
+  LORE:
+  - ''
+  - ' §a§l▸ §fНажмите сюда, чтобы'
+  - ' §a§l▸ §fПосмотреть набор §cPRINCE'
+  - ''
+  - ' §a§l➥ §fНабор доступен для §c§lPRINCE§f, §6§lСТ.ХЕЛПЕР'
+  - ''
+  Commands:
+  - 'kitprince'
+- Slot: 25
+  Material: lime_shulker_box
+  NAME: ' §f§l◊ §a§lНАБОР ELITE'
+  LORE:
+  - ''
+  - ' §a§l▸ §fНажмите сюда, чтобы'
+  - ' §a§l▸ §fПосмотреть набор §aELITE'
+  - ''
+  - ' §a§l➥ §fНабор доступен для §a§lELITE§f, §9§lМОДЕР'
+  - ''
+  Commands:
+  - 'kitelite'
+- Slot: 31
+  Material: experience_bottle
+  NAME: ' §f§l◊ §4§lНАБОР PHANTOM'
+  LORE:
+  - ''
+  - ' §a§l▸ §fНажмите сюда, чтобы'
+  - ' §a§l▸ §fПосмотреть набор §4PHANTOM'
+  - ''
+  - ' §a§l➥ §fНабор доступен для §4§lPHANTOM§f, §c§lСТ.МОДЕР'
+  - ''
+  Commands:
+  - 'kitphantom'
+- Slot: 30
+  Material: magma_cream
+  NAME: ' §f§l◊ §b§lНАБОР LEGEND'
+  LORE:
+  - ''
+  - ' §a§l▸ §fНажмите сюда, чтобы'
+  - ' §a§l▸ §fПосмотреть набор §bLEGEND'
+  - ''
+  - ' §a§l➥ §fНабор доступен для §b§lLEGEND'
+  - ''
+  Commands:
+  - 'kitlegend'
+- Slot: 33
+  Material: nether_star
+  NAME: ' §f§l◊ §e§lНАБОР §e§l§nKING'
+  LORE:
+  - ''
+  - ' §a§l▸ §fНажмите сюда, чтобы'
+  - ' §a§l▸ §fПосмотреть набор §e§nKING'
+  - ''
+  - ' §a§l➥ §fНабор доступен для §e§l§nKING'
+  - ''
+  Commands:
+  - 'kitking'
+- Slot: 34
+  Material: 426
+  NAME: ' §f§l◊ &c&lНА§F§lБОР &c&lY&F&LT'
+  LORE:
+  - ''
+  - ' §a§l▸ §fНажмите сюда, чтобы'
+  - ' §a§l▸ §fПосмотреть набор §CY§FT'
+  - ''
+  - ' §a§l➥ §fНабор доступен для &c&lY&f&lT'
+  - ''
+  Commands:
+  - 'kityt'
+- Slot: 41
+  Material: TOTEM
+  NAME: ' §f§l◊ &d&lНА§d§lБОР &d&l&NАРИСТОКРАТ'
+  LORE:
+  - ''
+  - ' §a§l▸ §fНажмите сюда, чтобы'
+  - ' §a§l▸ §fПосмотреть набор &dАРИСТОКРАТА'
+  - ''
+  - ' §a§l➥ §fНабор доступен для &d&l&NАРИСТОКРАТА'
+  - ''
+  Commands:
+  - 'kitaristocrat'
+- Slot: 
+  - 2
+  - 3
+  - 4
+  - 5
+  - 6
+  - 7
+  - 8
+  - 10
+  - 11
+  - 17
+  - 18
+  - 19
+  - 27
+  - 28
+  - 29
+  - 35
+  - 36
+  - 38
+  - 39
+  - 40
+  - 42
+  - 43
+  - 44
+  Hide-Flags: 63
+  Material: stained_glass_pane:1:5
+  Close: always
+  Name: '&7'
+  Commands:
+  - 'menu'
+- Slot:
+  - 1
+  - 9
+  - 37
+  - 46
+  Hide-Flags: 63
+  Material: stained_glass_pane:1:0
+  Close: always
+  Name: ''
+  Commands:
+  - 'menu'
+- Slot: 
+  - 12
+  - 14
+  - 16
+  - 20 #21 гидра
+  - 26
+  - 32
+  Hide-Flags: 63
+  Material: stained_glass_pane:1:0
+  Close: always
+  Name: '&7'
+  Commands:
+  - 'menu'

@@ -1,0 +1,5 @@
+# BlockSyntax by SainttX
+
+invalidCommandMessage: "&a&lL&F&LC&7&L: &fВаше сообщения содержит запрещённые символы!"
+whitelistedPlugins:
+- "Tes"

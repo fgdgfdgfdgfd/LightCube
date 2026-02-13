@@ -1,0 +1,44 @@
+# 
+# ©opium_ovh
+# 
+boss:
+  type: VINDICATOR
+  name: '&c&l&nБОСС ПРАВИТЕЛЬ'
+  hp: 2048
+  damage: 10
+  spawn-time: 10800000
+  world: spawn
+  prize:
+  - p give <killer> 120
+  - money give <killer> 15000
+  messages:
+    unknown: '&a&lL&F&LC&7&l: &fКоманда не найдена или введена неправильно'
+    no-perms: '&a&lL&F&LC&7&L: &fУ вас недостаточно прав!'
+    usage:
+    - ''
+    - '&6 &fЧто-бы респавнить босса&7: &a/boss respawn'
+    - '&6 &fУбить босса&7: &a/boss kill'
+    - '&6 &fУзнать через сколько появится босс: &a/boss info'
+    - '&6 &fЧто-бы поставить спавн босса: &a/boss setspawn'
+    - ''
+    boss-respawn: '&a&lL&F&LC &8&L| &fВы успешно зареспавнили босса!'
+    boss-info: '&a&lL&F&LC &8&L| &fСтандартное спавн босса &a3 часа&f!'
+    boss-info-spawned: '&a&lL&F&LC &8&L| &fОшибка, босс уже заспавнен!'
+    reloaded: '&a&lL&F&LC &8&L| &fПлагин перезагружен!'
+    boss-respawn-bc:
+    - '&a╔'
+    - '&a║ &c&l&nБОСС ПРАВИТЕЛЬ&r &Fвозродился!'
+    - '&a║ &fОн находится на &a/warp pvp'
+    - '&a║ &fУбей его первым и получи &aλ120 лайтов &fи &a$15.000&f!'
+    - '&a╚'
+    boss-setspawn: '&a&lL&F&LC &8&L| &fВы успешно поставили спавн место &aбосса&f!'
+    boss-kill:
+    - ''
+    boss-kill-player:
+    - '&a╔'
+    - '&a║ &fИгрок &a{0} &fубил &aбосса &fпервым!'
+    - '&a║ &fИ он получил &aλ120 лайтов &fи &a$15.000'
+    - '&a╚'
+  x: -60.52946920320306
+  y: 12.0
+  z: 9.46047648243656

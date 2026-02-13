@@ -1,0 +1,94 @@
+menu_title: '&8&nВилдекс | Квестовый персонаж'
+open_command: denkovq
+size: 54
+open_requirement:
+  requirements:
+items:
+  # квест 1
+  'quest_1_no':
+    material: basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNGQyMTAyYmE3NjBkNjgwZWU0OTUyNTAwN2JhMzE0MWJjMjcwZGE4MjYyMWQ5ZmQ4MDBhMjVlZmQyYTY2OWM4MSJ9fX0=
+    slot: 22
+    priority: 2
+    display_name: '&c&lПОМОГИ МНЕ ВЕРНУТЬ ПОДАРКИ!'
+    lore:
+    - ''
+    - '&a► &fЯ потерял &aкучу подарков &fна &aтеритории спавна'
+    - '&a► &fТебе предстоит &a&nсобрать эти подарки&f и вернуть &aих мне'
+    - '&a► &fСобрано: &a%christmaspresents_presentsfound%&7/&a114 подарков'
+    - ''
+    - '&f∫ Награда:'
+    - '&a> &fВалюта - &aλ5.000 лайтов'
+    - ''
+    - '§a➥ &aНажмите§f, чтобы сдать'
+    left_click_requirement:
+      requirements:
+        quest_check:
+          type: javascript
+          expression: '%christmaspresents_presentsfound% >= 114'
+          deny_commands:
+          - '[sound] BLOCK_LEVER_CLICK'
+    left_click_commands:
+      - '[sound] ENTITY_PLAYER_LEVELUP'
+      - '[console] lp user %player_name% permission set quest.denkov'
+      - '[console] p give %player_name% 5000'
+      - '[message] &a&lL&F&LC&7&L: &fВы &aуспешно &fвыполнили этот квест!'
+      - '[refresh]'
+  'quest_1_yes':
+    material: basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNGQyMTAyYmE3NjBkNjgwZWU0OTUyNTAwN2JhMzE0MWJjMjcwZGE4MjYyMWQ5ZmQ4MDBhMjVlZmQyYTY2OWM4MSJ9fX0=
+    slot: 22
+    priority: 1
+    display_name: '&c&lПОМОГИ МНЕ ВЕРНУТЬ ПОДАРКИ!'
+    lore:
+    - ''
+    - '&a► &fЯ потерял &aкучу подарков &fна &aтеритории спавна'
+    - '&a► &fТебе предстоит &a&nсобрать эти подарки&f и вернуть &aих мне'
+    - '&a► &fСобрано: &a114&7/&a114 подарков'
+    - ''
+    - '&f∫ Награда:'
+    - '&a> &fВалюта - &aλ5.000 лайтов'
+    - ''
+    - '§a➥ &f&nВы уже выполнили этот квест!'
+    view_requirement:
+      requirements:
+        complete:
+         type: has permission
+         permission: 'quest.denkov'
+    left_click_commands:
+      - '[message] &a&lL&F&LC&7&L: &fКвест уже выполнен!'
+      - '[refresh]'
+  'HoweShop1':
+    material: stained_glass_pane
+    data: 5
+    display_name: '&3'
+    priority: 2
+    slots:
+    - 0
+    - 1
+    - 9
+    - 7
+    - 8
+    - 17
+    - 36
+    - 45
+    - 46
+    - 53
+    - 52
+    - 44
+  'HoweShop21':
+    material: stained_glass_pane
+    data: 0
+    display_name: '&3'
+    priority: 2
+    slots:
+    - 2
+    - 10
+    - 16
+    - 26
+    - 6
+    - 18
+    - 27
+    - 37
+    - 47
+    - 51
+    - 43
+    - 35

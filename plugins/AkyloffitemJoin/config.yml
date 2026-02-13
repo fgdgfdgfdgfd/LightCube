@@ -1,0 +1,32 @@
+# 
+# Разработчик плагина  CRAD (vk.com/darkakyloff)
+# Плагин защищен авторским правом. Выдача за свой/продажа - запрещена
+#
+
+Settings:
+  delayExecuteCmds: 1
+Items:
+  first:
+    id: "397:3"
+    skin: "SkidzInc"
+    amount: 1
+    name: "§c§lМЕНЮ СЕРВЕРА"
+    lore:
+      - "§r"
+      - "§a▹ §fЗдесь §aсобрана §fвся"
+      - "§a▹ §fГлавная §aинформация §fсервера."
+      - "§r"
+    command: "menu"
+    slot: 0
+  two:
+    id: "397:3"
+    skin: "TheVipersnap"
+    amount: 1
+    name: "§c§lДОНАТ"
+    lore:
+      - "§r"
+      - "§6▹ §fТут можно §aознакомиться"
+      - "§6▹ §fСо всеми §aпривилегиями §fна сервере."
+      - "§r"
+    command: "donate"
+    slot: 1

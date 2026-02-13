@@ -1,0 +1,30 @@
+# DeluxeMenus 1.13.3-Release main configuration file
+# 
+# A full wiki on how to use this plugin can be found at:
+# https://github.com/help-chat/DeluxeMenus/wiki
+
+debug: false
+check_updates: true
+gui_menus:
+  arrows_shop:
+    file: arrows_shop.yml
+  quest1:
+    file: quest1.yml
+  quest2:
+    file: quest2.yml
+  quest3:
+    file: quest3.yml
+  quest4:
+    file: quest4.yml
+  quest5:
+    file: quest5.yml
+  quest6:
+    file: quest6.yml
+  questq:
+    file: questq.yml
+  RANKUP:
+    file: RANKUP.yml
+  hub:
+    file: hub.yml
+  shop2:
+    file: shop2.yml

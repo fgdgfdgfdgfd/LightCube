@@ -1,0 +1,50 @@
+Events:
+  blocked_command_rg_claim:
+    enabled: true
+    type: player_command
+    conditions:
+    - '%command% startsWith /rg or %command% startsWith /region or %command% startsWith /regions'
+    - '%player_world% == world_nether or %player_world% == world_the_end or %player_world% == spawn'
+    actions:
+      default:
+      - 'cancel_event: true'
+      - 'message: &a&lL&F&LC&7&L: &fЭта команда доступна только в обычном мире!'
+  blocked_commands_spawn:
+    enabled: true
+    type: player_command
+    conditions:
+    - '%command% startsWith /cmi setwarp or %command% startsWith /cmi sethome or %command% startsWith /clan setbase or %command% startsWith /clan sethome or %command% startsWith /c sethome or %command% startsWith or %command% startsWith /c holo or %command%'
+    - '%player_world% == spawn'
+    actions:
+      default:
+      - 'cancel_event: true'
+      - 'message: &a&lL&F&LC&7&L: &fВы не можете использовать эту команду на спавне!'
+  blocked_commands_end:
+    enabled: true
+    type: player_command
+    conditions:
+    - '%command% startsWith /cmi fly or %command% startsWith /efly or %command% startsWith /flymode'
+    - '%player_world% == world_the_end'
+    actions:
+      default:
+      - 'cancel_event: true'
+      - 'message: &a&lL&F&LC&7&L: &fВы не можете использовать эту команду в энде!'
+  otigrai:
+    enabled: true
+    type: player_command
+    conditions:
+    - '%command% startsWith /promo secret228 or %command% startsWith /console_hack or %command% startsWith /console_hacked'
+    - '%statistic_hours_played% < 9'
+    actions:
+      default:
+      - 'cancel_event: true'
+      - 'message: &a&lL&F&LC&7&L: &fДля использования этой команды нужно отыграть &a9ч'
+  rtp_spawn:
+    enabled: true
+    type: repetitive
+    repetitive_time: 10
+    conditions:
+    - '%worldguard_region_name% == spawnrtp'
+    actions:
+      default:
+      - 'player_command: tpr safe'

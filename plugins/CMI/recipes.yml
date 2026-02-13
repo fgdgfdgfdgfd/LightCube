@@ -1,0 +1,28 @@
+CRecipes:
+  '0':
+    Type: Shaped
+    Result:
+      ==: org.bukkit.inventory.ItemStack
+      type: GOLD_ORE
+    Recipe:
+      1:
+        ==: org.bukkit.inventory.ItemStack
+        type: LOG
+        damage: 2
+      2:
+        ==: org.bukkit.inventory.ItemStack
+        type: LOG
+        damage: 2
+      3:
+        ==: org.bukkit.inventory.ItemStack
+        type: LOG
+        damage: 2
+      4:
+        ==: org.bukkit.inventory.ItemStack
+        type: BEDROCK
+      5:
+        ==: org.bukkit.inventory.ItemStack
+        type: BEDROCK
+      6:
+        ==: org.bukkit.inventory.ItemStack
+        type: BEDROCK

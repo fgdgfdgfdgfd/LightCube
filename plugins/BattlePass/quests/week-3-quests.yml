@@ -1,0 +1,146 @@
+quests:
+  2:
+    name: 'шахтер #1'
+    type: block-break
+    variable: coal_ore:0
+    required-progress: 192
+    points: 25
+    item:
+      material: coal_ore:0
+      amount: 1
+      name: '&aШахтер &a#1'
+      lore:
+        - ''
+        - '&a  Цель: &fДобыть &a192 угля'
+        - '&a  Прогресс: &f%progress_bar%'
+        - ''
+        - '&a ▹ &fЗа завершение задания'
+        - '&a ▹ &fВы получите &a25 &aочков'
+        - ''
+#&f(&a%percentage_progress%&f)
+  3:
+    name: 'шахтер #2'
+    type: block-break
+    variable: gold_ore:0
+    required-progress: 192
+    points: 30
+    item:
+      material: gold_ore:0
+      amount: 2
+      name: '&aШахтер &a#2'
+      lore:
+        - ''
+        - '&a  Цель: &fДобыть &a192 золота'
+        - '&a  Прогресс: &f%progress_bar%'
+        - ''
+        - '&a ▹ &fЗа завершение задания'
+        - '&a ▹ &fВы получите &a30 &aочков'
+        - ''
+  4:
+    name: 'шахтер #3'
+    type: block-break
+    variable: iron_ore:0
+    required-progress: 192
+    points: 35
+    item:
+      material: iron_ore:0
+      amount: 3
+      name: '&aШахтер &a#3'
+      lore:
+        - ''
+        - '&a  Цель: &fДобыть &a192 железа'
+        - '&a  Прогресс: &f%progress_bar%'
+        - ''
+        - '&a ▹ &fЗа завершение задания'
+        - '&a ▹ &fВы получите &a35 &aочков'
+        - ''
+  6:
+    name: 'шахтер #4'
+    type: block-break
+    variable: diamond_ore:0
+    required-progress: 192
+    points: 65
+    item:
+      material: diamond_ore:0
+      amount: 4
+      name: '&aШахтер &a#4'
+      lore:
+        - ''
+        - '&a  Цель: &fДобыть &a192 алмазов'
+        - '&a  Прогресс: &f%progress_bar%'
+        - ''
+        - '&a ▹ &fЗа завершение задания'
+        - '&a ▹ &fВы получите &a65 &aочков'
+        - ''
+  7:
+    name: 'шахтер #5'
+    type: block-break
+    variable: quartz_ore:0
+    required-progress: 192
+    points: 45
+    item:
+      material: quartz_ore:0
+      amount: 5
+      name: '&aШахтер &a#5'
+      lore:
+        - ''
+        - '&a  Цель: &fДобыть &a192 кварца'
+        - '&a  Прогресс: &f%progress_bar%'
+        - ''
+        - '&a ▹ &fЗа завершение задания'
+        - '&a ▹ &fВы получите &a45 &aочков'
+        - ''
+  8:
+    name: 'шахтер #6'
+    type: block-break
+    variable: obsidian:0
+    required-progress: 192
+    points: 75
+    item:
+      material: obsidian:0
+      amount: 6
+      name: '&aШахтер &a#6'
+      lore:
+        - ''
+        - '&a  Цель: &fДобыть &a192 обсидиана'
+        - '&a  Прогресс: &f%progress_bar%'
+        - ''
+        - '&a ▹ &fЗа завершение задания'
+        - '&a ▹ &fВы получите &a75 &aочков'
+        - ''
+  9:
+    name: 'шахтер #7'
+    type: block-break
+    variable: nether_brick:0
+    required-progress: 192
+    points: 55
+    item:
+      material: nether_brick:0
+      amount: 7
+      name: '&aШахтер &a#7'
+      lore:
+        - ''
+        - '&a  Цель: &fДобыть &a192 незеритовых кирпича'
+        - '&a  Прогресс: &f%progress_bar%'
+        - ''
+        - '&a ▹ &fЗа завершение задания'
+        - '&a ▹ &fВы получите &a55 &aочков'
+        - ''
+  1:
+    name: 'шахтер #8'
+    type: block-break
+    variable: purpur_block:0
+    required-progress: 192
+    points: 75
+    item:
+      material: purpur_block:0
+      amount: 8
+      name: '&aШахтер &a#8'
+      lore:
+        - ''
+        - '&a  Цель: &fДобыть &a192 пурпура'
+        - '&a  Прогресс: &f%progress_bar%'
+        - ''
+        - '&a ▹ &fЗа завершение задания'
+        - '&a ▹ &fВы получите &a75 &aочков'
+        - ''

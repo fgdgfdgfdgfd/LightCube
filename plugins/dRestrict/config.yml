@@ -1,0 +1,28 @@
+settings:
+  pearlCooldown: 5
+
+boolean:
+  pickupItem_in_Fly: true
+  pickupItem_in_God: true
+  pickupItem_in_Vanish: true
+  pickupItem_in_Gamemode: false
+
+  blockPlace_in_Fly: false
+  blockPlace_in_God: false
+  blockPlace_in_Vanish: false
+  blockPlace_in_Gamemode: false
+
+  pearlCooldown: false
+
+messages:
+  pickupItem_in_Fly: "&a&lL&f&LC&7&L: &fВы не можете подбирать вещи в режиме полёта!"
+  pickupItem_in_God: "&a&lL&f&LC&7&L: &fВы не можете подбирать вещи в режиме бога!"
+  pickupItem_in_Vanish: "&a&lL&f&LC&7&L: &fВы не можете подбирать вещи в ванише!"
+  pickupItem_in_Gamemode: "&a&lL&f&LC&7&L: &fВам запрещен подбор вещей в гм!"
+
+  blockPlace_in_Fly: "&a&lL&f&LC&7&L: &fВы не можете ставить блоки в режиме полёта!"
+  blockPlace_in_God: "&a&lL&f&LC&7&L: &fВы не можете ставить блоки в режиме бога!"
+  blockPlace_in_Vanish: "&a&lL&f&LC&7&L: &fВам запрещено ставить блоки в режиме ваниш."
+  blockPlace_in_Gamemode: "&a&lL&f&LC&7&L: &fВам запрещено ставить блоки в режиме гм."
+
+  pearlCooldown: "&a&lL&f&LC&7&L: &fВы сможете использовать этот предмет снова через &a%cooldown%с"

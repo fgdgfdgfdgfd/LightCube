@@ -1,0 +1,453 @@
+menu_title: '&a&l↯ &0&lФермер'
+open_command: fermer
+size: 54
+items:
+  # квест 1
+  'quest_1_no':
+    material: CAKE
+    slot: 20
+    priority: 2
+    display_name: '&f&l◈ &a&lПЕРВЫЙ КВЕСТ'
+    lore:
+    - ''
+    - '&a&l ♦ &fНужно принести &a8 &fтортиков'
+    - ''
+    - '&a&l ┏ &fНаграда:'
+    - '&a&l ┗ &a120 λлайтов'
+    - ''
+    - '§8 ▸ §a§nНажмите§f, чтобы сдать'
+    left_click_requirement:
+      requirements:
+        Item:
+          type: has item
+          material: CAKE
+          amount: 8
+          data: 0
+      deny_commands:
+      - '[message] &a&lL&F&LC&7&L: &fУ Вас должно быть &a8 &fтортов, чтобы сдать их.'
+      - '[close]'
+    left_click_commands:
+      - '[sound] ENTITY_PLAYER_LEVELUP'
+      - '[console] lp user %player_name% permission set farmer.quest.2'
+      - '[console] lp user %player_name% permission set farmer.quest.3.no'
+      - '[console] p give %player_name% 120'
+      - '[console] clear %player_name% cake-8'
+      - '[message] &a&lL&F&LC&7&L: &fВы &aуспешно &fвыполнили этот квест!'
+      - '[refresh]'
+  'quest_1_yes':
+    material: CAKE
+    slot: 20
+    priority: 1
+    display_name: '&f&l◈ &a&lПЕРВЫЙ &a&lКВЕСТ &8(&aВыполнен&8)'
+    lore:
+    - ''
+    - '&a&l ♦ &fНужно принести &a8 &fтортиков'
+    - ''
+    - '&a&l ┏ &fНаграда:'
+    - '&a&l ┗ &a120 λлайтов'
+    - ''
+    - '§8 ▸ §c§nОшибка§f, квест выполнен'
+    view_requirement:
+      requirements:
+        complete:
+         type: has permission
+         permission: 'farmer.quest.2'
+    left_click_commands:
+      - '[sound] ENTITY_PLAYER_LEVELUP'
+      - '[message] &a&lL&F&LC&7&L: &fКвест уже выполнен'
+      - '[refresh]'
+
+  # квест 2
+  'quest_2_no1':
+    material: BARRIER
+    slot: 21
+    priority: 5
+    display_name: '&f&l◈ &c&lН&c&lЕДОСТУПНО'
+    lore:
+    - ''
+    - '&a&l ┏ &fДля начала выполните'
+    - '&a&l ┗ &fПредыдущие задания'
+    - ''
+  'quest_2_no':
+    material: BREAD
+    slot: 21
+    priority: 4
+    display_name: '&f&l◈ &a&lВТОРОЙ КВЕСТ'
+    lore:
+    - ''
+    - '&a&l ♦ &fНужно принести &a320 &fхлеба'
+    - ''
+    - '&a&l ┏ &fНаграда:'
+    - '&a&l ┗ &a250 λлайтов'
+    - ''
+    - '§8 ▸ §a§nНажмите§f, чтобы сдать'
+    view_requirement:
+      requirements:
+        complete:
+         type: has permission
+         permission: 'farmer.quest.3.no'
+    left_click_requirement:
+      requirements:
+        Item:
+          type: has item
+          material: BREAD
+          amount: 320
+          data: 0
+      deny_commands:
+      - '[message] &a&lL&F&LC&7&L: &fУ Вас должно быть &a320 &fхлеба, чтобы сдать их.'
+      - '[close]'
+    left_click_commands:
+      - '[sound] ENTITY_PLAYER_LEVELUP'
+      - '[console] lp user %player_name% permission unset farmer.quest.3.no'
+      - '[console] lp user %player_name% permission set farmer.quest.3.yes'
+      - '[console] lp user %player_name% permission set farmer.quest.4.no'
+      - '[console] p give %player_name% 250'
+      - '[console] clear %player_name% BREAD-320'
+      - '[message] &a&lL&F&LC&7&L: &fВы &aуспешно &fвыполнили этот квест!'
+      - '[refresh]'
+  'quest_2_yes':
+    material: BREAD
+    slot: 21
+    priority: 3
+    display_name: '&f&l◈ &a&lВТОРОЙ КВЕСТ &8(&aВыполнен&8)'
+    lore:
+    - ''
+    - '&a&l ♦ &fНужно принести &a320 &fхлеба'
+    - ''
+    - '&a&l ┏ &fНаграда:'
+    - '&a&l ┗ &a250 λлайтов'
+    - ''
+    - '§8 ▸ §c§nОшибка§f, квест выполнен'
+    view_requirement:
+      requirements:
+        complete:
+         type: has permission
+         permission: 'farmer.quest.3.yes'
+    left_click_commands:
+      - '[sound] ENTITY_PLAYER_LEVELUP'
+      - '[message] &a&lL&F&LC&7&L: &fКвест уже выполнен'
+      - '[refresh]'
+  # квест 3
+  'quest_3_no1':
+    material: BARRIER
+    slot: 22
+    priority: 5
+    display_name: '&f&l◈ &c&lН&c&lЕДОСТУПНО'
+    lore:
+    - ''
+    - '&a&l ┏ &fДля начала выполните'
+    - '&a&l ┗ &fПредыдущие задания'
+    - ''
+  'quest_3_no':
+    material: PUMPKIN
+    slot: 22
+    priority: 4
+    display_name: '&f&l◈ &a&lТРЕТИЙ КВЕСТ'
+    lore:
+    - ''
+    - '&a&l ♦ &fНужно принести &a50 &fтыквы'
+    - ''
+    - '&a&l ┏ &fНаграда:'
+    - '&a&l | &a300 λлайтов'
+    - '&a&l ┗ &a$5000'
+    - ''
+    - '§8 ▸ §a§nНажмите§f, чтобы сдать'
+    view_requirement:
+      requirements:
+        complete:
+         type: has permission
+         permission: 'farmer.quest.4.no'
+    left_click_requirement:
+      requirements:
+        Item:
+          type: has item
+          material: PUMPKIN
+          amount: 50
+          data: 0
+      deny_commands:
+      - '[message] &a&lL&F&LC&7&L: &fУ Вас должно быть &a50 &fтыквы, чтобы сдать их.'
+      - '[close]'
+    left_click_commands:
+      - '[sound] ENTITY_PLAYER_LEVELUP'
+      - '[console] lp user %player_name% permission unset farmer.quest.4.no'
+      - '[console] lp user %player_name% permission set farmer.quest.4.yes'
+      - '[console] lp user %player_name% permission set farmer.quest.5.no'
+      - '[console] eco give %player_name% 5000'
+      - '[console] p give %player_name% 300'
+      - '[console] clear %player_name% PUMPKIN-50'
+      - '[message] &a&lL&F&LC&7&L: &fВы &aуспешно &fвыполнили этот квест!'
+      - '[refresh]'
+  'quest_3_yes':
+    material: PUMPKIN
+    slot: 22
+    priority: 3
+    display_name: '&f&l◈ &a&lТРЕТИЙ КВЕСТ &8(&aВыполнен&8)'
+    lore:
+    - ''
+    - '&a&l ♦ &fНужно принести &a50 &fтыквы'
+    - ''
+    - '&a&l ┏ &fНаграда:'
+    - '&a&l | &a300 λлайтов'
+    - '&a&l ┗ &a$5000'
+    - ''
+    - '§8 ▸ §c§nОшибка§f, квест выполнен'
+    view_requirement:
+      requirements:
+        complete:
+         type: has permission
+         permission: 'farmer.quest.4.yes'
+    left_click_commands:
+      - '[sound] ENTITY_PLAYER_LEVELUP'
+      - '[message] &a&lL&F&LC&7&L: &fКвест уже выполнен'
+      - '[refresh]'
+  # квест 4
+  'quest_4_no1':
+    material: BARRIER
+    slot: 23
+    priority: 5
+    display_name: '&f&l◈ &c&lН&c&lЕДОСТУПНО'
+    lore:
+    - ''
+    - '&a&l ┏ &fДля начала выполните'
+    - '&a&l ┗ &fПредыдущие задания'
+    - ''
+  'quest_4_no':
+    material: FISHING_ROD
+    slot: 23
+    priority: 4
+    display_name: '&f&l◈ &a&lЧЕТВЁРТЫЙ КВЕСТ'
+    lore:
+    - ''
+    - '&a&l ┏ &fВыловить рыбу &a48 &fраз'
+    - '&a&l ┗ &fПрогресс: &a%statistic_fish_caught%&8/&a48'
+    - ''
+    - '&a&l ┏ &fНаграда:'
+    - '&a&l | &a150 λлайтов'
+    - '&a&l ┗ &a$10000'
+    - ''
+    - '§8 ▸ §a§nНажмите§f, чтобы сдать'
+    view_requirement:
+      requirements:
+        complete:
+         type: has permission
+         permission: 'farmer.quest.5.no'
+    left_click_requirement:
+      requirements:
+        quest_check:
+          type: javascript
+          expression: '%statistic_fish_caught% >= 48'
+          deny_commands:
+          - '[sound] BLOCK_LEVER_CLICK'
+    left_click_commands:
+      - '[sound] ENTITY_PLAYER_LEVELUP'
+      - '[console] lp user %player_name% permission unset farmer.quest.5.no'
+      - '[console] lp user %player_name% permission set farmer.quest.5.yes'
+      - '[console] lp user %player_name% permission set farmer.quest.6.no'
+      - '[console] eco give %player_name% 10000'
+      - '[console] p give %player_name% 150'
+      - '[message] &a&lL&F&LC&7&L: &fВы &aуспешно &fвыполнили этот квест!'
+      - '[refresh]'
+  'quest_4_yes':
+    material: FISHING_ROD
+    slot: 23
+    priority: 3
+    display_name: '&f&l◈ &a&lЧЕТВЁРТЫЙ КВЕСТ &8(&aВыполнен&8)'
+    lore:
+    - ''
+    - '&a&l ┏ &fВыловить рыбу &a48 &fраз'
+    - '&a&l ┗ &fПрогресс: &a48&8/&a48'
+    - ''
+    - '&a&l ┏ &fНаграда:'
+    - '&a&l | &a150 λлайтов'
+    - '&a&l ┗ &a$10000'
+    - ''
+    - '§8 ▸ §c§nОшибка§f, квест выполнен'
+    view_requirement:
+      requirements:
+        complete:
+         type: has permission
+         permission: 'farmer.quest.5.yes'
+    left_click_commands:
+      - '[sound] ENTITY_PLAYER_LEVELUP'
+      - '[message] &a&lL&F&LC&7&L: &fКвест уже выполнен'
+      - '[refresh]'
+  # квест 5
+  'quest_5_no1':
+    material: BARRIER
+    slot: 24
+    priority: 5
+    display_name: '&f&l◈ &c&lН&c&lЕДОСТУПНО'
+    lore:
+    - ''
+    - '&a&l ┏ &fДля начала выполните'
+    - '&a&l ┗ &fПредыдущие задания'
+    - ''
+  'quest_5_no':
+    material: GOLDEN_CARROT
+    slot: 24
+    priority: 4
+    display_name: '&f&l◈ &a&lПЯТЫЙ КВЕСТ'
+    lore:
+    - ''
+    - '&a&l ┏ &fСкрафтить золотую морковку &a200 &fраз'
+    - '&a&l ┗ &fПрогресс: &a%statistic_craft_item:GOLDEN_CARROT%&8/&a200'    
+    - ''
+    - '&a&l ┏ &fНаграда:'
+    - '&a&l | &a1 кейс с титулами'
+    - '&a&l ┗ &a175 λлайтов'
+    - ''
+    - '§8 ▸ §a§nНажмите§f, чтобы сдать'
+    view_requirement:
+      requirements:
+        complete:
+         type: has permission
+         permission: 'farmer.quest.6.no'
+    left_click_requirement:
+      requirements:
+        quest_check:
+          type: javascript
+          expression: '%statistic_craft_item:GOLDEN_CARROT% >= 200'
+          deny_commands:
+          - '[sound] BLOCK_LEVER_CLICK'
+    left_click_commands:
+      - '[sound] ENTITY_PLAYER_LEVELUP'
+      - '[console] lp user %player_name% permission unset farmer.quest.6.no'
+      - '[console] lp user %player_name% permission set farmer.quest.6.yes'
+      - '[console] lp user %player_name% permission set farmer.quest.5.no'
+      - '[console] lp user %player_name% permission set farmer.quest.prize.no'
+      - '[console] p give %player_name% 175'
+      - '[console] cases give %player_name% title 1'
+      - '[message] &a&lL&F&LC&7&L: &fВы &aуспешно &fвыполнили этот квест!'
+      - '[refresh]'
+  'quest_5_yes':
+    material: GOLDEN_CARROT
+    slot: 24
+    priority: 3
+    display_name: '&f&l◈ &a&lПЯТЫЙ КВЕСТ &8(&aВыполнен&8)'
+    lore:
+    - ''
+    - '&a&l ┏ &fСкрафтить золотую морковку &a200 &fраз'
+    - '&a&l ┗ &fПрогресс: &a200&8/&a200'    
+    - ''
+    - '&a&l ┏ &fНаграда:'
+    - '&a&l | &a1 кейс с титулами'
+    - '&a&l ┗ &a175 λлайтов'
+    - ''
+    - '§8 ▸ §c§nОшибка§f, квест выполнен'
+    view_requirement:
+      requirements:
+        complete:
+         type: has permission
+         permission: 'farmer.quest.6.yes'
+    left_click_commands:
+      - '[sound] ENTITY_PLAYER_LEVELUP'
+      - '[message] &a&lL&F&LC&7&L: &fКвест уже выполнен'
+      - '[refresh]'
+  # приз
+  'quest_prize_no':
+    material: basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvODBkODQxNGNmY2JiZGZkYjM4M2E4YjNmMzFkMjg5MTQ2ZjM4NjcyZDU3NGUxNTQyOTZlMTEwYWFkOWUxMTQyOCJ9fX0=
+    slot: 31
+    priority: 4
+    display_name: '&f&l◈ &a&lЗАВЕРШИТЬ КАМПАНИЮ'
+    lore:  
+    - ''
+    - '&a&l ┏ &fСпасибо, что прошёл эту кампанию.'
+    - '&a&l ┗ &fЗдесь ты можешь забрать награду!'
+    - ''
+    - '§8 ▸ §a§nНажмите§f, чтобы завершить'
+    view_requirement:
+      requirements:
+        complete:
+         type: has permission
+         permission: 'farmer.quest.prize.no'
+    left_click_commands:
+      - '[sound] ENTITY_PLAYER_LEVELUP'
+      - '[console] title %player_name% title {"text":"۩ Кампания успешно пройдена!","color":"green"}'
+      - '[console] eco give %player_name% 10000'
+      - '[console] kit prince %player_name%'
+      - '[console] lp user %player_name% permission unset farmer.quest.prize.no'
+      - '[console] lp user %player_name% permission set farmer.quest.prize.yes'
+      - '[console] lp user %player_name% permission set miner.quests'
+      - '[console] p give %player_name% 200'
+      - '[message] &a&lL&F&LC&7&L: &fВы &aуспешно &fпрошли эту кампанию!'
+      - '[refresh]'
+      - '[close]'
+  'quest_prize_yes':
+    material: basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvODBkODQxNGNmY2JiZGZkYjM4M2E4YjNmMzFkMjg5MTQ2ZjM4NjcyZDU3NGUxNTQyOTZlMTEwYWFkOWUxMTQyOCJ9fX0=
+    slot: 31
+    priority: 5
+    display_name: '&f&l◈ &c&lН&c&lЕДОСТУПНО'
+    lore:
+    - ''
+    - '&a&l ┏ &fСначала выполни последний'
+    - '&a&l ┗ &fКвест в этой кампании!'
+    - ''
+    left_click_commands:
+      - '[message] &a&lL&F&LC&7&L: &fВыполни последний квест!'
+      - '[refresh]'
+  'quest_prize_vsal':
+    material: barrier
+    slot: 31
+    view_requirement:
+      requirements:
+        complete:
+         type: has permission
+         permission: 'farmer.quest.prize.yes'
+    priority: 3
+    display_name: '&f&l◈ &a&lЗАВЕРШИТЬ КАМПАНИЮ &8(&aНаграда получена&8)'
+    lore:
+    - ''
+    - '&a&l ┏ &fСпасибо, что прошёл эту кампанию.'
+    - '&a&l ┗ &fМожешь приступить к кампании шахтёра!'
+    - ''
+    - '§8 ▸ §c§nОшибка§f, вы уже завершили кампанию'
+    left_click_commands:
+      - '[refresh]'
+#################################### FOOTER ####################################
+  "back":
+    material: spectral_arrow
+    display_name: "&a&lВЕРНУТЬСЯ НАЗАД"
+    lore: 
+      - "&a&l↳ &fНажмите, чтобы вернуться назад"
+    priority: 1
+    slot: 49
+    left_click_commands:
+    - "[player] quest1"
+    right_click_commands:
+    - "[player] quest1"
+  'HoweShop1':
+    material: stained_glass_pane
+    data: 5
+    display_name: '&3'
+    priority: 2
+    slots:
+    - 0
+    - 1
+    - 9
+    - 7
+    - 8
+    - 17
+    - 36
+    - 45
+    - 46
+    - 53
+    - 52
+    - 44
+  'HoweShop21':
+    material: stained_glass_pane
+    data: 0
+    display_name: '&3'
+    priority: 2
+    slots:
+    - 2
+    - 10
+    - 16
+    - 26
+    - 6
+    - 18
+    - 27
+    - 37
+    - 47
+    - 51
+    - 43
+    - 35

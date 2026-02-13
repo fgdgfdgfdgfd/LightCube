@@ -1,0 +1,142 @@
+Menu-Name: '§nВарпы сервера'
+Rows: 6
+Command: 
+  Name: warps;ewarp;ewarps;essentials:warp;essentials:warps;essentials:ewarp;essentials:ewarps
+  Fallback: '123'
+Items:
+- Slot: 4, 2
+  Material: skull:1:3
+  Skull-Owner: 'eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMmNkYzBmZWI3MDAxZTJjMTBmZDUwNjZlNTAxYjg3ZTNkNjQ3OTMwOTJiODVhNTBjODU2ZDk2MmY4YmU5MmM3OCJ9fX0='
+  Name: '§aАукцион'
+  Lore:
+  - '§aℭ &fОписание предмета'
+  - ''
+  - '§a◦ &fПродавайте ресурсы игрокам а так-же'
+  - '§a◦ &fвы можете купить тоже вещи'
+  - ''
+  - '§a↪ &fНажмите, §aчтобы &fтелепортироваться'
+  Commands:
+  - 'warp ah'
+- Slot: 5, 2
+  Material: skull:1:3
+  Skull-Owner: 'eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYTZjYzQ4NmMyYmUxY2I5ZGZjYjJlNTNkZDlhM2U5YTg4M2JmYWRiMjdjYjk1NmYxODk2ZDYwMmI0MDY3In19fQ=='
+  Name: '§aКейсы'
+  Lore:
+  - '§aℭ &fОписание предмета'
+  - ''
+  - '§a◦ &fЗдесь вы можете попытать свою удачу'
+  - '§a◦ &fи посмотреть на шанс выпада'
+  - ''
+  - '§a↪ &fНажмите, §aчтобы &fтелепортироваться'
+  Commands:
+  - 'warp case'
+- Slot: 6, 2
+  Material: skull:1:3
+  Skull-Owner: 'eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNWU0MDRiNjAzYTYxZjc1MTZkNWVjNzc2YjgzYmY3NTM2MzYyNWE3NWU1MGFiMTkzOGI4NDYyMzljYzBlNmJjIn19fQ=='
+  Name: '§aPvP-арена'
+  Lore:
+  - '§aℭ &fОписание предмета'
+  - ''
+  - '§a◦ &fСражайтесь с другими игроками'
+  - '§a◦ &fи забирайте их ресурсы'
+  - ''
+  - '§a↪ &fНажмите, §aчтобы &fтелепортироваться'
+  Commands:
+  - 'warp pvp'
+- Slot: 5, 3
+  Material: skull:1:3
+  Skull-Owner: 'eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYTUzODRhNzljZTNmYTBlNWNmNmY5ZWVhY2VjZDdjNWI3YjM5OWNkOGFhOTYzM2EwOWIyMDY5YWI4NmY3ZjgifX19'
+  Name: '§aКвесты'
+  Lore:
+  - '§aℭ &fОписание предмета'
+  - ''
+  - '§a◦ &fНачни выполнять наши крутые квесты'
+  - '§a◦ &fи получай кучу разных плюшек'
+  - ''
+  - '§a↪ &fНажмите, §aчтобы &fтелепортироваться'
+  Commands:
+  - 'warp quests'
+- Slot: 3, 4
+  Material: skull:1:3
+  Skull-Owner: 'eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZWE3NzlkZWUyYTZiMTk4OTcwYTEwZTcxYjJiNDc0ZjQ0N2RmYmUyZjEyMGZmMjIzN2M0N2ZkMTY3Y2Q0ZjFhNyJ9fX0='
+  Name: '§aПортал в ад'
+  Lore:
+  - '§aℭ &fОписание предмета'
+  - ''
+  - '§a◦ &fЧерез этот портал вы можете'
+  - '§a◦ &fтелепортироваться в ад'
+  - ''
+  - '§a↪ &fНажмите, §aчтобы &fтелепортироваться'
+  Commands:
+  - 'warp ad'
+- Slot: 5, 4
+  Material: skull:1:3
+  Skull-Owner: 'eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMTFlZDlhYmY1MWZlNGVhODRjZmNiMjcyOTdmMWJjNTRjZDM4MmVkZjg1ZTdiZDZlNzVlY2NhMmI4MDY2MTEifX19'
+  Name: '§aШахта'
+  Lore:
+  - '§aℭ &fОписание предмета'
+  - ''
+  - '§a◦ &fНа шахте вы можете копать руду'
+  - '§a◦ &fи получать за это доллары'
+  - ''
+  - '§a↪ &fНажмите, §aчтобы &fтелепортироваться'
+  Commands:
+  - 'warp mine'
+- Slot: 7, 4
+  Material: skull:1:3
+  Skull-Owner: 'eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNmQyZTMxMDg3OWE2NDUwYWY1NjI1YmNkNDUwOTNkZDdlNWQ4ZjgyN2NjYmZlYWM2OWM4MTUzNzc2ODQwNmIifX19'
+  Name: '§aЛесорубка'
+  Lore:
+  - '§aℭ &fОписание предмета'
+  - ''
+  - '§a◦ &fНа лесорубке вы можете рубить дерево'
+  - '§a◦ &fи получать за это доллары'
+  - ''
+  - '§a↪ &fНажмите, §aчтобы &fтелепортироваться'
+  Commands:
+  - 'warp wood'
+- Slot: 5, 6
+  Material: skull:1:3
+  Skull-Owner: 'eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZjVmM2VhN2M3YjI2YTA1NGE5ZmJiYjI4Yjk3YTYwODk5OWMyYzczZGY3NWJmNmIyMzQ4ZDdmYjFlNTllODU1In19fQ=='
+  Name: '§aВернуться'
+  Lore:
+  - ''
+  - '§a↪ &fНажмите, §aчтобы &fвернуться'
+  - ''
+  Commands:
+  - 'menu: menu'
+- Slot: 
+  - 1, 1
+  - 1, 5
+  - 2, 1
+  - 1, 2
+  - 1, 6
+  - 2, 6
+  - 8, 6
+  - 9, 1
+  - 9, 5
+  - 9, 6
+  - 8, 1
+  - 9, 2
+  Material: stained_glass_pane:1:0
+  Name: ' '
+- Slot: 
+  - 1, 3
+  - 1, 4
+  - 2, 5
+  - 3, 6
+  - 7, 6
+  - 8, 5
+  - 9, 3
+  - 9, 4
+  - 4, 6
+  - 6, 6
+  - 3, 1
+  - 4, 1
+  - 5, 1
+  - 6, 1
+  - 7, 1
+  - 2, 2
+  - 8, 2
+  Material: stained_glass_pane:1:5
+  Name: ' '

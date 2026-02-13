@@ -1,0 +1,206 @@
+menu-title: '              &8&l&nНАГРАДЫ'
+menu-rows: 5
+draw-past-max-tier: false
+
+free-reward-slots:
+  slots: '10...12, 19...21, 28...30'
+
+premium-reward-slots:
+  slots: '14...16, 23...25, 32...34'
+
+progress-track-slots:
+  slots: ''
+
+menu:
+  '48':
+    item:
+      material: arrow:0
+      name: '&6Предыдущая страница'
+      lore:
+        - ''
+        - '&f [ПКМ], чтобы перейти.'
+    actions:
+      - '[menu](page = 1) {portal}'
+      - '[menu](page ! 1) {previous-page}'
+  '49':
+    item:
+      material: paper:0
+      name: '§eОписание§8'
+      lore:
+        - ''
+        - '&6 Ежедневные задания:'
+        - '&f  Ежедневные задания,&6 которые'
+        - '&f  &6повторяются &fизо дня в день.'
+        - '&f'
+        - '&6     Обновление заданий:'
+        - '&f Каждый день в &612:00 &fпо &6Москве'
+    actions: []
+  '50':
+    item:
+      material: arrow:0
+      name: '&6Следующая страница'
+      lore:
+        - ''
+        - '&f [ПКМ], чтобы перейти.'
+    actions:
+      - '[menu] {next-page}'
+  '0':
+    item:
+      material: stained_glass_pane:0
+      name: ''
+      lore:
+  '1':
+    item:
+      material: stained_glass_pane:0
+      name: ''
+      lore:
+  '2':
+    item:
+      material: stained_glass_pane:0
+      name: ''
+      lore:
+  '3':
+    item:
+      material: stained_glass_pane:5
+      name: ''
+      lore:
+  '4':
+    item:
+      material: stained_glass_pane:5
+      name: ''
+      lore:
+  '5':
+    item:
+      material: stained_glass_pane:5
+      name: ''
+      lore:
+  '6':
+    item:
+      material: stained_glass_pane:0
+      name: ''
+      lore:
+  '7':
+    item:
+      material: stained_glass_pane:0
+      name: ''
+      lore:
+  '8':
+    item:
+      material: stained_glass_pane:0
+      name: ''
+      lore:
+  '9':
+    item:
+      material: stained_glass_pane:5
+      name: ''
+      lore:
+  '16':
+    item:
+      material: stained_glass_pane:0
+      name: ''
+      lore:
+  '17':
+    item:
+      material: stained_glass_pane:5
+      name: ''
+      lore:
+  '18':
+    item:
+      material: stained_glass_pane:5
+      name: ''
+      lore:
+  '25':
+    item:
+      material: stained_glass_pane:0
+      name: ''
+      lore:
+  '26':
+    item:
+      material: stained_glass_pane:5
+      name: ''
+      lore:
+  '27':
+    item:
+      material: stained_glass_pane:5
+      name: ''
+      lore:
+  '34':
+    item:
+      material: stained_glass_pane:0
+      name: ''
+      lore:
+  '35':
+    item:
+      material: stained_glass_pane:5
+      name: ''
+      lore:
+  '36':
+    item:
+      material: stained_glass_pane:0
+      name: ''
+      lore:
+  '37':
+    item:
+      material: stained_glass_pane:0
+      name: ''
+      lore:
+  '38':
+    item:
+      material: stained_glass_pane:0
+      name: ''
+      lore:
+  '39':
+    item:
+      material: stained_glass_pane:5
+      name: ''
+      lore:
+  '40':
+    item:
+      material: stained_glass_pane:4
+      name: '&7● &a&lНАЗАД &7●'
+      lore:
+    actions:
+      - '[menu] {portal}'
+  '41':
+    item:
+      material: stained_glass_pane:5
+      name: ''
+      lore:
+  '42':
+    item:
+      material: stained_glass_pane:0
+      name: ''
+      lore:
+  '43':
+    item:
+      material: stained_glass_pane:0
+      name: ''
+      lore:
+  '44':
+    item:
+      material: stained_glass_pane:0
+      name: ''
+      lore:
+  '13':
+    item:
+      material: stained_glass_pane:5
+      name: ''
+      lore:
+  '22':
+    item:
+      material: stained_glass_pane:5
+      name: ''
+      lore:
+  '31':
+    item:
+      material: stained_glass_pane:5
+      name: ''
+      lore:
+
+static-items:
+  progress-track-locked-item:
+    material: 'black_stained_glass_pane:0'
+    name: 'Уровень %tier%'
+  progress-track-unlocked-item:
+    material: 'lime_stained_glass_pane:0'
+    name: 'Уровень %tier%'

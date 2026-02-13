@@ -1,0 +1,57 @@
+main-messages:
+  no-permission: '&cУ вас нет разрешения'
+  reload: Вы &aуспешно &fперезагрузили конфиги!
+title-messages:
+  when-checking:
+    title: '&c&lПРОВЕРКА'
+    subtitle: '&fВы были вызваны на проверку!'
+  when-disproving:
+    title: '&a&lПроверка пройдена!'
+    subtitle: '&fВы были признаны невиновным!'
+timer-messages:
+  actionbar:
+    when-checking: У вас осталось %seconds% секунд
+commands-messages:
+  errors:
+    already-checking: Игрок уже на проверке!
+    incomplete: Вы уже находитесь на проверке
+    not-checked: Игрок не на проверке!
+    confirm-error: Вы не находитесь на проверке
+    not-found: Игрок не найден
+    bypass: У игрока &e%player% &fзащита от вызовов на проверку!
+    yourself: Вы не можете взаимодействовать с собой!
+    no-timer: У игрока нет таймера. Возможно он не на проверке или Вы уже его удалили.
+  successfully:
+    disprove-for-player: '&fВы были признаны невиновным! &aПриятной игры!'
+    disprove-for-staff: '&fВы признали игрока &e%player% &fневиновным'
+    staff-confirmed: Вы успешно забанили игрока &e%player% &fза найденные читы!
+    complete-check: Вы успешно вызвали игрока &e%player% &fна проверку!
+    remove-timer: Вы успешно удалили таймер игроку!
+    reset: Все игроки освобождены от проверки
+checking-messages:
+  check-message-one:
+  - ''
+  - '         &c&lПРОВЕРКА'
+  - '  &fВы были вызваны на проверку'
+  - '    &fПроверяющим: &e%staff%'
+  - ''
+  - '        &fУ вас &e%minutes% &fминут!'
+  - ' &fСледуйте действиям, которые напишет'
+  - '   &fпроверяющий для следующего этапа!'
+  - ''
+  - '  &fЕсли хотите признаться в читах'
+  - '   &fПропишите: &6/check confirm'
+  - ''
+  check-message-two:
+  - ''
+  - '         &c&lПРОВЕРКА'
+  - '  &fВы были вызваны на проверку'
+  - '    &fПроверяющим: &e%staff%'
+  - ''
+  - '&fСледуйте действиям, следующим действиям'
+  - '      &fпроверяющий в дискорде!'
+  - ''
+  - '  &fЕсли хотите признаться в читах'
+  - '   &fПропишите: &6/check confirm'
+  - ''
+  private-dialog: '&a%player% &8-> &e%message%'

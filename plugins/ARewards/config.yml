@@ -1,0 +1,301 @@
+# Created => www.temaflex.tk
+# Permissions:
+# arewards.reward => Access to command
+
+rewards: 
+    1:
+      actions:
+      - "cases give {player} donatefree 1|message:{prefix} &fВы забрали награду за &a1 уровень наград"
+      - "title:&a&lПОЗДРАВЛЯЕМ;Вы получили &aприз!"
+      - "broadcast:&a╔"
+      - "broadcast:&a╠ &fИгрок &a{player} &fполучил &a1 уровень наград"
+      - "broadcast:&a╠ &fДля получения - &a/free"
+      - "broadcast:&a╚"
+      time: 1800
+      cooldown: "message:config>messages.reward.cooldown"
+      gived: "message:config>messages.reward.gived"
+      exist: "message:config>messages.reward.exist"
+    2:
+      actions:
+      - "points give {player} 50"
+      - "cases give {player} rub 1|message:{prefix} &fВы забрали награду за &a2 уровень наград"
+      - "title:&a&lПОЗДРАВЛЯЕМ;Вы получили &aприз!"
+      - "broadcast:&a╔"
+      - "broadcast:&a╠ &fИгрок &a{player} &fполучил приз за &a2 уровень наград"
+      - "broadcast:&a╠ &fДля получения - &a/free"
+      - "broadcast:&a╚"
+      time: 3600
+      cooldown: "message:config>messages.reward.cooldown"
+      gived: "message:config>messages.reward.gived"
+      exist: "message:config>messages.reward.exist"
+    3:
+      actions:
+      - "points give {player} 80"
+      - "cases give {player} title 2|message:{prefix} &fВы забрали награду за &a3 уровень наград"
+      - "title:&a&lПОЗДРАВЛЯЕМ;Вы получили &aприз!"
+      - "broadcast:&a╔"
+      - "broadcast:&a╠ &fИгрок &a{player} &fполучил приз за &a3 уровень наград"
+      - "broadcast:&a╠ &fДля получения - &a/free"
+      - "broadcast:&a╚"
+      time: 7200
+      cooldown: "message:config>messages.reward.cooldown"
+      gived: "message:config>messages.reward.gived"
+      exist: "message:config>messages.reward.exist"
+    4:
+      actions:
+      - "cases give {player} title 3|message:{prefix} &fВы забрали награду за &a4 уровень наград"
+      - "title:&a&lПОЗДРАВЛЯЕМ;Вы получили &aприз!"
+      - "broadcast:&a╔"
+      - "broadcast:&a╠ &fИгрок &a{player} &fполучил приз за &a4 уровень наград"
+      - "broadcast:&a╠ &fДля получения - &a/free"
+      - "broadcast:&a╚"
+      time: 10800
+      cooldown: "message:config>messages.reward.cooldown"
+      gived: "message:config>messages.reward.gived"
+      exist: "message:config>messages.reward.exist"
+    5:
+      actions:
+      - "points give {player} 150"
+      - "cases give {player} title 2|message:{prefix} &fВы забрали награду за &a5 уровень наград"
+      - "title:&a&lПОЗДРАВЛЯЕМ;Вы получили &aприз!"
+      - "broadcast:&a╔"
+      - "broadcast:&a╠ &fИгрок &a{player} &fполучил приз за &a5 уровень наград"
+      - "broadcast:&a╠ &fДля получения - &a/free"
+      - "broadcast:&a╚"
+      time: 14400
+      cooldown: "message:config>messages.reward.cooldown"
+      gived: "message:config>messages.reward.gived"
+      exist: "message:config>messages.reward.exist"
+    6:
+      actions:
+      - "points give {player} 200"
+      - "cases give {player} rub 2|message:{prefix} &fВы забрали награду за &a6 уровень наград"
+      - "title:&a&lПОЗДРАВЛЯЕМ;Вы получили &aприз!"
+      - "broadcast:&a╔"
+      - "broadcast:&a╠ &fИгрок &a{player} &fполучил приз за &a6 уровень наград"
+      - "broadcast:&a╠ &fДля получения - &a/free"
+      - "broadcast:&a╚"
+      time: 18000
+      cooldown: "message:config>messages.reward.cooldown"
+      gived: "message:config>messages.reward.gived"
+      exist: "message:config>messages.reward.exist"
+    7:
+      actions:
+      - "cases give {player} donatefree 2"
+      - "cases give {player} rub 1|message:{prefix} &fВы забрали награду за &a7 уровень наград"
+      - "title:&a&lПОЗДРАВЛЯЕМ;Вы получили &aприз!"
+      - "broadcast:&a╔"
+      - "broadcast:&a╠ &fИгрок &a{player} &fполучил приз за &a7 уровень наград"
+      - "broadcast:&a╠ &fДля получения - &a/free"
+      - "broadcast:&a╚"
+      time: 21600
+      cooldown: "message:config>messages.reward.cooldown"
+      gived: "message:config>messages.reward.gived"
+      exist: "message:config>messages.reward.exist"
+    8:
+      actions:
+      - "cases give {player} title 4|message:{prefix} &fВы забрали награду за &a8 уровень наград"
+      - "title:&a&lПОЗДРАВЛЯЕМ;Вы получили &aприз!"
+      - "broadcast:&a╔"
+      - "broadcast:&a╠ &fИгрок &a{player} &fполучил приз за &a8 уровень наград"
+      - "broadcast:&a╠ &fДля получения - &a/free"
+      - "broadcast:&a╚"
+      time: 25200
+      cooldown: "message:config>messages.reward.cooldown"
+      gived: "message:config>messages.reward.gived"
+      exist: "message:config>messages.reward.exist"
+    9:
+      actions:
+      - "cases give {player} donateshop 3|message:{prefix} &fВы забрали награду за &a9 уровень наград"
+      - "title:&a&lПОЗДРАВЛЯЕМ;Вы получили &aприз!"
+      - "broadcast:&a╔"
+      - "broadcast:&a╠ &fИгрок &a{player} &fполучил приз за &a9 уровень наград"
+      - "broadcast:&a╠ &fДля получения - &a/free"
+      - "broadcast:&a╚"
+      time: 28800
+      cooldown: "message:config>messages.reward.cooldown"
+      gived: "message:config>messages.reward.gived"
+      exist: "message:config>messages.reward.exist"
+    10:
+      actions:
+      - "cases give {player} title 2"
+      - "p give {player} 280|message:{prefix} &fВы забрали награду за &a10 уровень наград"
+      - "title:&a&lПОЗДРАВЛЯЕМ;Вы получили &aприз!"
+      - "broadcast:&a╔"
+      - "broadcast:&a╠ &fИгрок &a{player} &fполучил приз за &a10 уровень наград"
+      - "broadcast:&a╠ &fДля получения - &a/free"
+      - "broadcast:&a╚"
+      time: 32400
+      cooldown: "message:config>messages.reward.cooldown"
+      gived: "message:config>messages.reward.gived"
+      exist: "message:config>messages.reward.exist"
+    11:
+      actions:
+      - "cases give {player} title 2|message:{prefix} &fВы забрали награду за &a11 уровень наград"
+      - "title:&a&lПОЗДРАВЛЯЕМ;Вы получили &aприз!"
+      - "broadcast:&a╔"
+      - "broadcast:&a╠ &fИгрок &a{player} &fполучил приз за &a11 уровень наград"
+      - "broadcast:&a╠ &fДля получения - &a/free"
+      - "broadcast:&a╚"
+      time: 36000
+      cooldown: "message:config>messages.reward.cooldown"
+      gived: "message:config>messages.reward.gived"
+      exist: "message:config>messages.reward.exist"
+    12:
+      actions:
+      - "points give {player} 320"
+      - "cases give {player} title 3|message:{prefix} &fВы забрали награду за &a12 уровень наград"
+      - "title:&a&lПОЗДРАВЛЯЕМ;Вы получили &aприз!"
+      - "broadcast:&a╔"
+      - "broadcast:&a╠ &fИгрок &a{player} &fполучил приз за &a12 уровень наград"
+      - "broadcast:&a╠ &fДля получения - &a/free"
+      - "broadcast:&a╚"
+      time: 39600
+      cooldown: "message:config>messages.reward.cooldown"
+      gived: "message:config>messages.reward.gived"
+      exist: "message:config>messages.reward.exist"
+    13:
+      actions:
+      - "cases give {player} rub 2"
+      - "money give {player} 50000|message:{prefix} &fВы забрали награду за &a13 уровень наград"
+      - "title:&a&lПОЗДРАВЛЯЕМ;Вы получили &aприз!"
+      - "broadcast:&a╔"
+      - "broadcast:&a╠ &fИгрок &a{player} &fполучил приз за &a13 уровень наград"
+      - "broadcast:&a╠ &fДля получения - &a/free"
+      - "broadcast:&a╚"
+      time: 43200
+      cooldown: "message:config>messages.reward.cooldown"
+      gived: "message:config>messages.reward.gived"
+      exist: "message:config>messages.reward.exist"
+    14:
+      actions:
+      - "cases give {player} title 3|message:{prefix} &fВы забрали награду за &a14 уровень наград"
+      - "title:&a&lПОЗДРАВЛЯЕМ;Вы получили &aприз!"
+      - "broadcast:&a╔"
+      - "broadcast:&a╠ &fИгрок &a{player} &fполучил приз за &a14 уровень наград"
+      - "broadcast:&a╠ &fДля получения - &a/free"
+      - "broadcast:&a╚"
+      time: 46800
+      cooldown: "message:config>messages.reward.cooldown"
+      gived: "message:config>messages.reward.gived"
+      exist: "message:config>messages.reward.exist"
+    15:
+      actions:
+      - "cases give {player} title 2"
+      - "p give {player} 400|message:{prefix} &fВы забрали награду за &a15 уровень наград"
+      - "title:&a&lПОЗДРАВЛЯЕМ;Вы получили &aприз!"
+      - "broadcast:&a╔"
+      - "broadcast:&a╠ &fИгрок &a{player} &fполучил приз за &a15 уровень наград"
+      - "broadcast:&a╠ &fДля получения - &a/free"
+      - "broadcast:&a╚"
+      time: 50400
+      cooldown: "message:config>messages.reward.cooldown"
+      gived: "message:config>messages.reward.gived"
+      exist: "message:config>messages.reward.exist"
+    16:
+      actions:
+      - "cases give {player} donateshop 5"
+      - "p give {player} 600|message:{prefix} &fВы забрали награду за &a16 уровень наград"
+      - "title:&a&lПОЗДРАВЛЯЕМ;Вы получили &aприз!"
+      - "broadcast:&a╔"
+      - "broadcast:&a╠ &fИгрок &a{player} &fполучил приз за &a16 уровень наград"
+      - "broadcast:&a╠ &fДля получения - &a/free"
+      - "broadcast:&a╚"
+      time: 86400
+      cooldown: "message:config>messages.reward.cooldown"
+      gived: "message:config>messages.reward.gived"
+      exist: "message:config>messages.reward.exist"
+    17:
+      actions:
+      - "cases give {player} title 3"
+      - "p give {player} 1000|message:{prefix} &fВы забрали награду за &a17 уровень наград"
+      - "title:&a&lПОЗДРАВЛЯЕМ;Вы получили &aприз!"
+      - "broadcast:&a╔"
+      - "broadcast:&a╠ &fИгрок &a{player} &fполучил приз за &a17 уровень наград"
+      - "broadcast:&a╠ &fДля получения - &a/free"
+      - "broadcast:&a╚"
+      time: 172800
+      cooldown: "message:config>messages.reward.cooldown"
+      gived: "message:config>messages.reward.gived"
+      exist: "message:config>messages.reward.exist"
+    18:
+      actions:
+      - "cases give {player} donateshop 3"
+      - "p give {player} 2000|message:{prefix} &fВы забрали награду за &a18 уровень наград"
+      - "title:&a&lПОЗДРАВЛЯЕМ;Вы получили &aприз!"
+      - "broadcast:&a╔"
+      - "broadcast:&a╠ &fИгрок &a{player} &fполучил приз за &a18 уровень наград"
+      - "broadcast:&a╠ &fДля получения - &a/free"
+      - "broadcast:&a╚"
+      time: 259200
+      cooldown: "message:config>messages.reward.cooldown"
+      gived: "message:config>messages.reward.gived"
+      exist: "message:config>messages.reward.exist"
+    19:
+      actions:
+      - "cases give {player} rub 3"
+      - "money give {player} 80000|message:{prefix} &fВы забрали награду за &a19 уровень наград"
+      - "title:&a&lПОЗДРАВЛЯЕМ;Вы получили &aприз!"
+      - "broadcast:&a╔"
+      - "broadcast:&a╠ &fИгрок &a{player} &fполучил приз за &a19 уровень наград"
+      - "broadcast:&a╠ &fДля получения - &a/free"
+      - "broadcast:&a╚"
+      time: 345600
+      cooldown: "message:config>messages.reward.cooldown"
+      gived: "message:config>messages.reward.gived"
+      exist: "message:config>messages.reward.exist"
+    20:
+      actions:
+      - "cases give {player} donateshop 3"
+      - "p give {player} 2500|message:{prefix} &fВы забрали награду за &a20 уровень наград"
+      - "title:&a&lПОЗДРАВЛЯЕМ;Вы получили &aприз!"
+      - "broadcast:&a╔"
+      - "broadcast:&a╠ &fИгрок &a{player} &fполучил приз за &a20 уровень наград"
+      - "broadcast:&a╠ &fДля получения - &a/free"
+      - "broadcast:&a╚"
+      time: 432000
+      cooldown: "message:config>messages.reward.cooldown"
+      gived: "message:config>messages.reward.gived"
+      exist: "message:config>messages.reward.exist"
+    21:
+      actions:
+      - "customitems give {player} rune-4"
+      - "cases give {player} donateshop 5"
+      - "cases give {player} megacaserub 1"
+      - "cases give {player} megarub 1"
+      - "p give {player} 3000|message:{prefix} &fВы забрали награду за &a21 уровень наград"
+      - "title:&a&lПОЗДРАВЛЯЕМ;Вы получили &aприз!"
+      - "broadcast:&a╔"
+      - "broadcast:&a╠ &fИгрок &a{player} &fполучил приз за &a21 уровень наград"
+      - "broadcast:&a╠ &fДля получения - &a/free"
+      - "broadcast:&a╚"
+      time: 518400
+      cooldown: "message:config>messages.reward.cooldown"
+      gived: "message:config>messages.reward.gived"
+      exist: "message:config>messages.reward.exist"
+    22:
+      actions:
+      - "cases give {player} megacaserub 1"
+      - "cases give {player} megarub 1"
+      - "cases give {player} megacase 1"
+      - "cases give {player} title 5"
+      - "kit apollon {player}"
+      - "p give {player} 5000|message:{prefix} &fВы забрали награду за &a22 уровень наград"
+      - "title:&a&lПОЗДРАВЛЯЕМ;Вы получили &aприз!"
+      - "broadcast:&a╔"
+      - "broadcast:&a╠ &fИгрок &a{player} &fполучил приз за &a22 уровень наград"
+      - "broadcast:&a╠ &fДля получения - &a/free"
+      - "broadcast:&a╚"
+      time: 604800
+      cooldown: "message:config>messages.reward.cooldown"
+      gived: "message:config>messages.reward.gived"
+      exist: "message:config>messages.reward.exist" 
+messages:
+  prefix: "&a&lL&F&LC&7&l:"
+  no-permission: "&fУ вас недостаточно прав!"
+  onlyplayer: "Эта команда доступна только игрокам."
+  no-prize: "{prefix} &fТакой награды не существует!"
+  reward:
+    cooldown: "{prefix} &fВы не можете получить свою награду.|title:&aНаграды;Поиграйте еще &fна сервере."
+    gived: "{prefix} &fВы &aуспешно &fполучили свою награду!"
+    exist: "{prefix} &fВы уже забрали эту награду!"

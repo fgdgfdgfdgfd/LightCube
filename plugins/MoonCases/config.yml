@@ -1,0 +1,2592 @@
+# 
+# Плагин был разработан командой разработчиков студии "MoonStudio" и является их гордостью.
+# По любым вопросам просьба клиентам незамедлительно обращаться в сообщения сообщества.
+# Vk: vk.com/moonstudio_mc
+CASE-SENSITIVE-NAMES: false
+HOLO-HEIGHT-Y: 5.0
+DEFAULT_HOLOGRAM:
+- '&a&l&nКЕЙС&r'
+- '&7'
+- '&fИспытайте свою удачу'
+- '&fВ &aуникальных кейсах'
+- '&7'
+HISTORY:
+  ENABLED: false
+  FORMAT:
+    NAME: '&a{player}'
+    LORE:
+    - ''
+    - ' Дата: &b{date}'
+    - ' Время: &b{time}'
+    - ' Выигрыш: {prize}'
+    - ''
+  PRIZES:
+  - _dontyy;§f§b§lʟᴇɢᴇɴᴅ;11.12.2024;08:51:17
+  - _dontyy;§f§a§lᴇʟɪᴛᴇ;11.12.2024;08:50:57
+  - w1ldex;§f§b§lКЕФТЕМЕ;10.08.2023;04:52:07
+  - w1ldex;§f§6§lИфрит;10.08.2023;02:34:18
+  - w1ldex;§f§e§lsᴛᴀʀ;10.08.2023;01:10:22
+  - denkov;§f§b§lʟᴇɢᴇɴᴅ;26.07.2023;03:46:09
+  - MsQueen_fan;§f§e§lЛама;14.07.2023;08:42:13
+  - MsQueen_fan;§f§f§l§nАнгел§r;14.07.2023;08:42:13
+  - loloikjoi;§f§d§lᴇᴘɪᴄ;14.07.2023;08:38:28
+GUI:
+  ROWS: 6
+  TITLE: '&8&nКейсы'
+  CASES_ITEMS:
+    donatefree:
+      ID: LEGACY_SKULL_ITEM;eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNTZkN2ZkYjUwZjE0YzczMWM3MjdiMGUwZDE4OWI2YTg3NDMxOWZjMGQ3OWM4YTA5OWFjZmM3N2M3YjJkOTE5NiJ9fX0=
+      SLOT: 20
+      NAME: '&c&lКЕЙС С БЕСПЛАТНЫМИ ПРИВИЛЕГИЯМИ'
+      LORE:
+      - '&a• &FКоличество кейсов: &a%cases_donatefree%'
+      - ''
+      - '&a• &FПолучить бесплатно: &a/getcase'
+      - ''
+      - '&f∫ Выигрыш в кейсе:'
+      - ' &A&l> &e&lsᴛᴀʀ'
+      - ' &A&l> &d&lᴇᴘɪᴄ'
+      - ' &A&l> &9&lʜᴇʀᴏ'
+      - ' &A&l> &c&lᴘʀɪɴᴄᴇ'
+      - ''
+      - '&a•&f Покупка на сайте: &a&nLightCube.pw'
+      - ''
+    vse:
+      ID: LEGACY_SKULL_ITEM;eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMjJlZTkyOWU2NDEwN2ZmYjVmYjk0NTAwZmM2NDAyZGFmZDE3ZjNiNGIxOGYxZjliMmM4YzAxZWQ5YWRhZGNjYiJ9fX0=
+      SLOT: 13
+      NAME: '&c&lВСЁ ИЛИ НИЧЕГО'
+      LORE:
+      - '&a• &FКоличество кейсов: &a%cases_vse%'
+      - ''
+      - '&a• &fСписок привилегий: &a/donate'
+      - ''
+      - '&f∫ Выигрыш в кейсе:'
+      - ' &A&l> &7&lИГРОК'
+      - ' &a&l> &d&l&nᴀᴘиᴄᴛᴏᴋᴘᴀᴛ'
+      - ''
+      - '&a•&f Покупка на сайте: &a&nLightCube.pw'
+      - ''
+    donateshop:
+      ID: LEGACY_SKULL_ITEM;eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZDUxYTVlOTUyNGU1ZGMzZDlmYTEzZmYzOTVlYjY4MjRmMjY3NjE1NTZhNjY5YTZiYTk0MDI5MGZkY2JiNjBmNSJ9fX0=
+      SLOT: 21
+      NAME: '&c&lКЕЙС С ПРИВИЛЕГИЯМИ'
+      LORE:
+      - '&a• &fКоличество кейсов: &a%cases_donateshop%'
+      - ''
+      - '&a• &fСписок привилегий: &a/donate'
+      - ''
+      - '&f∫ Выигрыш в кейсе:'
+      - ' &a&l> &e&lsᴛᴀʀ'
+      - ' &a&l> &d&lᴇᴘɪᴄ'
+      - ' &a&l> &9&lʜᴇʀᴏ'
+      - ' &a&l> &c&lᴘʀɪɴᴄᴇ'
+      - ' &a&l> &a&lᴇʟɪᴛᴇ'
+      - ' &a&l> &b&lʟᴇɢᴇɴᴅ'
+      - ' &a&l> &4&lᴘʜᴀɴᴛᴏᴍ'
+      - ''
+      - '&a• &fПокупка на сайте: &a&nLightCube.pw'
+      - ''
+    rub:
+      ID: LEGACY_SKULL_ITEM;eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvY2Q1OTI0MDJhMjk0ZWZlZDNiOGI2ZTU5YTUzYzJmYmU3MWVhYmQ4NWVkMDVmYTZiMGIwYmFhMDQzMDNjMDg2ZiJ9fX0=
+      SLOT: 24
+      NAME: '&c&lКЕЙС С ЛАЙТАМИ'
+      LORE:
+      - '&a• &fКоличество кейсов: &a%cases_rub%'
+      - ''
+      - '&a• &fИнформация: &a/donate'
+      - ''
+      - '&f∫ Выигрыш в кейсе:'
+      - ' &a&l> &aλ100 лайтов'
+      - ' &a&l> &aλ250 лайтов'
+      - ' &a&l> &aλ800 лайтов'
+      - ' &a&l> &aλ1200 лайтов'
+      - ' &a&l> &aλ2000 лайтов'
+      - ''
+      - '&a• &fПокупка на сайте: &a&nLightCube.pw'
+      - ''
+    title:
+      ID: LEGACY_SKULL_ITEM;eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvY2JhNzc4NTZkODBkYWRlNTU2OTk1NDRkZGNkNjg1OTY0YjAxODA4MjNmZTRmZjI3MGRlN2U1ZjU4YWVjZjNhNSJ9fX0=
+      SLOT: 31
+      NAME: '&c&lКЕЙС С ТИТУЛАМИ'
+      LORE:
+      - '&a• &fКоличество кейсов: &a%cases_title%'
+      - ''
+      - '&a• &fИнформация: &a/suffix'
+      - ''
+      - '&a• &fКейс содержит в себе &aтитулы&f, которые'
+      - '&a• &fПредназначены&f для украшения'
+      - '&a• &fВашего &aстатуса&f в чате'
+      - ''
+      - '&a• &fПокупка на сайте: &a&nLightCube.pw'
+      - ''
+    megacase:
+      ID: LEGACY_SKULL_ITEM;eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvOGQ2YTYwZTU3OTlmNGVkYjFiZjUyZGY0OTQ3NGQ3YjQyOGM5NjRlNGE5NDEzMjhlMjQxYTFlYWI5NjAyNTg2OSJ9fX0=
+      SLOT: 23
+      NAME: '&c&LМЕГА КЕЙС С ДОНАТОМ'
+      LORE:
+      - '&a• &fКоличество кейсов: &a%cases_megacase%'
+      - ''
+      - '&a• &fСписок привилегий: &a/donate'
+      - ''
+      - '&f∫ Выигрыш в кейсе:'
+      - ' &a&l> &b&lʟᴇɢᴇɴᴅ'
+      - ' &a&l> &4&lᴘʜᴀɴᴛᴏᴍ'
+      - ' &a&l> &e&l&nᴋɪɴɢ'
+      - ' &a&l> &d&l&nᴀᴘиᴄᴛᴏᴋᴘᴀᴛ'
+      - ''
+      - '&a• &fПокупка на сайте: &a&nLightCube.pw'
+      - ''
+    megacaserub:
+      ID: LEGACY_SKULL_ITEM;eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvOTQwZDEyN2E5MmQwYjNkNWI1YTMyYWRkNjdkZGY3ZGI5OGMxYWQ3ZDU0OTE5NDk0NjYyZThkZWFlYjRhMGQ0MiJ9fX0=
+      SLOT: 22
+      NAME: '&c&lМЕГА КЕЙС С ЛАЙТАМИ'
+      LORE:
+      - '&a• &fКоличество кейсов: &a%cases_megacaserub%'
+      - ''
+      - '&a• &fИнформация: &a/donate'
+      - ''
+      - '&f∫ Выигрыш в кейсе:'
+      - ' &a&l> &aλ250 лайтов'
+      - ' &a&l> &aλ500 лайтов'
+      - ' &a&l> &aλ1000 лайтов'
+      - ' &a&l> &aλ1500 лайтов'
+      - ' &a&l> &aλ2000 лайтов'
+      - ' &a&l> &aλ3000 лайтов'
+      - ' &a&l> &aλ5000 лайтов'
+      - ''
+      - '&a• &fПокупка на сайте: &a&nLightCube.pw'
+      - ''
+    glass1:
+      SLOT: 0
+      ID: STAINED_GLASS_PANE:5
+      NAME: ''
+      LORE:
+      - ''
+      AMOUNT: 1
+    glass2:
+      SLOT: 1
+      ID: LEGACY_STAINED_GLASS_PANE:5
+      NAME: ''
+      LORE:
+      - ''
+      AMOUNT: 1
+    glass3:
+      SLOT: 2
+      ID: LEGACY_STAINED_GLASS_PANE:5
+      NAME: ''
+      LORE:
+      - ''
+      AMOUNT: 1
+    glass4:
+      SLOT: 3
+      ID: LEGACY_STAINED_GLASS_PANE:5
+      NAME: ''
+      LORE:
+      - ''
+      AMOUNT: 1
+    glass5:
+      SLOT: 5
+      ID: LEGACY_STAINED_GLASS_PANE:5
+      NAME: ''
+      LORE:
+      - ''
+      AMOUNT: 1
+    glass6:
+      SLOT: 6
+      ID: LEGACY_STAINED_GLASS_PANE:5
+      NAME: ''
+      LORE:
+      - ''
+      AMOUNT: 1
+    glass7:
+      SLOT: 7
+      ID: LEGACY_STAINED_GLASS_PANE:5
+      NAME: ''
+      LORE:
+      - ''
+      AMOUNT: 1
+    glass8:
+      SLOT: 8
+      ID: LEGACY_STAINED_GLASS_PANE:5
+      NAME: ''
+      LORE:
+      - ''
+      AMOUNT: 1
+    glass9:
+      SLOT: 9
+      ID: LEGACY_STAINED_GLASS_PANE:5
+      NAME: ''
+      LORE:
+      - ''
+      AMOUNT: 1
+    glass1000-7:
+      SLOT: 4
+      ID: LEGACY_STAINED_GLASS_PANE:5
+      NAME: ''
+      LORE:
+      - ''
+      AMOUNT: 1
+    glass13:
+      SLOT: 17
+      ID: LEGACY_STAINED_GLASS_PANE:5
+      NAME: ''
+      LORE:
+      - ''
+      AMOUNT: 1
+    glass14:
+      SLOT: 18
+      ID: LEGACY_STAINED_GLASS_PANE:5
+      NAME: ''
+      LORE:
+      - ''
+      AMOUNT: 1
+    glass15:
+      SLOT: 26
+      ID: LEGACY_STAINED_GLASS_PANE:5
+      NAME: ''
+      LORE:
+      - ''
+      AMOUNT: 1
+    glass16:
+      SLOT: 27
+      ID: LEGACY_STAINED_GLASS_PANE:5
+      NAME: ''
+      LORE:
+      - ''
+      AMOUNT: 1
+    glass17:
+      SLOT: 35
+      ID: LEGACY_STAINED_GLASS_PANE:5
+      NAME: ''
+      LORE:
+      - ''
+      AMOUNT: 1
+    glass18:
+      SLOT: 36
+      ID: LEGACY_STAINED_GLASS_PANE:5
+      NAME: ''
+      LORE:
+      - ''
+      AMOUNT: 1
+    glass19:
+      SLOT: 44
+      ID: LEGACY_STAINED_GLASS_PANE:5
+      NAME: ''
+      LORE:
+      - ''
+      AMOUNT: 1
+    glass111:
+      SLOT: 45
+      ID: LEGACY_STAINED_GLASS_PANE:5
+      NAME: ''
+      LORE:
+      - ''
+      AMOUNT: 1
+    glass19d:
+      SLOT: 46
+      ID: LEGACY_STAINED_GLASS_PANE:5
+      NAME: ''
+      LORE:
+      - ''
+      AMOUNT: 1
+    glass19f:
+      SLOT: 47
+      ID: LEGACY_STAINED_GLASS_PANE:5
+      NAME: ''
+      LORE:
+      - ''
+      AMOUNT: 1
+    glass19v:
+      SLOT: 48
+      ID: LEGACY_STAINED_GLASS_PANE:5
+      NAME: ''
+      LORE:
+      - ''
+      AMOUNT: 1
+    glass19q:
+      SLOT: 49
+      ID: LEGACY_STAINED_GLASS_PANE:5
+      NAME: ''
+      LORE:
+      - ''
+      AMOUNT: 1
+    glass19ca:
+      SLOT: 50
+      ID: LEGACY_STAINED_GLASS_PANE:5
+      NAME: ''
+      LORE:
+      - ''
+      AMOUNT: 1
+    glass1mh9:
+      SLOT: 51
+      ID: LEGACY_STAINED_GLASS_PANE:5
+      NAME: ''
+      LORE:
+      - ''
+      AMOUNT: 1
+    glass19uy:
+      SLOT: 52
+      ID: LEGACY_STAINED_GLASS_PANE:5
+      NAME: ''
+      LORE:
+      - ''
+      AMOUNT: 1
+    glass19jh:
+      SLOT: 53
+      ID: LEGACY_STAINED_GLASS_PANE:5
+      NAME: ''
+      LORE:
+      - ''
+      AMOUNT: 1
+  DEFAULT_ITEMS: {}
+MESSAGES:
+  NO_PERMISSIONS: '&a&lL&F&LC&7&l:&f У вас недостаточно прав!'
+  HELP:
+  - '&a&lКейсы &8| &a&lПомощь:'
+  - ''
+  - Выдать Кейсы игроку - &a/cases give [ник] [название_кейса] [количество]
+  - Установить Кейсы игроку - &a/cases set [ник] [название_кейса] [количество]
+  - Отнять Кейсы у игрока - &a/cases delete [ник] [название_кейса] [количество]
+  - Установить кейс - &a/cases setcase [направление, x или z]
+  - Удалить последний установленный кейс - &a/cases delcase
+  - ''
+  NOT_NUMERIC: '&a&lL&F&LC&7&l:&f Вы неправильно ввели число'
+  COMMAND_GIVE_USE: '&a&lL&F&LC&7&l:&f Вы неправильно ввели команду, посмотрите ее
+    использование - &a/cases'
+  COMMAND_SET_USE: '&a&lL&F&LC&7&l:&f Вы неправильно ввели команду, посмотрите ее
+    использование - &a/cases'
+  COMMAND_DELETE_USE: '&a&lL&F&LC&7&l:&f Вы неправильно ввели команду, посмотрите
+    ее использование - &a/cases'
+  COMMAND_SETCASE_USE: '&a&lL&F&LC&7&l:&f Вы неправильно ввели команду, посмотрите
+    ее использование - &a/cases'
+  COMMAND_GIVE_SUCCESS: '&a&lL&F&LC&7&l:&f Вы выдали игроку &a{player}&f &c{amount}
+    {case}&f кейсов'
+  COMMAND_SET_SUCCESS: '&a&lL&F&LC&7&l:&f Вы установили игроку &a{player}&f &c{amount}
+    {case}&f кейсов'
+  COMMAND_DELETE_SUCCESS: '&a&lL&F&LC&7&l:&f Вы отняли у игрока &a{player}&f &c{amount}
+    {case}&f кейсов'
+  COMMAND_SETCASE_SUCCESS: '&a&lL&F&LC&7&l:&f Вы успешно установили кейс по направлению
+    вращения &c{direction}'
+  COMMAND_DELCASE_SUCCESS: '&a&lL&F&LC&7&l:&f Вы успешно удалили локацию последнего
+    кейса'
+  COMMAND_DELCASE_NOT_FOUND: '&a&lL&F&LC&7&l:&f На данный момент не установлен ещё
+    ни один кейс'
+  CASE_NOT_LOADED: '&a&lL&F&LC&7&l:&f Непредвиденная ошибка'
+  CASE_IN_OPEN: '&a&lL&F&LC&7&l:&f Кейс уже открывается, пожалуйста, подождите'
+  NO_CASES: '&a&lL&F&LC&7&l:&f У вас нет этого кейса!'
+  COMMAND_SETCASE_SUCESS: '&a&lL&F&LC&7&l:&f Вы успешно установили кейс по направлению
+    вращения &c{direction}'
+  CASE_IS_OPEN: '&a&lL&F&LC&7&l:&f Этот кейс уже открывает кто-то другой!'
+  CASE_GET:
+  - '&a&lL&F&LC&7&l: &fНа ваш аккаунт было добавлено &a{0} кейсов &a{1}'
+CASES:
+  donatefree:
+    OPEN_MESSAGES: []
+    LEVEL_GROUPS:
+      ENABLE: true
+      LEVELS:
+        default: 0
+        STAR: 1
+        epic: 2
+        hero: 3
+        prince: 4
+        elite: 5
+        legend: 6
+        phantom: 7
+        king: 8
+        aristocrat: 9
+        youtube: 10
+        helper: 11
+        st:
+          helper: 12
+          moder: 13
+        moder: 14
+        fakeadmin: 15
+        admin: 16
+    ANIMATION_SETTINGS:
+      ROTATE_SOUND: UI_BUTTON_CLICK
+      END_SOUND: BLOCK_CHEST_CLOSE
+      RADIUS: 1.3
+      USE_FROSTLORD: true
+      ROTATE_TIME: 3
+      ITEMS_SPEED: 15
+      PARTICLES_SPEED: 10
+    ITEMS:
+      star:
+        TYPE: GROUP
+        ID: LEGACY_SKULL_ITEM;eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNmM5MmUzZjQ1YjQ5ZTQwNTY3MDIyNDg5MmY5M2ViYzg0ZmE3ZjhjOTZjMzZhYWIyNGE4ODU0ZjJjYmYwYjgifX19
+        TITLE: '&e&lsᴛᴀʀ'
+        COMMANDS:
+        - console;lp user {player} group add star
+        - bc;&a
+        - bc;&a ╔ &fИгрок &a{player}&f выиграл
+        - bc;&a ╚ &fИз &cᖉ КЕЙСА С БЕСПЛАТНЫМ ДОНАТОМ &f- &e&lsᴛᴀʀ
+        - bc;&a
+        - tm;&aПоздравляем!;&fВы получили привилегию &e&lsᴛᴀʀ
+        CHANCE: 25
+      prince:
+        ID: LEGACY_SKULL_ITEM;eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNzhkMjZjNDI5M2ZhYWQ3ZTBmZDFlOTFjNzFkYzU4YjRlYmMzOGM5MGRhYmFjOTE1NTU5NzY4ZDJkOWY0YWYifX19
+        TYPE: GROUP
+        TITLE: '&c&lᴘʀɪɴᴄᴇ'
+        COMMANDS:
+        - console;lp user {player} group add prince
+        - bc;&a
+        - bc;&a ╔ &fИгрок &a{player}&f выиграл
+        - bc;&a ╚ &fИз &cᖉ КЕЙСА С БЕСПЛАТНЫМ ДОНАТОМ &f- &c&lᴘʀɪɴᴄᴇ
+        - bc;&a
+        - tm;&aПоздравляем!;&fВы получили привилегию &c&lᴘʀɪɴᴄᴇ
+        CHANCE: 4
+      hero:
+        ID: LEGACY_SKULL_ITEM;eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYzFkZjcwZGM5ODg1ZTQxOGI1OGQ4ZTc0ODZhODFlZDRlYzJlNzk2M2M0MjU2OWM0NjgwODRkNGY1NjdjNiJ9fX0=
+        TYPE: GROUP
+        TITLE: '&9&lʜᴇʀᴏ'
+        COMMANDS:
+        - console;lp user {player} group add hero
+        - bc;&a
+        - bc;&a ╔ &fИгрок &a{player}&f выиграл
+        - bc;&a ╚ &fИз &cᖉ КЕЙСА С БЕСПЛАТНЫМ ДОНАТОМ &f- &9&lʜᴇʀᴏ
+        - bc;&a
+        - tm;&aПоздравляем!;&fВы получили привилегию &9&lʜᴇʀᴏ
+        CHANCE: 20
+      epic:
+        ID: LEGACY_SKULL_ITEM;eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYjg4ZmI2YjJiM2VmYTZhYjI5OWY5ZjRlN2Q4YzFhMWQ3MzM4NzUzYmRmOGZlZjgxMDc1ZjIxNTU5NDNiYzY5In19fQ==
+        TYPE: GROUP
+        TITLE: '&d&lᴇᴘɪᴄ'
+        COMMANDS:
+        - console;lp user {player} group add epic
+        - bc;&a
+        - bc;&a ╔ &fИгрок &a{player}&f выиграл
+        - bc;&a ╚ &fИз &cᖉ КЕЙСА С БЕСПЛАТНЫМ ДОНАТОМ &f- &d&lᴇᴘɪᴄ
+        - bc;&a
+        - tm;&aПоздравляем!;&fВы получили привилегию &d&lᴇᴘɪᴄ
+        CHANCE: 45
+  donateshop:
+    OPEN_MESSAGES: []
+    LEVEL_GROUPS:
+      ENABLE: true
+      LEVELS:
+        default: 0
+        STAR: 1
+        epic: 2
+        hero: 3
+        prince: 4
+        elite: 5
+        legend: 6
+        phantom: 7
+        king: 8
+        aristocrat: 9
+        youtube: 10
+        helper: 11
+        st:
+          helper: 12
+          moder: 14
+        moder: 13
+        fakeadmin: 15
+        admin: 16
+    ANIMATION_SETTINGS:
+      ROTATE_SOUND: UI_BUTTON_CLICK
+      END_SOUND: BLOCK_CHEST_CLOSE
+      RADIUS: 1.3
+      USE_FROSTLORD: true
+      ROTATE_TIME: 3
+      ITEMS_SPEED: 15
+      PARTICLES_SPEED: 10
+    ITEMS:
+      star:
+        TYPE: GROUP
+        ID: LEGACY_SKULL_ITEM;eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNmM5MmUzZjQ1YjQ5ZTQwNTY3MDIyNDg5MmY5M2ViYzg0ZmE3ZjhjOTZjMzZhYWIyNGE4ODU0ZjJjYmYwYjgifX19
+        TITLE: '&e&lsᴛᴀʀ'
+        COMMANDS:
+        - console;lp user {player} group add star
+        - bc;&a
+        - bc;&a ╔ &fИгрок &a{player}&f выиграл
+        - bc;&a ╚ &fИз &cᖉ КЕЙСА С ДОНАТОМ &f- &e&lsᴛᴀʀ
+        - bc;&a
+        - tm;&aПоздравляем!;&fВы получили привилегию &e&lsᴛᴀʀ
+        CHANCE: 0
+      epic:
+        ID: LEGACY_SKULL_ITEM;eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNzhkMjZjNDI5M2ZhYWQ3ZTBmZDFlOTFjNzFkYzU4YjRlYmMzOGM5MGRhYmFjOTE1NTU5NzY4ZDJkOWY0YWYifX19
+        TYPE: GROUP
+        TITLE: '&d&lᴇᴘɪᴄ'
+        COMMANDS:
+        - console;lp user {player} group add epic
+        - bc;&a
+        - bc;&a ╔ &fИгрок &a{player}&f выиграл
+        - bc;&a ╚ &fИз &cᖉ КЕЙСА С ДОНАТОМ &f- &d&lᴇᴘɪᴄ
+        - bc;&a
+        - tm;&aПоздравляем!;&fВы получили привилегию &d&lᴇᴘɪᴄ
+        CHANCE: 0
+      hero:
+        ID: LEGACY_SKULL_ITEM;eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYzFkZjcwZGM5ODg1ZTQxOGI1OGQ4ZTc0ODZhODFlZDRlYzJlNzk2M2M0MjU2OWM0NjgwODRkNGY1NjdjNiJ9fX0=
+        TYPE: GROUP
+        TITLE: '&9&lʜᴇʀᴏ'
+        COMMANDS:
+        - console;lp user {player} group add hero
+        - bc;&a
+        - bc;&a ╔ &fИгрок &a{player}&f выиграл
+        - bc;&a ╚ &fИз &cᖉ КЕЙСА С ДОНАТОМ &f- &9&lʜᴇʀᴏ
+        - bc;&a
+        - tm;&aПоздравляем!;&fВы получили привилегию &9&lʜᴇʀᴏ
+        CHANCE: 30
+      prince:
+        ID: LEGACY_SKULL_ITEM;eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYjg4ZmI2YjJiM2VmYTZhYjI5OWY5ZjRlN2Q4YzFhMWQ3MzM4NzUzYmRmOGZlZjgxMDc1ZjIxNTU5NDNiYzY5In19fQ==
+        TYPE: GROUP
+        TITLE: '&c&lᴘʀɪɴᴄᴇ'
+        COMMANDS:
+        - console;lp user {player} group add prince
+        - bc;&a
+        - bc;&a ╔ &fИгрок &a{player}&f выиграл
+        - bc;&a ╚ &fИз &cᖉ КЕЙСА С ДОНАТОМ &f- &c&lᴘʀɪɴᴄᴇ
+        - bc;&a
+        - tm;&aПоздравляем!;&fВы получили привилегию &c&lᴘʀɪɴᴄᴇ
+        CHANCE: 40
+      elite:
+        ID: LEGACY_SKULL_ITEM;eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvM2U0MjdhZGZmMzU2ZjA5NDVlYmJhMzkxY2EwZWVmNDY1YWUxNzQ2MWVhN2M1M2FkMTczZmJiNmM3ZjM2YTgifX19
+        TYPE: GROUP
+        TITLE: '&a&lᴇʟɪᴛᴇ'
+        COMMANDS:
+        - console;lp user {player} group add elite
+        - bc;&a
+        - bc;&a ╔ &fИгрок &a{player}&f выиграл
+        - bc;&a ╚ &fИз &cᖉ КЕЙСА С ДОНАТОМ &f- &a&lᴇʟɪᴛᴇ
+        - bc;&a
+        - tm;&aПоздравляем!;&fВы получили привилегию &a&lᴇʟɪᴛᴇ
+        CHANCE: 40
+      legend:
+        ID: LEGACY_SKULL_ITEM;eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMmI2YTk3YmEyNzkzZmUxZmM4M2ZkMjYxZTZkZThhYzMyOTlmOWY2NDZmMzIyYmI4ZDQwNTU0YmFhZWNmZiJ9fX0=
+        TYPE: GROUP
+        TITLE: '&b&lʟᴇɢᴇɴᴅ'
+        COMMANDS:
+        - console;lp user {player} group add legend
+        - bc;&a
+        - bc;&a ╔ &fИгрок &a{player}&f выиграл
+        - bc;&a ╚ &fИз &cᖉ КЕЙСА С ДОНАТОМ &f- &b&lʟᴇɢᴇɴᴅ
+        - bc;&a
+        - tm;&aПоздравляем!;&fВы получили привилегию &b&lʟᴇɢᴇɴᴅ
+        CHANCE: 5
+      phantom:
+        ID: LEGACY_SKULL_ITEM;eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvM2YzYzExYzYyZTcyZmM5NjNlYTViYmRhNjQ5ZWE5ZDQ1NDk3MjU2NzM2ZmUzYzFkZjFmMmUzOGNmOTM1YjcyIn19fQ==
+        TYPE: GROUP
+        TITLE: '&4&lᴘʜᴀɴᴛᴏᴍ'
+        COMMANDS:
+        - console;lp user {player} group add phantom
+        - bc;&a
+        - bc;&a ╔ &fИгрок &a{player}&f выиграл
+        - bc;&a ╚ &fИз &cᖉ КЕЙСА С ДОНАТОМ &f- &4&lᴘʜᴀɴᴛᴏᴍ
+        - bc;&a
+        - tm;&aПоздравляем!;&fВы получили привилегию &4&lᴘʜᴀɴᴛᴏᴍ
+        CHANCE: 100
+  rub:
+    OPEN_MESSAGES: []
+    ANIMATION_SETTINGS:
+      ROTATE_SOUND: UI_BUTTON_CLICK
+      END_SOUND: BLOCK_CHEST_CLOSE
+      RADIUS: 1.3
+      USE_FROSTLORD: true
+      ROTATE_TIME: 3
+      ITEMS_SPEED: 15
+      PARTICLES_SPEED: 10
+    ITEMS:
+      '100':
+        TYPE: COMMAND
+        ID: LEGACY_SKULL_ITEM;eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYmY3NWQxYjc4NWQxOGQ0N2IzZWE4ZjBhN2UwZmQ0YTFmYWU5ZTdkMzIzY2YzYjEzOGM4Yzc4Y2ZlMjRlZTU5In19fQ==
+        TITLE: '&a&l100 лайтов'
+        COMMANDS:
+        - console;p give {player} 100
+        - bc;&a
+        - bc;&a ╔ &fИгрок &a{player}&f выиграл
+        - bc;&a ╚ &fИз &cᖉ КЕЙСА С ЛАЙТАМИ &f- &aλ100 лайтов
+        - bc;&a
+        CHANCE: 60
+      '500':
+        TYPE: COMMAND
+        ID: LEGACY_SKULL_ITEM;eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYmY3NWQxYjc4NWQxOGQ0N2IzZWE4ZjBhN2UwZmQ0YTFmYWU5ZTdkMzIzY2YzYjEzOGM4Yzc4Y2ZlMjRlZTU5In19fQ==
+        TITLE: '&a&l250 лайтов'
+        COMMANDS:
+        - console;p give {player} 250
+        - bc;&a
+        - bc;&a ╔ &fИгрок &a{player}&f выиграл
+        - bc;&a ╚ &fИз &cᖉ КЕЙСА С ЛАЙТАМИ &f- &aλ250 лайтов
+        - bc;&a
+        CHANCE: 30
+      '800':
+        TYPE: COMMAND
+        ID: LEGACY_SKULL_ITEM;eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYmY3NWQxYjc4NWQxOGQ0N2IzZWE4ZjBhN2UwZmQ0YTFmYWU5ZTdkMzIzY2YzYjEzOGM4Yzc4Y2ZlMjRlZTU5In19fQ==
+        TITLE: '&a&l800 лайтов'
+        COMMANDS:
+        - console;p give {player} 800
+        - bc;&a
+        - bc;&a ╔ &fИгрок &a{player}&f выиграл
+        - bc;&a ╚ &fИз &cᖉ КЕЙСА С ЛАЙТАМИ &f- &aλ800 лайтов
+        - bc;&a
+        CHANCE: 0.1
+      '1200':
+        TYPE: COMMAND
+        ID: LEGACY_SKULL_ITEM;eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYmY3NWQxYjc4NWQxOGQ0N2IzZWE4ZjBhN2UwZmQ0YTFmYWU5ZTdkMzIzY2YzYjEzOGM4Yzc4Y2ZlMjRlZTU5In19fQ==
+        TITLE: '&a&l1200 лайтов'
+        COMMANDS:
+        - console;p give {player} 1200
+        - bc;&a
+        - bc;&a ╔ &fИгрок &a{player}&f выиграл
+        - bc;&a ╚ &fИз &cᖉ КЕЙСА С ЛАЙТАМИ &f- &aλ1.200 лайтов
+        - bc;&a
+        CHANCE: 0.0
+      '2000':
+        TYPE: COMMAND
+        ID: LEGACY_SKULL_ITEM;eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYmY3NWQxYjc4NWQxOGQ0N2IzZWE4ZjBhN2UwZmQ0YTFmYWU5ZTdkMzIzY2YzYjEzOGM4Yzc4Y2ZlMjRlZTU5In19fQ==
+        TITLE: '&a&l2000 лайтов'
+        COMMANDS:
+        - console;p give {player} 2000
+        - bc;&a
+        - bc;&a ╔ &fИгрок &a{player}&f выиграл
+        - bc;&a ╚ &fИз &cᖉ КЕЙСА С ЛАЙТАМИ &f- &aλ2.000 лайтов
+        - bc;&a
+        CHANCE: 0.0
+  title:
+    OPEN_MESSAGES: []
+    LEVEL_GROUPS:
+      ENABLE: true
+      LEVELS:
+        default: 0
+        STAR: 1
+        epic: 2
+        hero: 3
+        prince: 4
+        elite: 5
+        legend: 6
+        phantom: 7
+        king: 8
+        aristocrat: 9
+        youtube: 10
+        helper: 11
+        st:
+          helper: 12
+          moder: 14
+        moder: 13
+        mladmin: 15
+        admin: 16
+    ANIMATION_SETTINGS:
+      ROTATE_SOUND: UI_BUTTON_CLICK
+      END_SOUND: BLOCK_CHEST_CLOSE
+      RADIUS: 1.3
+      USE_FROSTLORD: true
+      ROTATE_TIME: 3
+      ITEMS_SPEED: 20
+      PARTICLES_SPEED: 100
+    ITEMS:
+      shiftgagsgfh:
+        TYPE: GROUP
+        ID: LEGACY_SKULL_ITEM;eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNmM3ZGVhZjJkN2U3MmYyMWZjYTNhOTk2OTQ0ODFhNjc0ZjUxODVjNDRjM2I4ZjUzYjBiNDkzMTBmZTYxNzY3ZCJ9fX0=
+        TITLE: '&aПодписчик'
+        COMMANDS:
+        - console;lp user {player} permission set title.1
+        - tm;&aПоздравляем!;&fВы получили титул &aПодписчик
+        - bc;&a
+        - bc;&a ╔ &fИгрок &a{player} &fвыиграл
+        - bc;&a ╚ &fИз &cᖉ КЕЙСА С ТИТУЛАМИ &f- &aПодписчик
+        - bc;&a
+        CHANCE: 1
+      shiftgagsgf:
+        TYPE: GROUP
+        ID: LEGACY_SKULL_ITEM;eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNmM3ZGVhZjJkN2U3MmYyMWZjYTNhOTk2OTQ0ODFhNjc0ZjUxODVjNDRjM2I4ZjUzYjBiNDkzMTBmZTYxNzY3ZCJ9fX0=
+        TITLE: '&6Стример'
+        COMMANDS:
+        - console;lp user {player} permission set title.2
+        - tm;&aПоздравляем!;&fВы получили титул &6Стример
+        - bc;&a
+        - bc;&a ╔ &fИгрок &a{player} &fвыиграл
+        - bc;&a ╚ &fИз &cᖉ КЕЙСА С ТИТУЛАМИ &f- &6Стример
+        - bc;&a
+        CHANCE: 1
+      shigdgr:
+        TYPE: GROUP
+        ID: LEGACY_SKULL_ITEM;eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNmM3ZGVhZjJkN2U3MmYyMWZjYTNhOTk2OTQ0ODFhNjc0ZjUxODVjNDRjM2I4ZjUzYjBiNDkzMTBmZTYxNzY3ZCJ9fX0=
+        TITLE: '&cФейк'
+        COMMANDS:
+        - console;lp user {player} permission set title.3
+        - tm;&aПоздравляем!;&fВы получили титул &cФейк
+        - bc;&a
+        - bc;&a ╔ &fИгрок &a{player} &fвыиграл
+        - bc;&a ╚ &fИз &cᖉ КЕЙСА С ТИТУЛАМИ &f- &cФейк
+        - bc;&a
+        CHANCE: 1
+      shiftgabf:
+        TYPE: GROUP
+        ID: LEGACY_SKULL_ITEM;eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNmM3ZGVhZjJkN2U3MmYyMWZjYTNhOTk2OTQ0ODFhNjc0ZjUxODVjNDRjM2I4ZjUzYjBiNDkzMTBmZTYxNzY3ZCJ9fX0=
+        TITLE: '&4&lY&F&LT'
+        COMMANDS:
+        - console;lp user {player} permission set title.4
+        - tm;&aПоздравляем!;&fВы получили титул &4&lY&F&LT
+        - bc;&a
+        - bc;&a ╔ &fИгрок &a{player} &fвыиграл
+        - bc;&a ╚ &fИз &cᖉ КЕЙСА С ТИТУЛАМИ &f- &4&lY&F&LT
+        - bc;&a
+        CHANCE: 1
+      shiftgabfe:
+        TYPE: GROUP
+        ID: LEGACY_SKULL_ITEM;eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNmM3ZGVhZjJkN2U3MmYyMWZjYTNhOTk2OTQ0ODFhNjc0ZjUxODVjNDRjM2I4ZjUzYjBiNDkzMTBmZTYxNzY3ZCJ9fX0=
+        TITLE: '&c&lРЕКАЮ'
+        COMMANDS:
+        - console;lp user {player} permission set title.5
+        - tm;&aПоздравляем!;&fВы получили титул &c&lРЕКАЮ
+        - bc;&a
+        - bc;&a ╔ &fИгрок &a{player} &fвыиграл
+        - bc;&a ╚ &fИз &cᖉ КЕЙСА С ТИТУЛАМИ &f- &c&lРЕКАЮ
+        - bc;&a
+        CHANCE: 1
+      shiftgabfeb:
+        TYPE: GROUP
+        ID: LEGACY_SKULL_ITEM;eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNmM3ZGVhZjJkN2U3MmYyMWZjYTNhOTk2OTQ0ODFhNjc0ZjUxODVjNDRjM2I4ZjUzYjBiNDkzMTBmZTYxNzY3ZCJ9fX0=
+        TITLE: '&c&lЮтубер'
+        COMMANDS:
+        - console;lp user {player} permission set title.6
+        - tm;&aПоздравляем!;&fВы получили титул &c&lЮтубер
+        - bc;&a
+        - bc;&a ╔ &fИгрок &a{player} &fвыиграл
+        - bc;&a ╚ &fИз &cᖉ КЕЙСА С ТИТУЛАМИ &f- &c&lЮтубер
+        - bc;&a
+        CHANCE: 1
+      shiftgabffg:
+        TYPE: GROUP
+        ID: LEGACY_SKULL_ITEM;eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNmM3ZGVhZjJkN2U3MmYyMWZjYTNhOTk2OTQ0ODFhNjc0ZjUxODVjNDRjM2I4ZjUzYjBiNDkzMTBmZTYxNzY3ZCJ9fX0=
+        TITLE: '&7&lХейтер'
+        COMMANDS:
+        - console;lp user {player} permission set title.7
+        - tm;&aПоздравляем!;&fВы получили титул &7&lХейтер
+        - bc;&a
+        - bc;&a ╔ &fИгрок &a{player} &fвыиграл
+        - bc;&a ╚ &fИз &cᖉ КЕЙСА С ТИТУЛАМИ &f- &7&lХейтер
+        - bc;&a
+        CHANCE: 1
+      shfhbfeb:
+        TYPE: GROUP
+        ID: LEGACY_SKULL_ITEM;eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNmM3ZGVhZjJkN2U3MmYyMWZjYTNhOTk2OTQ0ODFhNjc0ZjUxODVjNDRjM2I4ZjUzYjBiNDkzMTBmZTYxNzY3ZCJ9fX0=
+        TITLE: '&6&lТоп'
+        COMMANDS:
+        - console;lp user {player} permission set title.8
+        - tm;&aПоздравляем!;&fВы получили титул &6&lТоп
+        - bc;&a
+        - bc;&a ╔ &fИгрок &a{player} &fвыиграл
+        - bc;&a ╚ &fИз &cᖉ КЕЙСА С ТИТУЛАМИ &f- &6&lТоп
+        - bc;&a
+        CHANCE: 1
+      shfghrt4:
+        TYPE: GROUP
+        ID: LEGACY_SKULL_ITEM;eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNmM3ZGVhZjJkN2U3MmYyMWZjYTNhOTk2OTQ0ODFhNjc0ZjUxODVjNDRjM2I4ZjUzYjBiNDkzMTBmZTYxNzY3ZCJ9fX0=
+        TITLE: '&4&lREC'
+        COMMANDS:
+        - console;lp user {player} permission set title.9
+        - tm;&aПоздравляем!;&fВы получили титул &4&lREC
+        - bc;&a
+        - bc;&a ╔ &fИгрок &a{player} &fвыиграл
+        - bc;&a ╚ &fИз &cᖉ КЕЙСА С ТИТУЛАМИ &f- &4&lREC
+        - bc;&a
+        CHANCE: 1
+      shert2f:
+        TYPE: GROUP
+        ID: LEGACY_SKULL_ITEM;eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNmM3ZGVhZjJkN2U3MmYyMWZjYTNhOTk2OTQ0ODFhNjc0ZjUxODVjNDRjM2I4ZjUzYjBiNDkzMTBmZTYxNzY3ZCJ9fX0=
+        TITLE: '&c&lХайповый'
+        COMMANDS:
+        - console;lp user {player} permission set title.10
+        - tm;&aПоздравляем!;&fВы получили титул &c&lХайповый
+        - bc;&a
+        - bc;&a ╔ &fИгрок &a{player} &fвыиграл
+        - bc;&a ╚ &fИз &cᖉ КЕЙСА С ТИТУЛАМИ &f- &c&lХайповый
+        - bc;&a
+        CHANCE: 1
+      shiftg34de:
+        TYPE: GROUP
+        ID: LEGACY_SKULL_ITEM;eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNmM3ZGVhZjJkN2U3MmYyMWZjYTNhOTk2OTQ0ODFhNjc0ZjUxODVjNDRjM2I4ZjUzYjBiNDkzMTBmZTYxNzY3ZCJ9fX0=
+        TITLE: '&f&lНоунейм'
+        COMMANDS:
+        - console;lp user {player} permission set title.11
+        - tm;&aПоздравляем!;&fВы получили титул &f&lНоунейм
+        - bc;&a
+        - bc;&a ╔ &fИгрок &a{player} &fвыиграл
+        - bc;&a ╚ &fИз &cᖉ КЕЙСА С ТИТУЛАМИ &f- &f&lНоунейм
+        - bc;&a
+        CHANCE: 1
+      shietf4b:
+        TYPE: GROUP
+        ID: LEGACY_SKULL_ITEM;eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNmM3ZGVhZjJkN2U3MmYyMWZjYTNhOTk2OTQ0ODFhNjc0ZjUxODVjNDRjM2I4ZjUzYjBiNDkzMTBmZTYxNzY3ZCJ9fX0=
+        TITLE: '&9&lСТРИМ'
+        COMMANDS:
+        - console;lp user {player} permission set title.12
+        - tm;&aПоздравляем!;&fВы получили титул &9&lСТРИМ
+        - bc;&a
+        - bc;&a ╔ &fИгрок &a{player} &fвыиграл
+        - bc;&a ╚ &fИз &cᖉ КЕЙСА С ТИТУЛАМИ &f- &9&lСТРИМ
+        - bc;&a
+        CHANCE: 1
+      shgj4he:
+        TYPE: GROUP
+        ID: LEGACY_SKULL_ITEM;eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNmM3ZGVhZjJkN2U3MmYyMWZjYTNhOTk2OTQ0ODFhNjc0ZjUxODVjNDRjM2I4ZjUzYjBiNDkzMTBmZTYxNzY3ZCJ9fX0=
+        TITLE: '&f&lYou&4&lTube'
+        COMMANDS:
+        - console;lp user {player} permission set title.13
+        - tm;&aПоздравляем!;&fВы получили титул &f&lYou&4&lTube
+        - bc;&a
+        - bc;&a ╔ &fИгрок &a{player} &fвыиграл
+        - bc;&a ╚ &fИз &cᖉ КЕЙСА С ТИТУЛАМИ &f- &f&lYou&4&lTube
+        - bc;&a
+        CHANCE: 1
+      twitcfhf:
+        TYPE: GROUP
+        ID: LEGACY_SKULL_ITEM;eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNmM3ZGVhZjJkN2U3MmYyMWZjYTNhOTk2OTQ0ODFhNjc0ZjUxODVjNDRjM2I4ZjUzYjBiNDkzMTBmZTYxNzY3ZCJ9fX0=
+        TITLE: '&5&lTwitch'
+        COMMANDS:
+        - console;lp user {player} permission set title.14
+        - tm;&aПоздравляем!;&fВы получили титул &5&lTwitch
+        - bc;&a
+        - bc;&a ╔ &fИгрок &a{player} &fвыиграл
+        - bc;&a ╚ &fИз &cᖉ КЕЙСА С ТИТУЛАМИ &f- &5&lTwitch
+        - bc;&a
+        CHANCE: 1
+      twitcfghf:
+        TYPE: GROUP
+        ID: LEGACY_SKULL_ITEM;eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNmM3ZGVhZjJkN2U3MmYyMWZjYTNhOTk2OTQ0ODFhNjc0ZjUxODVjNDRjM2I4ZjUzYjBiNDkzMTBmZTYxNzY3ZCJ9fX0=
+        TITLE: '&dНубик'
+        COMMANDS:
+        - console;lp user {player} permission set title2.1
+        - tm;&aПоздравляем!;&fВы получили титул &dНубик
+        - bc;&a
+        - bc;&a ╔ &fИгрок &a{player} &fвыиграл
+        - bc;&a ╚ &fИз &cᖉ КЕЙСА С ТИТУЛАМИ &f- &dНубик
+        - bc;&a
+        CHANCE: 1
+      twdfgr3:
+        TYPE: GROUP
+        ID: LEGACY_SKULL_ITEM;eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNmM3ZGVhZjJkN2U3MmYyMWZjYTNhOTk2OTQ0ODFhNjc0ZjUxODVjNDRjM2I4ZjUzYjBiNDkzMTBmZTYxNzY3ZCJ9fX0=
+        TITLE: '&aБомжик'
+        COMMANDS:
+        - console;lp user {player} permission set title2.2
+        - tm;&aПоздравляем!;&fВы получили титул &aБомжик
+        - bc;&a
+        - bc;&a ╔ &fИгрок &a{player} &fвыиграл
+        - bc;&a ╚ &fИз &cᖉ КЕЙСА С ТИТУЛАМИ &f- &aБомжик
+        - bc;&a
+        CHANCE: 1
+      twitcfghуsfdf:
+        TYPE: GROUP
+        ID: LEGACY_SKULL_ITEM;eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNmM3ZGVhZjJkN2U3MmYyMWZjYTNhOTk2OTQ0ODFhNjc0ZjUxODVjNDRjM2I4ZjUzYjBiNDkzMTBmZTYxNzY3ZCJ9fX0=
+        TITLE: '&eЕззка'
+        COMMANDS:
+        - console;lp user {player} permission set title2.3
+        - tm;&aПоздравляем!;&fВы получили титул &eЕззка
+        - bc;&a
+        - bc;&a ╔ &fИгрок &a{player} &fвыиграл
+        - bc;&a ╚ &fИз &cᖉ КЕЙСА С ТИТУЛАМИ &f- &eЕззка
+        - bc;&a
+        CHANCE: 1
+      twitcfgwershf:
+        TYPE: GROUP
+        ID: LEGACY_SKULL_ITEM;eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNmM3ZGVhZjJkN2U3MmYyMWZjYTNhOTk2OTQ0ODFhNjc0ZjUxODVjNDRjM2I4ZjUzYjBiNDkzMTBmZTYxNzY3ZCJ9fX0=
+        TITLE: '&cОбманщик'
+        COMMANDS:
+        - console;lp user {player} permission set title2.4
+        - tm;&aПоздравляем!;&fВы получили титул &cОбманщик
+        - bc;&a
+        - bc;&a ╔ &fИгрок &a{player} &fвыиграл
+        - bc;&a ╚ &fИз &cᖉ КЕЙСА С ТИТУЛАМИ &f- &cОбманщик
+        - bc;&a
+        CHANCE: 1
+      twirtydbfb:
+        TYPE: GROUP
+        ID: LEGACY_SKULL_ITEM;eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNmM3ZGVhZjJkN2U3MmYyMWZjYTNhOTk2OTQ0ODFhNjc0ZjUxODVjNDRjM2I4ZjUzYjBiNDkzMTBmZTYxNzY3ZCJ9fX0=
+        TITLE: '&5&lГриферша'
+        COMMANDS:
+        - console;lp user {player} permission set title2.5
+        - tm;&aПоздравляем!;&fВы получили титул &5&lГриферша
+        - bc;&a
+        - bc;&a ╔ &fИгрок &a{player} &fвыиграл
+        - bc;&a ╚ &fИз &cᖉ КЕЙСА С ТИТУЛАМИ &f- &5&lГриферша
+        - bc;&a
+        CHANCE: 1
+      ttditcfghf:
+        TYPE: GROUP
+        ID: LEGACY_SKULL_ITEM;eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNmM3ZGVhZjJkN2U3MmYyMWZjYTNhOTk2OTQ0ODFhNjc0ZjUxODVjNDRjM2I4ZjUzYjBiNDkzMTBmZTYxNzY3ZCJ9fX0=
+        TITLE: '&aБомжик'
+        COMMANDS:
+        - console;lp user {player} permission set title2.6
+        - tm;&aПоздравляем!;&fВы получили титул &b&lАлмазник
+        - bc;&a
+        - bc;&a ╔ &fИгрок &a{player} &fвыиграл
+        - bc;&a ╚ &fИз &cᖉ КЕЙСА С ТИТУЛАМИ &f- &b&lАлмазник
+        - bc;&a
+        CHANCE: 1
+      twitcfghbghf:
+        TYPE: GROUP
+        ID: LEGACY_SKULL_ITEM;eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNmM3ZGVhZjJkN2U3MmYyMWZjYTNhOTk2OTQ0ODFhNjc0ZjUxODVjNDRjM2I4ZjUzYjBiNDkzMTBmZTYxNzY3ZCJ9fX0=
+        TITLE: '&4&lГрифер'
+        COMMANDS:
+        - console;lp user {player} permission set title2.7
+        - tm;&aПоздравляем!;&fВы получили титул &4&lГрифер
+        - bc;&a
+        - bc;&a ╔ &fИгрок &a{player} &fвыиграл
+        - bc;&a ╚ &fИз &cᖉ КЕЙСА С ТИТУЛАМИ &f- &4&lГрифер
+        - bc;&a
+        CHANCE: 1
+      fghfhtghf:
+        TYPE: GROUP
+        ID: LEGACY_SKULL_ITEM;eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNmM3ZGVhZjJkN2U3MmYyMWZjYTNhOTk2OTQ0ODFhNjc0ZjUxODVjNDRjM2I4ZjUzYjBiNDkzMTBmZTYxNzY3ZCJ9fX0=
+        TITLE: '&6&lПро'
+        COMMANDS:
+        - console;lp user {player} permission set title2.8
+        - tm;&aПоздравляем!;&fВы получили титул &6&lПро
+        - bc;&a
+        - bc;&a ╔ &fИгрок &a{player} &fвыиграл
+        - bc;&a ╚ &fИз &cᖉ КЕЙСА С ТИТУЛАМИ &f- &6&lПро
+        - bc;&a
+        CHANCE: 1
+      twitcf3432f:
+        TYPE: GROUP
+        ID: LEGACY_SKULL_ITEM;eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNmM3ZGVhZjJkN2U3MmYyMWZjYTNhOTk2OTQ0ODFhNjc0ZjUxODVjNDRjM2I4ZjUzYjBiNDkzMTBmZTYxNzY3ZCJ9fX0=
+        TITLE: '&c&lТопер'
+        COMMANDS:
+        - console;lp user {player} permission set title2.9
+        - tm;&aПоздравляем!;&fВы получили титул &c&lТопер
+        - bc;&a
+        - bc;&a ╔ &fИгрок &a{player} &fвыиграл
+        - bc;&a ╚ &fИз &cᖉ КЕЙСА С ТИТУЛАМИ &f- &c&lТопер
+        - bc;&a
+        CHANCE: 1
+      twitcdryefghf:
+        TYPE: GROUP
+        ID: LEGACY_SKULL_ITEM;eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNmM3ZGVhZjJkN2U3MmYyMWZjYTNhOTk2OTQ0ODFhNjc0ZjUxODVjNDRjM2I4ZjUzYjBiNDkzMTBmZTYxNzY3ZCJ9fX0=
+        TITLE: '&2&lДонатер'
+        COMMANDS:
+        - console;lp user {player} permission set title2.10
+        - tm;&aПоздравляем!;&fВы получили титул &2&lДонатер
+        - bc;&a
+        - bc;&a ╔ &fИгрок &a{player} &fвыиграл
+        - bc;&a ╚ &fИз &cᖉ КЕЙСА С ТИТУЛАМИ &f- &2&lДонатер
+        - bc;&a
+        CHANCE: 1
+      twitcfghfbbf:
+        TYPE: GROUP
+        ID: LEGACY_SKULL_ITEM;eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNmM3ZGVhZjJkN2U3MmYyMWZjYTNhOTk2OTQ0ODFhNjc0ZjUxODVjNDRjM2I4ZjUzYjBiNDkzMTBmZTYxNzY3ZCJ9fX0=
+        TITLE: '&e&lБогатый'
+        COMMANDS:
+        - console;lp user {player} permission set title2.11
+        - tm;&aПоздравляем!;&fВы получили титул &e&lБогатый
+        - bc;&a
+        - bc;&a ╔ &fИгрок &a{player} &fвыиграл
+        - bc;&a ╚ &fИз &cᖉ КЕЙСА С ТИТУЛАМИ &f- &e&lБогатый
+        - bc;&a
+        CHANCE: 1
+      twitcsdsfdsffghf:
+        TYPE: GROUP
+        ID: LEGACY_SKULL_ITEM;eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNmM3ZGVhZjJkN2U3MmYyMWZjYTNhOTk2OTQ0ODFhNjc0ZjUxODVjNDRjM2I4ZjUzYjBiNDkzMTBmZTYxNzY3ZCJ9fX0=
+        TITLE: '&c&lЧитер'
+        COMMANDS:
+        - console;lp user {player} permission set title2.12
+        - tm;&aПоздравляем!;&fВы получили титул &c&lЧитер
+        - bc;&a
+        - bc;&a ╔ &fИгрок &a{player} &fвыиграл
+        - bc;&a ╚ &fИз &cᖉ КЕЙСА С ТИТУЛАМИ &f- &c&lЧитер
+        - bc;&a
+        CHANCE: 1
+      tfcfghf:
+        TYPE: GROUP
+        ID: LEGACY_SKULL_ITEM;eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNmM3ZGVhZjJkN2U3MmYyMWZjYTNhOTk2OTQ0ODFhNjc0ZjUxODVjNDRjM2I4ZjUzYjBiNDkzMTBmZTYxNzY3ZCJ9fX0=
+        TITLE: '&e&lНЕПОБЕДИМЫЙ'
+        COMMANDS:
+        - console;lp user {player} permission set title2.14
+        - tm;&aПоздравляем!;&fВы получили титул &e&lНЕПОБЕДИМЫЙ
+        - bc;&a
+        - bc;&a ╔ &fИгрок &a{player} &fвыиграл
+        - bc;&a ╚ &fИз &cᖉ КЕЙСА С ТИТУЛАМИ &f- &e&lНЕПОБЕДИМЫЙ
+        - bc;&a
+        CHANCE: 1
+      ww523:
+        TYPE: GROUP
+        ID: LEGACY_SKULL_ITEM;eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNmM3ZGVhZjJkN2U3MmYyMWZjYTNhOTk2OTQ0ODFhNjc0ZjUxODVjNDRjM2I4ZjUzYjBiNDkzMTBmZTYxNzY3ZCJ9fX0=
+        TITLE: '&dСвинья'
+        COMMANDS:
+        - console;lp user {player} permission set title3.1
+        - tm;&aПоздравляем!;&fВы получили титул &dСвинья
+        - bc;&a
+        - bc;&a ╔ &fИгрок &a{player} &fвыиграл
+        - bc;&a ╚ &fИз &cᖉ КЕЙСА С ТИТУЛАМИ &f- &dСвинья
+        - bc;&a
+        CHANCE: 1
+      ww543:
+        TYPE: GROUP
+        ID: LEGACY_SKULL_ITEM;eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNmM3ZGVhZjJkN2U3MmYyMWZjYTNhOTk2OTQ0ODFhNjc0ZjUxODVjNDRjM2I4ZjUzYjBiNDkzMTBmZTYxNzY3ZCJ9fX0=
+        TITLE: '&7Волк'
+        COMMANDS:
+        - console;lp user {player} permission set title3.2
+        - tm;&aПоздравляем!;&fВы получили титул &7Волк
+        - bc;&a
+        - bc;&a ╔ &fИгрок &a{player} &fвыиграл
+        - bc;&a ╚ &fИз &cᖉ КЕЙСА С ТИТУЛАМИ &f- &7Волк
+        - bc;&a
+        CHANCE: 1
+      dgdfgr3d:
+        TYPE: GROUP
+        ID: LEGACY_SKULL_ITEM;eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNmM3ZGVhZjJkN2U3MmYyMWZjYTNhOTk2OTQ0ODFhNjc0ZjUxODVjNDRjM2I4ZjUzYjBiNDkzMTBmZTYxNzY3ZCJ9fX0=
+        TITLE: '&eОцелот'
+        COMMANDS:
+        - console;lp user {player} permission set title3.3
+        - tm;&aПоздравляем!;&fВы получили титул &eОцелот
+        - bc;&a
+        - bc;&a ╔ &fИгрок &a{player} &fвыиграл
+        - bc;&a ╚ &fИз &cᖉ КЕЙСА С ТИТУЛАМИ &f- &eОцелот
+        - bc;&a
+        CHANCE: 1
+      ww52dgdfgb3:
+        TYPE: GROUP
+        ID: LEGACY_SKULL_ITEM;eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNmM3ZGVhZjJkN2U3MmYyMWZjYTNhOTk2OTQ0ODFhNjc0ZjUxODVjNDRjM2I4ZjUzYjBiNDkzMTBmZTYxNzY3ZCJ9fX0=
+        TITLE: '&7&lСкелет'
+        COMMANDS:
+        - console;lp user {player} permission set title3.4
+        - tm;&aПоздравляем!;&fВы получили титул &7&lСкелет
+        - bc;&a
+        - bc;&a ╔ &fИгрок &a{player} &fвыиграл
+        - bc;&a ╚ &fИз &cᖉ КЕЙСА С ТИТУЛАМИ &f- &7&lСкелет
+        - bc;&a
+        CHANCE: 1
+      ww5723ffh:
+        TYPE: GROUP
+        ID: LEGACY_SKULL_ITEM;eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNmM3ZGVhZjJkN2U3MmYyMWZjYTNhOTk2OTQ0ODFhNjc0ZjUxODVjNDRjM2I4ZjUzYjBiNDkzMTBmZTYxNzY3ZCJ9fX0=
+        TITLE: '&2&lЗомби'
+        COMMANDS:
+        - console;lp user {player} permission set title3.5
+        - tm;&aПоздравляем!;&fВы получили титул &2&lЗомби
+        - bc;&a
+        - bc;&a ╔ &fИгрок &a{player} &fвыиграл
+        - bc;&a ╚ &fИз &cᖉ КЕЙСА С ТИТУЛАМИ &f- &2&lЗомби
+        - bc;&a
+        CHANCE: 1
+      ww5ffhfght3:
+        TYPE: GROUP
+        ID: LEGACY_SKULL_ITEM;eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNmM3ZGVhZjJkN2U3MmYyMWZjYTNhOTk2OTQ0ODFhNjc0ZjUxODVjNDRjM2I4ZjUzYjBiNDkzMTBmZTYxNzY3ZCJ9fX0=
+        TITLE: '&b&lСпрут'
+        COMMANDS:
+        - console;lp user {player} permission set title3.6
+        - tm;&aПоздравляем!;&fВы получили титул &b&lСпрут
+        - bc;&a
+        - bc;&a ╔ &fИгрок &a{player} &fвыиграл
+        - bc;&a ╚ &fИз &cᖉ КЕЙСА С ТИТУЛАМИ &f- &b&lСпрут
+        - bc;&a
+        CHANCE: 1
+      ww52hfghr3c3:
+        TYPE: GROUP
+        ID: LEGACY_SKULL_ITEM;eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNmM3ZGVhZjJkN2U3MmYyMWZjYTNhOTk2OTQ0ODFhNjc0ZjUxODVjNDRjM2I4ZjUzYjBiNDkzMTBmZTYxNzY3ZCJ9fX0=
+        TITLE: '&a&lСлизень'
+        COMMANDS:
+        - console;lp user {player} permission set title3.7
+        - tm;&aПоздравляем!;&fВы получили титул &a&lСлизень
+        - bc;&a
+        - bc;&a ╔ &fИгрок &a{player} &fвыиграл
+        - bc;&a ╚ &fИз &cᖉ КЕЙСА С ТИТУЛАМИ &f- &a&lСлизень
+        - bc;&a
+        CHANCE: 1
+      rtryfgffb:
+        TYPE: GROUP
+        ID: LEGACY_SKULL_ITEM;eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNmM3ZGVhZjJkN2U3MmYyMWZjYTNhOTk2OTQ0ODFhNjc0ZjUxODVjNDRjM2I4ZjUzYjBiNDkzMTBmZTYxNzY3ZCJ9fX0=
+        TITLE: '&6&lЖитель'
+        COMMANDS:
+        - console;lp user {player} permission set title3.8
+        - tm;&aПоздравляем!;&fВы получили титул &6&lЖитель
+        - bc;&a
+        - bc;&a ╔ &fИгрок &a{player} &fвыиграл
+        - bc;&a ╚ &fИз &cᖉ КЕЙСА С ТИТУЛАМИ &f- &6&lЖитель
+        - bc;&a
+        CHANCE: 1
+      ww52dgdfg3:
+        TYPE: GROUP
+        ID: LEGACY_SKULL_ITEM;eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNmM3ZGVhZjJkN2U3MmYyMWZjYTNhOTk2OTQ0ODFhNjc0ZjUxODVjNDRjM2I4ZjUzYjBiNDkzMTBmZTYxNzY3ZCJ9fX0=
+        TITLE: '&8&lИссушитель'
+        COMMANDS:
+        - console;lp user {player} permission set title3.9
+        - tm;&aПоздравляем!;&fВы получили титул &8&lИссушитель
+        - bc;&a
+        - bc;&a ╔ &fИгрок &a{player} &fвыиграл
+        - bc;&a ╚ &fИз &cᖉ КЕЙСА С ТИТУЛАМИ &f- &8&lИссушитель
+        - bc;&a
+        CHANCE: 1
+      wwfgfhfghr43:
+        TYPE: GROUP
+        ID: LEGACY_SKULL_ITEM;eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNmM3ZGVhZjJkN2U3MmYyMWZjYTNhOTk2OTQ0ODFhNjc0ZjUxODVjNDRjM2I4ZjUzYjBiNDkzMTBmZTYxNzY3ZCJ9fX0=
+        TITLE: '&e&lЛама'
+        COMMANDS:
+        - console;lp user {player} permission set title3.10
+        - tm;&aПоздравляем!;&fВы получили титул &e&lЛама
+        - bc;&a
+        - bc;&a ╔ &fИгрок &a{player} &fвыиграл
+        - bc;&a ╚ &fИз &cᖉ КЕЙСА С ТИТУЛАМИ &f- &e&lЛама
+        - bc;&a
+        CHANCE: 1
+      wwrtyhf:
+        TYPE: GROUP
+        ID: LEGACY_SKULL_ITEM;eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNmM3ZGVhZjJkN2U3MmYyMWZjYTNhOTk2OTQ0ODFhNjc0ZjUxODVjNDRjM2I4ZjUzYjBiNDkzMTBmZTYxNzY3ZCJ9fX0=
+        TITLE: '&6&lИфрит'
+        COMMANDS:
+        - console;lp user {player} permission set title3.11
+        - tm;&aПоздравляем!;&fВы получили титул &6&lИфрит
+        - bc;&a
+        - bc;&a ╔ &fИгрок &a{player} &fвыиграл
+        - bc;&a ╚ &fИз &cᖉ КЕЙСА С ТИТУЛАМИ &f- &6&lИфрит
+        - bc;&a
+        CHANCE: 1
+      ww52bb12243:
+        TYPE: GROUP
+        ID: LEGACY_SKULL_ITEM;eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNmM3ZGVhZjJkN2U3MmYyMWZjYTNhOTk2OTQ0ODFhNjc0ZjUxODVjNDRjM2I4ZjUzYjBiNDkzMTBmZTYxNzY3ZCJ9fX0=
+        TITLE: '&d&lШалкер'
+        COMMANDS:
+        - console;lp user {player} permission set title3.12
+        - tm;&aПоздравляем!;&fВы получили титул &d&lШалкер
+        - bc;&a
+        - bc;&a ╔ &fИгрок &a{player} &fвыиграл
+        - bc;&a ╚ &fИз &cᖉ КЕЙСА С ТИТУЛАМИ &f- &d&lШалкер
+        - bc;&a
+        CHANCE: 1
+      ww523bbbbbbb:
+        TYPE: GROUP
+        ID: LEGACY_SKULL_ITEM;eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNmM3ZGVhZjJkN2U3MmYyMWZjYTNhOTk2OTQ0ODFhNjc0ZjUxODVjNDRjM2I4ZjUzYjBiNDkzMTBmZTYxNzY3ZCJ9fX0=
+        TITLE: '&a&l&nКрипер&r'
+        COMMANDS:
+        - console;lp user {player} permission set title3.13
+        - tm;&aПоздравляем!;&fВы получили титул &a&l&nКрипер&r
+        - bc;&a
+        - bc;&a ╔ &fИгрок &a{player} &fвыиграл
+        - bc;&a ╚ &fИз &cᖉ КЕЙСА С ТИТУЛАМИ &f- &a&l&nКрипер&r
+        - bc;&a
+        CHANCE: 1
+      ww523bdfsbbbbbb:
+        TYPE: GROUP
+        ID: LEGACY_SKULL_ITEM;eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNmM3ZGVhZjJkN2U3MmYyMWZjYTNhOTk2OTQ0ODFhNjc0ZjUxODVjNDRjM2I4ZjUzYjBiNDkzMTBmZTYxNzY3ZCJ9fX0=
+        TITLE: '&9&l&nФантом&r'
+        COMMANDS:
+        - console;lp user {player} permission set title3.14
+        - tm;&aПоздравляем!;&fВы получили титул &9&l&nФантом&r
+        - bc;&a
+        - bc;&a ╔ &fИгрок &a{player} &fвыиграл
+        - bc;&a ╚ &fИз &cᖉ КЕЙСА С ТИТУЛАМИ &f- &9&l&nФантом&r
+        - bc;&a
+        CHANCE: 1
+      tttyuhg:
+        TYPE: GROUP
+        ID: LEGACY_SKULL_ITEM;eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNmM3ZGVhZjJkN2U3MmYyMWZjYTNhOTk2OTQ0ODFhNjc0ZjUxODVjNDRjM2I4ZjUzYjBiNDkzMTBmZTYxNzY3ZCJ9fX0=
+        TITLE: '&bWTF?'
+        COMMANDS:
+        - console;lp user {player} permission set title4.1
+        - tm;&aПоздравляем!;&fВы получили титул &bWTF?
+        - bc;&a
+        - bc;&a ╔ &fИгрок &a{player} &fвыиграл
+        - bc;&a ╚ &fИз &cᖉ КЕЙСА С ТИТУЛАМИ &f- &bWTF?
+        - bc;&a
+        CHANCE: 1
+      tttyuhgge:
+        TYPE: GROUP
+        ID: LEGACY_SKULL_ITEM;eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNmM3ZGVhZjJkN2U3MmYyMWZjYTNhOTk2OTQ0ODFhNjc0ZjUxODVjNDRjM2I4ZjUzYjBiNDkzMTBmZTYxNzY3ZCJ9fX0=
+        TITLE: '&bWTF?'
+        COMMANDS:
+        - console;lp user {player} permission set title4.2
+        - tm;&aПоздравляем!;&fВы получили титул &e&lШО?
+        - bc;&a
+        - bc;&a ╔ &fИгрок &a{player} &fвыиграл
+        - bc;&a ╚ &fИз &cᖉ КЕЙСА С ТИТУЛАМИ &f- &e&lШО?
+        - bc;&a
+        CHANCE: 1
+      tttyuhddfg:
+        TYPE: GROUP
+        ID: LEGACY_SKULL_ITEM;eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNmM3ZGVhZjJkN2U3MmYyMWZjYTNhOTk2OTQ0ODFhNjc0ZjUxODVjNDRjM2I4ZjUzYjBiNDkzMTBmZTYxNzY3ZCJ9fX0=
+        TITLE: '&A&LШИЗА'
+        COMMANDS:
+        - console;lp user {player} permission set title4.3
+        - tm;&aПоздравляем!;&fВы получили титул &A&LШИЗА
+        - bc;&a
+        - bc;&a ╔ &fИгрок &a{player} &fвыиграл
+        - bc;&a ╚ &fИз &cᖉ КЕЙСА С ТИТУЛАМИ &f- &A&LШИЗА
+        - bc;&a
+        CHANCE: 1
+      tttdy23uhg:
+        TYPE: GROUP
+        ID: LEGACY_SKULL_ITEM;eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNmM3ZGVhZjJkN2U3MmYyMWZjYTNhOTk2OTQ0ODFhNjc0ZjUxODVjNDRjM2I4ZjUzYjBiNDkzMTBmZTYxNzY3ZCJ9fX0=
+        TITLE: '&4&lБАН'
+        COMMANDS:
+        - console;lp user {player} permission set title4.4
+        - tm;&aПоздравляем!;&fВы получили титул &4&lБАН
+        - bc;&a
+        - bc;&a ╔ &fИгрок &a{player} &fвыиграл
+        - bc;&a ╚ &fИз &cᖉ КЕЙСА С ТИТУЛАМИ &f- &4&lБАН
+        - bc;&a
+        CHANCE: 1
+      tttyuhgbbf:
+        TYPE: GROUP
+        ID: LEGACY_SKULL_ITEM;eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNmM3ZGVhZjJkN2U3MmYyMWZjYTNhOTk2OTQ0ODFhNjc0ZjUxODVjNDRjM2I4ZjUzYjBiNDkzMTBmZTYxNzY3ZCJ9fX0=
+        TITLE: '&a&lАНТИДЕНКОВ'
+        COMMANDS:
+        - console;lp user {player} permission set title4.5
+        - tm;&aПоздравляем!;&fВы получили титул &a&lАНТИДЕНКОВ
+        - bc;&a
+        - bc;&a ╔ &fИгрок &a{player} &fвыиграл
+        - bc;&a ╚ &fИз &cᖉ КЕЙСА С ТИТУЛАМИ &f- &a&lАНТИДЕНКОВ
+        - bc;&a
+        CHANCE: 1
+      ts2:
+        TYPE: GROUP
+        ID: LEGACY_SKULL_ITEM;eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNmM3ZGVhZjJkN2U3MmYyMWZjYTNhOTk2OTQ0ODFhNjc0ZjUxODVjNDRjM2I4ZjUzYjBiNDkzMTBmZTYxNzY3ZCJ9fX0=
+        TITLE: '&9&lКРЕЙЗИ'
+        COMMANDS:
+        - console;lp user {player} permission set title4.6
+        - tm;&aПоздравляем!;&fВы получили титул &9&lКРЕЙЗИ
+        - bc;&a
+        - bc;&a ╔ &fИгрок &a{player} &fвыиграл
+        - bc;&a ╚ &fИз &cᖉ КЕЙСА С ТИТУЛАМИ &f- &9&lКРЕЙЗИ
+        - bc;&a
+        CHANCE: 1
+      tsdwttyuhg:
+        TYPE: GROUP
+        ID: LEGACY_SKULL_ITEM;eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNmM3ZGVhZjJkN2U3MmYyMWZjYTNhOTk2OTQ0ODFhNjc0ZjUxODVjNDRjM2I4ZjUzYjBiNDkzMTBmZTYxNzY3ZCJ9fX0=
+        TITLE: '&a&lКАВО?'
+        COMMANDS:
+        - console;lp user {player} permission set title4.7
+        - tm;&aПоздравляем!;&fВы получили титул &a&lКАВО?
+        - bc;&a
+        - bc;&a ╔ &fИгрок &a{player} &fвыиграл
+        - bc;&a ╚ &fИз &cᖉ КЕЙСА С ТИТУЛАМИ &f- &a&lКАВО?
+        - bc;&a
+        CHANCE: 1
+      tttyuhgvvs234:
+        TYPE: GROUP
+        ID: LEGACY_SKULL_ITEM;eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNmM3ZGVhZjJkN2U3MmYyMWZjYTNhOTk2OTQ0ODFhNjc0ZjUxODVjNDRjM2I4ZjUzYjBiNDkzMTBmZTYxNzY3ZCJ9fX0=
+        TITLE: '&d&lЛОЛ'
+        COMMANDS:
+        - console;lp user {player} permission set title4.8
+        - tm;&aПоздравляем!;&fВы получили титул &d&lЛОЛ
+        - bc;&a
+        - bc;&a ╔ &fИгрок &a{player} &fвыиграл
+        - bc;&a ╚ &fИз &cᖉ КЕЙСА С ТИТУЛАМИ &f- &d&lЛОЛ
+        - bc;&a
+        CHANCE: 1
+      tttyuhgb3s:
+        TYPE: GROUP
+        ID: LEGACY_SKULL_ITEM;eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNmM3ZGVhZjJkN2U3MmYyMWZjYTNhOTk2OTQ0ODFhNjc0ZjUxODVjNDRjM2I4ZjUzYjBiNDkzMTBmZTYxNzY3ZCJ9fX0=
+        TITLE: '&e&lЧИ&B&LДА?'
+        COMMANDS:
+        - console;lp user {player} permission set title4.9
+        - tm;&aПоздравляем!;&fВы получили титул &e&lЧИ&B&LДА?
+        - bc;&a
+        - bc;&a ╔ &fИгрок &a{player} &fвыиграл
+        - bc;&a ╚ &fИз &cᖉ КЕЙСА С ТИТУЛАМИ &f- &e&lЧИ&B&LДА?
+        - bc;&a
+        CHANCE: 1
+      tttbvgbssqwe:
+        TYPE: GROUP
+        ID: LEGACY_SKULL_ITEM;eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNmM3ZGVhZjJkN2U3MmYyMWZjYTNhOTk2OTQ0ODFhNjc0ZjUxODVjNDRjM2I4ZjUzYjBiNDkzMTBmZTYxNzY3ZCJ9fX0=
+        TITLE: '&d&lGG'
+        COMMANDS:
+        - console;lp user {player} permission set title4.10
+        - tm;&aПоздравляем!;&fВы получили титул &d&lGG
+        - bc;&a
+        - bc;&a ╔ &fИгрок &a{player} &fвыиграл
+        - bc;&a ╚ &fИз &cᖉ КЕЙСА С ТИТУЛАМИ &f- &d&lGG
+        - bc;&a
+        CHANCE: 1
+      tttyuh35gdg:
+        TYPE: GROUP
+        ID: LEGACY_SKULL_ITEM;eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNmM3ZGVhZjJkN2U3MmYyMWZjYTNhOTk2OTQ0ODFhNjc0ZjUxODVjNDRjM2I4ZjUzYjBiNDkzMTBmZTYxNzY3ZCJ9fX0=
+        TITLE: '&b&lКЕФТЕМЕ'
+        COMMANDS:
+        - console;lp user {player} permission set title4.11
+        - tm;&aПоздравляем!;&fВы получили титул &b&lКЕФТЕМЕ
+        - bc;&a
+        - bc;&a ╔ &fИгрок &a{player} &fвыиграл
+        - bc;&a ╚ &fИз &cᖉ КЕЙСА С ТИТУЛАМИ &f- &b&lКЕФТЕМЕ
+        - bc;&a
+        CHANCE: 1
+      tttyuhbsgrt:
+        TYPE: GROUP
+        ID: LEGACY_SKULL_ITEM;eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNmM3ZGVhZjJkN2U3MmYyMWZjYTNhOTk2OTQ0ODFhNjc0ZjUxODVjNDRjM2I4ZjUzYjBiNDkzMTBmZTYxNzY3ZCJ9fX0=
+        TITLE: '&4&lЧСВ'
+        COMMANDS:
+        - console;lp user {player} permission set title4.12
+        - tm;&aПоздравляем!;&fВы получили титул &4&lЧСВ
+        - bc;&a
+        - bc;&a ╔ &fИгрок &a{player} &fвыиграл
+        - bc;&a ╚ &fИз &cᖉ КЕЙСА С ТИТУЛАМИ &f- &4&lЧСВ
+        - bc;&a
+        CHANCE: 1
+      tgfttdfgyuhg:
+        TYPE: GROUP
+        ID: LEGACY_SKULL_ITEM;eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNmM3ZGVhZjJkN2U3MmYyMWZjYTNhOTk2OTQ0ODFhNjc0ZjUxODVjNDRjM2I4ZjUzYjBiNDkzMTBmZTYxNzY3ZCJ9fX0=
+        TITLE: '&e&l&nЪЕЪ&r'
+        COMMANDS:
+        - console;lp user {player} permission set title4.13
+        - tm;&aПоздравляем!;&fВы получили титул &e&l&nЪЕЪ&r
+        - bc;&a
+        - bc;&a ╔ &fИгрок &a{player} &fвыиграл
+        - bc;&a ╚ &fИз &cᖉ КЕЙСА С ТИТУЛАМИ &f- &e&l&nЪЕЪ&r
+        - bc;&a
+        CHANCE: 1
+      ttty2417uhg:
+        TYPE: GROUP
+        ID: LEGACY_SKULL_ITEM;eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNmM3ZGVhZjJkN2U3MmYyMWZjYTNhOTk2OTQ0ODFhNjc0ZjUxODVjNDRjM2I4ZjUzYjBiNDkzMTBmZTYxNzY3ZCJ9fX0=
+        TITLE: '&e&L&nПУТИН&r'
+        COMMANDS:
+        - console;lp user {player} permission set title4.14
+        - tm;&aПоздравляем!;&fВы получили титул &e&L&nПУТИН&r
+        - bc;&a
+        - bc;&a ╔ &fИгрок &a{player} &fвыиграл
+        - bc;&a ╚ &fИз &cᖉ КЕЙСА С ТИТУЛАМИ &f- &e&L&nПУТИН&r
+        - bc;&a
+        CHANCE: 1
+      holdon2:
+        TYPE: GROUP
+        ID: LEGACY_SKULL_ITEM;eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNmM3ZGVhZjJkN2U3MmYyMWZjYTNhOTk2OTQ0ODFhNjc0ZjUxODVjNDRjM2I4ZjUzYjBiNDkzMTBmZTYxNzY3ZCJ9fX0=
+        TITLE: '&aГеракл'
+        COMMANDS:
+        - console;lp user {player} permission set title5.2
+        - tm;&aПоздравляем!;&fВы получили титул &aГеракл
+        - bc;&a
+        - bc;&a ╔ &fИгрок &a{player} &fвыиграл
+        - bc;&a ╚ &fИз &cᖉ КЕЙСА С ТИТУЛАМИ &f- &aГеракл
+        - bc;&a
+        CHANCE: 1
+      holdodwen2:
+        TYPE: GROUP
+        ID: LEGACY_SKULL_ITEM;eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNmM3ZGVhZjJkN2U3MmYyMWZjYTNhOTk2OTQ0ODFhNjc0ZjUxODVjNDRjM2I4ZjUzYjBiNDkzMTBmZTYxNzY3ZCJ9fX0=
+        TITLE: '&cОдиссей'
+        COMMANDS:
+        - console;lp user {player} permission set title5.3
+        - tm;&aПоздравляем!;&fВы получили титул &cОдиссей
+        - bc;&a
+        - bc;&a ╔ &fИгрок &a{player} &fвыиграл
+        - bc;&a ╚ &fИз &cᖉ КЕЙСА С ТИТУЛАМИ &f- &cОдиссей
+        - bc;&a
+        CHANCE: 1
+      holdon2g:
+        TYPE: GROUP
+        ID: LEGACY_SKULL_ITEM;eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNmM3ZGVhZjJkN2U3MmYyMWZjYTNhOTk2OTQ0ODFhNjc0ZjUxODVjNDRjM2I4ZjUzYjBiNDkzMTBmZTYxNzY3ZCJ9fX0=
+        TITLE: '&b&lПосейдон'
+        COMMANDS:
+        - console;lp user {player} permission set title5.4
+        - tm;&aПоздравляем!;&fВы получили титул &b&lПосейдон
+        - bc;&a
+        - bc;&a ╔ &fИгрок &a{player} &fвыиграл
+        - bc;&a ╚ &fИз &cᖉ КЕЙСА С ТИТУЛАМИ &f- &b&lПосейдон
+        - bc;&a
+        CHANCE: 1
+      hoeedldon2:
+        TYPE: GROUP
+        ID: LEGACY_SKULL_ITEM;eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNmM3ZGVhZjJkN2U3MmYyMWZjYTNhOTk2OTQ0ODFhNjc0ZjUxODVjNDRjM2I4ZjUzYjBiNDkzMTBmZTYxNzY3ZCJ9fX0=
+        TITLE: '&8&lАполлон'
+        COMMANDS:
+        - console;lp user {player} permission set title5.5
+        - tm;&aПоздравляем!;&fВы получили титул &8&lАполлон
+        - bc;&a
+        - bc;&a ╔ &fИгрок &a{player} &fвыиграл
+        - bc;&a ╚ &fИз &cᖉ КЕЙСА С ТИТУЛАМИ &f- &8&lАполлон
+        - bc;&a
+        CHANCE: 1
+      holdon2asd:
+        TYPE: GROUP
+        ID: LEGACY_SKULL_ITEM;eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNmM3ZGVhZjJkN2U3MmYyMWZjYTNhOTk2OTQ0ODFhNjc0ZjUxODVjNDRjM2I4ZjUzYjBiNDkzMTBmZTYxNzY3ZCJ9fX0=
+        TITLE: '&c&lАид'
+        COMMANDS:
+        - console;lp user {player} permission set title5.6
+        - tm;&aПоздравляем!;&fВы получили титул &c&lАид
+        - bc;&a
+        - bc;&a ╔ &fИгрок &a{player} &fвыиграл
+        - bc;&a ╚ &fИз &cᖉ КЕЙСА С ТИТУЛАМИ &f- &c&lАид
+        - bc;&a
+        CHANCE: 1
+      holdon2wewr:
+        TYPE: GROUP
+        ID: LEGACY_SKULL_ITEM;eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNmM3ZGVhZjJkN2U3MmYyMWZjYTNhOTk2OTQ0ODFhNjc0ZjUxODVjNDRjM2I4ZjUzYjBiNDkzMTBmZTYxNzY3ZCJ9fX0=
+        TITLE: '&5&lЗевс'
+        COMMANDS:
+        - console;lp user {player} permission set title5.7
+        - tm;&aПоздравляем!;&fВы получили титул &5&lЗевс
+        - bc;&a
+        - bc;&a ╔ &fИгрок &a{player} &fвыиграл
+        - bc;&a ╚ &fИз &cᖉ КЕЙСА С ТИТУЛАМИ &f- &5&lЗевс
+        - bc;&a
+        CHANCE: 1
+      holdfgon2fg:
+        TYPE: GROUP
+        ID: LEGACY_SKULL_ITEM;eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNmM3ZGVhZjJkN2U3MmYyMWZjYTNhOTk2OTQ0ODFhNjc0ZjUxODVjNDRjM2I4ZjUzYjBiNDkzMTBmZTYxNzY3ZCJ9fX0=
+        TITLE: '&4&lФеникс'
+        COMMANDS:
+        - console;lp user {player} permission set title5.8
+        - tm;&aПоздравляем!;&fВы получили титул &4&lФеникс
+        - bc;&a
+        - bc;&a ╔ &fИгрок &a{player} &fвыиграл
+        - bc;&a ╚ &fИз &cᖉ КЕЙСА С ТИТУЛАМИ &f- &4&lФеникс
+        - bc;&a
+        CHANCE: 1
+      hsdser12q:
+        TYPE: GROUP
+        ID: LEGACY_SKULL_ITEM;eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNmM3ZGVhZjJkN2U3MmYyMWZjYTNhOTk2OTQ0ODFhNjc0ZjUxODVjNDRjM2I4ZjUzYjBiNDkzMTBmZTYxNzY3ZCJ9fX0=
+        TITLE: '&9&lИмба'
+        COMMANDS:
+        - console;lp user {player} permission set title5.9
+        - tm;&aПоздравляем!;&fВы получили титул &9&lИмба
+        - bc;&a
+        - bc;&a ╔ &fИгрок &a{player} &fвыиграл
+        - bc;&a ╚ &fИз &cᖉ КЕЙСА С ТИТУЛАМИ &f- &9&lИмба
+        - bc;&a
+        CHANCE: 1
+      hdgrt:
+        TYPE: GROUP
+        ID: LEGACY_SKULL_ITEM;eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNmM3ZGVhZjJkN2U3MmYyMWZjYTNhOTk2OTQ0ODFhNjc0ZjUxODVjNDRjM2I4ZjUzYjBiNDkzMTBmZTYxNzY3ZCJ9fX0=
+        TITLE: '&d&lСтихия'
+        COMMANDS:
+        - console;lp user {player} permission set title5.10
+        - tm;&aПоздравляем!;&fВы получили титул &d&lСтихия
+        - bc;&a
+        - bc;&a ╔ &fИгрок &a{player} &fвыиграл
+        - bc;&a ╚ &fИз &cᖉ КЕЙСА С ТИТУЛАМИ &f- &d&lСтихия
+        - bc;&a
+        CHANCE: 1
+      holdon224515:
+        TYPE: GROUP
+        ID: LEGACY_SKULL_ITEM;eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNmM3ZGVhZjJkN2U3MmYyMWZjYTNhOTk2OTQ0ODFhNjc0ZjUxODVjNDRjM2I4ZjUzYjBiNDkzMTBmZTYxNzY3ZCJ9fX0=
+        TITLE: '&b&lТитан'
+        COMMANDS:
+        - console;lp user {player} permission set title5.11
+        - tm;&aПоздравляем!;&fВы получили титул &b&lТитан
+        - bc;&a
+        - bc;&a ╔ &fИгрок &a{player} &fвыиграл
+        - bc;&a ╚ &fИз &cᖉ КЕЙСА С ТИТУЛАМИ &f- &b&lТитан
+        - bc;&a
+        CHANCE: 1
+      holdon2bnbghj:
+        TYPE: GROUP
+        ID: LEGACY_SKULL_ITEM;eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNmM3ZGVhZjJkN2U3MmYyMWZjYTNhOTk2OTQ0ODFhNjc0ZjUxODVjNDRjM2I4ZjUzYjBiNDkzMTBmZTYxNzY3ZCJ9fX0=
+        TITLE: '&5&lМуза'
+        COMMANDS:
+        - console;lp user {player} permission set title5.12
+        - tm;&aПоздравляем!;&fВы получили титул &5&lМуза
+        - bc;&a
+        - bc;&a ╔ &fИгрок &a{player} &fвыиграл
+        - bc;&a ╚ &fИз &cᖉ КЕЙСА С ТИТУЛАМИ &f- &5&lМуза
+        - bc;&a
+        CHANCE: 1
+      qqww2412:
+        TYPE: GROUP
+        ID: LEGACY_SKULL_ITEM;eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNmM3ZGVhZjJkN2U3MmYyMWZjYTNhOTk2OTQ0ODFhNjc0ZjUxODVjNDRjM2I4ZjUzYjBiNDkzMTBmZTYxNzY3ZCJ9fX0=
+        TITLE: '&f&l&nБожество&r'
+        COMMANDS:
+        - console;lp user {player} permission set title5.13
+        - tm;&aПоздравляем!;&fВы получили титул &f&l&nБожество&r
+        - bc;&a
+        - bc;&a ╔ &fИгрок &a{player} &fвыиграл
+        - bc;&a ╚ &fИз &cᖉ КЕЙСА С ТИТУЛАМИ &f- &f&l&nБожество&r
+        - bc;&a
+        CHANCE: 1
+      hfgroldon2:
+        TYPE: GROUP
+        ID: LEGACY_SKULL_ITEM;eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNmM3ZGVhZjJkN2U3MmYyMWZjYTNhOTk2OTQ0ODFhNjc0ZjUxODVjNDRjM2I4ZjUzYjBiNDkzMTBmZTYxNzY3ZCJ9fX0=
+        TITLE: '&c&l&nГосподь&r'
+        COMMANDS:
+        - console;lp user {player} permission set title5.14
+        - tm;&aПоздравляем!;&fВы получили титул &c&l&nГосподь&r
+        - bc;&a
+        - bc;&a ╔ &fИгрок &a{player} &fвыиграл
+        - bc;&a ╚ &fИз &cᖉ КЕЙСА С ТИТУЛАМИ &f- &c&l&nГосподь&r
+        - bc;&a
+        CHANCE: 1
+      kttodfgsdoh:
+        TYPE: GROUP
+        ID: LEGACY_SKULL_ITEM;eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNmM3ZGVhZjJkN2U3MmYyMWZjYTNhOTk2OTQ0ODFhNjc0ZjUxODVjNDRjM2I4ZjUzYjBiNDkzMTBmZTYxNzY3ZCJ9fX0=
+        TITLE: '&eПопугай'
+        COMMANDS:
+        - console;lp user {player} permission set title6.1
+        - tm;&aПоздравляем!;&fВы получили титул &eПопугай
+        - bc;&a
+        - bc;&a ╔ &fИгрок &a{player} &fвыиграл
+        - bc;&a ╚ &fИз &cᖉ КЕЙСА С ТИТУЛАМИ &f- &eПопугай
+        - bc;&a
+        CHANCE: 1
+      kttodfgoh:
+        TYPE: GROUP
+        ID: LEGACY_SKULL_ITEM;eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNmM3ZGVhZjJkN2U3MmYyMWZjYTNhOTk2OTQ0ODFhNjc0ZjUxODVjNDRjM2I4ZjUzYjBiNDkzMTBmZTYxNzY3ZCJ9fX0=
+        TITLE: '&aЛицемер'
+        COMMANDS:
+        - console;lp user {player} permission set title6.2
+        - tm;&aПоздравляем!;&fВы получили титул &aЛицемер
+        - bc;&a
+        - bc;&a ╔ &fИгрок &a{player} &fвыиграл
+        - bc;&a ╚ &fИз &cᖉ КЕЙСА С ТИТУЛАМИ &f- &aЛицемер
+        - bc;&a
+        CHANCE: 1
+      kqwettooh:
+        TYPE: GROUP
+        ID: LEGACY_SKULL_ITEM;eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNmM3ZGVhZjJkN2U3MmYyMWZjYTNhOTk2OTQ0ODFhNjc0ZjUxODVjNDRjM2I4ZjUzYjBiNDkzMTBmZTYxNzY3ZCJ9fX0=
+        TITLE: '&cВолшебник'
+        COMMANDS:
+        - console;lp user {player} permission set title6.3
+        - tm;&aПоздравляем!;&fВы получили титул &cВолшебник
+        - bc;&a
+        - bc;&a ╔ &fИгрок &a{player} &fвыиграл
+        - bc;&a ╚ &fИз &cᖉ КЕЙСА С ТИТУЛАМИ &f- &cВолшебник
+        - bc;&a
+        CHANCE: 1
+      kttoohhhhh:
+        TYPE: GROUP
+        ID: LEGACY_SKULL_ITEM;eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNmM3ZGVhZjJkN2U3MmYyMWZjYTNhOTk2OTQ0ODFhNjc0ZjUxODVjNDRjM2I4ZjUzYjBiNDkzMTBmZTYxNzY3ZCJ9fX0=
+        TITLE: '&b&lСилач'
+        COMMANDS:
+        - console;lp user {player} permission set title6.4
+        - tm;&aПоздравляем!;&fВы получили титул &b&lСилач
+        - bc;&a
+        - bc;&a ╔ &fИгрок &a{player} &fвыиграл
+        - bc;&a ╚ &fИз &cᖉ КЕЙСА С ТИТУЛАМИ &f- &b&lСилач
+        - bc;&a
+        CHANCE: 1
+      kttooeseh:
+        TYPE: GROUP
+        ID: LEGACY_SKULL_ITEM;eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNmM3ZGVhZjJkN2U3MmYyMWZjYTNhOTk2OTQ0ODFhNjc0ZjUxODVjNDRjM2I4ZjUzYjBiNDkzMTBmZTYxNzY3ZCJ9fX0=
+        TITLE: '&4&lДемон'
+        COMMANDS:
+        - console;lp user {player} permission set title6.5
+        - tm;&aПоздравляем!;&fВы получили титул &4&lДемон
+        - bc;&a
+        - bc;&a ╔ &fИгрок &a{player} &fвыиграл
+        - bc;&a ╚ &fИз &cᖉ КЕЙСА С ТИТУЛАМИ &f- &4&lДемон
+        - bc;&a
+        CHANCE: 1
+      kttoodwdwh:
+        TYPE: GROUP
+        ID: LEGACY_SKULL_ITEM;eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNmM3ZGVhZjJkN2U3MmYyMWZjYTNhOTk2OTQ0ODFhNjc0ZjUxODVjNDRjM2I4ZjUzYjBiNDkzMTBmZTYxNzY3ZCJ9fX0=
+        TITLE: '&c&lГерой'
+        COMMANDS:
+        - console;lp user {player} permission set title6.6
+        - tm;&aПоздравляем!;&fВы получили титул &c&lГерой
+        - bc;&a
+        - bc;&a ╔ &fИгрок &a{player} &fвыиграл
+        - bc;&a ╚ &fИз &cᖉ КЕЙСА С ТИТУЛАМИ &f- &c&lГерой
+        - bc;&a
+        CHANCE: 1
+      kttoohbbeb:
+        TYPE: GROUP
+        ID: LEGACY_SKULL_ITEM;eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNmM3ZGVhZjJkN2U3MmYyMWZjYTNhOTk2OTQ0ODFhNjc0ZjUxODVjNDRjM2I4ZjUzYjBiNDkzMTBmZTYxNzY3ZCJ9fX0=
+        TITLE: '&a&lРыцарь'
+        COMMANDS:
+        - console;lp user {player} permission set title6.7
+        - tm;&aПоздравляем!;&fВы получили титул &a&lРыцарь
+        - bc;&a
+        - bc;&a ╔ &fИгрок &a{player} &fвыиграл
+        - bc;&a ╚ &fИз &cᖉ КЕЙСА С ТИТУЛАМИ &f- &a&lРыцарь
+        - bc;&a
+        CHANCE: 1
+      123dkttooh:
+        TYPE: GROUP
+        ID: LEGACY_SKULL_ITEM;eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNmM3ZGVhZjJkN2U3MmYyMWZjYTNhOTk2OTQ0ODFhNjc0ZjUxODVjNDRjM2I4ZjUzYjBiNDkzMTBmZTYxNzY3ZCJ9fX0=
+        TITLE: '&3&lВоин'
+        COMMANDS:
+        - console;lp user {player} permission set title6.8
+        - tm;&aПоздравляем!;&fВы получили титул &3&lВоин
+        - bc;&a
+        - bc;&a ╔ &fИгрок &a{player} &fвыиграл
+        - bc;&a ╚ &fИз &cᖉ КЕЙСА С ТИТУЛАМИ &f- &3&lВоин
+        - bc;&a
+        CHANCE: 1
+      ktt452ooh:
+        TYPE: GROUP
+        ID: LEGACY_SKULL_ITEM;eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNmM3ZGVhZjJkN2U3MmYyMWZjYTNhOTk2OTQ0ODFhNjc0ZjUxODVjNDRjM2I4ZjUzYjBiNDkzMTBmZTYxNzY3ZCJ9fX0=
+        TITLE: '&5&lТрапер'
+        COMMANDS:
+        - console;lp user {player} permission set title6.9
+        - tm;&aПоздравляем!;&fВы получили титул &5&lТрапер
+        - bc;&a
+        - bc;&a ╔ &fИгрок &a{player} &fвыиграл
+        - bc;&a ╚ &fИз &cᖉ КЕЙСА С ТИТУЛАМИ &f- &5&lТрапер
+        - bc;&a
+        CHANCE: 1
+      kttgg4ooh:
+        TYPE: GROUP
+        ID: LEGACY_SKULL_ITEM;eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNmM3ZGVhZjJkN2U3MmYyMWZjYTNhOTk2OTQ0ODFhNjc0ZjUxODVjNDRjM2I4ZjUzYjBiNDkzMTBmZTYxNzY3ZCJ9fX0=
+        TITLE: '&b&lКрасавчик'
+        COMMANDS:
+        - console;lp user {player} permission set title6.10
+        - tm;&aПоздравляем!;&fВы получили титул &b&lКрасавчик
+        - bc;&a
+        - bc;&a ╔ &fИгрок &a{player} &fвыиграл
+        - bc;&a ╚ &fИз &cᖉ КЕЙСА С ТИТУЛАМИ &f- &b&lКрасавчик
+        - bc;&a
+        CHANCE: 1
+      kadstooh:
+        TYPE: GROUP
+        ID: LEGACY_SKULL_ITEM;eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNmM3ZGVhZjJkN2U3MmYyMWZjYTNhOTk2OTQ0ODFhNjc0ZjUxODVjNDRjM2I4ZjUzYjBiNDkzMTBmZTYxNzY3ZCJ9fX0=
+        TITLE: '&2&lБомбила'
+        COMMANDS:
+        - console;lp user {player} permission set title6.11
+        - tm;&aПоздравляем!;&fВы получили титул &2&lБомбила
+        - bc;&a
+        - bc;&a ╔ &fИгрок &a{player} &fвыиграл
+        - bc;&a ╚ &fИз &cᖉ КЕЙСА С ТИТУЛАМИ &f- &2&lБомбила
+        - bc;&a
+        CHANCE: 1
+      kghtyh:
+        TYPE: GROUP
+        ID: LEGACY_SKULL_ITEM;eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNmM3ZGVhZjJkN2U3MmYyMWZjYTNhOTk2OTQ0ODFhNjc0ZjUxODVjNDRjM2I4ZjUzYjBiNDkzMTBmZTYxNzY3ZCJ9fX0=
+        TITLE: '&d&lСакура'
+        COMMANDS:
+        - console;lp user {player} permission set title6.12
+        - tm;&aПоздравляем!;&fВы получили титул &d&lСакура
+        - bc;&a
+        - bc;&a ╔ &fИгрок &a{player} &fвыиграл
+        - bc;&a ╚ &fИз &cᖉ КЕЙСА С ТИТУЛАМИ &f- &d&lСакура
+        - bc;&a
+        CHANCE: 1
+      kttoohsde:
+        TYPE: GROUP
+        ID: LEGACY_SKULL_ITEM;eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNmM3ZGVhZjJkN2U3MmYyMWZjYTNhOTk2OTQ0ODFhNjc0ZjUxODVjNDRjM2I4ZjUzYjBiNDkzMTBmZTYxNzY3ZCJ9fX0=
+        TITLE: '&d&l&nКупидон&r'
+        COMMANDS:
+        - console;lp user {player} permission set title6.13
+        - tm;&aПоздравляем!;&fВы получили титул &d&l&nКупидон&r
+        - bc;&a
+        - bc;&a ╔ &fИгрок &a{player} &fвыиграл
+        - bc;&a ╚ &fИз &cᖉ КЕЙСА С ТИТУЛАМИ &f- &d&l&nКупидон&r
+        - bc;&a
+        CHANCE: 1
+      ktwetdfooh:
+        TYPE: GROUP
+        ID: LEGACY_SKULL_ITEM;eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNmM3ZGVhZjJkN2U3MmYyMWZjYTNhOTk2OTQ0ODFhNjc0ZjUxODVjNDRjM2I4ZjUzYjBiNDkzMTBmZTYxNzY3ZCJ9fX0=
+        TITLE: '&f&l&nАнгел&r'
+        COMMANDS:
+        - console;lp user {player} permission set title6.14
+        - tm;&aПоздравляем!;&fВы получили титул &f&l&nАнгел&r
+        - bc;&a
+        - bc;&a ╔ &fИгрок &a{player} &fвыиграл
+        - bc;&a ╚ &fИз &cᖉ КЕЙСА С ТИТУЛАМИ &f- &f&l&nАнгел&r
+        - bc;&a
+        CHANCE: 1
+      bfg:
+        TYPE: GROUP
+        ID: LEGACY_SKULL_ITEM;eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNmM3ZGVhZjJkN2U3MmYyMWZjYTNhOTk2OTQ0ODFhNjc0ZjUxODVjNDRjM2I4ZjUzYjBiNDkzMTBmZTYxNzY3ZCJ9fX0=
+        TITLE: '&0Sheeesh'
+        COMMANDS:
+        - console;lp user {player} permission set title7.1
+        - tm;&aПоздравляем!;&fВы получили титул &0Sheeesh
+        - bc;&a
+        - bc;&a ╔ &fИгрок &a{player} &fвыиграл
+        - bc;&a ╚ &fИз &cᖉ КЕЙСА С ТИТУЛАМИ &f- &0Sheeesh
+        - bc;&a
+        CHANCE: 1
+      bfgwe:
+        TYPE: GROUP
+        ID: LEGACY_SKULL_ITEM;eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNmM3ZGVhZjJkN2U3MmYyMWZjYTNhOTk2OTQ0ODFhNjc0ZjUxODVjNDRjM2I4ZjUzYjBiNDkzMTBmZTYxNzY3ZCJ9fX0=
+        TITLE: '&2Охотник'
+        COMMANDS:
+        - console;lp user {player} permission set title7.2
+        - tm;&aПоздравляем!;&fВы получили титул &2Охотник
+        - bc;&a
+        - bc;&a ╔ &fИгрок &a{player} &fвыиграл
+        - bc;&a ╚ &fИз &cᖉ КЕЙСА С ТИТУЛАМИ &f- &2Охотник
+        - bc;&a
+        CHANCE: 1
+      bfgjjjj:
+        TYPE: GROUP
+        ID: LEGACY_SKULL_ITEM;eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNmM3ZGVhZjJkN2U3MmYyMWZjYTNhOTk2OTQ0ODFhNjc0ZjUxODVjNDRjM2I4ZjUzYjBiNDkzMTBmZTYxNzY3ZCJ9fX0=
+        TITLE: '&eРазбойник'
+        COMMANDS:
+        - console;lp user {player} permission set title7.3
+        - tm;&aПоздравляем!;&fВы получили титул &eРазбойник
+        - bc;&a
+        - bc;&a ╔ &fИгрок &a{player} &fвыиграл
+        - bc;&a ╚ &fИз &cᖉ КЕЙСА С ТИТУЛАМИ &f- &eРазбойник
+        - bc;&a
+        CHANCE: 1
+      bfgdggh:
+        TYPE: GROUP
+        ID: LEGACY_SKULL_ITEM;eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNmM3ZGVhZjJkN2U3MmYyMWZjYTNhOTk2OTQ0ODFhNjc0ZjUxODVjNDRjM2I4ZjUzYjBiNDkzMTBmZTYxNzY3ZCJ9fX0=
+        TITLE: '&3Эстетичный'
+        COMMANDS:
+        - console;lp user {player} permission set title7.4
+        - tm;&aПоздравляем!;&fВы получили титул &3Эстетичный
+        - bc;&a
+        - bc;&a ╔ &fИгрок &a{player} &fвыиграл
+        - bc;&a ╚ &fИз &cᖉ КЕЙСА С ТИТУЛАМИ &f- &3Эстетичный
+        - bc;&a
+        CHANCE: 1
+      b2223fg:
+        TYPE: GROUP
+        ID: LEGACY_SKULL_ITEM;eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNmM3ZGVhZjJkN2U3MmYyMWZjYTNhOTk2OTQ0ODFhNjc0ZjUxODVjNDRjM2I4ZjUzYjBiNDkzMTBmZTYxNzY3ZCJ9fX0=
+        TITLE: '&d&lСимпл-Димпл'
+        COMMANDS:
+        - console;lp user {player} permission set title7.5
+        - tm;&aПоздравляем!;&fВы получили титул &d&lСимпл-Димпл
+        - bc;&a
+        - bc;&a ╔ &fИгрок &a{player} &fвыиграл
+        - bc;&a ╚ &fИз &cᖉ КЕЙСА С ТИТУЛАМИ &f- &d&lСимпл-Димпл
+        - bc;&a
+        CHANCE: 1
+      bqqwfgbgdf:
+        TYPE: GROUP
+        ID: LEGACY_SKULL_ITEM;eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNmM3ZGVhZjJkN2U3MmYyMWZjYTNhOTk2OTQ0ODFhNjc0ZjUxODVjNDRjM2I4ZjUzYjBiNDkzMTBmZTYxNzY3ZCJ9fX0=
+        TITLE: '&b&lАмогус'
+        COMMANDS:
+        - console;lp user {player} permission set title7.6
+        - tm;&aПоздравляем!;&fВы получили титул &b&lАмогус
+        - bc;&a
+        - bc;&a ╔ &fИгрок &a{player} &fвыиграл
+        - bc;&a ╚ &fИз &cᖉ КЕЙСА С ТИТУЛАМИ &f- &b&lАмогус
+        - bc;&a
+        CHANCE: 1
+      bfgwwwscvbn:
+        TYPE: GROUP
+        ID: LEGACY_SKULL_ITEM;eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNmM3ZGVhZjJkN2U3MmYyMWZjYTNhOTk2OTQ0ODFhNjc0ZjUxODVjNDRjM2I4ZjUzYjBiNDkzMTBmZTYxNzY3ZCJ9fX0=
+        TITLE: '&a&lМав?'
+        COMMANDS:
+        - console;lp user {player} permission set title7.7
+        - tm;&aПоздравляем!;&fВы получили титул &a&lМав?
+        - bc;&a
+        - bc;&a ╔ &fИгрок &a{player} &fвыиграл
+        - bc;&a ╚ &fИз &cᖉ КЕЙСА С ТИТУЛАМИ &f- &a&lМав?
+        - bc;&a
+        CHANCE: 1
+      bfgayevsen:
+        TYPE: GROUP
+        ID: LEGACY_SKULL_ITEM;eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNmM3ZGVhZjJkN2U3MmYyMWZjYTNhOTk2OTQ0ODFhNjc0ZjUxODVjNDRjM2I4ZjUzYjBiNDkzMTBmZTYxNzY3ZCJ9fX0=
+        TITLE: '&8&lКрыска'
+        COMMANDS:
+        - console;lp user {player} permission set title7.8
+        - tm;&aПоздравляем!;&fВы получили титул &8&lКрыска
+        - bc;&a
+        - bc;&a ╔ &fИгрок &a{player} &fвыиграл
+        - bc;&a ╚ &fИз &cᖉ КЕЙСА С ТИТУЛАМИ &f- &8&lКрыска
+        - bc;&a
+        CHANCE: 1
+      bff4iteаg:
+        TYPE: GROUP
+        ID: LEGACY_SKULL_ITEM;eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNmM3ZGVhZjJkN2U3MmYyMWZjYTNhOTk2OTQ0ODFhNjc0ZjUxODVjNDRjM2I4ZjUzYjBiNDkzMTBmZTYxNzY3ZCJ9fX0=
+        TITLE: '&f&lАнонимус'
+        COMMANDS:
+        - console;lp user {player} permission set title7.9
+        - tm;&aПоздравляем!;&fВы получили титул &f&lАнонимус
+        - bc;&a
+        - bc;&a ╔ &fИгрок &a{player} &fвыиграл
+        - bc;&a ╚ &fИз &cᖉ КЕЙСА С ТИТУЛАМИ &f- &f&lАнонимус
+        - bc;&a
+        CHANCE: 1
+      bfgsift:
+        TYPE: GROUP
+        ID: LEGACY_SKULL_ITEM;eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNmM3ZGVhZjJkN2U3MmYyMWZjYTNhOTk2OTQ0ODFhNjc0ZjUxODVjNDRjM2I4ZjUzYjBiNDkzMTBmZTYxNzY3ZCJ9fX0=
+        TITLE: '&4&lАбчихба'
+        COMMANDS:
+        - console;lp user {player} permission set title7.10
+        - tm;&aПоздравляем!;&fВы получили титул &4&lАбчихба
+        - bc;&a
+        - bc;&a ╔ &fИгрок &a{player} &fвыиграл
+        - bc;&a ╚ &fИз &cᖉ КЕЙСА С ТИТУЛАМИ &f- &4&lАбчихба
+        - bc;&a
+        CHANCE: 1
+      bfsstrerr3g:
+        TYPE: GROUP
+        ID: LEGACY_SKULL_ITEM;eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNmM3ZGVhZjJkN2U3MmYyMWZjYTNhOTk2OTQ0ODFhNjc0ZjUxODVjNDRjM2I4ZjUzYjBiNDkzMTBmZTYxNzY3ZCJ9fX0=
+        TITLE: '&c&lСкамер'
+        COMMANDS:
+        - console;lp user {player} permission set title7.11
+        - tm;&aПоздравляем!;&fВы получили титул &c&lСкамер
+        - bc;&a
+        - bc;&a ╔ &fИгрок &a{player} &fвыиграл
+        - bc;&a ╚ &fИз &cᖉ КЕЙСА С ТИТУЛАМИ &f- &c&lСкамер
+        - bc;&a
+        CHANCE: 1
+      bfg123asd:
+        TYPE: GROUP
+        ID: LEGACY_SKULL_ITEM;eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNmM3ZGVhZjJkN2U3MmYyMWZjYTNhOTk2OTQ0ODFhNjc0ZjUxODVjNDRjM2I4ZjUzYjBiNDkzMTBmZTYxNzY3ZCJ9fX0=
+        TITLE: '&f&lТик&b&lТокер'
+        COMMANDS:
+        - console;lp user {player} permission set title7.12
+        - tm;&aПоздравляем!;&fВы получили титул &f&lТик&b&lТокер
+        - bc;&a
+        - bc;&a ╔ &fИгрок &a{player} &fвыиграл
+        - bc;&a ╚ &fИз &cᖉ КЕЙСА С ТИТУЛАМИ &f- &f&lТик&b&lТокер
+        - bc;&a
+        CHANCE: 1
+      ss48123:
+        TYPE: GROUP
+        ID: LEGACY_SKULL_ITEM;eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNmM3ZGVhZjJkN2U3MmYyMWZjYTNhOTk2OTQ0ODFhNjc0ZjUxODVjNDRjM2I4ZjUzYjBiNDkzMTBmZTYxNzY3ZCJ9fX0=
+        TITLE: '&7&l&nАлкаш&r'
+        COMMANDS:
+        - console;lp user {player} permission set title7.13
+        - tm;&aПоздравляем!;&fВы получили титул &7&l&nАлкаш&r
+        - bc;&a
+        - bc;&a ╔ &fИгрок &a{player} &fвыиграл
+        - bc;&a ╚ &fИз &cᖉ КЕЙСА С ТИТУЛАМИ &f- &7&l&nАлкаш&r
+        - bc;&a
+        CHANCE: 1
+      ss4812223:
+        TYPE: GROUP
+        ID: LEGACY_SKULL_ITEM;eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNmM3ZGVhZjJkN2U3MmYyMWZjYTNhOTk2OTQ0ODFhNjc0ZjUxODVjNDRjM2I4ZjUzYjBiNDkzMTBmZTYxNzY3ZCJ9fX0=
+        TITLE: '&6&l&nМамонт&r'
+        COMMANDS:
+        - console;lp user {player} permission set title7.14
+        - tm;&aПоздравляем!;&fВы получили титул &6&l&nМамонт&r
+        - bc;&a
+        - bc;&a ╔ &fИгрок &a{player} &fвыиграл
+        - bc;&a ╚ &fИз &cᖉ КЕЙСА С ТИТУЛАМИ &f- &6&l&nМамонт&r
+        - bc;&a
+        CHANCE: 1
+      bolnoe:
+        TYPE: GROUP
+        ID: LEGACY_SKULL_ITEM;eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNmM3ZGVhZjJkN2U3MmYyMWZjYTNhOTk2OTQ0ODFhNjc0ZjUxODVjNDRjM2I4ZjUzYjBiNDkzMTBmZTYxNzY3ZCJ9fX0=
+        TITLE: '&4Шифтер'
+        COMMANDS:
+        - console;lp user {player} permission set title8.1
+        - tm;&aПоздравляем!;&fВы получили титул &4Шифтер
+        - bc;&a
+        - bc;&a ╔ &fИгрок &a{player} &fвыиграл
+        - bc;&a ╚ &fИз &cᖉ КЕЙСА С ТИТУЛАМИ &f- &4Шифтер
+        - bc;&a
+        CHANCE: 1
+      bolnoe2:
+        TYPE: GROUP
+        ID: LEGACY_SKULL_ITEM;eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNmM3ZGVhZjJkN2U3MmYyMWZjYTNhOTk2OTQ0ODFhNjc0ZjUxODVjNDRjM2I4ZjUzYjBiNDkzMTBmZTYxNzY3ZCJ9fX0=
+        TITLE: '&6Сливной'
+        COMMANDS:
+        - console;lp user {player} permission set title8.2
+        - tm;&aПоздравляем!;&fВы получили титул &6Сливной
+        - bc;&a
+        - bc;&a ╔ &fИгрок &a{player} &fвыиграл
+        - bc;&a ╚ &fИз &cᖉ КЕЙСА С ТИТУЛАМИ &f- &6Сливной
+        - bc;&a
+        CHANCE: 1
+      bolnoe333:
+        TYPE: GROUP
+        ID: LEGACY_SKULL_ITEM;eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNmM3ZGVhZjJkN2U3MmYyMWZjYTNhOTk2OTQ0ODFhNjc0ZjUxODVjNDRjM2I4ZjUzYjBiNDkzMTBmZTYxNzY3ZCJ9fX0=
+        TITLE: '&2Фермер'
+        COMMANDS:
+        - console;lp user {player} permission set title8.3
+        - tm;&aПоздравляем!;&fВы получили титул &2Фермер
+        - bc;&a
+        - bc;&a ╔ &fИгрок &a{player} &fвыиграл
+        - bc;&a ╚ &fИз &cᖉ КЕЙСА С ТИТУЛАМИ &f- &2Фермер
+        - bc;&a
+        CHANCE: 1
+      bolnoe444:
+        TYPE: GROUP
+        ID: LEGACY_SKULL_ITEM;eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNmM3ZGVhZjJkN2U3MmYyMWZjYTNhOTk2OTQ0ODFhNjc0ZjUxODVjNDRjM2I4ZjUzYjBiNDkzMTBmZTYxNzY3ZCJ9fX0=
+        TITLE: '&3Щитоносец'
+        COMMANDS:
+        - console;lp user {player} permission set title8.4
+        - tm;&aПоздравляем!;&fВы получили титул &3Щитоносец
+        - bc;&a
+        - bc;&a ╔ &fИгрок &a{player} &fвыиграл
+        - bc;&a ╚ &fИз &cᖉ КЕЙСА С ТИТУЛАМИ &f- &3Щитоносец
+        - bc;&a
+        CHANCE: 1
+      bolnoe5:
+        TYPE: GROUP
+        ID: LEGACY_SKULL_ITEM;eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNmM3ZGVhZjJkN2U3MmYyMWZjYTNhOTk2OTQ0ODFhNjc0ZjUxODVjNDRjM2I4ZjUzYjBiNDkzMTBmZTYxNzY3ZCJ9fX0=
+        TITLE: '&4&lКристальщик'
+        COMMANDS:
+        - console;lp user {player} permission set title8.5
+        - tm;&aПоздравляем!;&fВы получили титул &4&lКристальщик
+        - bc;&a
+        - bc;&a ╔ &fИгрок &a{player} &fвыиграл
+        - bc;&a ╚ &fИз &cᖉ КЕЙСА С ТИТУЛАМИ &f- &4&lКристальщик
+        - bc;&a
+        CHANCE: 1
+      bolnoe643:
+        TYPE: GROUP
+        ID: LEGACY_SKULL_ITEM;eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNmM3ZGVhZjJkN2U3MmYyMWZjYTNhOTk2OTQ0ODFhNjc0ZjUxODVjNDRjM2I4ZjUzYjBiNDkzMTBmZTYxNzY3ZCJ9fX0=
+        TITLE: '&9&lБафовар'
+        COMMANDS:
+        - console;lp user {player} permission set title8.6
+        - tm;&aПоздравляем!;&fВы получили титул &9&lБафовар
+        - bc;&a
+        - bc;&a ╔ &fИгрок &a{player} &fвыиграл
+        - bc;&a ╚ &fИз &cᖉ КЕЙСА С ТИТУЛАМИ &f- &9&lБафовар
+        - bc;&a
+        CHANCE: 1
+      bolnoe77:
+        TYPE: GROUP
+        ID: LEGACY_SKULL_ITEM;eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNmM3ZGVhZjJkN2U3MmYyMWZjYTNhOTk2OTQ0ODFhNjc0ZjUxODVjNDRjM2I4ZjUzYjBiNDkzMTBmZTYxNzY3ZCJ9fX0=
+        TITLE: '&b&lКомбер'
+        COMMANDS:
+        - console;lp user {player} permission set title8.7
+        - tm;&aПоздравляем!;&fВы получили титул &b&lКомбер
+        - bc;&a
+        - bc;&a ╔ &fИгрок &a{player} &fвыиграл
+        - bc;&a ╚ &fИз &cᖉ КЕЙСА С ТИТУЛАМИ &f- &b&lКомбер
+        - bc;&a
+        CHANCE: 1
+      bolnoe85:
+        TYPE: GROUP
+        ID: LEGACY_SKULL_ITEM;eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNmM3ZGVhZjJkN2U3MmYyMWZjYTNhOTk2OTQ0ODFhNjc0ZjUxODVjNDRjM2I4ZjUzYjBiNDkzMTBmZTYxNzY3ZCJ9fX0=
+        TITLE: '&3&lКритёр'
+        COMMANDS:
+        - console;lp user {player} permission set title8.8
+        - tm;&aПоздравляем!;&fВы получили титул &3&lКритёр
+        - bc;&a
+        - bc;&a ╔ &fИгрок &a{player} &fвыиграл
+        - bc;&a ╚ &fИз &cᖉ КЕЙСА С ТИТУЛАМИ &f- &3&lКритёр
+        - bc;&a
+        CHANCE: 1
+      bolnoe99:
+        TYPE: GROUP
+        ID: LEGACY_SKULL_ITEM;eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNmM3ZGVhZjJkN2U3MmYyMWZjYTNhOTk2OTQ0ODFhNjc0ZjUxODVjNDRjM2I4ZjUzYjBiNDkzMTBmZTYxNzY3ZCJ9fX0=
+        TITLE: '&f&lЗажимер'
+        COMMANDS:
+        - console;lp user {player} permission set title8.9
+        - tm;&aПоздравляем!;&fВы получили титул &f&lЗажимер
+        - bc;&a
+        - bc;&a ╔ &fИгрок &a{player} &fвыиграл
+        - bc;&a ╚ &fИз &cᖉ КЕЙСА С ТИТУЛАМИ &f- &f&lЗажимер
+        - bc;&a
+        CHANCE: 1
+      bolnoewaara:
+        TYPE: GROUP
+        ID: LEGACY_SKULL_ITEM;eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNmM3ZGVhZjJkN2U3MmYyMWZjYTNhOTk2OTQ0ODFhNjc0ZjUxODVjNDRjM2I4ZjUzYjBiNDkzMTBmZTYxNzY3ZCJ9fX0=
+        TITLE: '&4&lТрапер'
+        COMMANDS:
+        - console;lp user {player} permission set title8.10
+        - tm;&aПоздравляем!;&fВы получили титул &4&lТрапер
+        - bc;&a
+        - bc;&a ╔ &fИгрок &a{player} &fвыиграл
+        - bc;&a ╚ &fИз &cᖉ КЕЙСА С ТИТУЛАМИ &f- &4&lТрапер
+        - bc;&a
+        CHANCE: 1
+      bowwslnoe:
+        TYPE: GROUP
+        ID: LEGACY_SKULL_ITEM;eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNmM3ZGVhZjJkN2U3MmYyMWZjYTNhOTk2OTQ0ODFhNjc0ZjUxODVjNDRjM2I4ZjUzYjBiNDkzMTBmZTYxNzY3ZCJ9fX0=
+        TITLE: '&c&l&nПвпшер&r'
+        COMMANDS:
+        - console;lp user {player} permission set title8.11
+        - tm;&aПоздравляем!;&fВы получили титул &c&l&nПвпшер&r
+        - bc;&a
+        - bc;&a ╔ &fИгрок &a{player} &fвыиграл
+        - bc;&a ╚ &fИз &cᖉ КЕЙСА С ТИТУЛАМИ &f- &c&l&nПвпшер&r
+        - bc;&a
+        CHANCE: 1
+      bolnoeekran:
+        TYPE: GROUP
+        ID: LEGACY_SKULL_ITEM;eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNmM3ZGVhZjJkN2U3MmYyMWZjYTNhOTk2OTQ0ODFhNjc0ZjUxODVjNDRjM2I4ZjUzYjBiNDkzMTBmZTYxNzY3ZCJ9fX0=
+        TITLE: '&a&l&nПвешер&r'
+        COMMANDS:
+        - console;lp user {player} permission set title8.12
+        - tm;&aПоздравляем!;&fВы получили титул &a&l&nПвешер&r
+        - bc;&a
+        - bc;&a ╔ &fИгрок &a{player} &fвыиграл
+        - bc;&a ╚ &fИз &cᖉ КЕЙСА С ТИТУЛАМИ &f- &a&l&nПвешер&r
+        - bc;&a
+        CHANCE: 1
+      bolnoeilinefakt:
+        TYPE: GROUP
+        ID: LEGACY_SKULL_ITEM;eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNmM3ZGVhZjJkN2U3MmYyMWZjYTNhOTk2OTQ0ODFhNjc0ZjUxODVjNDRjM2I4ZjUzYjBiNDkzMTBmZTYxNzY3ZCJ9fX0=
+        TITLE: '&9&l&nНеуязвимый&r'
+        COMMANDS:
+        - console;lp user {player} permission set title8.13
+        - tm;&aПоздравляем!;&fВы получили титул &9&l&nНеуязвимый&r
+        - bc;&a
+        - bc;&a ╔ &fИгрок &a{player} &fвыиграл
+        - bc;&a ╚ &fИз &cᖉ КЕЙСА С ТИТУЛАМИ &f- &9&l&nНеуязвимый&r
+        - bc;&a
+        CHANCE: 1
+      malkjrtyhf:
+        TYPE: GROUP
+        ID: LEGACY_SKULL_ITEM;eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNmM3ZGVhZjJkN2U3MmYyMWZjYTNhOTk2OTQ0ODFhNjc0ZjUxODVjNDRjM2I4ZjUzYjBiNDkzMTBmZTYxNzY3ZCJ9fX0=
+        TITLE: '&d&l&nТерпила&r'
+        COMMANDS:
+        - console;lp user {player} permission set title8.14
+        - tm;&aПоздравляем!;&fВы получили титул &d&l&nТерпила&r
+        - bc;&a
+        - bc;&a ╔ &fИгрок &a{player} &fвыиграл
+        - bc;&a ╚ &fИз &cᖉ КЕЙСА С ТИТУЛАМИ &f- &d&l&nТерпила&r
+        - bc;&a
+        CHANCE: 1
+      vopross:
+        TYPE: GROUP
+        ID: LEGACY_SKULL_ITEM;eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNmM3ZGVhZjJkN2U3MmYyMWZjYTNhOTk2OTQ0ODFhNjc0ZjUxODVjNDRjM2I4ZjUzYjBiNDkzMTBmZTYxNzY3ZCJ9fX0=
+        TITLE: '&bСнежинка'
+        COMMANDS:
+        - console;lp user {player} permission set title9.1
+        - tm;&aПоздравляем!;&fВы получили титул &bСнежинка
+        - bc;&a
+        - bc;&a ╔ &fИгрок &a{player} &fвыиграл
+        - bc;&a ╚ &fИз &cᖉ КЕЙСА С ТИТУЛАМИ &f- &bСнежинка
+        - bc;&a
+        CHANCE: 1
+      vopross2:
+        TYPE: GROUP
+        ID: LEGACY_SKULL_ITEM;eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNmM3ZGVhZjJkN2U3MmYyMWZjYTNhOTk2OTQ0ODFhNjc0ZjUxODVjNDRjM2I4ZjUzYjBiNDkzMTBmZTYxNzY3ZCJ9fX0=
+        TITLE: '&aПодарочек'
+        COMMANDS:
+        - console;lp user {player} permission set title9.2
+        - tm;&aПоздравляем!;&fВы получили титул &aПодарочек
+        - bc;&a
+        - bc;&a ╔ &fИгрок &a{player} &fвыиграл
+        - bc;&a ╚ &fИз &cᖉ КЕЙСА С ТИТУЛАМИ &f- &aПодарочек
+        - bc;&a
+        CHANCE: 1
+      vopross33:
+        TYPE: GROUP
+        ID: LEGACY_SKULL_ITEM;eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNmM3ZGVhZjJkN2U3MmYyMWZjYTNhOTk2OTQ0ODFhNjc0ZjUxODVjNDRjM2I4ZjUzYjBiNDkzMTBmZTYxNzY3ZCJ9fX0=
+        TITLE: '&2Ёлочка'
+        COMMANDS:
+        - console;lp user {player} permission set title9.3
+        - tm;&aПоздравляем!;&fВы получили титул &2Ёлочка
+        - bc;&a
+        - bc;&a ╔ &fИгрок &a{player} &fвыиграл
+        - bc;&a ╚ &fИз &cᖉ КЕЙСА С ТИТУЛАМИ &f- &2Ёлочка
+        - bc;&a
+        CHANCE: 1
+      vopross41247d:
+        TYPE: GROUP
+        ID: LEGACY_SKULL_ITEM;eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNmM3ZGVhZjJkN2U3MmYyMWZjYTNhOTk2OTQ0ODFhNjc0ZjUxODVjNDRjM2I4ZjUzYjBiNDkzMTBmZTYxNzY3ZCJ9fX0=
+        TITLE: '&d&lСалют'
+        COMMANDS:
+        - console;lp user {player} permission set title9.4
+        - tm;&aПоздравляем!;&fВы получили титул &d&lСалют
+        - bc;&a
+        - bc;&a ╔ &fИгрок &a{player} &fвыиграл
+        - bc;&a ╚ &fИз &cᖉ КЕЙСА С ТИТУЛАМИ &f- &d&lСалют
+        - bc;&a
+        CHANCE: 1
+      vopross55:
+        TYPE: GROUP
+        ID: LEGACY_SKULL_ITEM;eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNmM3ZGVhZjJkN2U3MmYyMWZjYTNhOTk2OTQ0ODFhNjc0ZjUxODVjNDRjM2I4ZjUzYjBiNDkzMTBmZTYxNzY3ZCJ9fX0=
+        TITLE: '&e&lЧудо'
+        COMMANDS:
+        - console;lp user {player} permission set title9.5
+        - tm;&aПоздравляем!;&fВы получили титул &e&lЧудо
+        - bc;&a
+        - bc;&a ╔ &fИгрок &a{player} &fвыиграл
+        - bc;&a ╚ &fИз &cᖉ КЕЙСА С ТИТУЛАМИ &f- &e&lЧудо
+        - bc;&a
+        CHANCE: 1
+      voprosg5464hds:
+        TYPE: GROUP
+        ID: LEGACY_SKULL_ITEM;eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNmM3ZGVhZjJkN2U3MmYyMWZjYTNhOTk2OTQ0ODFhNjc0ZjUxODVjNDRjM2I4ZjUzYjBiNDkzMTBmZTYxNzY3ZCJ9fX0=
+        TITLE: '&c&lХлопушка'
+        COMMANDS:
+        - console;lp user {player} permission set title9.6
+        - tm;&aПоздравляем!;&fВы получили титул &c&lХлопушка
+        - bc;&a
+        - bc;&a ╔ &fИгрок &a{player} &fвыиграл
+        - bc;&a ╚ &fИз &cᖉ КЕЙСА С ТИТУЛАМИ &f- &c&lХлопушка
+        - bc;&a
+        CHANCE: 1
+      vopross77k:
+        TYPE: GROUP
+        ID: LEGACY_SKULL_ITEM;eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNmM3ZGVhZjJkN2U3MmYyMWZjYTNhOTk2OTQ0ODFhNjc0ZjUxODVjNDRjM2I4ZjUzYjBiNDkzMTBmZTYxNzY3ZCJ9fX0=
+        TITLE: '&7&lПьянь'
+        COMMANDS:
+        - console;lp user {player} permission set title9.7
+        - tm;&aПоздравляем!;&fВы получили титул &7&lПьянь
+        - bc;&a
+        - bc;&a ╔ &fИгрок &a{player} &fвыиграл
+        - bc;&a ╚ &fИз &cᖉ КЕЙСА С ТИТУЛАМИ &f- &7&lПьянь
+        - bc;&a
+        CHANCE: 1
+      vopross875:
+        TYPE: GROUP
+        ID: LEGACY_SKULL_ITEM;eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNmM3ZGVhZjJkN2U3MmYyMWZjYTNhOTk2OTQ0ODFhNjc0ZjUxODVjNDRjM2I4ZjUzYjBiNDkzMTBmZTYxNzY3ZCJ9fX0=
+        TITLE: '&f&lСугроб'
+        COMMANDS:
+        - console;lp user {player} permission set title9.8
+        - tm;&aПоздравляем!;&fВы получили титул &f&lСугроб
+        - bc;&a
+        - bc;&a ╔ &fИгрок &a{player} &fвыиграл
+        - bc;&a ╚ &fИз &cᖉ КЕЙСА С ТИТУЛАМИ &f- &f&lСугроб
+        - bc;&a
+        CHANCE: 1
+      vopross9999:
+        TYPE: GROUP
+        ID: LEGACY_SKULL_ITEM;eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNmM3ZGVhZjJkN2U3MmYyMWZjYTNhOTk2OTQ0ODFhNjc0ZjUxODVjNDRjM2I4ZjUzYjBiNDkzMTBmZTYxNzY3ZCJ9fX0=
+        TITLE: '&6&lМандаринка'
+        COMMANDS:
+        - console;lp user {player} permission set title9.9
+        - tm;&aПоздравляем!;&fВы получили титул &6&lМандаринка
+        - bc;&a
+        - bc;&a ╔ &fИгрок &a{player} &fвыиграл
+        - bc;&a ╚ &fИз &cᖉ КЕЙСА С ТИТУЛАМИ &f- &6&lМандаринка
+        - bc;&a
+        CHANCE: 1
+      vopross10101:
+        TYPE: GROUP
+        ID: LEGACY_SKULL_ITEM;eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNmM3ZGVhZjJkN2U3MmYyMWZjYTNhOTk2OTQ0ODFhNjc0ZjUxODVjNDRjM2I4ZjUzYjBiNDkzMTBmZTYxNzY3ZCJ9fX0=
+        TITLE: '&a&lМишура'
+        COMMANDS:
+        - console;lp user {player} permission set title9.10
+        - tm;&aПоздравляем!;&fВы получили титул &a&lМишура
+        - bc;&a
+        - bc;&a ╔ &fИгрок &a{player} &fвыиграл
+        - bc;&a ╚ &fИз &cᖉ КЕЙСА С ТИТУЛАМИ &f- &a&lМишура
+        - bc;&a
+        CHANCE: 1
+      vopross112121211j:
+        TYPE: GROUP
+        ID: LEGACY_SKULL_ITEM;eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNmM3ZGVhZjJkN2U3MmYyMWZjYTNhOTk2OTQ0ODFhNjc0ZjUxODVjNDRjM2I4ZjUzYjBiNDkzMTBmZTYxNzY3ZCJ9fX0=
+        TITLE: '&8&lСерпантин'
+        COMMANDS:
+        - console;lp user {player} permission set title9.11
+        - tm;&aПоздравляем!;&fВы получили титул &8&lСерпантин
+        - bc;&a
+        - bc;&a ╔ &fИгрок &a{player} &fвыиграл
+        - bc;&a ╚ &fИз &cᖉ КЕЙСА С ТИТУЛАМИ &f- &8&lСерпантин
+        - bc;&a
+        CHANCE: 1
+      voprossdd23154545:
+        TYPE: GROUP
+        ID: LEGACY_SKULL_ITEM;eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNmM3ZGVhZjJkN2U3MmYyMWZjYTNhOTk2OTQ0ODFhNjc0ZjUxODVjNDRjM2I4ZjUzYjBiNDkzMTBmZTYxNzY3ZCJ9fX0=
+        TITLE: '&c&l&nСанта&r'
+        COMMANDS:
+        - console;lp user {player} permission set title9.12
+        - tm;&aПоздравляем!;&fВы получили титул &c&l&nСанта&r
+        - bc;&a
+        - bc;&a ╔ &fИгрок &a{player} &fвыиграл
+        - bc;&a ╚ &fИз &cᖉ КЕЙСА С ТИТУЛАМИ &f- &c&l&nСанта&r
+        - bc;&a
+        CHANCE: 1
+      vopross555fde:
+        TYPE: GROUP
+        ID: LEGACY_SKULL_ITEM;eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNmM3ZGVhZjJkN2U3MmYyMWZjYTNhOTk2OTQ0ODFhNjc0ZjUxODVjNDRjM2I4ZjUzYjBiNDkzMTBmZTYxNzY3ZCJ9fX0=
+        TITLE: '&3&l&nСнегурочка&r'
+        COMMANDS:
+        - console;lp user {player} permission set title9.13
+        - tm;&aПоздравляем!;&fВы получили титул &3&l&nСнегурочка&r
+        - bc;&a
+        - bc;&a ╔ &fИгрок &a{player} &fвыиграл
+        - bc;&a ╚ &fИз &cᖉ КЕЙСА С ТИТУЛАМИ &f- &3&l&nСнегурочка&r
+        - bc;&a
+        CHANCE: 1
+      voprossbtyg:
+        TYPE: GROUP
+        ID: LEGACY_SKULL_ITEM;eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNmM3ZGVhZjJkN2U3MmYyMWZjYTNhOTk2OTQ0ODFhNjc0ZjUxODVjNDRjM2I4ZjUzYjBiNDkzMTBmZTYxNzY3ZCJ9fX0=
+        TITLE: '&b&l&nДед-Мороз&r'
+        COMMANDS:
+        - console;lp user {player} permission set title9.14
+        - tm;&aПоздравляем!;&fВы получили титул &b&l&nДед-Мороз&r
+        - bc;&a
+        - bc;&a ╔ &fИгрок &a{player} &fвыиграл
+        - bc;&a ╚ &fИз &cᖉ КЕЙСА С ТИТУЛАМИ &f- &b&l&nДед-Мороз&r
+        - bc;&a
+        CHANCE: 1
+      totjes:
+        TYPE: GROUP
+        ID: LEGACY_SKULL_ITEM;eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNmM3ZGVhZjJkN2U3MmYyMWZjYTNhOTk2OTQ0ODFhNjc0ZjUxODVjNDRjM2I4ZjUzYjBiNDkzMTBmZTYxNzY3ZCJ9fX0=
+        TITLE: '&7Шиноби'
+        COMMANDS:
+        - console;lp user {player} permission set title10.1
+        - tm;&aПоздравляем!;&fВы получили титул &7Шиноби
+        - bc;&a
+        - bc;&a ╔ &fИгрок &a{player} &fвыиграл
+        - bc;&a ╚ &fИз &cᖉ КЕЙСА С ТИТУЛАМИ &f- &7Шиноби
+        - bc;&a
+        CHANCE: 1
+      totje2s:
+        TYPE: GROUP
+        ID: LEGACY_SKULL_ITEM;eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNmM3ZGVhZjJkN2U3MmYyMWZjYTNhOTk2OTQ0ODFhNjc0ZjUxODVjNDRjM2I4ZjUzYjBiNDkzMTBmZTYxNzY3ZCJ9fX0=
+        TITLE: '&aОтаку'
+        COMMANDS:
+        - console;lp user {player} permission set title10.2
+        - tm;&aПоздравляем!;&fВы получили титул &aОтаку
+        - bc;&a
+        - bc;&a ╔ &fИгрок &a{player} &fвыиграл
+        - bc;&a ╚ &fИз &cᖉ КЕЙСА С ТИТУЛАМИ &f- &aОтаку
+        - bc;&a
+        CHANCE: 1
+      totjes3:
+        TYPE: GROUP
+        ID: LEGACY_SKULL_ITEM;eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNmM3ZGVhZjJkN2U3MmYyMWZjYTNhOTk2OTQ0ODFhNjc0ZjUxODVjNDRjM2I4ZjUzYjBiNDkzMTBmZTYxNzY3ZCJ9fX0=
+        TITLE: '&dLoli'
+        COMMANDS:
+        - console;lp user {player} permission set title10.3
+        - tm;&aПоздравляем!;&fВы получили титул &dLoli
+        - bc;&a
+        - bc;&a ╔ &fИгрок &a{player} &fвыиграл
+        - bc;&a ╚ &fИз &cᖉ КЕЙСА С ТИТУЛАМИ &f- &dLoli
+        - bc;&a
+        CHANCE: 1
+      totjes4:
+        TYPE: GROUP
+        ID: LEGACY_SKULL_ITEM;eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNmM3ZGVhZjJkN2U3MmYyMWZjYTNhOTk2OTQ0ODFhNjc0ZjUxODVjNDRjM2I4ZjUzYjBiNDkzMTBmZTYxNzY3ZCJ9fX0=
+        TITLE: '&2Саске'
+        COMMANDS:
+        - console;lp user {player} permission set title10.4
+        - tm;&aПоздравляем!;&fВы получили титул &2Саске
+        - bc;&a
+        - bc;&a ╔ &fИгрок &a{player} &fвыиграл
+        - bc;&a ╚ &fИз &cᖉ КЕЙСА С ТИТУЛАМИ &f- &2Саске
+        - bc;&a
+        CHANCE: 1
+      totjes5:
+        TYPE: GROUP
+        ID: LEGACY_SKULL_ITEM;eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNmM3ZGVhZjJkN2U3MmYyMWZjYTNhOTk2OTQ0ODFhNjc0ZjUxODVjNDRjM2I4ZjUzYjBiNDkzMTBmZTYxNzY3ZCJ9fX0=
+        TITLE: '&d&lСемпай'
+        COMMANDS:
+        - console;lp user {player} permission set title10.5
+        - tm;&aПоздравляем!;&fВы получили титул &d&lСемпай
+        - bc;&a
+        - bc;&a ╔ &fИгрок &a{player} &fвыиграл
+        - bc;&a ╚ &fИз &cᖉ КЕЙСА С ТИТУЛАМИ &f- &d&lСемпай
+        - bc;&a
+        CHANCE: 1
+      totjes665:
+        TYPE: GROUP
+        ID: LEGACY_SKULL_ITEM;eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNmM3ZGVhZjJkN2U3MmYyMWZjYTNhOTk2OTQ0ODFhNjc0ZjUxODVjNDRjM2I4ZjUzYjBiNDkzMTBmZTYxNzY3ZCJ9fX0=
+        TITLE: '&4&lГуль'
+        COMMANDS:
+        - console;lp user {player} permission set title10.6
+        - tm;&aПоздравляем!;&fВы получили титул &4&lГуль
+        - bc;&a
+        - bc;&a ╔ &fИгрок &a{player} &fвыиграл
+        - bc;&a ╚ &fИз &cᖉ КЕЙСА С ТИТУЛАМИ &f- &4&lГуль
+        - bc;&a
+        CHANCE: 1
+      totjes7:
+        TYPE: GROUP
+        ID: LEGACY_SKULL_ITEM;eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNmM3ZGVhZjJkN2U3MmYyMWZjYTNhOTk2OTQ0ODFhNjc0ZjUxODVjNDRjM2I4ZjUzYjBiNDkzMTBmZTYxNzY3ZCJ9fX0=
+        TITLE: '&5&lТян'
+        COMMANDS:
+        - console;lp user {player} permission set title10.7
+        - tm;&aПоздравляем!;&fВы получили титул &5&lТян
+        - bc;&a
+        - bc;&a ╔ &fИгрок &a{player} &fвыиграл
+        - bc;&a ╚ &fИз &cᖉ КЕЙСА С ТИТУЛАМИ &f- &5&lТян
+        - bc;&a
+        CHANCE: 1
+      totjes8854:
+        TYPE: GROUP
+        ID: LEGACY_SKULL_ITEM;eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNmM3ZGVhZjJkN2U3MmYyMWZjYTNhOTk2OTQ0ODFhNjc0ZjUxODVjNDRjM2I4ZjUzYjBiNDkzMTBmZTYxNzY3ZCJ9fX0=
+        TITLE: '&9&lКун'
+        COMMANDS:
+        - console;lp user {player} permission set title10.8
+        - tm;&aПоздравляем!;&fВы получили титул &9&lКун
+        - bc;&a
+        - bc;&a ╔ &fИгрок &a{player} &fвыиграл
+        - bc;&a ╚ &fИз &cᖉ КЕЙСА С ТИТУЛАМИ &f- &9&lКун
+        - bc;&a
+        CHANCE: 1
+      totjes9:
+        TYPE: GROUP
+        ID: LEGACY_SKULL_ITEM;eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNmM3ZGVhZjJkN2U3MmYyMWZjYTNhOTk2OTQ0ODFhNjc0ZjUxODVjNDRjM2I4ZjUzYjBiNDkzMTBmZTYxNzY3ZCJ9fX0=
+        TITLE: '&d&lХентай'
+        COMMANDS:
+        - console;lp user {player} permission set title10.9
+        - tm;&aПоздравляем!;&fВы получили титул &d&lХентай
+        - bc;&a
+        - bc;&a ╔ &fИгрок &a{player} &fвыиграл
+        - bc;&a ╚ &fИз &cᖉ КЕЙСА С ТИТУЛАМИ &f- &d&lХентай
+        - bc;&a
+        CHANCE: 1
+      totjes10:
+        TYPE: GROUP
+        ID: LEGACY_SKULL_ITEM;eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNmM3ZGVhZjJkN2U3MmYyMWZjYTNhOTk2OTQ0ODFhNjc0ZjUxODVjNDRjM2I4ZjUzYjBiNDkzMTBmZTYxNzY3ZCJ9fX0=
+        TITLE: '&e&l&nУзумаки&r'
+        COMMANDS:
+        - console;lp user {player} permission set title10.10
+        - tm;&aПоздравляем!;&fВы получили титул &e&l&nУзумаки&r
+        - bc;&a
+        - bc;&a ╔ &fИгрок &a{player} &fвыиграл
+        - bc;&a ╚ &fИз &cᖉ КЕЙСА С ТИТУЛАМИ &f- &e&l&nУзумаки&r
+        - bc;&a
+        CHANCE: 1
+      totjes11:
+        TYPE: GROUP
+        ID: LEGACY_SKULL_ITEM;eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNmM3ZGVhZjJkN2U3MmYyMWZjYTNhOTk2OTQ0ODFhNjc0ZjUxODVjNDRjM2I4ZjUzYjBiNDkzMTBmZTYxNzY3ZCJ9fX0=
+        TITLE: '&f&l&nРасенган&r'
+        COMMANDS:
+        - console;lp user {player} permission set title10.11
+        - tm;&aПоздравляем!;&fВы получили титул &f&l&nРасенган&r
+        - bc;&a
+        - bc;&a ╔ &fИгрок &a{player} &fвыиграл
+        - bc;&a ╚ &fИз &cᖉ КЕЙСА С ТИТУЛАМИ &f- &f&l&nРасенган&r
+        - bc;&a
+        CHANCE: 1
+      totjes12:
+        TYPE: GROUP
+        ID: LEGACY_SKULL_ITEM;eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNmM3ZGVhZjJkN2U3MmYyMWZjYTNhOTk2OTQ0ODFhNjc0ZjUxODVjNDRjM2I4ZjUzYjBiNDkzMTBmZTYxNzY3ZCJ9fX0=
+        TITLE: '&4&l&nУчиха&r'
+        COMMANDS:
+        - console;lp user {player} permission set title10.12
+        - tm;&aПоздравляем!;&fВы получили титул &4&l&nУчиха&r
+        - bc;&a
+        - bc;&a ╔ &fИгрок &a{player} &fвыиграл
+        - bc;&a ╚ &fИз &cᖉ КЕЙСА С ТИТУЛАМИ &f- &4&l&nУчиха&r
+        - bc;&a
+        CHANCE: 1
+      totjes13:
+        TYPE: GROUP
+        ID: LEGACY_SKULL_ITEM;eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNmM3ZGVhZjJkN2U3MmYyMWZjYTNhOTk2OTQ0ODFhNjc0ZjUxODVjNDRjM2I4ZjUzYjBiNDkzMTBmZTYxNzY3ZCJ9fX0=
+        TITLE: '&6&l&nНаруто&r'
+        COMMANDS:
+        - console;lp user {player} permission set title10.13
+        - tm;&aПоздравляем!;&fВы получили титул &6&l&nНаруто&r
+        - bc;&a
+        - bc;&a ╔ &fИгрок &a{player} &fвыиграл
+        - bc;&a ╚ &fИз &cᖉ КЕЙСА С ТИТУЛАМИ &f- &&6&l&nНаруто&r
+        - bc;&a
+        CHANCE: 1
+      totjes1445557:
+        TYPE: GROUP
+        ID: LEGACY_SKULL_ITEM;eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNmM3ZGVhZjJkN2U3MmYyMWZjYTNhOTk2OTQ0ODFhNjc0ZjUxODVjNDRjM2I4ZjUzYjBiNDkzMTBmZTYxNzY3ZCJ9fX0=
+        TITLE: '&c&l&nАнимешник&r'
+        COMMANDS:
+        - console;lp user {player} permission set title10.14
+        - tm;&aПоздравляем!;&fВы получили титул &c&l&nАнимешник&r
+        - bc;&a
+        - bc;&a ╔ &fИгрок &a{player} &fвыиграл
+        - bc;&a ╚ &fИз &cᖉ КЕЙСА С ТИТУЛАМИ &f- &c&l&nАнимешник&r
+        - bc;&a
+        CHANCE: 1
+  megacase:
+    OPEN_MESSAGES: []
+    LEVEL_GROUPS:
+      ENABLE: true
+      LEVELS:
+        default: 0
+        STAR: 1
+        epic: 2
+        hero: 3
+        prince: 4
+        elite: 5
+        legend: 6
+        phantom: 7
+        king: 8
+        aristocrat: 9
+        youtube: 10
+        helper: 11
+        st:
+          helper: 12
+          moder: 14
+        moder: 13
+        mladmin: 15
+        admin: 16
+    ANIMATION_SETTINGS:
+      ROTATE_SOUND: UI_BUTTON_CLICK
+      END_SOUND: BLOCK_CHEST_CLOSE
+      RADIUS: 1.3
+      USE_FROSTLORD: true
+      ROTATE_TIME: 3
+      ITEMS_SPEED: 15
+      PARTICLES_SPEED: 10
+    ITEMS:
+      legend:
+        ID: LEGACY_SKULL_ITEM;eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMmI2YTk3YmEyNzkzZmUxZmM4M2ZkMjYxZTZkZThhYzMyOTlmOWY2NDZmMzIyYmI4ZDQwNTU0YmFhZWNmZiJ9fX0=
+        TYPE: GROUP
+        TITLE: '&b&lʟᴇɢᴇɴᴅ'
+        COMMANDS:
+        - console;lp user {player} group add legend
+        - bc;&a
+        - bc;&a ╔ &fИгрок &a{player}&f выиграл
+        - bc;&a ╚ &fИз &cᖉ МЕГА КЕЙСА С ДОНАТОМ &f- &b&lʟᴇɢᴇɴᴅ
+        - bc;&a
+        - tm;&aПоздравляем!;&fВы получили привилегию &b&lʟᴇɢᴇɴᴅ
+        CHANCE: 64
+      phantom:
+        ID: LEGACY_SKULL_ITEM;eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvM2YzYzExYzYyZTcyZmM5NjNlYTViYmRhNjQ5ZWE5ZDQ1NDk3MjU2NzM2ZmUzYzFkZjFmMmUzOGNmOTM1YjcyIn19fQ==
+        TYPE: GROUP
+        TITLE: '&4&lᴘʜᴀɴᴛᴏᴍ'
+        COMMANDS:
+        - console;lp user {player} group add phantom
+        - bc;&a
+        - bc;&a ╔ &fИгрок &a{player}&f выиграл
+        - bc;&a ╚ &fИз &cᖉ МЕГА КЕЙСА С ДОНАТОМ &f- &4&lᴘʜᴀɴᴛᴏᴍ
+        - bc;&a
+        - tm;&aПоздравляем!;&fВы получили привилегию &4&lᴘʜᴀɴᴛᴏᴍ
+        CHANCE: 34
+      king:
+        ID: LEGACY_SKULL_ITEM;eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNjVjM2YyNjQzOGRiZDgyNGNjN2RlYWVjNjdiMTUxZmIyNjQ1N2M2ZTIxNWVhNjM2NTJjMzNhMWIxY2JjNSJ9fX0=
+        TYPE: GROUP
+        TITLE: '&e&l&nᴋɪɴɢ&r'
+        COMMANDS:
+        - console;lp user {player} group add king
+        - bc;&a
+        - bc;&a ╔ &fИгрок &a{player}&f выиграл
+        - bc;&a ╚ &fИз &cᖉ МЕГА КЕЙСА С ДОНАТОМ &f- &e&l&nᴋɪɴɢ&r
+        - bc;&a
+        - tm;&aПоздравляем!;&fВы получили привилегию &e&l&nᴋɪɴɢ&r
+        CHANCE: 24
+      aristocrat:
+        ID: LEGACY_SKULL_ITEM;eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZjcxOGRiZjEwN2M2YTMxNzYzYjMwMjk4ZDFiMDlmZTllODM2ZGE2MzRjNTU2NzIzZWU0MWE0NzVkZGIyIn19fQ==
+        TYPE: GROUP
+        TITLE: '&d&l&nᴀᴘиᴄᴛᴏᴋᴘᴀᴛ&r'
+        COMMANDS:
+        - console;lp user {player} group add aristocrat
+        - bc;&a
+        - bc;&a ╔ &fИгрок &a{player}&f выиграл
+        - bc;&a ╚ &fИз &cᖉ МЕГА КЕЙСА С ДОНАТОМ &f- &d&l&nᴀᴘиᴄᴛᴏᴋᴘᴀᴛ
+        - bc;&a
+        - tm;&aПоздравляем!;&fВы получили привилегию &d&l&nᴀᴘиᴄᴛᴏᴋᴘᴀᴛ
+        CHANCE: 9
+  vse:
+    OPEN_MESSAGES: []
+    LEVEL_GROUPS:
+      ENABLE: true
+      LEVELS:
+        default: 0
+        STAR: 1
+        epic: 2
+        hero: 3
+        prince: 4
+        elite: 5
+        legend: 6
+        phantom: 7
+        king: 8
+        aristocrat: 9
+        youtube: 10
+        helper: 11
+        st:
+          helper: 12
+          moder: 14
+        moder: 13
+        mladmin: 15
+        admin: 16
+    ANIMATION_SETTINGS:
+      ROTATE_SOUND: UI_BUTTON_CLICK
+      END_SOUND: BLOCK_CHEST_CLOSE
+      RADIUS: 1.3
+      USE_FROSTLORD: true
+      ROTATE_TIME: 3
+      ITEMS_SPEED: 15
+      PARTICLES_SPEED: 10
+    ITEMS:
+      default:
+        ID: LEGACY_SKULL_ITEM;eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNjVjM2YyNjQzOGRiZDgyNGNjN2RlYWVjNjdiMTUxZmIyNjQ1N2M2ZTIxNWVhNjM2NTJjMzNhMWIxY2JjNSJ9fX0=
+        TYPE: GROUP
+        TITLE: '&7&LИГРОК'
+        COMMANDS:
+        - console;lp user {player} group add default
+        - bc;&a
+        - bc;&a ╔ &fИгрок &a{player}&f выиграл
+        - bc;&a ╚ &fИз &cᖉ ВСЁ ИЛИ НИЧЕГО &f- &7&LИГРОК
+        - bc;&a
+        - tm;&aПоздравляем!;&fВы получили привилегию &7&LИГРОК
+        CHANCE: 58
+      aristocrat:
+        ID: LEGACY_SKULL_ITEM;eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZjcxOGRiZjEwN2M2YTMxNzYzYjMwMjk4ZDFiMDlmZTllODM2ZGE2MzRjNTU2NzIzZWU0MWE0NzVkZGIyIn19fQ==
+        TYPE: GROUP
+        TITLE: '&d&l&nᴀᴘиᴄᴛᴏᴋᴘᴀᴛ&r'
+        COMMANDS:
+        - console;lp user {player} group add aristocrat
+        - bc;&a
+        - bc;&a ╔ &fИгрок &a{player}&f выиграл
+        - bc;&a ╚ &fИз &cᖉ ВСЁ ИЛИ НИЧЕГО &f- &d&l&nᴀᴘиᴄᴛᴏᴋᴘᴀᴛ
+        - bc;&a
+        - tm;&aПоздравляем!;&fВы получили привилегию &d&l&nᴀᴘиᴄᴛᴏᴋᴘᴀᴛ
+        CHANCE: 50
+  megacaserub:
+    OPEN_MESSAGES: []
+    LEVEL_GROUPS:
+      ENABLE: true
+      LEVELS:
+        default: 0
+        STAR: 1
+        epic: 2
+        hero: 3
+        prince: 4
+        elite: 5
+        legend: 6
+        phantom: 7
+        king: 8
+        aristocrat: 9
+        youtube: 10
+        helper: 11
+        st:
+          helper: 12
+          moder: 14
+        moder: 13
+        mladmin: 15
+        admin: 16
+    ANIMATION_SETTINGS:
+      ROTATE_SOUND: UI_BUTTON_CLICK
+      END_SOUND: BLOCK_CHEST_CLOSE
+      RADIUS: 1.3
+      USE_FROSTLORD: true
+      ROTATE_TIME: 3
+      ITEMS_SPEED: 15
+      PARTICLES_SPEED: 10
+    ITEMS:
+      '250':
+        TYPE: COMMAND
+        ID: LEGACY_SKULL_ITEM;eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMmJkNWNhZjI1OWU4ODc1MzU3YTRjZGZhMWMwOTE5ZDQ2MDdjMTQ4NTQwODc5MjRlNmRkZDUwYWZiNDhmZmY3YiJ9fX0=
+        TITLE: '&a&l250 лайтов'
+        COMMANDS:
+        - console;p give {player} 250
+        - bc;&a
+        - bc;&a ╔ &fИгрок &a{player}&f выиграл
+        - bc;&a ╚ &fИз &cᖉ МЕГА КЕЙСА С ЛАЙТАМИ &f- &aλ250 лайтов
+        - bc;&a
+        CHANCE: 35
+      '500':
+        TYPE: COMMAND
+        ID: LEGACY_SKULL_ITEM;eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMmJkNWNhZjI1OWU4ODc1MzU3YTRjZGZhMWMwOTE5ZDQ2MDdjMTQ4NTQwODc5MjRlNmRkZDUwYWZiNDhmZmY3YiJ9fX0=
+        TITLE: '&a&l500 лайтов'
+        COMMANDS:
+        - console;p give {player} 500
+        - bc;&a
+        - bc;&a ╔ &fИгрок &a{player}&f выиграл
+        - bc;&a ╚ &fИз &cᖉ МЕГА КЕЙСА С ЛАЙТАМИ &f- &aλ500 лайтов
+        - bc;&a
+        CHANCE: 35
+      '1000':
+        TYPE: COMMAND
+        ID: LEGACY_SKULL_ITEM;eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMmJkNWNhZjI1OWU4ODc1MzU3YTRjZGZhMWMwOTE5ZDQ2MDdjMTQ4NTQwODc5MjRlNmRkZDUwYWZiNDhmZmY3YiJ9fX0=
+        TITLE: '&a&l1500 лайтов'
+        COMMANDS:
+        - console;p give {player} 1500
+        - bc;&a
+        - bc;&a ╔ &fИгрок &a{player}&f выиграл
+        - bc;&a ╚ &fИз &cᖉ МЕГА КЕЙСА С ЛАЙТАМИ &f- &aλ1.500 лайтов
+        - bc;&a
+        CHANCE: 15
+      '2000':
+        TYPE: COMMAND
+        ID: LEGACY_SKULL_ITEM;eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMmJkNWNhZjI1OWU4ODc1MzU3YTRjZGZhMWMwOTE5ZDQ2MDdjMTQ4NTQwODc5MjRlNmRkZDUwYWZiNDhmZmY3YiJ9fX0=
+        TITLE: '&a&l2000 лайтов'
+        COMMANDS:
+        - console;p give {player} 2000
+        - bc;&a
+        - bc;&a ╔ &fИгрок &a{player}&f выиграл
+        - bc;&a ╚ &fИз &cᖉ МЕГА КЕЙСА С ЛАЙТАМИ &f- &aλ2.000 лайтов
+        - bc;&a
+        CHANCE: 5
+      '2500':
+        TYPE: COMMAND
+        ID: LEGACY_SKULL_ITEM;eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMmJkNWNhZjI1OWU4ODc1MzU3YTRjZGZhMWMwOTE5ZDQ2MDdjMTQ4NTQwODc5MjRlNmRkZDUwYWZiNDhmZmY3YiJ9fX0=
+        TITLE: '&a&l2500 лайтов'
+        COMMANDS:
+        - console;p give {player} 2500
+        - bc;&a
+        - bc;&a ╔ &fИгрок &a{player}&f выиграл
+        - bc;&a ╚ &fИз &cᖉ МЕГА КЕЙСА С ЛАЙТАМИ &f- &aλ2.500 лайтов
+        - bc;&a
+        CHANCE: 1
+      '3000':
+        TYPE: COMMAND
+        ID: LEGACY_SKULL_ITEM;eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMmJkNWNhZjI1OWU4ODc1MzU3YTRjZGZhMWMwOTE5ZDQ2MDdjMTQ4NTQwODc5MjRlNmRkZDUwYWZiNDhmZmY3YiJ9fX0=
+        TITLE: '&a&l3000 лайтов'
+        COMMANDS:
+        - console;p give {player} 3000
+        - bc;&a
+        - bc;&a ╔ &fИгрок &a{player}&f выиграл
+        - bc;&a ╚ &fИз &cᖉ МЕГА КЕЙСА С ЛАЙТАМИ &f- &aλ3.000 лайтов
+        - bc;&a
+        CHANCE: 0.2
+      '5000':
+        TYPE: COMMAND
+        ID: LEGACY_SKULL_ITEM;eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMmJkNWNhZjI1OWU4ODc1MzU3YTRjZGZhMWMwOTE5ZDQ2MDdjMTQ4NTQwODc5MjRlNmRkZDUwYWZiNDhmZmY3YiJ9fX0=
+        TITLE: '&a&l5000 лайтов'
+        COMMANDS:
+        - console;p give {player} 5000
+        - bc;&a
+        - bc;&a ╔ &fИгрок &a{player}&f выиграл
+        - bc;&a ╚ &fИз &cᖉ МЕГА КЕЙСА С ЛАЙТАМИ &f- &aλ5.000 лайтов
+        - bc;&a
+        CHANCE: 0.2
+BACKEND: sqlite
+MYSQL:
+  HOST: localhost
+  USER: root
+  PASSWORD: ''
+  DATABASE: moon
+  PORT: 3306
+CASES_LOCATIONS:
+- spawn;-30;70;-6;x
+- spawn;-30;70;-1;x
+- spawn;-30;70;4;x
+- world;-1290;83;2449;x
+- world;-1286;83;2449;x
+- world;-1282;83;2449;x
+- world;-1278;83;2449;x

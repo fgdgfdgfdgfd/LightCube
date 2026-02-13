@@ -1,0 +1,173 @@
+header-footer:
+  enabled: true
+  header:
+  - ''
+  - '&c&l⚔ §a%animation:lightcube% &7&l∫ &c&lGRIEF-1 &c&l⚔'
+  - ''
+  - ' &fМеню: &a&n/menu&r &7<> &fХалява: &a&n/free&r'
+  - ' &fТоповый донат на халяву: &a&n/promo freedon&r'
+  - ' &fТекущий онлайн: &a☺%fake_online%&7/&a180'
+  - ''
+  footer:
+  - ''
+  - ' &f&nСайт сервера&r'
+  - ' &aLightCube.pw&r'
+  - ' &f&nГруппа VK&r'
+  - ' &avk.com/lightcube_srv'
+  - ''
+  disable-in-worlds:
+  - disabledworld
+  per-world:
+    world1:
+      header:
+      - an example of world with custom
+      footer:
+      - header/footer and prefix/suffix
+    world2;world3:
+      header:
+      - This is a shared header for
+      - world2 and world3
+tablist-name-formatting:
+  enabled: true
+  anti-override: true
+  disable-in-worlds:
+  - disabledworld
+  align-tabsuffix-on-the-right: false
+  character-width-overrides: {}
+scoreboard-teams:
+  enabled: true
+  invisible-nametags: false
+  anti-override: true
+  enable-collision: true
+  disable-in-worlds:
+  - disabledworld
+  unlimited-nametag-mode:
+    enabled: false
+    use-marker-tag-for-1-8-x-clients: false
+    disable-on-boats: true
+    space-between-lines: false
+    disable-in-worlds:
+    - disabledworld
+    dynamic-lines:
+    - abovename
+    - nametag
+    - belowname
+    - another
+    static-lines:
+      myCustomLine: 0.66
+  case-sensitive-sorting: true
+  sorting-types:
+  - GROUPS:admin,fakeadmin,st.moder,moder,st.helper,helper,youtube,aristocrat,king,phantom,legend,elite,prince,hero,epic,star,default
+  can-see-friendly-invisibles: false
+yellow-number-in-tablist:
+  enabled: false
+  value: ''
+  disable-in-worlds:
+  - disabledworld
+belowname-objective:
+  enabled: true
+  number: '%health%'
+  text: '&c&l❤'
+  disable-in-worlds:
+  - disabledworld
+bossbar:
+  enabled: false
+  toggle-command: /bossbar
+  remember-toggle-choice: false
+  hidden-by-default: false
+  bars:
+    ServerInfo:
+      style: PROGRESS
+      color: GREEN
+      progress: '100'
+      text: '&a&lДОНАТ НА ХАЛЯВУ - /FREE'
+      announcement-bar: false
+    test:
+      display-condition: permission:tab.bossbar.test
+      style: PROGRESS
+      color: WHITE
+      progress: '100'
+      text: test
+      announcement-bar: true
+scoreboard:
+  enabled: true
+  toggle-command: /toggleboard
+  remember-toggle-choice: true
+  hidden-by-default: false
+  use-numbers: false
+  static-number: 0
+  delay-on-join-milliseconds: 0
+  disable-in-worlds:
+  - disabledworld
+  scoreboards:
+    scoreboard:
+      title: '§a%animation:lightcube% &c&l⚔&c&L GRIEF'
+      lines:
+      - '§r'
+      - ' §c&l↶ §a&lПРОФИЛЬ §c&l↷'
+      - ' §a╔ §fНик: &a%player%'
+      - ' §a║ §fСтатус: %vault_prefix%'
+      - ' §a║ §fКлан: %cubeclans_clansb%'
+      - ' §a╚ §fТитул: %javascript_suffix%'
+      - '§r '
+      - ' §c&l↶ §a&lСТАТИСТИКА §c&l↷'
+      - ' §a╔ §fДоллары: §a$&a%vault_eco_balance_formatted%'
+      - ' §a║ §fЛайты: §aλ&a%playerpoints_points%'
+      - ' §a║ §fНаиграно: §a⌚%statistic_time_played:days%дн %statistic_time_played:hours%ч %statistic_time_played:minutes%м %statistic_time_played:seconds%с'
+      - ' §a║ §fУбийств:§a §a⚔ %statistic_player_kills%'
+      - ' §a╚ §fСмертей: §c☠ %statistic_deaths%'
+      - '§r '
+      - ' §a➥ §fСайт: §a&l&nLIGHT&f&l&nCUBE&a&l&n.PW'
+  respect-other-plugins: true
+ping-spoof:
+  enabled: false
+  value: 0
+prevent-spectator-effect:
+  enabled: true
+placeholder-output-replacements:
+  '%cmi_user_op%':
+    'yes': §7| Vanished
+    'no': ''
+  '%tps%':
+    '20': §aPerfect
+  '%afk%':
+    'true': ' &4*&4&lAFK&4*&r'
+    'false': ''
+conditions:
+  health:
+    conditions:
+    - '%health%<21'
+    - '%health%>15'
+    type: AND
+    true: Healthy!
+    false: Damaged!
+placeholders:
+  date-format: dd.MM.yyyy
+  time-format: '[HH:mm:ss / h:mm a]'
+  time-offset: 0
+  register-tab-expansion: false
+placeholderapi-refresh-intervals:
+  default-refresh-interval: 100
+  server: {}
+  player: {}
+  relational: {}
+assign-groups-by-permissions: false
+primary-group-finding-list: []
+debug: false
+mysql:
+  enabled: false
+  host: 127.0.0.1
+  port: 3306
+  database: tab
+  username: user
+  password: password
+fix-pet-names:
+  enabled: false
+per-world-playerlist:
+  enabled: false
+  allow-bypass-permission: false
+  ignore-effect-in-worlds: []
+  shared-playerlist-world-groups: {}
+global-playerlist:
+  enabled: false
+use-online-uuid-in-tablist: true

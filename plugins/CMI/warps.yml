@@ -1,0 +1,233 @@
+seller:
+  Location: spawn;-46.36;68.0;17.34;3.66;0.75
+  Creator: 2e6816e5-ce7b-3ab2-9e6c-9ad7da9647c6
+  Item:
+    type: INK_SACK
+    damage: 3
+I_Sakura_I:
+  Location: world;1842.3;63.0;2346.34;-276.17;29.49
+  Creator: 3d6f063e-1ced-30ad-b4b9-0636c39d0a28
+baza:
+  Location: world;-1228.49;65.0;-338.4;177.33;9.72
+  Creator: ffa50a16-b33f-3b52-8c64-bab4d0d35a2e
+casino:
+  Location: spawn;10.0;67.0;-23.28;271.15;5.05
+  Creator: 2e6816e5-ce7b-3ab2-9e6c-9ad7da9647c6
+quest:
+  Location: spawn;-21.63;68.0;9.41;88.41;4.35
+  HideFromList: true
+  Creator: 2e6816e5-ce7b-3ab2-9e6c-9ad7da9647c6
+domiknagore:
+  Location: world;-1254.51;79.0;-1067.33;357.98;1.47
+  Creator: c2b65a69-dad9-3c19-aca4-593e256d9293
+pvpezki:
+  Location: world;-842.88;76.0;1500.39;88.2;6.02
+  Creator: a01068aa-fed4-3eae-b35d-bb9e1557aaba
+flsq:
+  Location: world;-469.2;75.0;-805.14;328.82;0.91
+  Creator: 27b9d8bc-5ab8-35be-8e57-8c479ee52eb7
+wood:
+  Location: spawn;-71.13;68.0;-15.05;176.91;7.95
+  Creator: 2e6816e5-ce7b-3ab2-9e6c-9ad7da9647c6
+  Item:
+    type: IRON_AXE
+yt:
+  Location: world;-520.04;74.0;-760.58;286.79;21.3
+  Creator: c26d7a1a-ce27-3158-a79a-348082c30209
+Syther:
+  Location: world;558.48;77.0;-802.1;-87.31;16.76
+  Creator: 1971b62c-6508-3165-a2a0-abcfcb1ff782
+drk:
+  Location: world;-117.3;64.0;-562.69;44.56;22.12
+  Creator: 6d12ebac-e192-3bf1-834b-88a817ac3965
+case:
+  Location: spawn;-22.42;68.0;-0.47;89.76;0.45
+  Slot: 0
+  Creator: 2e6816e5-ce7b-3ab2-9e6c-9ad7da9647c6
+  Item:
+    type: ENDER_CHEST
+info:
+  Location: world;-1031.6;68.0;-585.77;-91.68;-7.2
+  Creator: 3ddccd1d-1309-3dbd-8116-b7f6446094a9
+Debars:
+  Location: world;1203.46;65.0;1648.79;-80.5;24.75
+  Creator: 92041547-aba9-374c-bf10-bbba87899899
+ad:
+  Location: world;-524.0;73.0;-732.82;0.0;0.0
+  Creator: e6b8163d-ebde-3de6-86e6-ed6f873169a7
+quests:
+  Location: spawn;-21.63;68.0;9.41;88.41;4.35
+  Creator: 2e6816e5-ce7b-3ab2-9e6c-9ad7da9647c6
+  Item:
+    type: FLINT
+king:
+  Location: world;-97.52;94.0;2972.38;180.93;8.09
+  Creator: 5f38c0db-cf51-3fc0-8336-2c6f41f85101
+extresta:
+  Location: world;2437.3;68.0;1650.69;-110.97;-90.0
+  Creator: 8488fe8f-3cf8-3511-b17b-86244e5c57d6
+ah:
+  Location: spawn;-42.04;68.0;-0.49;89.31;4.05
+  Slot: 2
+  Creator: 2e6816e5-ce7b-3ab2-9e6c-9ad7da9647c6
+  Item:
+    type: EMERALD
+nomercy:
+  Location: world;1309.66;70.0;2783.91;130.71;35.61
+  Creator: 523850b5-9fb0-30eb-a2bb-f8e6b82c4ac9
+Pvpezz:
+  Location: world;614.41;78.0;-926.22;359.84;-1.64
+  Creator: 26d548fd-17a5-34d0-975c-3a94778ccace
+ggvp:
+  Location: world;-1486.3;65.0;109.42;93.55;79.81
+  Creator: aa909c20-c205-3771-a935-5535ce2183ea
+1x1:
+  Location: world;-839.61;79.0;2792.32;274.35;2.38
+  Creator: 523850b5-9fb0-30eb-a2bb-f8e6b82c4ac9
+pvp:
+  Location: spawn;-119.2;36.0;-5.43;221.91;10.65
+  Slot: 1
+  Creator: 2e6816e5-ce7b-3ab2-9e6c-9ad7da9647c6
+  Item:
+    type: DIAMOND_SWORD
+parkur:
+  Location: world;-1338.27;63.0;2499.92;288.89;18.74
+  Creator: 4af4ad9a-0f49-3ec5-b1b2-12165c2c7e7b
+jimk:
+  Location: world_the_end;-32.65;3.0;22.75;44.3;7.2
+  Creator: 73369984-eb65-3336-b0c8-fdeb57c81d5e
+market:
+  Location: spawn;-42.04;68.0;-0.49;89.31;4.05
+  HideFromList: true
+  Creator: 2e6816e5-ce7b-3ab2-9e6c-9ad7da9647c6
+pvpp:
+  Location: world;-995.02;68.93;1536.39;271.79;-26.25
+  Creator: 54b4199e-ae80-3ea7-a7db-f5649300f083
+crazy:
+  Location: world_the_end;-42.59;59.0;50.17;150.88;8.3
+  Creator: 7613420d-3be8-331f-9b5d-fbf16a4d1a99
+vv:
+  Location: world;573.57;64.0;-687.31;167.43;21.45
+  Creator: 9dab3d9e-6000-3ade-a7f7-d0e2bdf37450
+boss:
+  Location: spawn;-119.2;36.0;-5.43;221.91;10.65
+  HideFromList: true
+  Creator: 2e6816e5-ce7b-3ab2-9e6c-9ad7da9647c6
+pvpzour:
+  Location: world;-1117.08;69.0;37.69;182.02;2.08
+  Creator: 4e6a8fcd-f760-312c-b934-99776154d8b1
+HoVe:
+  Location: world;-1148.3;66.0;186.68;-229.02;1.94
+  Creator: 26d548fd-17a5-34d0-975c-3a94778ccace
+extrest:
+  Location: world;2399.59;73.0;1591.28;-145.28;-6.64
+  Creator: 8488fe8f-3cf8-3511-b17b-86244e5c57d6
+qqbot:
+  Location: world;409.3;75.0;-735.3;260.97;-90.0
+  Creator: 8493a0e3-2031-3b39-9199-5e1e594bd07d
+ezzki32:
+  Location: world;-1247.3;63.0;2638.3;-321.76;4.0
+  Creator: 31779602-a7d5-3ae8-89e8-af13377d01c0
+bp:
+  Location: spawn;-21.27;68.0;-9.42;92.46;1.5
+  HideFromList: true
+  Creator: 2e6816e5-ce7b-3ab2-9e6c-9ad7da9647c6
+domik:
+  Location: world;-97.52;94.0;2972.38;180.93;8.09
+  Creator: 5f38c0db-cf51-3fc0-8336-2c6f41f85101
+endw:
+  Location: world;350.89;75.0;-739.59;-80.18;17.42
+  Creator: 82497fa8-54a5-3d57-baae-b56e8594b3d1
+top:
+  Location: world;-693.34;74.0;720.72;60.0;17.7
+  Creator: c26d7a1a-ce27-3158-a79a-348082c30209
+qAperS:
+  Location: world;1849.63;63.0;2339.67;-213.16;15.78
+  Creator: 6ad6f47a-1f92-32f7-b1b2-1e24953a4164
+end:
+  Location: world;409.3;75.0;-735.3;226.72;-0.05
+  Creator: e6b8163d-ebde-3de6-86e6-ed6f873169a7
+event:
+  Location: world;-1316.9;81.0;2432.42;-93.07;5.1
+  Creator: 2e6816e5-ce7b-3ab2-9e6c-9ad7da9647c6
+SvinotaEzz:
+  Location: world;615.57;65.0;2737.31;-71.53;66.76
+  Creator: 7e050faa-e356-3de0-b36b-dafc39f9c303
+ezzka2:
+  Location: world;1310.75;71.0;2781.09;151.51;7.27
+  Creator: 523850b5-9fb0-30eb-a2bb-f8e6b82c4ac9
+mine:
+  Location: spawn;-128.41;68.0;-6.56;178.56;2.85
+  Creator: 2e6816e5-ce7b-3ab2-9e6c-9ad7da9647c6
+  Item:
+    type: IRON_PICKAXE
+ww:
+  Location: world;376.3;75.0;-713.26;-94.14;-1.79
+  Creator: 9dab3d9e-6000-3ade-a7f7-d0e2bdf37450
+magaz:
+  Location: world;381.06;79.0;-705.25;-0.71;6.24
+  Creator: 2a4de8e6-64dd-3e87-9f34-21a5fd12e11b
+cases:
+  Location: spawn;-22.42;68.0;-0.47;89.76;0.45
+  HideFromList: true
+  Creator: 2e6816e5-ce7b-3ab2-9e6c-9ad7da9647c6
+  Item:
+    type: ENDER_CHEST
+saint:
+  Location: spawn;-22.65;67.0;28.59;134.99;5.4
+  Slot: 3
+  Creator: 2e6816e5-ce7b-3ab2-9e6c-9ad7da9647c6
+  Item:
+    type: WATER_BUCKET
+    meta:
+      ==: ItemMeta
+      meta-type: UNSPECIFIC
+      enchants:
+        PROTECTION_ENVIRONMENTAL: 1
+jimka:
+  Location: world_the_end;-32.95;3.0;23.04;44.3;7.2
+  Creator: 73369984-eb65-3336-b0c8-fdeb57c81d5e
+ezz:
+  Location: world;-97.52;94.0;2972.38;180.93;8.09
+  Creator: 5f38c0db-cf51-3fc0-8336-2c6f41f85101
+Zamok:
+  Location: world;-165.63;63.0;1011.97;3.22;29.03
+  Creator: 73362566-5ed2-36d9-b78e-e7af65197fdb
+ttg:
+  Location: world;1312.13;66.0;2797.28;-55.64;4.08
+  Page: 2
+  Creator: 523850b5-9fb0-30eb-a2bb-f8e6b82c4ac9
+obmen:
+  Location: spawn;-43.46;68.0;-18.28;179.61;4.5
+  Page: 2
+  Creator: 2e6816e5-ce7b-3ab2-9e6c-9ad7da9647c6
+  Item:
+    type: GOLD_NUGGET
+meteor:
+  Location: world;1145.17;99.0;-373.74;-307.66;27.47
+  Page: 2
+  Creator: 2e6816e5-ce7b-3ab2-9e6c-9ad7da9647c6
+k:
+  Location: world;-714.37;71.0;785.2;49.35;13.8
+  Page: 2
+  Creator: c26d7a1a-ce27-3158-a79a-348082c30209
+abama:
+  Location: world;2419.3;67.0;1662.68;-129.28;8.3
+  Page: 2
+  Creator: 8488fe8f-3cf8-3511-b17b-86244e5c57d6
+spawn:
+  Location: world;-554.46;78.0;-763.49;144.64;5.57
+  Page: 2
+  Creator: e6b8163d-ebde-3de6-86e6-ed6f873169a7
+z3:
+  Location: world;213.73;69.0;-461.77;219.97;23.09
+  Page: 2
+  Creator: 2a4de8e6-64dd-3e87-9f34-21a5fd12e11b
+lodki:
+  Location: world;-1090.58;231.45;-646.39;207.09;2.26
+  Page: 2
+  Creator: 2e6816e5-ce7b-3ab2-9e6c-9ad7da9647c6
+turnir:
+  Location: world;-1308.03;81.0;2394.32;-91.48;4.77
+  Page: 2
+  Creator: 2e6816e5-ce7b-3ab2-9e6c-9ad7da9647c6

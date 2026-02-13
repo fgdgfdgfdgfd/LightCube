@@ -1,0 +1,476 @@
+Enable: yes
+Menu-Name: '§8§nМобные титулы§r'
+Rows: 6
+Command: 'titles3'
+Items:
+- Slot: 20
+  Material: ink_sack:1:8
+  Name: '&c&lТИТУЛ - &dСвинья'
+  Lore:
+  - ''
+  - '&a► &fПосле &aустановки &fэтого титула'
+  - '&a► &fПосле Вашего ника появится титул'
+  - ''
+  - '&a► &fЦена: &aλ100 лайтов'
+  - ''
+  - '&a➥ &fНажмите для &aпокупки &fтитула за &aλ100 лайтов'
+  - ''
+  Points: 100
+  Points-message: '&a&lL&F&LC&7&l: &fУ вас недостаточно средств.'
+  Close: on-failure
+  Commands:
+  - 'console: lp user %player_name% permission set title3.1'
+  - 'message: &a&lL&F&LC&7&l: &fВы совершили покупку.'
+- Slot: 20
+  Material: ink_sack:1:10
+  View-Permission: 'title3.1'  
+  Name: '&c&lТИТУЛ - &dСвинья'
+  Lore:
+  - ''
+  - '&a► &fПосле &aустановки &fэтого титула'
+  - '&a► &fПосле Вашего ника появится титул'
+  - ''
+  - '&a➥ &fНажмите для &aустановки &fтитула'
+  - ''
+  Commands:
+  - 'console: lp user %player_name% meta setsuffix &dСвинья'
+- Slot: 21
+  Material: ink_sack:1:8
+  Name: '&c&lТИТУЛ - &7Волк'
+  Lore:
+  - ''
+  - '&a► &fПосле &aустановки &fэтого титула'
+  - '&a► &fПосле Вашего ника появится титул'
+  - ''
+  - '&a► &fЦена: &aλ100 лайтов'
+  - ''
+  - '&a➥ &fНажмите для &aпокупки &fтитула за &aλ100 лайтов'
+  - ''
+  Points: 100
+  Points-message: '&a&lL&F&LC&7&l: &fУ вас недостаточно средств.'
+  Close: on-failure
+  Commands:
+  - 'console: lp user %player_name% permission set title3.2'
+  - 'message: &a&lL&F&LC&7&l: &fВы совершили покупку.'
+- Slot: 21
+  Material: ink_sack:1:10
+  View-Permission: 'title3.2'  
+  Name: '&c&lТИТУЛ - &7Волк'
+  Lore:
+  - ''
+  - '&a► &fПосле &aустановки &fэтого титула'
+  - '&a► &fПосле Вашего ника появится титул'
+  - ''
+  - '&a➥ &fНажмите для &aустановки &fтитула'
+  - ''
+  Commands:
+  - 'console: lp user %player_name% meta setsuffix &7Волк'
+- Slot: 22
+  Material: ink_sack:1:8
+  Name: '&c&lТИТУЛ - &eОцелот'
+  Lore:
+  - ''
+  - '&a► &fПосле &aустановки &fэтого титула'
+  - '&a► &fПосле Вашего ника появится титул'
+  - ''
+  - '&a► &fЦена: &aλ150 лайтов'
+  - ''
+  - '&a➥ &fНажмите для &aпокупки &fтитула за &aλ150 лайтов'
+  - ''
+  Points: 150
+  Points-message: '&a&lL&F&LC&7&l: &fУ вас недостаточно средств.'
+  Close: on-failure
+  Commands:
+  - 'console: lp user %player_name% permission set title3.3'
+  - 'message: &a&lL&F&LC&7&l: &fВы совершили покупку.'
+- Slot: 22
+  Material: ink_sack:1:10
+  View-Permission: 'title3.3'  
+  Name: '&c&lТИТУЛ - &eОцелот'
+  Lore:
+  - ''
+  - '&a► &fПосле &aустановки &fэтого титула'
+  - '&a► &fПосле Вашего ника появится титул'
+  - ''
+  - '&a➥ &fНажмите для &aустановки &fтитула'
+  - ''
+  Commands:
+  - 'console: lp user %player_name% meta setsuffix &eОцелот'
+- Slot: 23
+  Material: ink_sack:1:8
+  Name: '&c&lТИТУЛ - &7&lСкелет'
+  Lore:
+  - ''
+  - '&a► &fПосле &aустановки &fэтого титула'
+  - '&a► &fПосле Вашего ника появится титул'
+  - ''
+  - '&a► &fЦена: &aλ200 лайтов'
+  - ''
+  - '&a➥ &fНажмите для &aпокупки &fтитула за &aλ200 лайтов'
+  - ''
+  Points: 200
+  Points-message: '&a&lL&F&LC&7&l: &fУ вас недостаточно средств.'
+  Close: on-failure
+  Commands:
+  - 'console: lp user %player_name% permission set title3.4'
+  - 'message: &a&lL&F&LC&7&l: &fВы совершили покупку.'
+- Slot: 23
+  Material: ink_sack:1:10
+  View-Permission: 'title3.4'  
+  Name: '&c&lТИТУЛ - &7&lСкелет'
+  Lore:
+  - ''
+  - '&a► &fПосле &aустановки &fэтого титула'
+  - '&a► &fПосле Вашего ника появится титул'
+  - ''
+  - '&a➥ &fНажмите для &aустановки &fтитула'
+  - ''
+  Commands:
+  - 'console: lp user %player_name% meta setsuffix &7&lСкелет'
+- Slot: 24
+  Material: ink_sack:1:10
+  View-Permission: 'title3.5'  
+  Name: '&c&lТИТУЛ - &2&lЗомби'
+  Lore:
+  - ''
+  - '&a► &fПосле &aустановки &fэтого титула'
+  - '&a► &fПосле Вашего ника появится титул'
+  - ''
+  - '&a➥ &fНажмите для &aустановки &fтитула'
+  - ''
+  Commands:
+  - 'console: lp user %player_name% meta setsuffix &2&lЗомби'
+- Slot: 24
+  Material: ink_sack:1:8
+  Name: '&c&lТИТУЛ - &2&lЗомби'
+  Lore:
+  - ''
+  - '&a► &fПосле &aустановки &fэтого титула'
+  - '&a► &fПосле Вашего ника появится титул'
+  - ''
+  - '&a► &fЦена: &aλ200 лайтов'
+  - ''
+  - '&a➥ &fНажмите для &aпокупки &fтитула за &aλ200 лайтов'
+  - ''
+  Points: 200
+  Points-message: '&a&lL&F&LC&7&l: &fУ вас недостаточно средств.'
+  Close: on-failure
+  Commands:
+  - 'console: lp user %player_name% permission set title3.5'
+  - 'message: &a&lL&F&LC&7&l: &fВы совершили покупку.'
+- Slot: 25
+  Material: ink_sack:1:8
+  Name: '&c&lТИТУЛ - &b&lСпрут'
+  Lore:
+  - ''
+  - '&a► &fПосле &aустановки &fэтого титула'
+  - '&a► &fПосле Вашего ника появится титул'
+  - ''
+  - '&a► &fЦена: &aλ300 лайтов'
+  - ''
+  - '&a➥ &fНажмите для &aпокупки &fтитула за &aλ300 лайтов'
+  - ''
+  Points: 300
+  Points-message: '&a&lL&F&LC&7&l: &fУ вас недостаточно средств.'
+  Close: on-failure
+  Commands:
+  - 'console: lp user %player_name% permission set title3.6'
+  - 'message: &a&lL&F&LC&7&l: &fВы совершили покупку.'
+- Slot: 25
+  Material: ink_sack:1:10
+  View-Permission: 'title3.6'  
+  Name: '&c&lТИТУЛ - &b&lСпрут'
+  Lore:
+  - ''
+  - '&a► &fПосле &aустановки &fэтого титула'
+  - '&a► &fПосле Вашего ника появится титул'
+  - ''
+  - '&a➥ &fНажмите для &aустановки &fтитула'
+  - ''
+  Commands:
+  - 'console: lp user %player_name% meta setsuffix &b&lСпрут'
+- Slot: 26
+  Material: ink_sack:1:8
+  Name: '&c&lТИТУЛ - &a&lСлизень'
+  Lore:
+  - ''
+  - '&a► &fПосле &aустановки &fэтого титула'
+  - '&a► &fПосле Вашего ника появится титул'
+  - ''
+  - '&a► &fЦена: &aλ300 лайтов'
+  - ''
+  - '&a➥ &fНажмите для &aпокупки &fтитула за &aλ300 лайтов'
+  - ''
+  Points: 300
+  Points-message: '&a&lL&F&LC&7&l: &fУ вас недостаточно средств.'
+  Close: on-failure
+  Commands:
+  - 'console: lp user %player_name% permission set title3.7'
+  - 'message: &a&lL&F&LC&7&l: &fВы совершили покупку.'
+- Slot: 26
+  Material: ink_sack:1:10
+  View-Permission: 'title3.7'  
+  Name: '&c&lТИТУЛ - &a&lСлизень'
+  Lore:
+  - ''
+  - '&a► &fПосле &aустановки &fэтого титула'
+  - '&a► &fПосле Вашего ника появится титул'
+  - ''
+  - '&a➥ &fНажмите для &aустановки &fтитула'
+  - ''
+  Commands:
+  - 'console: lp user %player_name% meta setsuffix &a&lСлизень'
+- Slot: 29
+  Material: ink_sack:1:8
+  Name: '&c&lТИТУЛ - &6&lЖитель'
+  Lore:
+  - ''
+  - '&a► &fПосле &aустановки &fэтого титула'
+  - '&a► &fПосле Вашего ника появится титул'
+  - ''
+  - '&a► &fЦена: &aλ300 лайтов'
+  - ''
+  - '&a➥ &fНажмите для &aпокупки &fтитула за &aλ300 лайтов'
+  - ''
+  Points: 300
+  Points-message: '&a&lL&F&LC&7&l: &fУ вас недостаточно средств.'
+  Close: on-failure
+  Commands:
+  - 'console: lp user %player_name% permission set title3.8'
+  - 'message: &a&lL&F&LC&7&l: &fВы совершили покупку.'
+- Slot: 29
+  Material: ink_sack:1:10
+  View-Permission: 'title3.8'  
+  Name: '&c&lТИТУЛ - &6&lЖитель'
+  Lore:
+  - ''
+  - '&a► &fПосле &aустановки &fэтого титула'
+  - '&a► &fПосле Вашего ника появится титул'
+  - ''
+  - '&a➥ &fНажмите для &aустановки &fтитула'
+  - ''
+  Commands:
+  - 'console: lp user %player_name% meta setsuffix &6&lЖитель'
+- Slot: 30
+  Material: ink_sack:1:8
+  Name: '&c&lТИТУЛ - &8&lИссушитель'
+  Lore:
+  - ''
+  - '&a► &fПосле &aустановки &fэтого титула'
+  - '&a► &fПосле Вашего ника появится титул'
+  - ''
+  - '&a► &fЦена: &aλ400 лайтов'
+  - ''
+  - '&a➥ &fНажмите для &aпокупки &fтитула за &aλ400 лайтов'
+  - ''
+  Points: 400
+  Points-message: '&a&lL&F&LC&7&l: &fУ вас недостаточно средств.'
+  Close: on-failure
+  Commands:
+  - 'console: lp user %player_name% permission set title3.9'
+  - 'message: &a&lL&F&LC&7&l: &fВы совершили покупку.'
+- Slot: 30
+  Material: ink_sack:1:10
+  View-Permission: 'title3.9'  
+  Name: '&c&lТИТУЛ - &8&lИссушитель'
+  Lore:
+  - ''
+  - '&a► &fПосле &aустановки &fэтого титула'
+  - '&a► &fПосле Вашего ника появится титул'
+  - ''
+  - '&a➥ &fНажмите для &aустановки &fтитула'
+  - ''
+  Commands:
+  - 'console: lp user %player_name% meta setsuffix &8&lИссушитель'
+- Slot: 31
+  Material: ink_sack:1:8
+  Name: '&c&lТИТУЛ - &e&lЛама'
+  Lore:
+  - ''
+  - '&a► &fПосле &aустановки &fэтого титула'
+  - '&a► &fПосле Вашего ника появится титул'
+  - ''
+  - '&a► &fЦена: &aλ400 лайтов'
+  - ''
+  - '&a➥ &fНажмите для &aпокупки &fтитула за &aλ400 лайтов'
+  - ''
+  Points: 400
+  Points-message: '&a&lL&F&LC&7&l: &fУ вас недостаточно средств.'
+  Close: on-failure
+  Commands:
+  - 'console: lp user %player_name% permission set title3.10'
+  - 'message: &a&lL&F&LC&7&l: &fВы совершили покупку.'
+- Slot: 31
+  Material: ink_sack:1:10
+  View-Permission: 'title3.10'  
+  Name: '&c&lТИТУЛ - &e&lЛама'
+  Lore:
+  - ''
+  - '&a► &fПосле &aустановки &fэтого титула'
+  - '&a► &fПосле Вашего ника появится титул'
+  - ''
+  - '&a➥ &fНажмите для &aустановки &fтитула'
+  - ''
+  Commands:
+  - 'console: lp user %player_name% meta setsuffix &e&lЛама'
+- Slot: 32
+  Material: ink_sack:1:10
+  View-Permission: 'title3.11'  
+  Name: '&c&lТИТУЛ - &6&lИфрит'
+  Lore:
+  - ''
+  - '&a► &fПосле &aустановки &fэтого титула'
+  - '&a► &fПосле Вашего ника появится титул'
+  - ''
+  - '&a➥ &fНажмите для &aустановки &fтитула'
+  - ''
+  Commands:
+  - 'console: lp user %player_name% meta setsuffix &6&lИфрит'
+- Slot: 32
+  Material: ink_sack:1:8
+  Name: '&c&lТИТУЛ - &6&lИфрит'
+  Lore:
+  - ''
+  - '&a► &fПосле &aустановки &fэтого титула'
+  - '&a► &fПосле Вашего ника появится титул'
+  - ''
+  - '&a► &fЦена: &aλ400 лайтов'
+  - ''
+  - '&a➥ &fНажмите для &aпокупки &fтитула за &aλ400 лайтов'
+  - ''
+  Points: 400
+  Points-message: '&a&lL&F&LC&7&l: &fУ вас недостаточно средств.'
+  Close: on-failure
+  Commands:
+  - 'console: lp user %player_name% permission set title3.11'
+  - 'message: &a&lL&F&LC&7&l: &fВы совершили покупку.'
+- Slot: 33
+  Material: ink_sack:1:8
+  Name: '&c&lТИТУЛ - &d&lШалкер'
+  Lore:
+  - ''
+  - '&a► &fПосле &aустановки &fэтого титула'
+  - '&a► &fПосле Вашего ника появится титул'
+  - ''
+  - '&a► &fЦена: &aλ500 лайтов'
+  - ''
+  - '&a➥ &fНажмите для &aпокупки &fтитула за &aλ500 лайтов'
+  - ''
+  Points: 500
+  Points-message: '&a&lL&F&LC&7&l: &fУ вас недостаточно средств.'
+  Close: on-failure
+  Commands:
+  - 'console: lp user %player_name% permission set title3.12'
+  - 'message: &a&lL&F&LC&7&l: &fВы совершили покупку.'
+- Slot: 33
+  Material: ink_sack:1:10
+  View-Permission: 'title3.12'  
+  Name: '&c&lТИТУЛ - &d&lШалкер'
+  Lore:
+  - ''
+  - '&a► &fПосле &aустановки &fэтого титула'
+  - '&a► &fПосле Вашего ника появится титул'
+  - ''
+  - '&a➥ &fНажмите для &aустановки &fтитула'
+  - ''
+  Commands:
+  - 'console: lp user %player_name% meta setsuffix &d&lШалкер'
+- Slot: 34
+  Material: ink_sack:1:8
+  Name: '&c&lТИТУЛ - &a&l&nКрипер&r'
+  Lore:
+  - ''
+  - '&a► &fПосле &aустановки &fэтого титула'
+  - '&a► &fПосле Вашего ника появится титул'
+  - ''
+  - '&a► &fЦена: &aλ1.500 лайтов'
+  - ''
+  - '&a➥ &fНажмите для &aпокупки &fтитула за &aλ1.500 лайтов'
+  - ''
+  Points: 1500
+  Points-message: '&a&lL&F&LC&7&l: &fУ вас недостаточно средств.'
+  Close: on-failure
+  Commands:
+  - 'console: lp user %player_name% permission set title3.13'
+  - 'message: &a&lL&F&LC&7&l: &fВы совершили покупку.'
+- Slot: 34
+  Material: ink_sack:1:10
+  View-Permission: 'title3.13'  
+  Name: '&c&lТИТУЛ - &a&l&nКрипер&r'
+  Lore:
+  - ''
+  - '&a► &fПосле &aустановки &fэтого титула'
+  - '&a► &fПосле Вашего ника появится титул'
+  - ''
+  - '&a➥ &fНажмите для &aустановки &fтитула'
+  - ''
+  Commands:
+  - 'console: lp user %player_name% meta setsuffix &a&l&nКрипер&r'
+- Slot: 35
+  Material: ink_sack:1:8
+  Name: '&c&lТИТУЛ - &9&l&nФантом&r'
+  Lore:
+  - ''
+  - '&a► &fПосле &aустановки &fэтого титула'
+  - '&a► &fПосле Вашего ника появится титул'
+  - ''
+  - '&a► &fЦена: &aλ3.000 лайтов'
+  - ''
+  - '&a➥ &fНажмите для &aпокупки &fтитула за &aλ3.000 лайтов'
+  - ''
+  Points: 3000
+  Points-message: '&a&lL&F&LC&7&l: &fУ вас недостаточно средств.'
+  Close: on-failure
+  Commands:
+  - 'console: lp user %player_name% permission set title3.14'
+  - 'message: &a&lL&F&LC&7&l: &fВы совершили покупку.'
+- Slot: 35
+  Material: ink_sack:1:10
+  View-Permission: 'title3.14'  
+  Name: '&c&lТИТУЛ - &9&l&nФантом&r'
+  Lore:
+  - ''
+  - '&a► &fПосле &aустановки &fэтого титула'
+  - '&a► &fПосле Вашего ника появится титул'
+  - ''
+  - '&a➥ &fНажмите для &aустановки &fтитула'
+  - ''
+  Commands:
+  - 'console: lp user %player_name% meta setsuffix &9&l&nФантом&r'
+- Slot: 5, 6
+  Material: skull:1:3
+  Skull-Owner: 'eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZTRjNDE3NDZhZjU1N2EyNGJlOGEwOTAzNjlhNTkxYWU2M2Q1Y2U5YzRiZjQwNWQzNTQyNDdkODEwYzdjNyJ9fX0='
+  Name: '&a&lНАЗАД'
+  Lore:
+  - ''
+  - '&a▪ &fНажмите, чтобы вернуться назад'
+  Commands:
+  - 'menu: titles'
+- Slot: 5
+  Material: skull:1:3
+  Skull-Owner: 'eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYWZkMjQwMDAwMmFkOWZiYmJkMDA2Njk0MWViNWIxYTM4NGFiOWIwZTQ4YTE3OGVlOTZlNGQxMjlhNTIwODY1NCJ9fX0='
+  Name: '&c&lСТЕРЕТЬ ТИТУЛ'
+  Lore:
+  - ''
+  - '&a► &fНажмите, чтобы стереть титул'
+  - ''
+  Commands:
+  - 'console: lp user %player_name% meta clear'
+- Slot: 
+  - 1
+  - 2
+  - 8
+  - 9
+  - 10
+  - 18
+  - 46
+  - 45
+  - 47
+  - 54
+  - 53
+  - 37
+  Hide-Flags: 63
+  Material: stained_glass_pane:1:5
+  Close: always
+  Name: '&7'
+  Commands:

@@ -1,0 +1,56 @@
+# Переменные equipmentSlot
+# HAND - основная рука
+# OFF_HAND - левая рука
+# HEAD - слот шлема
+# CHEST - слот нагрудника
+# LEGS - слот штанов
+# FEET - слот ботинок
+perks:
+  spectator:
+    distance: 500.0
+    noPlayers: "§cВ радиусе 500 блоков нет игроков."
+    players: "§fВ радиусе 500 блоков %size% игроков: %entries%"
+  health:
+    addHealth: 2 # 1 сердечко = 2 ед. здоровья
+  expGenerator:
+    addExp: 3.0 # сколько опыта добавлять
+    equipmentSlot: HAND
+  moneyGenerator:
+    addMoney: 5.0 # сколько давать денег
+    equipmentSlot: HAND
+    actionBar: "§6+5$"
+  godPickaxe:
+    dropAllBlocks: true
+
+messages:
+  cantBreak: "§6§lТОРГОВЕЦ: §fЭтот блок нельзя сломать этим предметом."
+  noMoney: "§6§lТОРГОВЕЦ: §fДля покупки этого предмета у тебя не хватает %money%$"
+  fullInventory: "§6§lТОРГОВЕЦ: §fТвой инвентарь полон"
+  transactionError: "§6§lТОРГОВЕЦ: §fВо время проведения оплаты произошла ошибка: %error%"
+  transactionSuccess: "§6§lТОРГОВЕЦ: §fПоздравляем с покупкой предмета"
+
+gui:
+  title: "      §0§l§nSECRET ITEMS SHOP"
+  rows: 6
+  sallableItems:
+    "1":
+      slot: 21
+      id: "345"
+      name: "§6§lНАБЛЮДАТЕЛЬ"
+      lore:
+      - "§f"
+      - "§a> При клике показывает ближайших игроков"
+      - "§a> В радиусе §f500 §aблоков"
+      perk: spectator
+      price: 3000000
+    "2":
+      slot: 19
+      id: "270"
+      name: "§a§lПЕРЕНОСЧИК"
+      lore:
+      - "§f"
+      - "§a> Способен сломать любой блок"
+      - "§a> Нажми ПКМ/ЛКМ чтобы получить блок"
+      - "§a> Переносчик имеет 1 использование"
+      perk: godpickaxe
+      price: 3000000

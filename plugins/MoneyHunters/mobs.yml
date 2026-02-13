@@ -1,0 +1,250 @@
+List:
+  ELDER_GUARDIAN:
+    Enabled: true
+    MinMoney: 32.0
+    MaxMoney: 47.0
+    Chance: 100.0
+  WITHER_SKELETON:
+    Enabled: true
+    MinMoney: 41.0
+    MaxMoney: 58.0
+    Chance: 100.0
+  STRAY:
+    Enabled: true
+    MinMoney: 13.0
+    MaxMoney: 18.0
+    Chance: 100.0
+  HUSK:
+    Enabled: true
+    MinMoney: 9.0
+    MaxMoney: 17.0
+    Chance: 100.0
+  ZOMBIE_VILLAGER:
+    Enabled: true
+    MinMoney: 15.0
+    MaxMoney: 21.0
+    Chance: 100.0
+  SKELETON_HORSE:
+    Enabled: true
+    Chance: 100.0
+    MinMoney: 33.0
+    MaxMoney: 44.0
+  ZOMBIE_HORSE:
+    Enabled: true
+    Chance: 100.0
+    MinMoney: 33.0
+    MaxMoney: 44.0
+  ARMOR_STAND:
+    Enabled: false
+    Chance: 100.0
+    MinMoney: 50.0
+    MaxMoney: 200.0
+  DONKEY:
+    Enabled: true
+    MinMoney: 12.0
+    MaxMoney: 19.0
+    Chance: 100.0
+  MULE:
+    Enabled: true
+    MinMoney: 12.0
+    MaxMoney: 19.0
+    Chance: 100.0
+  EVOKER:
+    Enabled: true
+    MinMoney: 22.0
+    MaxMoney: 41.0
+    Chance: 100.0
+  VEX:
+    Enabled: true
+    MinMoney: 19.0
+    MaxMoney: 25.0
+    Chance: 100.0
+  VINDICATOR:
+    Enabled: true
+    MinMoney: 22.0
+    MaxMoney: 41.0
+    Chance: 100.0
+  ILLUSIONER:
+    Enabled: true
+    Chance: 100.0
+    MinMoney: 17.0
+    MaxMoney: 33.0
+  CREEPER:
+    Enabled: true
+    MinMoney: 21.0
+    MaxMoney: 36.0
+    Chance: 75.0
+  SKELETON:
+    Enabled: true
+    MinMoney: 17.0
+    MaxMoney: 28.0
+    Chance: 100.0
+  SPIDER:
+    Enabled: true
+    MinMoney: 17.0
+    MaxMoney: 28.0
+    Chance: 100.0
+  GIANT:
+    Enabled: true
+    MinMoney: 38.0
+    MaxMoney: 76.0
+  ZOMBIE:
+    Enabled: true
+    MinMoney: 11.0
+    MaxMoney: 18.0
+    Chance: 100.0
+  SLIME:
+    Enabled: true
+    MinMoney: 13.0
+    MaxMoney: 20.0
+    Chance: 100.0
+  GHAST:
+    Enabled: true
+    MinMoney: 78.0
+    MaxMoney: 93.0
+    Chance: 100.0
+  PIG_ZOMBIE:
+    Enabled: true
+    MinMoney: 11.0
+    MaxMoney: 18.0
+    Chance: 100.0
+  ENDERMAN:
+    Enabled: true
+    MinMoney: 37.0
+    MaxMoney: 52.0
+    Chance: 100.0
+  CAVE_SPIDER:
+    Enabled: true
+    MinMoney: 11.0
+    MaxMoney: 19.0
+    Chance: 100.0
+  SILVERFISH:
+    Enabled: true
+    Chance: 100.0
+    MinMoney: 11.0
+    MaxMoney: 19.0
+  BLAZE:
+    Enabled: true
+    MinMoney: 23.0
+    MaxMoney: 34.0
+    Chance: 100.0
+  MAGMA_CUBE:
+    Enabled: true
+    MinMoney: 23.0
+    MaxMoney: 34.0
+    Chance: 100.0
+  ENDER_DRAGON:
+    Enabled: true
+    MinMoney: 24.0
+    MaxMoney: 41.0
+    Chance: 100.0
+  WITHER:
+    Enabled: true
+    MinMoney: 91.0
+    MaxMoney: 126.0
+    Chance: 100.0
+  BAT:
+    Enabled: true
+    Chance: 100.0
+    MinMoney: 11.0
+    MaxMoney: 19.0
+  WITCH:
+    Enabled: true
+    MinMoney: 23.0
+    MaxMoney: 39.0
+    Chance: 100.0
+  ENDERMITE:
+    Enabled: true
+    MinMoney: 11.0
+    MaxMoney: 19.0
+    Chance: 100.0
+  GUARDIAN:
+    Enabled: true
+    MinMoney: 32.0
+    MaxMoney: 47.0
+    Chance: 100.0
+  SHULKER:
+    Enabled: true
+    MinMoney: 31.0
+    MaxMoney: 42.0
+    Chance: 100.0
+  PIG:
+    Enabled: true
+    MinMoney: 16.0
+    MaxMoney: 25.0
+    Chance: 100.0
+  SHEEP:
+    Enabled: true
+    MinMoney: 18.0
+    MaxMoney: 27.0
+    Chance: 100.0
+  COW:
+    Enabled: true
+    MinMoney: 18.0
+    MaxMoney: 28.0
+    Chance: 100.0
+  CHICKEN:
+    Enabled: true
+    MinMoney: 16.0
+    MaxMoney: 23.0
+    Chance: 100.0
+  SQUID:
+    Enabled: true
+    MinMoney: 18.0
+    MaxMoney: 27.0
+    Chance: 100.0
+  WOLF:
+    Enabled: true
+    MinMoney: 17.0
+    MaxMoney: 25.0
+    Chance: 100.0
+  MUSHROOM_COW:
+    Enabled: true
+    MinMoney: 21.0
+    MaxMoney: 37.0
+    Chance: 100.0
+  SNOWMAN:
+    Enabled: true
+    MinMoney: 20.0
+    MaxMoney: 34.0
+    Chance: 100.0
+  OCELOT:
+    Enabled: true
+    MinMoney: 12.0
+    MaxMoney: 29.0
+    Chance: 100.0
+  IRON_GOLEM:
+    Enabled: true
+    MinMoney: 32.0
+    MaxMoney: 48.0
+    Chance: 100.0
+  HORSE:
+    Enabled: true
+    Chance: 100.0
+    MinMoney: 18.0
+    MaxMoney: 27.0
+  RABBIT:
+    Enabled: true
+    Chance: 100.0
+    MinMoney: 17.0
+    MaxMoney: 24.0
+  POLAR_BEAR:
+    Enabled: true
+    Chance: 100.0
+    MinMoney: 21.0
+    MaxMoney: 34.0
+  LLAMA:
+    Enabled: true
+    Chance: 100.0
+    MinMoney: 24.0
+    MaxMoney: 31.0
+  PARROT:
+    Enabled: true
+    Chance: 100.0
+    MinMoney: 21.0
+    MaxMoney: 28.0
+  VILLAGER:
+    Enabled: true
+    Chance: 100.0
+    MinMoney: 43.0
+    MaxMoney: 59.0

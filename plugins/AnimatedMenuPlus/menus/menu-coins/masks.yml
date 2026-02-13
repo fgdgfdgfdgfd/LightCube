@@ -1,0 +1,248 @@
+Enable: yes
+Menu-Name: '§nМагазин масок'
+Rows: 5
+Command: 'masks'
+Items:
+- Slot: 12
+  Material: skull:1:3
+  Skull-Owner: 'eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZTVlYWM1YjhjMzVkZjkxMGY2YmVhZWU1NjU4NGU5YzE0OWRjMmFlNjFhNzViNDI0YzIzM2I5MDhmYjlhMmM1In19fQ=='
+  Name: '&c&lМАСКА ПОТРОШИТЕЛЯ'
+  Lore:
+  - ''
+  - '&fКогда надета:'
+  - '&a> Защита V'
+  - '&a> Огнеупорность III'
+  - '&a> Прочность III'
+  - '&a> Взрывоустойчивость III'
+  - '&a> Защита от снарядов III'
+  - ''
+  - '&8▪ &fСтоимость - &a749 λлайтов'
+  - ''
+  - '&8▪ &fНажмите, чтобы купить'
+  Requirement-Script: '%playerpoints_points% >= 749'
+  Script-Message: '&a&lL&F&LC&7&l: &fУ вас недостаточно средств.'
+  Close: on-failure
+  enchantments:
+  - Protection:1
+  Hide-Flags: 63
+  Commands:
+  - 'console: kit maska1 %player_name%'
+  - 'console: p take %player_name% 749'
+  - 'message: &a&lL&F&LC&7&l: &fВы совершили покупку.'
+- Slot: 13
+  Material: skull:1:3
+  Skull-Owner: 'eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNDQ5ZjBkODExYWU4MzdjNjg0OGNlNWJlY2FlYTJmYzAwZWUxZTlmMjIxMTFlMWJiM2JkZjIzYjVlYTAyZjNkZCJ9fX0='
+  Name: '&c&lМАСКА СТРАШИЛЫ'
+  Lore:
+  - ''
+  - '&fКогда надета:'
+  - '&a> Защита V'
+  - '&a> Огнеупорность III'
+  - '&a> Прочность III'
+  - '&a> Взрывоустойчивость III'
+  - '&a> Защита от снарядов III'
+  - ''
+  - '&8▪ &fСтоимость - &a749 λлайтов'
+  - ''
+  - '&8▪ &fНажмите, чтобы купить'
+  Requirement-Script: '%playerpoints_points% >= 749'
+  Script-Message: '&a&lL&F&LC&7&l: &fУ вас недостаточно средств.'
+  Close: on-failure
+  enchantments:
+  - Protection:1
+  Hide-Flags: 63
+  Commands:
+  - 'console: kit maska2 %player_name%'
+  - 'console: p take %player_name% 749'
+  - 'message: &a&lL&F&LC&7&l: &fВы совершили покупку.'
+- Slot: 14
+  Material: skull:1:3
+  Skull-Owner: 'eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNmQyNjIwYThlYTAzOGUyMGY5OGIwNjg3NGJmNTA3ZmNmOGE0ODdmY2U3N2MzOWFlMjBlMTA2NGQ1NjdmY2MxZCJ9fX0='
+  Name: '&c&lМАСКА ДЬЯВОЛА'
+  Lore:
+  - ''
+  - '&fКогда надета:'
+  - '&a> Защита V'
+  - '&a> Огнеупорность III'
+  - '&a> Прочность III'
+  - '&a> Взрывоустойчивость III'
+  - '&a> Защита от снарядов III'
+  - ''
+  - '&8▪ &fСтоимость - &a749 λлайтов'
+  - ''
+  - '&8▪ &fНажмите, чтобы купить'
+  Requirement-Script: '%playerpoints_points% >= 749'
+  Script-Message: '&a&lL&F&LC&7&l: &fУ вас недостаточно средств.'
+  Close: on-failure
+  enchantments:
+  - Protection:1
+  Hide-Flags: 63
+  Commands:
+  - 'console: kit maska3 %player_name%'
+  - 'console: p take %player_name% 749'
+  - 'message: &a&lL&F&LC&7&l: &fВы совершили покупку.'
+- Slot: 15
+  Material: skull:1:3
+  Skull-Owner: 'eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNzM2OWQ1YTAxYTY2MmQzMjgyN2M2YTY5ZGZhMDE2Zjg4NmZjNTExMDEyZmRiY2ZlMjdhMWI0YjNkOGJjY2E1In19fQ=='
+  Name: '&c&lМАСКА АРИСТОКРАТА'
+  Lore:
+  - ''
+  - '&fКогда надета:'
+  - '&a> Защита V'
+  - '&a> Огнеупорность III'
+  - '&a> Прочность III'
+  - '&a> Взрывоустойчивость III'
+  - '&a> Защита от снарядов III'
+  - ''
+  - '&8▪ &fСтоимость - &a749 λлайтов'
+  - ''
+  - '&8▪ &fНажмите, чтобы купить'
+  Requirement-Script: '%playerpoints_points% >= 749'
+  Script-Message: '&a&lL&F&LC&7&l: &fУ вас недостаточно средств.'
+  Close: on-failure
+  enchantments:
+  - Protection:1
+  Hide-Flags: 63
+  Commands:
+  - 'console: kit maska4 %player_name%'
+  - 'console: p take %player_name% 749'
+  - 'message: &a&lL&F&LC&7&l: &fВы совершили покупку.'
+- Slot: 16
+  Material: skull:1:3
+  Skull-Owner: 'eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMTYyZDAzZWNkMzYzMDAzNjRlMmQwMWFmYWE1ZTQyZjIxZjdhZjcxYTFmMzFjNzEyNGQyYTZmYjI1MTNiZjYxNCJ9fX0='
+  Name: '&c&lМАСКА ПРИНЦА'
+  Lore:
+  - ''
+  - '&fКогда надета:'
+  - '&a> Защита V'
+  - '&a> Огнеупорность III'
+  - '&a> Прочность III'
+  - '&a> Взрывоустойчивость III'
+  - '&a> Защита от снарядов III'
+  - ''
+  - '&8▪ &fСтоимость - &a749 λлайтов'
+  - ''
+  - '&8▪ &fНажмите, чтобы купить'
+  Requirement-Script: '%playerpoints_points% >= 749'
+  Script-Message: '&a&lL&F&LC&7&l: &fУ вас недостаточно средств.'
+  Close: on-failure
+  enchantments:
+  - Protection:1
+  Hide-Flags: 63
+  Commands:
+  - 'console: kit maska5 %player_name%'
+  - 'console: p take %player_name% 749'
+  - 'message: &a&lL&F&LC&7&l: &fВы совершили покупку.'
+- Slot: 22
+  Material: skull:1:3
+  Skull-Owner: 'eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNWVkODYxZGQ4M2E4OGQxNDExMDU5OTgxMDhmMjkzMzBlMmE4NjJjMmM5MjBlNGZhMGM5MTJiZmJjNmZiOGY3OSJ9fX0='
+  Name: '&c&lМАСКА МЕДВЕДЯ'
+  Lore:
+  - ''
+  - '&fКогда надета:'
+  - '&a> Защита V'
+  - '&a> Огнеупорность III'
+  - '&a> Прочность III'
+  - '&a> Взрывоустойчивость III'
+  - '&a> Защита от снарядов III'
+  - ''
+  - '&8▪ &fСтоимость - &a749 λлайтов'
+  - ''
+  - '&8▪ &fНажмите, чтобы купить'
+  Requirement-Script: '%playerpoints_points% >= 749'
+  Script-Message: '&a&lL&F&LC&7&l: &fУ вас недостаточно средств.'
+  Close: on-failure
+  enchantments:
+  - Protection:1
+  Hide-Flags: 63
+  Commands:
+  - 'console: kit maska6 %player_name%'
+  - 'console: p take %player_name% 749'
+  - 'message: &a&lL&F&LC&7&l: &fВы совершили покупку.'
+- Slot: 23
+  Material: skull:1:3
+  Skull-Owner: 'eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNGFhNTI2ZDE3OTk2OGJlOGI5Nzk3ZDQyODM5N2U0NTZmOGI0ZWEyY2IyYmQzN2ZlNTI2MWY1MmEzNDk5NGM5MSJ9fX0='
+  Name: '&c&lМАСКА ЛАЙТА'
+  Lore:
+  - ''
+  - '&fКогда надета:'
+  - '&a> Защита V'
+  - '&a> Огнеупорность III'
+  - '&a> Прочность III'
+  - '&a> Взрывоустойчивость III'
+  - '&a> Защита от снарядов III'
+  - ''
+  - '&8▪ &fСтоимость - &a749 λлайтов'
+  - ''
+  - '&8▪ &fНажмите, чтобы купить'
+  Requirement-Script: '%playerpoints_points% >= 749'
+  Script-Message: '&a&lL&F&LC&7&l: &fУ вас недостаточно средств.'
+  Close: on-failure
+  enchantments:
+  - Protection:1
+  Hide-Flags: 63
+  Commands:
+  - 'console: kit maska7 %player_name%'
+  - 'console: p take %player_name% 749'
+  - 'message: &a&lL&F&LC&7&l: &fВы совершили покупку.'
+- Slot: 24
+  Material: skull:1:3
+  Skull-Owner: 'eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMmZlNjdmOWY4YjFiYmY4MGM1NGUwMjNiZmIzNTQwNDA2N2NhOTc2MmI0NWZhZGZjZjBmZWJlY2M3NjJhNjUzNiJ9fX0='
+  Name: '&c&lМАСКА ОПГ 059'
+  Lore:
+  - ''
+  - '&fКогда надета:'
+  - '&a> Защита V'
+  - '&a> Огнеупорность III'
+  - '&a> Прочность III'
+  - '&a> Взрывоустойчивость III'
+  - '&a> Защита от снарядов III'
+  - ''
+  - '&8▪ &fСтоимость - &a749 λлайтов'
+  - ''
+  - '&8▪ &fНажмите, чтобы купить'
+  Requirement-Script: '%playerpoints_points% >= 749'
+  Script-Message: '&a&lL&F&LC&7&l: &fУ вас недостаточно средств.'
+  Close: on-failure
+  enchantments:
+  - Protection:1
+  Hide-Flags: 63
+  Commands:
+  - 'console: kit maska8 %player_name%'
+  - 'console: p take %player_name% 749'
+  - 'message: &a&lL&F&LC&7&l: &fВы совершили покупку.'
+- Slot: 5, 6
+  Material: skull:1:3
+  Skull-Owner: 'eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZTRjNDE3NDZhZjU1N2EyNGJlOGEwOTAzNjlhNTkxYWU2M2Q1Y2U5YzRiZjQwNWQzNTQyNDdkODEwYzdjNyJ9fX0='
+  Name: '&a&lНАЗАД'
+  Lore:
+  - ''
+  - '&a▪ &fНажмите, чтобы вернуться назад'
+  Commands:
+  - 'menu: shop'
+- Slot:
+  - 1
+  - 9
+  - 46
+  - 10
+  - 18
+  - 36
+  - 37
+  - 28
+  Hide-Flags: 63
+  Material: stained_glass_pane:1:5
+  Close: always
+  Name: ''
+  Commands:
+- Slot:
+  - 38
+  - 39
+  - 40
+  - 42
+  - 43
+  - 44
+  Hide-Flags: 63
+  Material: stained_glass_pane:1:0
+  Close: always
+  Name: ''
+  Commands:

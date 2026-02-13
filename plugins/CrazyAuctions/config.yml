@@ -1,0 +1,328 @@
+Settings:
+  Prefix: '&a&lL&F&LC&7&l: ' #Prefix of when you get Crazy Auctions Messages.
+  GUIName: '&8&nАукцион' #Name of the Main GUI.
+  Players-Current-Items: '&8Ваши товары' #The Name of the Player Current Items GUI.
+  Cancelled/Expired-Items: '&8&nОтмененные товары' #Name of the Canceled/Expired GUI.
+  Buying-Item: '&8&nПодтверждение' #Name of the Buying GUI.
+  Bidding-On-Item: '&8Вы делаете ставку на этот товар.' #Name of the Bidding GUI.
+  Categories: '&8&nВыбор категории' #Name of the Category GUI.
+  Sell-Time: 3d #The time that each item will sell for.
+  Bid-Time: 2m 30s #Time for each item that is biddable.
+  Full-Expire-Time: 10d #The full time the item is in the crazy auctions.
+  Bid-Winner-Time: 20d #The time the winner of a bid has to claim their prize.
+  Minimum-Sell-Price: 10 #Minimum amount you can sell a item for.
+  Max-Beginning-Sell-Price: 10000000 #Max amount you can sell a item for.
+  Minimum-Bid-Price: 50 #Minimum starting bid.
+  Max-Beginning-Bid-Price: 10000000 #Maximum starting bid.
+  Allow-Damaged-Items: true #Allow items that have been damaged.
+  Category-Page-Opens-First: false #If set to true the categories page will open when they do /CA.
+  Feature-Toggle: #Toggle if a feature is on or off.
+    Selling: true #Able to use the selling part of the auction house.
+    Bidding: true #Able to use the bidding part of the auction house.
+  Sounds:
+    Toggle: False #Disable the clicking sound.
+    Sound: 'CLICK' #Make sure if you use 1.8 or lower you use the 1.8 sound and 1.9 and up use 1.9 sounds. The default sound is 1.8.
+    #1.8 sounds are found here: http://badbones69.com/javadocs/1.8.8/org/bukkit/Sound.html
+    #1.9 sounds are found here: https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Sound.html
+  GUISettings: #Settings for things in the gui.
+    SellingItemLore: #The lore on items that are being sold.
+      - ''
+      - ' &a▸ &fЦена: &a$%price%'
+      - ' &a▸ &fПродавец: &a%seller%'
+      - ' &a▸ &fИстекает через: &a%time%'
+      - ''
+      - '&a&l➥ &a&lПКМ&F/&A&lЛКМ &f- &fпокупка товара'
+    CurrentLore: #Lore on items that are in your current items GUI.
+      - ''
+      - ' &a▸ &fЦена: &a$%price%'
+      - ' &a▸ &fИстекает через: &a%time%'
+      - ''
+      - '&a&l➥ &a&lПКМ&F/&A&lЛКМ &f- &fснять с продажи'
+    Cancelled/ExpiredLore: #Lore on items that are in your canceled/expired GUI.
+      - ''
+      - ' &a▸ &fЩелкните здесь, &aчтобы забрать'
+      - ' &a▸ &fИстекает через: &a%time%'
+      - ''
+    Bidding: #Lore on Bidding Items.
+      - ''
+      - '&aНажмите здесь, чтобы сделать ставку.'
+      - ''
+      - '&fПродавец: &a%seller%'
+      - '&fТекущая ставка: &a$%topbid%'
+      - '&fЛучший участник торгов: &a%topbidder%'
+      - '&fИстекает через: &a%time%'
+      - ''
+    Category-Settings:
+      Armor:
+        Item: '315'
+        Toggle: true
+        Slot: 11
+        Name: '&c&lБРОНЯ'
+        Lore:
+          - '' 
+          - ' &a▸ &fЭта категория содержит все'
+          - ' &a▸ &fВиды брони, которые &aсейчас продаются'
+      Weapons:
+        Item: '283'
+        Toggle: true
+        Slot: 12
+        Name: '&c&lОРУЖИЕ'
+        Lore:
+          - '' 
+          - ' &a▸ &fЭта категория содержит все'
+          - ' &a▸ &fВиды оружий, которые &aсейчас продаются'
+      Tools:
+        Item: '285'
+        Toggle: true
+        Slot: 13
+        Name: '&c&lИНСТРУМЕНТЫ'
+        Lore:
+          - '' 
+          - ' &a▸ &fЭта категория содержит все'
+          - ' &a▸ &fИнструменты, которые &aсейчас продаются'
+      Food:
+        Item: '322'
+        Toggle: true
+        Slot: 14
+        Name: '&c&lЕДА'
+        Lore:
+          - '' 
+          - ' &a▸ &fЭта категория содержит всю'
+          - ' &a▸ &fЕду, которая &aсейчас продается'
+          - '' 
+      Potions:
+        Item: '373:8227'
+        Toggle: true
+        Slot: 15
+        Name: '&c&lЗЕЛЬЯ'
+        Lore:
+          - '' 
+          - ' &a▸ &fЭта категория содержит все'
+          - ' &a▸ &fЗелья, которые &aсейчас продаются'
+          - '' 
+      Blocks:
+        Item: '2'
+        Toggle: true
+        Slot: 16
+        Name: '&c&lБЛОКИ'
+        Lore:
+          - '' 
+          - ' &a▸ &fЭта категория содержит все'
+          - ' &a▸ &fБлоки, которые &aсейчас продаются'
+          - '' 
+      Other:
+        Item: '371'
+        Toggle: true
+        Slot: 17
+        Name: '&c&lДРУГИЕ ПРЕДМЕТЫ'
+        Lore:
+          - '' 
+          - ' &a▸ &fЭта категория содержит все'
+          - ' &a▸ &fДругие предметы, которые &aсейчас продаются'
+          - '' 
+      None:
+        Item: '166'
+        Toggle: true
+        Slot: 23
+        Name: '&c&lОБЩЕЕ'
+        Lore:
+          - '' 
+          - ' &a▸ &fЭта категория содержит все'
+          - ' &a▸ &fТовары, которые &aсейчас продаются'
+          - '' 
+    OtherSettings: #Other Settings for the GUIs.
+      SellingItems: #The button for your current items.
+        Item: '264' #The item that this button is.
+        Toggle: true #If the item is in the gui or not.
+        Slot: 46 #The slot it is in. I recommend not changing these. If you do make sure they are still in the bottom row.
+        Name: '&c&lВАШИ ТОВАРЫ' #Name of the item.
+        Lore: #Lore of the item.
+          - ''
+          - ' &a▸ &fНажмите сюда'
+          - ' &a▸ &fДля перехода к &aсвоим &fтоварам'
+          - ''
+      Cancelled/ExpiredItems: #The button for Canceled/Expired Items.
+        Item: '394'
+        Toggle: true
+        Slot: 50
+        Name: '&c&lИСТЕКШИЕ ТОВАРЫ'
+        Lore:
+          - ''
+          - ' &a▸ &fНажмите сюда'
+          - ' &a▸ &fДля перехода к &aтоварам &fкоторые'
+          - ' &a▸ &fОтменены &fили их &aсрок действия &fистёк'
+          - ''
+      PreviousPage: #The button for Previous Page.
+        Item: '339'
+        Toggle: true
+        Slot: 49
+        Name: '&c&l⇦ ПРЕДЫДУЩАЯ СТРАНИЦА'
+        Lore:
+          - ''
+          - ' &a▸ &fНажмите сюда для перехода'
+          - ' &a▸ &fНа &aпредыдущую &fстраницу'
+          - ''
+      Refesh: #The button for Refresh Page.
+        Item: '175'
+        Toggle: false
+        Slot: 50
+        Name: '&aОбновить страницу'
+        Lore: {}
+      NextPage: #The button for Next Page.
+        Item: '339'
+        Toggle: true
+        Slot: 51
+        Name: '&a&lСЛЕДУЮЩАЯ СТРАНИЦА ⇰'
+        Lore:
+          - ''
+          - ' &a▸ &fНажмите сюда для перехода'
+          - ' &a▸ &fНа &aследующую &fстраницу'
+          - ''
+      Category1: #The button for Next Page.
+        Item: '54'
+        Toggle: false
+        Slot: 52
+        Name: '&aКатегории'
+        Lore:
+          - '&aТекущая категория &a%category%'
+          - '&aХотите видеть товары в определенных категориях?'
+          - '&aЩелкните здесь, чтобы увидеть все категории товаров.'
+      Category2: #The button for Next Page.
+        Item: '54'
+        Toggle: false
+        Slot: 48
+        Name: '&aКатегории'
+        Lore:
+          - '&aТекущая категория: &a%category%'
+          - '&aХотите видеть товары в определенных категориях?'
+          - '&aЩелкните здесь, чтобы увидеть все категории товаров.'
+      Bidding/Selling: #Switch between Bidding and Selling.
+        Selling:
+          Item: '341'
+          Toggle: false
+          Slot: 53
+          Name: '&fПросмотр: &aПродаваемые товары.'
+          Lore:
+            - '&7Щелкните здесь, чтобы просмотреть товары'
+            - '&7на которые вы можете делать ставки.'
+        Bidding:
+          Item: '378'
+          Toggle: false
+          Slot: 53
+          Name: '&fПросмотр: &aАукцион.'
+          Lore:
+            - '&7Щелкните здесь, чтобы просмотреть товары'
+            - '&7которые вы можете купить по цене.'
+      WhatIsThis: #The info on all the Books buttons.
+        SellingShop: #The Book in the main shop.
+          Item: '340'
+          Toggle: true
+          Slot: 54
+          Name: '&c&lИНФОРМАЦИЯ ПО РЫНКУ'
+          Lore:
+            - ''
+            - ' &a▸ &fЗдесь Вы можете &aкупить &fтовары'
+            - ' &a▸ &fДругих игроков и &aпродать &fсвои товары'
+            - ''
+            - ' &a▸ &fВаши товары - &a/ah my'
+            - ' &a▸ &fПродажа товара - &a/ah sell'
+            - ' &a▸ &fПосмотреть товары игрока - &a/ah view <ник>'
+            - ''
+        BiddingShop: #The Book in the main shop.
+          Item: '340'
+          Toggle: false
+          Slot: 54
+          Name: '&fЧто это такое?'
+          Lore:
+            - '&fАукционы - это где можно'
+            - '&aвыставлять предметы &fна продажу и делать ставки на предметы,'
+            - '&aчто другие &fвыставили на продажу.'
+            - ''
+            - '&fАукцион также является &aотличным местом &fдля заработка'
+            - '&aдолларов&f, продавая предметы, которые'
+            - '&fмогут &aзаинтересованы &fв покупке.'
+        CurrentItems: #The Book in the Current items GUI.
+          Item: '340'
+          Toggle: true
+          Slot: 54
+          Name: '&c&lВАШИ ТОВАРЫ'
+          Lore:
+            - ''
+            - ' &a▸ &fЗдесь Вы можете работать'
+            - ' &a▸ &fСо &aсвоими &fтоварами'
+            - ''
+        Cancelled/ExpiredItems: #The Book in the Canceled/Expired Items GUI.
+          Item: '340'
+          Toggle: true
+          Slot: 54
+          Name: '&c&lОТМЕНЕННЫЕ ТОВАРЫ'
+          Lore:
+            - ''
+            - ' &a▸ &fЗдесь &aразмещены&f все ваши отмененные товары'
+            - ' &a▸ &fИ товары с &aистекшим&f сроком годности'
+            - ''
+        Viewing: #The Book in the Viewing Items GUI.
+          Item: '340'
+          Toggle: true
+          Slot: 50
+          Name: '&c&lПРОСМОТР ТОВАРОВ ИГРОКА'
+          Lore:
+            - ''
+            - ' &a▸ &fНа этой странице Вы &aсможете &fузнать'
+            - ' &a▸ &fЧто продает &aконкретный &fигрок'
+            - ''
+        Categories: #The Book in the Viewing Items GUI.
+          Item: '340'
+          Toggle: true
+          Slot: 54
+          Name: '&aЧто это за страница?'
+          Lore:
+            - '&aНа этой странице показаны все категории,'
+            - '&aкоторые вы можете выбрать. Когда вы нажимаете'
+            - '&aкатегорию она откроет графический интерфейс только к'
+            - '&aпредметам, которые относятся к этой категории.'
+      Back: #The Back Buttons.
+        Item: '339'
+        Slot: 46
+        Name: '&a&lНАЗАД'
+        Lore:
+          - ''
+          - ' &a▸ &fНажмите, чтобы &aвернуться &fназад'
+          - ''
+      Return: #The Return Buttons.
+        Item: '390'
+        Slot: 50
+        Name: '&c&lВЕРНУТЬ ВСЕ'
+        Lore:
+          - ''
+          - ' &a▸ &fНажмите здесь, чтобы &aвернуть&f все отмененные'
+          - ' &a▸ &fИ просроченные &aпредметы&f в ваш инвентарь.'
+          - ''
+      Confirm: #The Confirm Buttons.
+        Item: '160:5'
+        Name: '&a&lКУПИТЬ ТОВАР'
+      Cancel: #The Cancel Buttons.
+        Item: '160:14'
+        Name: '&c&l⇦ В МЕНЮ РЫНКА'
+      Your-Item: #The item that shows when you try to buy/bid on your item.
+        Item: '166'
+        Name: '&c&kx &fВы не можете купить свой товар!'
+      Cant-Afford: #The item that shows when you cant afford this item.
+        Item: '166'
+        Name: '&c&kx &fУ вас недостаточно средств!'
+      Top-Bidder: #The item for when a player is already the top bidder.
+        Item: '166'
+        Name: '&cВы уже сделали максимальную ставку.'
+      Bidding: #The item in the middle when bidding on an item.
+        Item: '160:15'
+        Name: '&7Торги'
+        Lore:
+          - '&7<--&aДобавить и удалить&7-->'
+          - '&9Ваша текущая ставка: &c$%bid%'
+          - '&fТекущая максимальная ставка: &c$%topbid%'
+      Bid: #The button for when you want to confirm your bid.
+        Item: '160:3'
+        Name: '&aСделать ставку сейчас'
+        Lore:
+          - '&fНажмите здесь, чтобы сделать ставку.'
+  BlackList:

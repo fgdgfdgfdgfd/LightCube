@@ -1,0 +1,68 @@
+﻿messages:
+  # Неудаляемые строки.
+  # При удалении строки будет применена её стандартная английская локализация.
+  only-for-players: '&a&lL&F&LC&7&L: &fКоманда доступна только для игроков!'
+  chat-not-found: '&a&lL&F&LC&7&L: &fДоступный чат не найден!'
+  reload: '&a&lL&F&LC&7&L: &fКонфигурация перезагружена!'
+  no-permission: '&a&lL&F&LC&7&L: &fУ Вас недостаточно прав!'
+  spy-on: '&a&lL&F&LC&7&L: &fРежим шпиона &aвключен.'
+  spy-off: '&a&lL&F&LC&7&L: &fРежим шпиона &cвыключен.'
+  cooldown: '&a&lL&F&LC&7&L: &fПодождите &a{cooldown} &fсекунды, чтобы писать в чат!'
+  not-enough-money: '&a&lL&F&LC&7&L:» &fВам необходимо &a{money} &fмонет для отправки сообщения в этот чат!'
+
+  clearchat-command:
+    usage: '&a&lL&F&LC&7&L: &fИспользование: &a/{label}'
+    clear-chat-for-all: '&a&lL&F&LC&7&L: &fИгрок &a{player} &fочистил чат!'
+    clear-chat-for-yourself: '&a&lL&F&LC&7&L: &fЧат очищен!'
+
+  msg-command:
+    usage: '&a&lL&F&LC&7&L: &fИспользование: &a/{label} игрок cообщение'
+    player-not-found: '&a&lL&F&LC&7&L: &fИгрок не найден!'
+    cannot-message-yourself: '&a&lL&F&LC&7&L: &fВы не можете написать самому себе!'
+
+  reply-command:
+    usage: '&a&lL&F&LC&7&L: &fИспользование: &a/{label} игрок cообщение'
+    target-not-found: '&a&lL&F&LC&7&L: &fИгрок, которому можно отправить сообщение, не найден!'
+
+  ignore-command:
+    usage: '&a&lL&F&LC&7&L: &fИспользование: &a/{label} &f[Игрок&f]'
+    player-not-found: '&a&lL&F&LC&7&L:› &fИгрок не найден!'
+    ignore-list: '&a&lL&F&LC&7&L: &fСейчас Вы игнорируете &a{players}'
+    ignore-list-delimiter: '&a, &a'
+    add-ignore: '&a&lL&F&LC&7&L: &fТеперь Вы игнорируете игрока &a{player}'
+    remove-ignore: '&a&lL&F&LC&7&L: &fВы больше не игнорируете игрока &a{player}'
+    cannot-ignore-yourself: '&a&lL&F&LC&7&L: &fВы не можете игнорировать самого себя!'
+
+  swears-command:
+    usage: '&&a&lL&F&LC&7&L: &fИспользование: &a/{label} add cлово'
+    add-word: '&a&lL&F&LC&7&L: &fВы добавили слово &a{word} &fв белый список!'
+
+  chat-command:
+    usage: '&a&lL&F&LC&7&L: &fИспользование: &a/{label} &a&lL&F&LC&7&L:'
+    chat-not-found: '&a&lL&F&LC&7&L: &fЧат с таким именем не найден!'
+    chat-switched: '&a&lL&F&LC&7&L: &fВы перешли в чат &a{chat}'
+    no-chat-permission: '&a&lL&F&LC&7&L: &fУ Вас недостаточно прав!'
+
+  prefix-command:
+    usage: '&a&lL&F&LC&7&L: &fИспользование: &a/{label} &aигрок префикс/clear'
+    no-permissions-others: '&a&lL&F&LC&7&L: &fУ Вас недостаточно прав!'
+    player-not-found: '&a&lL&F&LC&7&L: &fИгрок не найден!'
+    length-limit-min: '&a&lL&F&LC&7&L: &fПрефикс не может быть короче &a{limit} &fсимволов!'
+    length-limit-max: '&a&lL&F&LC&7&L: &fПрефикс не может быть длиннее &a{limit} &fсимволов!'
+    prefix-clear: '&a&lL&F&LC&7&L: &fВы удалили префикс игроку &a{player}'
+    prefix-set: '&a&lL&F&LC&7&L: &fВы установили префикс &r{prefix} &fигроку &a{player}'
+
+  suffix-command:
+    usage: '&a&lL&F&LC&7&L: &fИспользование: &a/{label} игрок суффикс/clear'
+    no-permissions-others: '&a&lL&F&LC&7&L: &fУ Вас недостаточно прав!'
+    player-not-found: '&a&lL&F&LC&7&L: &fИгрок не найден!'
+    length-limit-min: '&a&lL&F&LC&7&L: &fСуффикс не может быть короче &a{limit} &fсимволов!'
+    length-limit-max: '&a&lL&F&LC&7&L: &fСуффикс не может быть длиннее &a{limit} &fсимволов!'
+    suffix-clear: '&a&lL&F&LC&7&L: &fВы удалили суффикс игроку &a{player}'
+    suffix-set: '&a&lL&F&LC&7&L: &fВы установили суффикс &r{suffix} &fигроку &a{player}'
+
+  # Удаляемые строки.
+  # Удалите строку, чтобы убрать сообщение.
+  advertisement-found: '&a&lL&F&LC&7&L: &fВ вашем сообщении обнаружена реклама!'
+  caps-found: '&a&lL&F&LC&7&L: &fВ вашем сообщении обнаружен капс!'
+  swear-found: '&a&lL&F&LC&7&L: &fВ вашем сообщении обнаружены запрещенные слова!'

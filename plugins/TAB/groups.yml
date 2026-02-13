@@ -1,0 +1,108 @@
+admin:
+  tabprefix: '%javascript_sub%%vault_prefix% &f'
+  tagprefix: '%vault_prefix% &f'
+  tabsuffix: ' %vault_suffix% %javascript_piar%'
+  tagsuffix: '&r %vault_suffix%'
+  priority: 1
+fakeadmin:
+  tabprefix: '%javascript_sub%%vault_prefix% &f'
+  tagprefix: '%vault_prefix% &f'
+  tabsuffix: ' %vault_suffix% %javascript_piar%'
+  tagsuffix: '&r %vault_suffix%'
+  priority: 1
+st.moder:
+  tabprefix: '%javascript_sub%%vault_prefix% &f'
+  tagprefix: '%vault_prefix% &f'
+  tabsuffix: ' %vault_suffix% %javascript_piar%'
+  tagsuffix: '&r %vault_suffix%'
+  priority: 2
+moder:
+  tabprefix: '%javascript_sub%%vault_prefix% &f'
+  tagprefix: '%vault_prefix% &f'
+  tabsuffix: ' %vault_suffix% %javascript_piar%'
+  tagsuffix: '&r %vault_suffix%'
+  priority: 3
+st.helper:
+  tabprefix: '%javascript_sub%%vault_prefix% &f'
+  tagprefix: '%vault_prefix% &f'
+  tabsuffix: ' %vault_suffix% %javascript_piar%'
+  tagsuffix: '&r %vault_suffix%'
+  priority: 4
+helper:
+  tabprefix: '%javascript_sub%%vault_prefix% &f'
+  tagprefix: '%vault_prefix% &f'
+  tabsuffix: ' %vault_suffix% %javascript_piar%'
+  tagsuffix: '&r %vault_suffix%'
+  priority: 5
+youtube:
+  tabprefix: '%javascript_sub%%vault_prefix% &f'
+  tagprefix: '%vault_prefix% &f'
+  tabsuffix: ' %vault_suffix% %javascript_piar%'
+  tagsuffix: '&r %vault_suffix%'
+  priority: 6
+aristocrat:
+  tabprefix: '%javascript_sub%%vault_prefix% &f'
+  tagprefix: '%vault_prefix% &f'
+  tabsuffix: ' %vault_suffix% %javascript_piar%'
+  tagsuffix: '&r %vault_suffix%'
+  priority: c
+king:
+  tabprefix: '%javascript_sub%%vault_prefix% &f'
+  tagprefix: '%vault_prefix% &f'
+  tabsuffix: ' %vault_suffix% %javascript_piar%'
+  tagsuffix: '&r %vault_suffix%'
+  priority: 7
+phantom:
+  tabprefix: '%javascript_sub%%vault_prefix% &f'
+  tagprefix: '%vault_prefix% &f'
+  tabsuffix: ' %vault_suffix% %javascript_piar%'
+  tagsuffix: '&r %vault_suffix%'
+  priority: 8
+legend:
+  tabprefix: '%javascript_sub%%vault_prefix% &f'
+  tagprefix: '%vault_prefix% &f'
+  tabsuffix: ' %vault_suffix% %javascript_piar%'
+  tagsuffix: '&r %vault_suffix%'
+  priority: 9
+elite:
+  tabprefix: '%javascript_sub%%vault_prefix% &f'
+  tagprefix: '%vault_prefix% &f'
+  tabsuffix: ' %vault_suffix% %javascript_piar%'
+  tagsuffix: '&r %vault_suffix%'
+  priority: 10
+prince:
+  tabprefix: '%javascript_sub%%vault_prefix% &f'
+  tagprefix: '%vault_prefix% &f'
+  tabsuffix: ' %vault_suffix% %javascript_piar%'
+  tagsuffix: '&r %vault_suffix%'
+  priority: 11
+hero:
+  tabprefix: '%javascript_sub%%vault_prefix% &f'
+  tagprefix: '%vault_prefix% &f'
+  tabsuffix: ' %vault_suffix% %javascript_piar%'
+  tagsuffix: '&r %vault_suffix%'
+  priority: 12
+epic:
+  tabprefix: '%javascript_sub%%vault_prefix% &f'
+  tagprefix: '%vault_prefix% &f'
+  tabsuffix: ' %vault_suffix% %javascript_piar%'
+  tagsuffix: '&r %vault_suffix%'
+  priority: 13
+star:
+  tabprefix: '%javascript_sub%%vault_prefix% &f'
+  tagprefix: '%vault_prefix% &f'
+  tabsuffix: ' %vault_suffix% %javascript_piar%'
+  tagsuffix: '&r %vault_suffix%'
+  priority: 14
+default:
+  tabprefix: '%javascript_sub%%vault_prefix% &f'
+  tagprefix: '%vault_prefix% &f'
+  tabsuffix: ' %vault_suffix% %javascript_piar%'
+  tagsuffix: '&r %vault_suffix%'
+  priority: 15
+per-world:
+  world1:
+    Owner:
+      tabprefix: '&0&l[&a&lOwner&0&l] &a'
+      tagprefix: '&2&lOwner &a'
+_DEFAULT_: {}

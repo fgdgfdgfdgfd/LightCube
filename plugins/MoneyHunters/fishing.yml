@@ -1,0 +1,6 @@
+List:
+  COD:
+    Enabled: false
+    Chance: 75.0
+    MinMoney: 3.0
+    MaxMoney: 7.0

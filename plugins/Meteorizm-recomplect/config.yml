@@ -1,0 +1,437 @@
+meteor:
+  enable: true
+
+  meteors_per_fall_minimum: 1
+  meteors_per_fall_maximum: 1
+
+  message: |-
+    §a╔  
+    §a║ &fНа сервер упал &a&lМЕТЕОРИТ &fна координаты &a%s&f, &a%s&f, &a%s
+    §a╚
+  notification_message: |-
+    §a╔
+    §a║ &fКоординаты &a&lМЕТЕОРИТА &a%s&f, &a%s&f, &a%s
+    §a╚
+  
+  loot_chest_open_message: "§a§lМЕТЕОРИТЫ &8| &a%s &fоткрыл сундук метеорита!"
+
+  message_on_locked_chest:
+    enable: true
+    message: "§a§lМЕТЕОРИТЫ &8| &fЧтобы &aоткрыть &fсундук, подождите &a%s" # %s will be replaced by actual time
+
+  schematic:
+    file: meteor.schematic
+    chest_replacement_block: ENDER_CHEST
+
+  # all time values are measured in minutes
+  delay:
+    before_first_fall: 10
+    between_falls: 305
+    between_notifications: 1.0
+    before_loot_generation: 10
+    meteor_collapse_after_chest_open: 0.25
+
+  loot:
+    minimum_items: 4
+    maximum_items: 7
+    # Pay your attention!
+    items:
+    - ==: org.bukkit.inventory.ItemStack
+      type: DIAMOND_CHESTPLATE
+      meta:
+        ==: ItemMeta
+        meta-type: UNSPECIFIC
+        display-name: §d§lНАГРУДНИК ДИОНИСА
+        lore:
+        - §7Защита V
+        - §7Взрывоустойчивость III
+        - §7Неразрушаемый
+        enchants:
+          PROTECTION_ENVIRONMENTAL: 5
+          PROTECTION_EXPLOSIONS: 3
+        ItemFlags:
+        - HIDE_ENCHANTS
+        - HIDE_UNBREAKABLE
+        Unbreakable: true
+        internal: H4sIAAAAAAAAAONiYGBk4ErOSC0uKchJLEllZAAAcZ9NERIAAAA=
+    - ==: org.bukkit.inventory.ItemStack
+      type: DIAMOND_SWORD
+      meta:
+        ==: ItemMeta
+        meta-type: UNSPECIFIC
+        display-name: §b§lМЕЧ ПОСЕЙДОНА
+        enchants:
+          DAMAGE_ALL: 5
+          DAMAGE_UNDEAD: 5
+          DAMAGE_ARTHROPODS: 5
+          LOOT_BONUS_MOBS: 5
+          DURABILITY: 5
+          MENDING: 1
+    - ==: org.bukkit.inventory.ItemStack
+      type: POTION
+      meta:
+        ==: ItemMeta
+        meta-type: POTION
+        display-name: §c§lОТВАР ЛИВЕРА
+        lore:
+        - '§cЛевитация V (0:04) '
+        ItemFlags:
+        - HIDE_POTION_EFFECTS
+        internal: H4sIAAAAAAAAAONiYGBmEHQuLS7Jzw3IL8nMz3POz8kvYnjmx8AAAOprm8kcAAAA
+        custom-color:
+          ==: Color
+          RED: 230
+          BLUE: 0
+          GREEN: 78
+        custom-effects:
+        - ==: PotionEffect
+          effect: 25
+          duration: 140
+          amplifier: 4
+          ambient: false
+          has-particles: false
+    - ==: org.bukkit.inventory.ItemStack
+      type: POTION
+      meta:
+        ==: ItemMeta
+        meta-type: POTION
+        display-name: §c§lЛЕЧЕБНЫЙ ОТВАР
+        lore:
+        - '§9Регенерация IV (3:00) '
+        ItemFlags:
+        - HIDE_POTION_EFFECTS
+        internal: H4sIAAAAAAAAAONiYGBmEHQuLS7Jzw3IL8nMz3POz8kvYrjNcIwBAJSbfiwcAAAA
+        custom-color:
+          ==: Color
+          RED: 311
+          BLUE: 120
+          GREEN: 117
+        custom-effects:
+        - ==: PotionEffect
+          effect: 10
+          duration: 6000
+          amplifier: 3
+          ambient: false
+          has-particles: false
+    - ==: org.bukkit.inventory.ItemStack
+      type: POTION
+      meta:
+        ==: ItemMeta
+        meta-type: POTION
+        display-name: §c§lЗЕЛЬЕ МАРСА
+        lore:
+        - '§9Регенерация IV (0:30) '
+        - '§9Сопротивление II (1:00) '
+        - '§9Прилив здоровья II (0:30) '
+        ItemFlags:
+        - HIDE_POTION_EFFECTS
+        internal: H4sIAAAAAAAAAONiYGBmEHQuLS7Jzw3IL8nMz3POz8kvYrjNcIwBAJSbfiwcAAAA
+        custom-color:
+          ==: Color
+          RED: 219
+          BLUE: 198
+          GREEN: 0
+        custom-effects:
+        - ==: PotionEffect
+          effect: 10
+          duration: 600
+          amplifier: 3
+          ambient: false
+          has-particles: false
+        - ==: PotionEffect
+          effect: 11
+          duration: 1200
+          amplifier: 1
+          ambient: false
+          has-particles: false
+        - ==: PotionEffect
+          effect: 21
+          duration: 1200
+          amplifier: 2
+          ambient: false
+          has-particles: false
+    - ==: org.bukkit.inventory.ItemStack
+      type: POTION
+      meta:
+        ==: ItemMeta
+        meta-type: POTION
+        display-name: §c§lОТВАР ДЕМЕТРА
+        internal: H4sIAAAAAAAAAONiYGBmEHQuLS7Jzw3IL8nMz3POz8kvYmgN/ssAANSc5FUcAAAA
+        custom-color:
+          ==: Color
+          RED: 141
+          BLUE: 270
+          GREEN: 63
+        custom-effects:
+        - ==: PotionEffect
+          effect: 2
+          duration: 1800
+          amplifier: 0
+          ambient: false
+          has-particles: false
+        - ==: PotionEffect
+          effect: 11
+          duration: 1800
+          amplifier: 2
+          ambient: false
+          has-particles: false
+    - ==: org.bukkit.inventory.ItemStack
+      type: BOW
+      meta:
+        ==: ItemMeta
+        meta-type: UNSPECIFIC
+        display-name: §6§lЛУК СТРАЖА
+        lore:
+        - §7Сила VII
+        - §7Прочность IV
+        - §7Откидывание III
+        - §7Бесконечность
+        - §7Горящая стрела
+        enchants:
+          DURABILITY: 4
+          ARROW_DAMAGE: 7
+          ARROW_KNOCKBACK: 3
+          ARROW_FIRE: 1
+          ARROW_INFINITE: 1
+        ItemFlags:
+        - HIDE_ENCHANTS
+        internal: H4sIAAAAAAAAAONiYGBkYE7KL2dkAAC0FwQLCwAAAA==
+    - ==: org.bukkit.inventory.ItemStack
+      type: DIAMOND_AXE
+      meta:
+        ==: ItemMeta
+        meta-type: UNSPECIFIC
+        display-name: §6§lТОПОР СТРАЖА
+        lore:
+        - §7Острота VI
+        - §7Эффективность VI
+        - §7Заговор огня III
+        enchants:
+          DAMAGE_ALL: 6
+          FIRE_ASPECT: 3
+          DIG_SPEED: 6
+        ItemFlags:
+        - HIDE_ENCHANTS
+        internal: H4sIAAAAAAAAAONiYGBkYE6sSGVkAABcdcieCwAAAA==
+    - ==: org.bukkit.inventory.ItemStack
+      type: DIAMOND_PICKAXE
+      meta:
+        ==: ItemMeta
+        meta-type: UNSPECIFIC
+        display-name: §a§lСУМАСШЕДШАЯ КИРКА
+        lore:
+        - §7Эффективность VI
+        - §7Прочность V
+        - §7Удача V
+        - §7Починка
+        enchants:
+          DIG_SPEED: 6
+          DURABILITY: 5
+          LOOT_BONUS_BLOCKS: 5
+          MENDING: 1
+        ItemFlags:
+        - HIDE_ENCHANTS
+        internal: H4sIAAAAAAAAAONiYGBkYC/ITM5OrEhlZAAARxYRcw8AAAA=
+    - ==: org.bukkit.inventory.ItemStack
+      type: DIAMOND_SWORD
+      meta:
+        ==: ItemMeta
+        meta-type: UNSPECIFIC
+        display-name: §a§lМЕЧ АИДА
+        lore:
+        - §7Острота V
+        - §7Заговор огня VIII
+        enchants:
+          DAMAGE_ALL: 5
+          FIRE_ASPECT: 8
+        ItemFlags:
+        - HIDE_ENCHANTS
+        - HIDE_UNBREAKABLE
+        Unbreakable: true
+        internal: H4sIAAAAAAAAAONiYGBkYC0uzy9KYWQAAAdoP9UNAAAA
+    - ==: org.bukkit.inventory.ItemStack
+      type: DIAMOND_HELMET
+      meta:
+        ==: ItemMeta
+        meta-type: UNSPECIFIC
+        display-name: §c§lШЛЕМ ПЛУТОНА
+        lore:
+        - §7Защита V
+        - §7Подводное дыхание III
+        - §7Подводник
+        - §cНеразрушаемый
+        enchants:
+          PROTECTION_ENVIRONMENTAL: 5
+          OXYGEN: 3
+          WATER_WORKER: 1
+        ItemFlags:
+        - HIDE_ENCHANTS
+        - HIDE_UNBREAKABLE
+        Unbreakable: true
+        internal: H4sIAAAAAAAAAONiYGBkYM9IzclNLalgZAAAzlkfuA8AAAA=
+    - ==: org.bukkit.inventory.ItemStack
+      type: DIAMOND_CHESTPLATE
+      meta:
+        ==: ItemMeta
+        meta-type: UNSPECIFIC
+        display-name: §c§lНАГРУДНИК ПЛУТОНА
+        lore:
+        - §7Защита V
+        - §cНеразрушаемый
+        enchants:
+          PROTECTION_ENVIRONMENTAL: 5
+        ItemFlags:
+        - HIDE_ENCHANTS
+        - HIDE_UNBREAKABLE
+        Unbreakable: true
+        internal: H4sIAAAAAAAAAONiYGBk4E7OSC0uKchJLEmtYGQAAFBgJSoTAAAA
+    - ==: org.bukkit.inventory.ItemStack
+      type: DIAMOND_LEGGINGS
+      meta:
+        ==: ItemMeta
+        meta-type: UNSPECIFIC
+        display-name: §c§lПОНОЖИ ПЛУТОНА
+        lore:
+        - §7Защита V
+        - §cНеразрушаемые
+        enchants:
+          PROTECTION_ENVIRONMENTAL: 5
+        ItemFlags:
+        - HIDE_ENCHANTS
+        - HIDE_UNBREAKABLE
+        Unbreakable: true
+        internal: H4sIAAAAAAAAAONiYGBk4MxJTU/PzEsvrmBkAACdsPhJEQAAAA==
+    - ==: org.bukkit.inventory.ItemStack
+      type: DIAMOND_BOOTS
+      meta:
+        ==: ItemMeta
+        meta-type: UNSPECIFIC
+        display-name: §c§lБОТИНКИ ПЛУТОНА
+        lore:
+        - §7Защита V
+        - §7Невесомость IV
+        - §7Подводная ходьба IV
+        - §cНеразрушаемые
+        enchants:
+          PROTECTION_ENVIRONMENTAL: 5
+          PROTECTION_FALL: 4
+          DEPTH_STRIDER: 4
+        ItemFlags:
+        - HIDE_ENCHANTS
+        - HIDE_UNBREAKABLE
+        Unbreakable: true
+        internal: H4sIAAAAAAAAAONiYGBkYEvKzy8prmBkAACHYquRDgAAAA==
+    - ==: org.bukkit.inventory.ItemStack
+      type: EMERALD
+      amount: 64
+      meta:
+        ==: ItemMeta
+        meta-type: UNSPECIFIC
+        display-name: §a§lИЗУМРУД
+    - ==: org.bukkit.inventory.ItemStack
+      type: DIAMOND
+      amount: 64
+      meta:
+        ==: ItemMeta
+        meta-type: UNSPECIFIC
+        display-name: §b§lАЛМАЗ
+    - ==: org.bukkit.inventory.ItemStack
+      type: EXP_BOTTLE
+      amount: 64
+      meta:
+        ==: ItemMeta
+        meta-type: UNSPECIFIC
+        display-name: §6§lПУЗЫРЁК ОПЫТА
+    - ==: org.bukkit.inventory.ItemStack
+      type: GOLDEN_APPLE
+      amount: 16
+      meta:
+        ==: ItemMeta
+        meta-type: UNSPECIFIC
+        display-name: §e§lЗОЛОТОЕ ЯБЛОКО
+    - ==: org.bukkit.inventory.ItemStack
+      type: SPAWNER
+      amount: 1
+      meta:
+        ==: ItemMeta
+        meta-type: UNSPECIFIC
+        display-name: §c§lРАССАДНИК
+    - ==: org.bukkit.inventory.ItemStack
+      type: BEACON
+      amount: 1
+      meta:
+        ==: ItemMeta
+        meta-type: UNSPECIFIC
+        display-name: §b§lМАЯК
+    - ==: org.bukkit.inventory.ItemStack
+      type: GOLDEN_APPLE:1
+      amount: 1
+      meta:
+        ==: ItemMeta
+        meta-type: UNSPECIFIC
+        display-name: §e§lЗАЧАРОВАННОЕ ЗОЛОТОЕ ЯБЛОКО
+    - ==: org.bukkit.inventory.ItemStack
+      type: END_CRYSTALL
+      amount: 8
+      meta:
+        ==: ItemMeta
+        meta-type: UNSPECIFIC
+        display-name: §b§lКРИСТАЛЛ ЭНДА
+    - ==: org.bukkit.inventory.ItemStack
+      type: OBSIDIAN
+      amount: 32
+      meta:
+        ==: ItemMeta
+        meta-type: UNSPECIFIC
+        display-name: §a§lОБСИДИАН
+
+treasure:
+  enable: true
+  # List of available materials https://helpch.at/docs/1.12.2/org/bukkit/Material.html#enum.constant.summary
+  # You can use only blocks
+  treasure_block: EMERALD_BLOCK
+
+  message: |-
+    §a╔
+    §a║ &fНа сервер упал &a&lМОНЕТНЫЙ БЛОК&r
+    §a║ &fНа координаты &a%s&f, &a%s&f, &a%s
+    §a╚
+  notification_message: |-
+    §a╔
+    §a║ &fКоординаты &a&l&nМОНЕТНОГО БЛОКА&r &a%s&f, &a%s&f, &a%s
+    §a╚  
+  
+  break_message: "§a§lL§F§LC§7§l: §fВы сломали §a§l§nМОНЕТНЫЙ БЛОК§f и получили §a%s$&f!"
+
+  reward:
+    minimum: 6000
+    maximum: 28000
+
+  # all time values are measured in minutes
+  delay:
+    before_first_treasure: 65.0
+    between_treasure_spawn: 65.0
+
+borders:
+  # By default, plugin uses minecraft world border
+  # If you want to set bounds of spawned things
+  # You can enable this
+  enable: true
+
+  # This will specify properties of square border
+  center:
+    X: 0.0
+    Z: 0.0
+
+  side_length: 3999.0
+
+  # x - a / 2, z + a / 2 . . . x + a / 2, z + a / 2
+  # .    .    .    .   .       .   .    .    .    .
+  # .    .    .    .   .       .   .    .    .    .
+  # .    .    .    .   .       .   .    .    .    .
+  # .    .    .    .   .       .   .    .    .    .
+  # .    .    .    .   .  x,z  .   .    .    .    .
+  # .    .    .    .   .       .   .    .    .    .
+  # .    .    .    .   .       .   .    .    .    .
+  # .    .    .    .   .       .   .    .    .    .
+  # x - a / 2, z - a / 2 . . . x + a / 2, z - a / 2

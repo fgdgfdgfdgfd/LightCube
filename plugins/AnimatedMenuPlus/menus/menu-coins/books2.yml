@@ -1,0 +1,313 @@
+Menu-Name: '&nМагазин книг #2'
+Open-Sound: BLOCK_ENCHANTMENT_TABLE_USE
+Open-Sound-Pitch: 2
+Rows: 5
+Command: 
+  Name: books2
+  Fallback: '123'
+Items:
+- Slot: 3, 2
+  Material: enchanted_book:1:0
+  Name: '&aЗаговор огня II'
+  Lore:
+  - ''
+  - '&8▪ &fСтоимость - &a35 λлайтов'
+  - ''
+  - '&8▪ &fНажмите, чтобы купить'
+  Click-Type: left
+  Click-Delay: 2s
+  Delay-Message: '&a&lL&F&LC&7&L: &8▪ &fСледующая покупка доступна через &a2 &fсекунды'
+  Requirement-Script: '%playerpoints_points% >= 35'
+  Script-Message: '&a&lL&F&LC&7&L: &FУ вас недостаточно средств.'
+  Close: on-failure
+  Commands:
+  - 'console: give %player_name% enchanted_book 1 0 {StoredEnchantments:[{id:20,lvl:2}]}'
+  - 'console: p take %player_name% 35'
+  - 'message: &a&lL&F&LC&7&L: &fВы успешно купили предмет!'
+- Slot: 4, 2
+  Material: enchanted_book:1:0
+  Name: '&aДобыча III'
+  Lore:
+  - ''
+  - '&8▪ &fСтоимость - &a45 λлайтов'
+  - ''
+  - '&8▪ &fНажмите, чтобы купить'
+  Click-Type: left
+  Click-Delay: 2s
+  Delay-Message: '&a&lL&F&LC&7&L: &8▪ &fСледующая покупка доступна через &a2 &fсекунды'
+  Requirement-Script: '%playerpoints_points% >= 45'
+  Script-Message: '&a&lL&F&LC&7&L: &FУ вас недостаточно средств.'
+  Close: on-failure
+  Commands:
+  - 'console: give %player_name% enchanted_book 1 0 {StoredEnchantments:[{id:21,lvl:3}]}'
+  - 'console: p take %player_name% 45'
+  - 'message: &a&lL&F&LC&7&L: &fВы успешно купили предмет!'
+- Slot: 5, 2
+  Material: enchanted_book:1:0
+  Name: '&aРазящий клинок III'
+  Lore:
+  - ''
+  - '&8▪ &fСтоимость - &a40 λлайтов'
+  - ''
+  - '&8▪ &fНажмите, чтобы купить'
+  Click-Type: left
+  Click-Delay: 2s
+  Delay-Message: '&a&lL&F&LC&7&L: &8▪ &fСледующая покупка доступна через &a2 &fсекунды'
+  Requirement-Script: '%playerpoints_points% >= 40'
+  Script-Message: '&a&lL&F&LC&7&L: &FУ вас недостаточно средств.'
+  Close: on-failure
+  Commands:
+  - 'console: give %player_name% enchanted_book 1 0 {StoredEnchantments:[{id:22,lvl:3}]}'
+  - 'console: p take %player_name% 40'
+  - 'message: &a&lL&F&LC&7&L: &fВы успешно купили предмет!'
+- Slot: 6, 2
+  Material: enchanted_book:1:0
+  Name: '&aЭффективность V'
+  Lore:
+  - ''
+  - '&8▪ &fСтоимость - &a49 λлайтов'
+  - ''
+  - '&8▪ &fНажмите, чтобы купить'
+  Click-Type: left
+  Click-Delay: 2s
+  Delay-Message: '&a&lL&F&LC&7&L: &8▪ &fСледующая покупка доступна через &a2 &fсекунды'
+  Requirement-Script: '%playerpoints_points% >= 49'
+  Script-Message: '&a&lL&F&LC&7&L: &FУ вас недостаточно средств.'
+  Close: on-failure
+  Commands:
+  - 'console: give %player_name% enchanted_book 1 0 {StoredEnchantments:[{id:32,lvl:5}]}'
+  - 'console: p take %player_name% 49'
+  - 'message: &a&lL&F&LC&7&L: &fВы успешно купили предмет!'
+- Slot: 7, 2
+  Material: enchanted_book:1:0
+  Name: '&aШёлковое касание'
+  Lore:
+  - ''
+  - '&8▪ &fСтоимость - &a89 λлайтов'
+  - ''
+  - '&8▪ &fНажмите, чтобы купить'
+  Click-Type: left
+  Click-Delay: 2s
+  Delay-Message: '&a&lL&F&LC&7&L: &8▪ &fСледующая покупка доступна через &a2 &fсекунды'
+  Requirement-Script: '%playerpoints_points% >= 89'
+  Script-Message: '&a&lL&F&LC&7&L: &FУ вас недостаточно средств.'
+  Close: on-failure
+  Commands:
+  - 'console: give %player_name% enchanted_book 1 0 {StoredEnchantments:[{id:33,lvl:1}]}'
+  - 'console: p take %player_name% 89'
+  - 'message: &a&lL&F&LC&7&L: &fВы успешно купили предмет!'
+- Slot: 3, 3
+  Material: enchanted_book:1:0
+  Name: '&aПрочность III'
+  Lore:
+  - ''
+  - '&8▪ &fСтоимость - &a45 λлайтов'
+  - ''
+  - '&8▪ &fНажмите, чтобы купить'
+  Click-Type: left
+  Click-Delay: 2s
+  Delay-Message: '&a&lL&F&LC&7&L: &8▪ &fСледующая покупка доступна через &a2 &fсекунды'
+  Requirement-Script: '%playerpoints_points% >= 45'
+  Script-Message: '&a&lL&F&LC&7&L: &FУ вас недостаточно средств.'
+  Close: on-failure
+  Commands:
+  - 'console: give %player_name% enchanted_book 1 0 {StoredEnchantments:[{id:34,lvl:3}]}'
+  - 'console: p take %player_name% 45'
+  - 'message: &a&lL&F&LC&7&L: &fВы успешно купили предмет!'
+- Slot: 4, 3
+  Material: enchanted_book:1:0
+  Name: '&aУдача III'
+  Lore:
+  - ''
+  - '&8▪ &fСтоимость - &a25 λлайтов'
+  - ''
+  - '&8▪ &fНажмите, чтобы купить'
+  Click-Type: left
+  Click-Delay: 2s
+  Delay-Message: '&a&lL&F&LC&7&L: &8▪ &fСледующая покупка доступна через &a2 &fсекунды'
+  Requirement-Script: '%playerpoints_points% >= 25'
+  Script-Message: '&a&lL&F&LC&7&L: &FУ вас недостаточно средств.'
+  Close: on-failure
+  Commands:
+  - 'console: give %player_name% enchanted_book 1 0 {StoredEnchantments:[{id:35,lvl:3}]}'
+  - 'console: p take %player_name% 25'
+  - 'message: &a&lL&F&LC&7&L: &fВы успешно купили предмет!'
+- Slot: 5, 3
+  Material: enchanted_book:1:0
+  Name: '&aСила V'
+  Lore:
+  - ''
+  - '&8▪ &fСтоимость - &a30 λлайтов'
+  - ''
+  - '&8▪ &fНажмите, чтобы купить'
+  Click-Type: left
+  Click-Delay: 2s
+  Delay-Message: '&a&lL&F&LC&7&L: &8▪ &fСледующая покупка доступна через &a2 &fсекунды'
+  Requirement-Script: '%playerpoints_points% >= 30'
+  Script-Message: '&a&lL&F&LC&7&L: &FУ вас недостаточно средств.'
+  Close: on-failure
+  Commands:
+  - 'console: give %player_name% enchanted_book 1 0 {StoredEnchantments:[{id:48,lvl:5}]}'
+  - 'console: p take %player_name% 30'
+  - 'message: &a&lL&F&LC&7&L: &fВы успешно купили предмет!'
+- Slot: 6, 3
+  Material: enchanted_book:1:0
+  Name: '&aОткидывание II'
+  Lore:
+  - ''
+  - '&8▪ &fСтоимость - &a20 λлайтов'
+  - ''
+  - '&8▪ &fНажмите, чтобы купить'
+  Click-Type: left
+  Click-Delay: 2s
+  Delay-Message: '&a&lL&F&LC&7&L: &8▪ &fСледующая покупка доступна через &a2 &fсекунды'
+  Requirement-Script: '%playerpoints_points% >= 20'
+  Script-Message: '&a&lL&F&LC&7&L: &FУ вас недостаточно средств.'
+  Close: on-failure
+  Commands:
+  - 'console: give %player_name% enchanted_book 1 0 {StoredEnchantments:[{id:49,lvl:2}]}'
+  - 'console: p take %player_name% 20'
+  - 'message: &a&lL&F&LC&7&L: &fВы успешно купили предмет!'
+- Slot: 7, 3
+  Material: enchanted_book:1:0
+  Name: '&aВоспламенение'
+  Lore:
+  - ''
+  - '&8▪ &fСтоимость - &a40 λлайтов'
+  - ''
+  - '&8▪ &fНажмите, чтобы купить'
+  Click-Type: left
+  Click-Delay: 2s
+  Delay-Message: '&a&lL&F&LC&7&L: &8▪ &fСледующая покупка доступна через &a2 &fсекунды'
+  Requirement-Script: '%playerpoints_points% >= 40'
+  Script-Message: '&a&lL&F&LC&7&L: &FУ вас недостаточно средств.'
+  Close: on-failure
+  Commands:
+  - 'console: give %player_name% enchanted_book 1 0 {StoredEnchantments:[{id:50,lvl:1}]}'
+  - 'console: p take %player_name% 40'
+  - 'message: &a&lL&F&LC&7&L: &fВы успешно купили предмет!'
+- Slot: 3
+  Material: enchanted_book:1:0
+  Name: '&aБесконечность'
+  Lore:
+  - ''
+  - '&8▪ &fСтоимость - &a35 λлайтов'
+  - ''
+  - '&8▪ &fНажмите, чтобы купить'
+  Click-Type: left
+  Click-Delay: 2s
+  Delay-Message: '&a&lL&F&LC&7&L: &8▪ &fСледующая покупка доступна через &a2 &fсекунды'
+  Requirement-Script: '%playerpoints_points% >= 35'
+  Script-Message: '&a&lL&F&LC&7&L: &FУ вас недостаточно средств.'
+  Close: on-failure
+  Commands:
+  - 'console: give %player_name% enchanted_book 1 0 {StoredEnchantments:[{id:51,lvl:1}]}'
+  - 'console: p take %player_name% 35'
+  - 'message: &a&lL&F&LC&7&L: &fВы успешно купили предмет!'
+- Slot: 4
+  Material: enchanted_book:1:0
+  Name: '&aВезучий рыбак III'
+  Lore:
+  - ''
+  - '&8▪ &fСтоимость - &a25 λлайтов'
+  - ''
+  - '&8▪ &fНажмите, чтобы купить'
+  Click-Type: left
+  Click-Delay: 2s
+  Delay-Message: '&a&lL&F&LC&7&L: &8▪ &fСледующая покупка доступна через &a2 &fсекунды'
+  Requirement-Script: '%playerpoints_points% >= 25'
+  Script-Message: '&a&lL&F&LC&7&L: &FУ вас недостаточно средств.'
+  Close: on-failure
+  Commands:
+  - 'console: give %player_name% enchanted_book 1 0 {StoredEnchantments:[{id:61,lvl:3}]}'
+  - 'console: p take %player_name% 25'
+  - 'message: &a&lL&F&LC&7&L: &fВы успешно купили предмет!'
+- Slot: 5
+  Material: enchanted_book:1:0
+  Name: '&aПриманка III'
+  Lore:
+  - ''
+  - '&8▪ &fСтоимость - &a20 λлайтов'
+  - ''
+  - '&8▪ &fНажмите, чтобы купить'
+  Click-Type: left
+  Click-Delay: 2s
+  Delay-Message: '&a&lL&F&LC&7&L: &8▪ &fСледующая покупка доступна через &a2 &fсекунды'
+  Requirement-Script: '%playerpoints_points% >= 20'
+  Script-Message: '&a&lL&F&LC&7&L: &FУ вас недостаточно средств.'
+  Close: on-failure
+  Commands:
+  - 'console: give %player_name% enchanted_book 1 0 {StoredEnchantments:[{id:62,lvl:3}]}'
+  - 'console: p take %player_name% 20'
+  - 'message: &a&lL&F&LC&7&L: &fВы успешно купили предмет!'
+- Slot: 6
+  Material: enchanted_book:1:0
+  Name: '&aПочинка'
+  Lore:
+  - ''
+  - '&8▪ &fСтоимость - &a69 λлайтов'
+  - ''
+  - '&8▪ &fНажмите, чтобы купить'
+  Click-Type: left
+  Click-Delay: 2s
+  Delay-Message: '&a&lL&F&LC&7&L: &8▪ &fСледующая покупка доступна через &a2 &fсекунды'
+  Requirement-Script: '%playerpoints_points% >= 69'
+  Script-Message: '&a&lL&F&LC&7&L: &FУ вас недостаточно средств.'
+  Close: on-failure
+  Commands:
+  - 'console: give %player_name% enchanted_book 1 0 {StoredEnchantments:[{id:70,lvl:1}]}'
+  - 'console: p take %player_name% 69'
+  - 'message: &a&lL&F&LC&7&L: &fВы успешно купили предмет!'
+- Slot: 7
+  Material: enchanted_book:1:0
+  Name: '&aПроклятие утраты'
+  Lore:
+  - ''
+  - '&8▪ &fСтоимость - &a79 λлайтов'
+  - ''
+  - '&8▪ &fНажмите, чтобы купить'
+  Click-Type: left
+  Click-Delay: 2s
+  Delay-Message: '&a&lL&F&LC&7&L: &8▪ &fСледующая покупка доступна через &a2 &fсекунды'
+  Requirement-Script: '%playerpoints_points% >= 79'
+  Script-Message: '&a&lL&F&LC&7&L: &FУ вас недостаточно средств.'
+  Close: on-failure
+  Commands:
+  - 'console: give %player_name% enchanted_book 1 0 {StoredEnchantments:[{id:71,lvl:1}]}'
+  - 'console: p take %player_name% 79'
+  - 'message: &a&lL&F&LC&7&L: &fВы успешно купили предмет!'
+- Slot: 5, 6
+  Material: skull:1:3
+  Skull-Owner: 'eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZTRjNDE3NDZhZjU1N2EyNGJlOGEwOTAzNjlhNTkxYWU2M2Q1Y2U5YzRiZjQwNWQzNTQyNDdkODEwYzdjNyJ9fX0='
+  Name: '&a&lНАЗАД'
+  Lore:
+  - ''
+  - '&a▪ &fНажмите, чтобы вернуться назад'
+  Commands:
+  - 'menu: books1'
+- Slot:
+  - 1
+  - 9
+  - 46
+  - 10
+  - 18
+  - 36
+  - 37
+  - 28
+  Hide-Flags: 63
+  Material: stained_glass_pane:1:5
+  Close: always
+  Name: ''
+  Commands:
+- Slot:
+  - 38
+  - 39
+  - 40
+  - 42
+  - 43
+  - 44
+  Hide-Flags: 63
+  Material: stained_glass_pane:1:0
+  Close: always
+  Name: ''
+  Commands:

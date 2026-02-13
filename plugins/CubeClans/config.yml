@@ -1,0 +1,45 @@
+sql: '%plugin%'
+maxlenghttag: 12
+shop:
+  newicon: 2500
+  rename: 1000
+lvl:
+  1:
+    balance: 5000
+    slots: 10
+  2:
+    cost: 2000
+    balance: 10000
+    slots: 20
+  3:
+    cost: 3000
+    balance: 20000
+    slots: 30
+  4:
+    cost: 4000
+    balance: 30000
+    slots: 40
+  5:
+    cost: 6000
+    balance: 50000
+    slots: 50
+  6:
+    cost: 8000
+    balance: 70000
+    slots: 60
+  7:
+    cost: 10000
+    balance: 100000
+    slots: 80
+  8:
+    cost: 15000
+    balance: 150000
+    slots: 100
+  9:
+    cost: 25000
+    balance: 250000
+    slots: 120
+  10:
+    cost: 50000
+    balance: 500000
+    slots: 150

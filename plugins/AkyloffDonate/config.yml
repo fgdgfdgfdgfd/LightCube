@@ -1,0 +1,689 @@
+# Создатель плагина yellowakyloff - vk.com/yellowakyloff
+#
+# Команды:
+# adonate <ник> <группа> - вводить исключительно в консоли (без /)
+#
+messages:
+  prefix: '&a&lL&F&LC&7&L: &f'
+  use: 'Использование: &f/givedonate <ник> <группа>'
+  error: 'Такой привилегии не существует!'
+groups:
+  default:
+    display: '123123'
+    message:
+      - ''
+      - ' &a╔ &fИгрок &a<player> &fкупил привилегию &7&lИГРОК'
+      - ' &a║ &fНа нашем сайте &aLightCube.pw'
+      - ' &a╚ &fПодробнее о привилегиях - &a/don'
+      - ''
+    commands:
+      - 'lp user <player> parent add default'
+      - 'cmi sound levelup -all -s'
+  star:
+    display: '123123'
+    message:
+      - ''
+      - ' &a╔ &fИгрок &a<player> &fкупил привилегию &e&lsᴛᴀʀ'
+      - ' &a║ &fНа нашем сайте &aLightCube.pw'
+      - ' &a╚ &fПодробнее о привилегиях - &a/don'
+      - ''
+    commands:
+      - 'lp user <player> parent add star'
+      - 'cmi sound levelup -all -s'
+  epic:
+    display: '123123'
+    message:
+      - ''
+      - ' &a╔ &fИгрок &a<player> &fкупил привилегию &d&lᴇᴘɪᴄ'
+      - ' &a║ &fНа нашем сайте &aLightCube.pw'
+      - ' &a╚ &fПодробнее о привилегиях - &a/don'
+      - ''
+    commands:
+      - 'lp user <player> parent add epic'
+      - 'cmi sound levelup -all -s'
+  hero:
+    display: '123123'
+    message:
+      - ''
+      - ' &a╔ &fИгрок &a<player> &fкупил привилегию &9&lʜᴇʀᴏ'
+      - ' &a║ &fНа нашем сайте &aLightCube.pw'
+      - ' &a╚ &fПодробнее о привилегиях - &a/don'
+      - ''
+    commands:
+      - 'lp user <player> parent add hero'
+      - 'cmi sound levelup -all -s'
+  prince:
+    display: '123123'
+    message:
+      - ''
+      - ' &a╔ &fИгрок &a<player> &fкупил привилегию &c&lᴘʀɪɴᴄᴇ'
+      - ' &a║ &fНа нашем сайте &aLightCube.pw'
+      - ' &a╚ &fПодробнее о привилегиях - &a/don'
+      - ''
+    commands:
+      - 'lp user <player> parent add prince'
+      - 'cmi sound levelup -all -s'
+  elite:
+    display: '123123'
+    message:
+      - ''
+      - ' &a╔ &fИгрок &a<player> &fкупил привилегию &a&lᴇʟɪᴛᴇ'
+      - ' &a║ &fНа нашем сайте &aLightCube.pw'
+      - ' &a╚ &fПодробнее о привилегиях - &a/don'
+      - ''
+    commands:
+      - 'lp user <player> parent add elite'
+      - 'cmi sound levelup -all -s'
+  legend:
+    display: '123123'
+    message:
+      - ''
+      - ' &a╔ &fИгрок &a<player> &fкупил привилегию &b&lʟᴇɢᴇɴᴅ'
+      - ' &a║ &fНа нашем сайте &aLightCube.pw'
+      - ' &a╚ &fПодробнее о привилегиях - &a/don'
+      - ''
+    commands:
+      - 'lp user <player> parent add legend'
+      - 'cmi sound levelup -all -s'
+  phantom:
+    display: '123123'
+    message:
+      - ''
+      - ' &a╔ &fИгрок &a<player> &fкупил привилегию &4&lᴘʜᴀɴᴛᴏᴍ'
+      - ' &a║ &fНа нашем сайте &aLightCube.pw'
+      - ' &a╚ &fПодробнее о привилегиях - &a/don'
+      - ''
+    commands:
+      - 'lp user <player> parent add phantom'
+      - 'cmi sound levelup -all -s'
+  king:
+    display: '123123'
+    message:
+      - ''
+      - ' &a╔ &fИгрок &a<player> &fкупил привилегию &e&l&nᴋɪɴɢ&r'
+      - ' &a║ &fНа нашем сайте &aLightCube.pw'
+      - ' &a╚ &fПодробнее о привилегиях - &a/don'
+      - ''
+    commands:
+      - 'lp user <player> parent add king'
+      - 'cmi sound levelup -all -s'
+  aristocrat:
+    display: '123123'
+    message:
+      - ''
+      - ' &a╔ &fИгрок &a<player> &fкупил привилегию &d&l&nᴀᴘиᴄᴛᴏᴋᴘᴀᴛ&r'
+      - ' &a║ &fНа нашем сайте &aLightCube.pw'
+      - ' &a╚ &fПодробнее о привилегиях - &a/don'
+      - ''
+    commands:
+      - 'lp user <player> parent add aristocrat'
+      - 'cmi sound levelup -all -s'
+  youtube:
+    display: '123123'
+    message:
+      - ''
+      - ' &a╔ &fИгрок &a<player> &fкупил привилегию &c&lʏ&f&Lᴛ'
+      - ' &a║ &fНа нашем сайте &aLightCube.pw'
+      - ' &a╚ &fПодробнее о привилегиях - &a/don'
+      - ''
+    commands:
+      - 'lp user <player> parent add youtube'
+      - 'cmi sound levelup -all -s'
+  helper:
+    display: '123123'
+    message:
+      - ''
+      - ' &a╔ &fИгрок &a<player> &fкупил привилегию &a&lxᴇлпᴇᴘ'
+      - ' &a║ &fНа нашем сайте &aLightCube.pw'
+      - ' &a╚ &fПодробнее о привилегиях - &a/don'
+      - ''
+    commands:
+      - 'lp user <player> parent add helper'
+      - 'cmi sound levelup -all -s'
+  st.helper:
+    display: '123123'
+    message:
+      - ''
+      - ' &a╔ &fИгрок &a<player> &fкупил привилегию &c&lᴄᴛ.xᴇлпᴇᴘ'
+      - ' &a║ &fНа нашем сайте &aLightCube.pw'
+      - ' &a╚ &fПодробнее о привилегиях - &a/don'
+      - ''
+    commands:
+      - 'lp user <player> parent add st.helper'
+      - 'cmi sound levelup -all -s'
+  moder:
+    display: '123123'
+    message:
+      - ''
+      - ' &a╔ &fИгрок &a<player> &fкупил привилегию &9&lᴍᴏдᴇᴘ'
+      - ' &a║ &fНа нашем сайте &aLightCube.pw'
+      - ' &a╚ &fПодробнее о привилегиях - &a/don'
+      - ''
+    commands:
+      - 'lp user <player> parent add moder'
+      - 'cmi sound levelup -all -s'
+  st.moder:
+    display: '123123'
+    message:
+      - ''
+      - ' &a╔ &fИгрок &a<player> &fкупил привилегию &c&lᴄᴛ.ᴍᴏдᴇᴘ'
+      - ' &a║ &fНа нашем сайте &aLightCube.pw'
+      - ' &a╚ &fПодробнее о привилегиях - &a/don'
+      - ''
+    commands:
+      - 'lp user <player> parent add st.moder'
+  fakeadmin:
+    display: '123123'
+    message:
+      - ''
+      - ' &a╔ &fИгрок &a<player> &fкупил привилегию &c&lᴀдᴍиʜ'
+      - ' &a║ &fНа нашем сайте &aLightCube.pw'
+      - ' &a╚ &fПодробнее о привилегиях - &a/don'
+      - ''
+    commands:
+      - 'lp user <player> parent add fakeadmin'
+      - 'cmi sound levelup -all -s'
+  admin:
+    display: '123123'
+    message:
+      - ''
+      - ' &a╔ &fИгрок &a<player> &fкупил привилегию &c&lᴀдᴍиʜ'
+      - ' &a║ &fНа нашем сайте &aLightCube.pw'
+      - ' &a╚ &fПодробнее о привилегиях - &a/don'
+      - ''
+    commands:
+      - 'lp user <player> parent add admin'
+      - 'cmi sound levelup -all -s'
+  sethelper:
+    display: '123123'
+    message:
+      - ''
+      - ' &a╔ &a&lИЗМЕНЕНИЯ В ПЕРСОНАЛЕ&7&L:'
+      - ' &a║ &fИгрок &a<player> &fназначен на пост &a&lxᴇлпᴇᴘᴀ'
+      - ' &a╚ &fЖелаем успехов ему!'
+      - ''
+    commands:
+      - 'lp user <player> parent add helper'
+      - 'cmi sound orb -all -s'
+  setsthelper:
+    display: '123123'
+    message:
+      - ''
+      - ' &a╔ &a&lИЗМЕНЕНИЯ В ПЕРСОНАЛЕ&7&L:'
+      - ' &a║ &fИгрок &a<player> &fназначен на пост &6&lᴄᴛ.xᴇлпᴇᴘᴀ'
+      - ' &a╚ &fЖелаем успехов ему!'
+      - ''
+    commands:
+      - 'lp user <player> parent add st.helper'
+      - 'cmi sound orb -all -s'
+  setmoder:
+    display: '123123'
+    message:
+      - ''
+      - ' &a╔ &a&lИЗМЕНЕНИЯ В ПЕРСОНАЛЕ&7&L:'
+      - ' &a║ &fИгрок &a<player> &fназначен на пост &9&lᴍᴏдᴇᴘᴀ'
+      - ' &a╚ &fЖелаем успехов ему!'
+      - ''
+    commands:
+      - 'lp user <player> parent add moder'
+      - 'cmi sound orb -all -s'
+  setstmoder:
+    display: '123123'
+    message:
+      - ''
+      - ' &a╔ &a&lИЗМЕНЕНИЯ В ПЕРСОНАЛЕ&7&L:'
+      - ' &a║ &fИгрок &a<player> &fназначен на пост &c&lᴄᴛ.ᴍᴏдᴇᴘᴀ'
+      - ' &a╚ &fЖелаем успехов ему!'
+      - ''
+    commands:
+      - 'lp user <player> parent add st.moder'
+      - 'cmi sound orb -all -s'
+  setadmin:
+    display: '123123'
+    message:
+      - ''
+      - ' &a╔ &a&lИЗМЕНЕНИЯ В ПЕРСОНАЛЕ&7&L:'
+      - ' &a║ &fИгрок &a<player> &fназначен на пост &c&lᴀдᴍиʜᴀ'
+      - ' &a╚ &fЖелаем успехов ему!'
+      - ''
+    commands:
+      - 'lp user <player> parent add admin'
+      - 'cmi sound orb -all -s'
+  setyoutube:
+    display: '123123'
+    message:
+      - ''
+      - ' &a╔ &fНовый ютубер проекта &f- &a&l<player>'
+      - ' &a╚ &fПожелаем ему удачи!'
+      - ''
+    commands:
+      - 'lp user <player> parent add youtube'
+      - 'cmi sound orb -all -s'
+  megacasedon1:
+    display: '123123'
+    message:
+      - ''
+      - ' &a╔ &fИгрок &a<player> &fкупил &a1 Мега-кейс с донатом'
+      - ' &a║ &fНа нашем сайте &aLightCube.pw'
+      - ' &a╚ &f&nБлагодарим за поддержку проекта!'
+      - ''
+    commands:
+      - 'cases give <player> megacase 1'
+      - 'cmi sound levelup -all -s'
+  megacasedon3:
+    display: '123123'
+    message:
+      - ''
+      - ' &a╔ &fИгрок &a<player> &fкупил &a3 Мега-кейса с донатом'
+      - ' &a║ &fНа нашем сайте &aLightCube.pw'
+      - ' &a╚ &f&nБлагодарим за поддержку проекта!'
+      - ''
+    commands:
+      - 'cases give <player> megacase 3'
+      - 'cmi sound levelup -all -s'
+  immunitet:
+    display: '123123'
+    message:
+      - ''
+      - ' &a╔ &fИгрок &a<player> &fкупил &aИммунитет от наказаний'
+      - ' &a║ &fНа нашем сайте &aLightCube.pw'
+      - ' &a╚ &f&nБлагодарим за поддержку проекта!'
+      - ''
+    commands:
+      - 'dsdsds <player> wewewe'
+  megacasedon5:
+    display: '123123'
+    message:
+      - ''
+      - ' &a╔ &fИгрок &a<player> &fкупил &a5 Мега-кейсов с донатом'
+      - ' &a║ &fНа нашем сайте &aLightCube.pw'
+      - ' &a╚ &f&nБлагодарим за поддержку проекта!'
+      - ''
+    commands:
+      - 'cases give <player> megacase 5'
+      - 'cmi sound levelup -all -s'
+  megacasedon10:
+    display: '123123'
+    message:
+      - ''
+      - ' &a╔ &fИгрок &a<player> &fкупил &a10 Мега-кейсов с донатом'
+      - ' &a║ &fНа нашем сайте &aLightCube.pw'
+      - ' &a╚ &f&nБлагодарим за поддержку проекта!'
+      - ''
+    commands:
+      - 'cases give <player> megacase 10'
+      - 'cmi sound levelup -all -s'
+  megacasedon20:
+    display: '123123'
+    message:
+      - ''
+      - ' &a╔ &fИгрок &a<player> &fкупил &a20 Мега-кейсов с донатом'
+      - ' &a║ &fНа нашем сайте &aLightCube.pw'
+      - ' &a╚ &f&nБлагодарим за поддержку проекта!'
+      - ''
+    commands:
+      - 'cases give <player> megacase 20'
+      - 'cmi sound levelup -all -s'
+  megacaserub1:
+    display: '123123'
+    message:
+      - ''
+      - ' &a╔ &fИгрок &a<player> &fкупил &a1 Мега-кейс с лайтами'
+      - ' &a║ &fНа нашем сайте &aLightCube.pw'
+      - ' &a╚ &f&nБлагодарим за поддержку проекта!'
+      - ''
+    commands:
+      - 'cases give <player> megacaserub 1'
+      - 'cmi sound levelup -all -s'
+  megacaserub3:
+    display: '123123'
+    message:
+      - ''
+      - ' &a╔ &fИгрок &a<player> &fкупил &a3 Мега-кейса с лайтами'
+      - ' &a║ &fНа нашем сайте &aLightCube.pw'
+      - ' &a╚ &f&nБлагодарим за поддержку проекта!'
+      - ''
+    commands:
+      - 'cases give <player> megacaserub 3'
+      - 'cmi sound levelup -all -s'
+  megacaserub5:
+    display: '123123'
+    message:
+      - ''
+      - ' &a╔ &fИгрок &a<player> &fкупил &a5 Мега-кейсов с лайтами'
+      - ' &a║ &fНа нашем сайте &aLightCube.pw'
+      - ' &a╚ &f&nБлагодарим за поддержку проекта!'
+      - ''
+    commands:
+      - 'cases give <player> megacaserub 5'
+      - 'cmi sound levelup -all -s'
+  megacaserub10:
+    display: '123123'
+    message:
+      - ''
+      - ' &a╔ &fИгрок &a<player> &fкупил &a10 Мега-кейсов с лайтами'
+      - ' &a║ &fНа нашем сайте &aLightCube.pw'
+      - ' &a╚ &f&nБлагодарим за поддержку проекта!'
+      - ''
+    commands:
+      - 'cases give <player> megacaserub 10'
+      - 'cmi sound levelup -all -s'
+  megacaserub20:
+    display: '123123'
+    message:
+      - ''
+      - ' &a╔ &fИгрок &a<player> &fкупил &a20 Мега-кейсов с лайтами'
+      - ' &a║ &fНа нашем сайте &aLightCube.pw'
+      - ' &a╚ &f&nБлагодарим за поддержку проекта!'
+      - ''
+    commands:
+      - 'cases give <player> megacaserub 20'
+      - 'cmi sound levelup -all -s'
+  rub100:
+    display: '123123'
+    message:
+      - ''
+      - ' &a╔ &fИгрок &a<player> &fкупил &a100 лайтов'
+      - ' &a║ &fНа нашем сайте &aLightCube.pw'
+      - ' &a╚ &f&nБлагодарим за поддержку проекта!'
+      - ''
+    commands:
+      - 'p give <player> 100'
+      - 'cmi sound levelup -all -s'
+  rub500:
+    display: '123123'
+    message:
+      - ''
+      - ' &a╔ &fИгрок &a<player> &fкупил &a500 лайтов'
+      - ' &a║ &fНа нашем сайте &aLightCube.pw'
+      - ' &a╚ &f&nБлагодарим за поддержку проекта!'
+      - ''
+    commands:
+      - 'p give <player> 500'
+      - 'cmi sound levelup -all -s'
+  rub1000:
+    display: '123123'
+    message:
+      - ''
+      - ' &a╔ &fИгрок &a<player> &fкупил &a1.000 лайтов'
+      - ' &a║ &fНа нашем сайте &aLightCube.pw'
+      - ' &a╚ &f&nБлагодарим за поддержку проекта!'
+      - ''
+    commands:
+      - 'p give <player> 1000'
+      - 'cmi sound levelup -all -s'
+  rub2000:
+    display: '123123'
+    message:
+      - ''
+      - ' &a╔ &fИгрок &a<player> &fкупил &a2.000 лайтов'
+      - ' &a║ &fНа нашем сайте &aLightCube.pw'
+      - ' &a╚ &f&nБлагодарим за поддержку проекта!'
+      - ''
+    commands:
+      - 'p give <player> 2000'
+      - 'cmi sound levelup -all -s'
+  rub5000:
+    display: '123123'
+    message:
+      - ''
+      - ' &a╔ &fИгрок &a<player> &fкупил &a5.000 лайтов'
+      - ' &a║ &fНа нашем сайте &aLightCube.pw'
+      - ' &a╚ &f&nБлагодарим за поддержку проекта!'
+      - ''
+    commands:
+      - 'p give <player> 5000'
+      - 'cmi sound levelup -all -s'
+  rub10000:
+    display: '123123'
+    message:
+      - ''
+      - ' &a╔ &fИгрок &a<player> &fкупил &a10.000 лайтов'
+      - ' &a║ &fНа нашем сайте &aLightCube.pw'
+      - ' &a╚ &f&nБлагодарим за поддержку проекта!'
+      - ''
+    commands:
+      - 'p give <player> 10000'
+      - 'cmi sound levelup -all -s'
+  rub20000:
+    display: '123123'
+    message:
+      - ''
+      - ' &a╔ &fИгрок &a<player> &fкупил &a20.000 лайтов'
+      - ' &a║ &fНа нашем сайте &aLightCube.pw'
+      - ' &a╚ &f&nБлагодарим за поддержку проекта!'
+      - ''
+    commands:
+      - 'p give <player> 20000'
+      - 'cmi sound levelup -all -s'
+  rub50000:
+    display: '123123'
+    message:
+      - ''
+      - ' &a╔ &fИгрок &a<player> &fкупил &a50.000 лайтов'
+      - ' &a║ &fНа нашем сайте &aLightCube.pw'
+      - ' &a╚ &f&nБлагодарим за поддержку проекта!'
+      - ''
+    commands:
+      - 'p give <player> 50000'
+      - 'cmi sound levelup -all -s'
+  rub100000:
+    display: '123123'
+    message:
+      - ''
+      - ' &a╔ &fИгрок &a<player> &fкупил &a100.000 лайтов'
+      - ' &a║ &fНа нашем сайте &aLightCube.pw'
+      - ' &a╚ &f&nБлагодарим за поддержку проекта!'
+      - ''
+    commands:
+      - 'p give <player> 100000'
+      - 'cmi sound levelup -all -s'
+  bp:
+    display: '123123'
+    message:
+      - ''
+      - ' &a╔ &fИгрок &a<player> &fкупил &aплатный &c&lБОЕВОЙ ПРОПУСК'
+      - ' &a║ &fНа нашем сайте &aLightCube.pw'
+      - ' &a╚ &f&nБлагодарим за поддержку проекта!'
+      - ''
+    commands:
+      - 'bpa set pass <player> premium'
+      - 'cmi sound levelup -all -s'
+  doncase1:
+    display: '123123'
+    message:
+      - ''
+      - ' &a╔ &fИгрок &a<player> &fкупил &a1 кейс с донатом'
+      - ' &a║ &fНа нашем сайте &aLightCube.pw'
+      - ' &a╚ &f&nБлагодарим за поддержку проекта!'
+      - ''
+    commands:
+      - 'cases give <player> donateshop 1'
+      - 'cmi sound levelup -all -s'
+  doncase3:
+    display: '123123'
+    message:
+      - ''
+      - ' &a╔ &fИгрок &a<player> &fкупил &a3 кейса с донатом'
+      - ' &a║ &fНа нашем сайте &aLightCube.pw'
+      - ' &a╚ &f&nБлагодарим за поддержку проекта!'
+      - ''
+    commands:
+      - 'cases give <player> donateshop 3'
+      - 'cmi sound levelup -all -s'
+  doncase5:
+    display: '123123'
+    message:
+      - ''
+      - ' &a╔ &fИгрок &a<player> &fкупил &a5 кейсов с донатом'
+      - ' &a║ &fНа нашем сайте &aLightCube.pw'
+      - ' &a╚ &f&nБлагодарим за поддержку проекта!'
+      - ''
+    commands:
+      - 'cases give <player> donateshop 5'
+      - 'cmi sound levelup -all -s'
+  doncase10:
+    display: '123123'
+    message:
+      - ''
+      - ' &a╔ &fИгрок &a<player> &fкупил &a10 кейсов с донатом'
+      - ' &a║ &fНа нашем сайте &aLightCube.pw'
+      - ' &a╚ &f&nБлагодарим за поддержку проекта!'
+      - ''
+    commands:
+      - 'cases give <player> donateshop 10'
+      - 'cmi sound levelup -all -s'
+  doncase20:
+    display: '123123'
+    message:
+      - ''
+      - ' &a╔ &fИгрок &a<player> &fкупил &a20 кейсов с донатом'
+      - ' &a║ &fНа нашем сайте &aLightCube.pw'
+      - ' &a╚ &f&nБлагодарим за поддержку проекта!'
+      - ''
+    commands:
+      - 'cases give <player> donateshop 20'
+      - 'cmi sound levelup -all -s'
+  rubcase3:
+    display: '123123'
+    message:
+      - ''
+      - ' &a╔ &fИгрок &a<player> &fкупил &a3 кейса с лайтами'
+      - ' &a║ &fНа нашем сайте &aLightCube.pw'
+      - ' &a╚ &f&nБлагодарим за поддержку проекта!'
+      - ''
+    commands:
+      - 'cases give <player> rub 3'
+      - 'cmi sound levelup -all -s'
+  rubcase5:
+    display: '123123'
+    message:
+      - ''
+      - ' &a╔ &fИгрок &a<player> &fкупил &a5 кейсов с лайтами'
+      - ' &a║ &fНа нашем сайте &aLightCube.pw'
+      - ' &a╚ &f&nБлагодарим за поддержку проекта!'
+      - ''
+    commands:
+      - 'cases give <player> rub 5'
+      - 'cmi sound levelup -all -s'
+  rubcase10:
+    display: '123123'
+    message:
+      - ''
+      - ' &a╔ &fИгрок &a<player> &fкупил &a10 кейсов с лайтами'
+      - ' &a║ &fНа нашем сайте &aLightCube.pw'
+      - ' &a╚ &f&nБлагодарим за поддержку проекта!'
+      - ''
+    commands:
+      - 'cases give <player> rub 10'
+      - 'cmi sound levelup -all -s'
+  rubcase20:
+    display: '123123'
+    message:
+      - ''
+      - ' &a╔ &fИгрок &a<player> &fкупил &a20 кейсов с лайтами'
+      - ' &a║ &fНа нашем сайте &aLightCube.pw'
+      - ' &a╚ &f&nБлагодарим за поддержку проекта!'
+      - ''
+    commands:
+      - 'cases give <player> rub 20'
+      - 'cmi sound levelup -all -s'
+  vse1:
+    display: '123123'
+    message:
+      - ''
+      - ' &a╔ &fИгрок &a<player> &fкупил &a1 кейс «Всё или ничего»'
+      - ' &a║ &fНа нашем сайте &aLightCube.pw'
+      - ' &a╚ &f&nБлагодарим за поддержку проекта!'
+      - ''
+    commands:
+      - 'cases give <player> vse 1'
+      - 'cmi sound levelup -all -s'
+  vse3:
+    display: '123123'
+    message:
+      - ''
+      - ' &a╔ &fИгрок &a<player> &fкупил &a3 кейса «Всё или ничего»'
+      - ' &a║ &fНа нашем сайте &aLightCube.pw'
+      - ' &a╚ &f&nБлагодарим за поддержку проекта!'
+      - ''
+    commands:
+      - 'cases give <player> vse 3'
+      - 'cmi sound levelup -all -s'
+  vse5:
+    display: '123123'
+    message:
+      - ''
+      - ' &a╔ &fИгрок &a<player> &fкупил &a5 кейсов «Всё или ничего»'
+      - ' &a║ &fНа нашем сайте &aLightCube.pw'
+      - ' &a╚ &f&nБлагодарим за поддержку проекта!'
+      - ''
+    commands:
+      - 'cases give <player> vse 5'
+      - 'cmi sound levelup -all -s'
+  vse10:
+    display: '123123'
+    message:
+      - ''
+      - ' &a╔ &fИгрок &a<player> &fкупил &a10 кейсов «Всё или ничего»'
+      - ' &a║ &fНа нашем сайте &aLightCube.pw'
+      - ' &a╚ &f&nБлагодарим за поддержку проекта!'
+      - ''
+    commands:
+      - 'cases give <player> vse 10'
+      - 'cmi sound levelup -all -s'
+  vse20:
+    display: '123123'
+    message:
+      - ''
+      - ' &a╔ &fИгрок &a<player> &fкупил &a20 кейсов «Всё или ничего»'
+      - ' &a║ &fНа нашем сайте &aLightCube.pw'
+      - ' &a╚ &f&nБлагодарим за поддержку проекта!'
+      - ''
+    commands:
+      - 'cases give <player> vse 20'
+      - 'cmi sound levelup -all -s'
+  title3:
+    display: '123123'
+    message:
+      - ''
+      - ' &a╔ &fИгрок &a<player> &fкупил &a3 кейса с титулами'
+      - ' &a║ &fНа нашем сайте &aLightCube.pw'
+      - ' &a╚ &f&nБлагодарим за поддержку проекта!'
+      - ''
+    commands:
+      - 'cases give <player> title 3'
+      - 'cmi sound levelup -all -s'
+  title5:
+    display: '123123'
+    message:
+      - ''
+      - ' &a╔ &fИгрок &a<player> &fкупил &a5 кейсов с титулами'
+      - ' &a║ &fНа нашем сайте &aLightCube.pw'
+      - ' &a╚ &f&nБлагодарим за поддержку проекта!'
+      - ''
+    commands:
+      - 'cases give <player> title 5'
+      - 'cmi sound levelup -all -s'
+  title10:
+    display: '123123'
+    message:
+      - ''
+      - ' &a╔ &fИгрок &a<player> &fкупил &a10 кейсов с титулами'
+      - ' &a║ &fНа нашем сайте &aLightCube.pw'
+      - ' &a╚ &f&nБлагодарим за поддержку проекта!'
+      - ''
+    commands:
+      - 'cases give <player> title 10'
+      - 'cmi sound levelup -all -s'
+  title20:
+    display: '123123'
+    message:
+      - ''
+      - ' &a╔ &fИгрок &a<player> &fкупил &a20 кейсов с титулами'
+      - ' &a║ &fНа нашем сайте &aLightCube.pw'
+      - ' &a╚ &f&nБлагодарим за поддержку проекта!'
+      - ''
+    commands:
+      - 'cases give <player> title 20'
+      - 'cmi sound levelup -all -s'

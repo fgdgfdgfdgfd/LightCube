@@ -1,0 +1,291 @@
+menu_title: '&nМагазин стрел'
+open_command: arrows_shop
+size: 45
+items: 
+  'arrow1':
+    material: tipped_arrow
+    slot: 11
+    amount: 16
+    nbt_int: CustomPotionColor:6169377 
+    potion_effects:
+    - "ABSORPTION;1;1"
+    hide_effects: true
+    display_name: '&c&lСТРЕЛА ВРЕДА'
+    lore:
+    - ''
+    - '&fЭффекты:'
+    - '&c> &cМоментальный урон III'
+    - ''
+    - '&8▪ &fСтоимость - &a249 λлайтов'
+    - ''
+    - '&8▪ &fНажмите, чтобы купить'
+    left_click_requirement:
+      requirements:
+        anything_here:
+          type: '>='
+          input: '%playerpoints_points%'
+          output: '249'
+      deny_commands:
+       - '[close]'
+       - '[message] &a&lL&F&LC&7&L: &FУ вас недостаточно средств.'
+    right_click_requirement:
+      requirements:
+        anything_here:
+          type: '>='
+          input: '%playerpoints_points%'
+          output: '249'
+      deny_commands:
+       - '[close]'
+       - '[message] &a&lL&F&LC&7&L: &FУ вас недостаточно средств.'
+    left_click_commands:
+    - '[console] minecraft:give %player_name% minecraft:tipped_arrow 16 0 {HideFlags:63,CustomPotionEffects:[{Id:7,Amplifier:2,Duration:1}],CustomPotionColor:6169377,display:{Name:"§c§lСТРЕЛА ВРЕДА",Lore:["§r","§fЭффекты:","§c> Моментальный урон III","§r"]}}'
+    - '[console] p take %player_name% 249'
+    right_click_commands:
+    - '[console] minecraft:give %player_name% minecraft:tipped_arrow 16 0 {HideFlags:63,CustomPotionEffects:[{Id:7,Amplifier:2,Duration:1}],CustomPotionColor:6169377,display:{Name:"§c§lСТРЕЛА ВРЕДА",Lore:["§r","§fЭффекты:","§c> Моментальный урон III","§r"]}}'
+    - '[console] p take %player_name% 249'
+  'arrow2':
+    material: tipped_arrow
+    slot: 12
+    amount: 16
+    nbt_int: CustomPotionColor:0255216
+    potion_effects:
+    - "ABSORPTION;1;1"
+    hide_effects: true
+    display_name: '&c&lСТРЕЛА ЛЕВИТАЦИИ'
+    lore:
+    - ''
+    - '&fЭффекты:'
+    - '&a> Левитация (0:05)'
+    - ''
+    - '&8▪ &fСтоимость - &a249 λлайтов'
+    - ''
+    - '&8▪ &fНажмите, чтобы купить'
+    left_click_requirement:
+      requirements:
+        anything_here:
+          type: '>='
+          input: '%playerpoints_points%'
+          output: '249'
+      deny_commands:
+       - '[close]'
+       - '[message] &a&lL&F&LC&7&L: &FУ вас недостаточно средств.'
+    right_click_requirement:
+      requirements:
+        anything_here:
+          type: '>='
+          input: '%playerpoints_points%'
+          output: '249'
+      deny_commands:
+       - '[close]'
+       - '[message] &a&lL&F&LC&7&L: &FУ вас недостаточно средств.'
+    left_click_commands:
+    - '[console] minecraft:give %player_name% minecraft:tipped_arrow 16 0 {HideFlags:63,CustomPotionEffects:[{Id:25,Amplifier:2,Duration:100}],CustomPotionColor:16777215,display:{Name:"§c§lСТРЕЛА ЛЕВИТАЦИИ",Lore:["§r","§fЭффекты:","§a> Левитация III (0:05)","§r"]}}'
+    - '[console] p take %player_name% 249'
+    right_click_commands:
+    - '[console] minecraft:give %player_name% minecraft:tipped_arrow 16 0 {HideFlags:63,CustomPotionEffects:[{Id:25,Amplifier:2,Duration:100}],CustomPotionColor:16777215,display:{Name:"§c§lСТРЕЛА ЛЕВИТАЦИИ",Lore:["§r","§fЭффекты:","§a> Левитация III (0:05)","§r"]}}'
+    - '[console] p take %player_name% 249'
+  'arrow4':
+    material: tipped_arrow
+    slot: 14
+    amount: 16
+    nbt_int: CustomPotionColor:0
+    potion_effects:
+    - "ABSORPTION;1;1"
+    hide_effects: true
+    display_name: '&c&lСТРЕЛА СЛЕПОТЫ'
+    lore:
+    - ''
+    - '&fЭффекты:'
+    - '&c> Слепота (0:10)'
+    - ''
+    - '&8▪ &fСтоимость - &a289 λлайтов'
+    - ''
+    - '&8▪ &fНажмите, чтобы купить'
+    left_click_requirement:
+      requirements:
+        anything_here:
+          type: '>='
+          input: '%playerpoints_points%'
+          output: '289'
+      deny_commands:
+       - '[close]'
+       - '[message] &a&lL&F&LC&7&L: &FУ вас недостаточно средств.'
+    right_click_requirement:
+      requirements:
+        anything_here:
+          type: '>='
+          input: '%playerpoints_points%'
+          output: '289'
+      deny_commands:
+       - '[close]'
+       - '[message] &a&lL&F&LC&7&L: &FУ вас недостаточно средств.'
+    left_click_commands:
+    - '[console] minecraft:give %player_name% minecraft:tipped_arrow 16 0 {HideFlags:63,CustomPotionEffects:[{Id:15,Amplifier:0,Duration:200}],CustomPotionColor:0,display:{Name:"§c§lСТРЕЛА СЛЕПОТЫ",Lore:["§r","§fЭффекты:","§c> Слепота (0:10)","§r"]}}'
+    - '[console] p take %player_name% 289'
+    right_click_commands:
+    - '[console] minecraft:give %player_name% minecraft:tipped_arrow 16 0 {HideFlags:63,CustomPotionEffects:[{Id:15,Amplifier:0,Duration:200}],CustomPotionColor:0,display:{Name:"§c§lСТРЕЛА СЛЕПОТЫ",Lore:["§r","§fЭффекты:","§c> Слепота (0:10)","§r"]}}'
+    - '[console] p take %player_name% 289'   
+  'arrow5':
+    material: tipped_arrow
+    slot: 15
+    amount: 16
+    nbt_int: CustomPotionColor:2423807
+    potion_effects:
+    - "ABSORPTION;1;1"
+    hide_effects: true
+    display_name: '&c&lСТРЕЛА СЛАБОСТИ'
+    lore:
+    - ''
+    - '&fЭффекты:'
+    - '&c> Замедление Х (0:10)'
+    - ''
+    - '&8▪ &fСтоимость - &a419 λлайтов'
+    - ''
+    - '&8▪ &fНажмите, чтобы купить'
+    left_click_requirement:
+      requirements:
+        anything_here:
+          type: '>='
+          input: '%playerpoints_points%'
+          output: '419'
+      deny_commands:
+       - '[close]'
+       - '[message] &a&lL&F&LC&7&L: &FУ вас недостаточно средств.'
+    right_click_requirement:
+      requirements:
+        anything_here:
+          type: '>='
+          input: '%playerpoints_points%'
+          output: '419'
+      deny_commands:
+       - '[close]'
+       - '[message] &a&lL&F&LC&7&L: &FУ вас недостаточно средств.'
+    left_click_commands:
+    - '[console] minecraft:give %player_name% minecraft:tipped_arrow 16 0 {HideFlags:63,CustomPotionEffects:[{Id:2,Amplifier:10,Duration:400}],CustomPotionColor:2423807,display:{Name:"§c§lСТРЕЛА СЛАБОСТИ",Lore:["§r","§fЭффекты:","§c> Замедление Х (0:10)","§r"]}}'
+    - '[console] p take %player_name% 419'
+    right_click_commands:
+    - '[console] minecraft:give %player_name% minecraft:tipped_arrow 16 0 {HideFlags:63,CustomPotionEffects:[{Id:2,Amplifier:10,Duration:400}],CustomPotionColor:2423807,display:{Name:"§c§lСТРЕЛА СЛАБОСТИ",Lore:["§r","§fЭффекты:","§c> Замедление Х (0:10)","§r"]}}'
+    - '[console] p take %player_name% 419'
+  'arrow6':
+    material: tipped_arrow
+    slot: 23
+    amount: 16
+    nbt_int: CustomPotionColor:5831168
+    potion_effects:
+    - "ABSORPTION;1;1"
+    hide_effects: true
+    display_name: '&c&lСТРЕЛА ТОШНОТЫ'
+    lore:
+    - ''
+    - '&fЭффекты:'
+    - '&c> Тошнота (0:20)'
+    - '&c> Голод X (0:10)'
+    - ''
+    - '&8▪ &fСтоимость - &a519 λлайтов'
+    - ''
+    - '&8▪ &fНажмите, чтобы купить'
+    left_click_requirement:
+      requirements:
+        anything_here:
+          type: '>='
+          input: '%playerpoints_points%'
+          output: '519'
+      deny_commands:
+       - '[close]'
+       - '[message] &a&lL&F&LC&7&L: &FУ вас недостаточно средств.'
+    right_click_requirement:
+      requirements:
+        anything_here:
+          type: '>='
+          input: '%playerpoints_points%'
+          output: '519'
+      deny_commands:
+       - '[close]'
+       - '[message] &a&lL&F&LC&7&L: &FУ вас недостаточно средств.'
+    left_click_commands:
+    - '[console] minecraft:give %player_name% minecraft:tipped_arrow 16 0 {HideFlags:63,CustomPotionEffects:[{Id:17,Amplifier:10,Duration:200},{Id:9,Amplifier:0,Duration:400}],CustomPotionColor:5831168,display:{Name:"§c§lСТРЕЛА ТОШНОТЫ",Lore:["§r","§fЭффекты:","§c> Тошнота (0:20)","§c> Голод X (0:10)","§r"]}}'
+    - '[console] p take %player_name% 519'
+    right_click_commands:
+    - '[console] minecraft:give %player_name% minecraft:tipped_arrow 16 0 {HideFlags:63,CustomPotionEffects:[{Id:17,Amplifier:10,Duration:200},{Id:9,Amplifier:0,Duration:400}],CustomPotionColor:5831168,display:{Name:"§c§lСТРЕЛА ТОШНОТЫ",Lore:["§r","§fЭффекты:","§c> Тошнота (0:20)","§c> Голод X (0:10)","§r"]}}'
+    - '[console] p take %player_name% 519'
+  'arrow7':
+    material: tipped_arrow
+    slot: 21
+    amount: 16
+    nbt_int: CustomPotionColor:16717583
+    potion_effects:
+    - "ABSORPTION;1;1"
+    hide_effects: true
+    display_name: '&c&lСТРЕЛА ЧЕТЫРЁХ ПРОКЛЯТИЙ'
+    lore:
+    - ''
+    - '&fЭффекты:'
+    - '&c> Голод X (0:05)'
+    - '&c> Иссушение (0:05)'
+    - '&c> Утомление X (0:05)'
+    - '&c> Стан (0:05)'
+    - ''
+    - '&8▪ &fСтоимость - &a879 λлайтов'
+    - ''
+    - '&8▪ &fНажмите, чтобы купить'
+    left_click_requirement:
+      requirements:
+        anything_here:
+          type: '>='
+          input: '%playerpoints_points%'
+          output: '879'
+      deny_commands:
+       - '[close]'
+       - '[message] &a&lL&F&LC&7&L: &FУ вас недостаточно средств.'
+    right_click_requirement:
+      requirements:
+        anything_here:
+          type: '>='
+          input: '%playerpoints_points%'
+          output: '879'
+      deny_commands:
+       - '[close]'
+       - '[message] &a&lL&F&LC&7&L: &FУ вас недостаточно средств.'
+    left_click_commands:
+    - '[console] minecraft:give %player_name% minecraft:tipped_arrow 16 0 {HideFlags:63,CustomPotionEffects:[{Id:20,Amplifier:10,Duration:100},{Id:17,Amplifier:10,Duration:100},{Id:4,Amplifier:10,Duration:100},{Id:2,Amplifier:10,Duration:100}],CustomPotionColor:16717583,display:{Name:"§c§lСТРЕЛА ЧЕТЫРЁХ ПРОКЛЯТИЙ",Lore:["§r","§fЭффекты:","§c> Голод X (0:05)","§c> Иссушение (0:05)","§c> Утомление X (0:05)","§c> Стан (0:05)","§r"]}}'
+    - '[console] p take %player_name% 879'
+    right_click_commands:
+    - '[console] minecraft:give %player_name% minecraft:tipped_arrow 16 0 {HideFlags:63,CustomPotionEffects:[{Id:20,Amplifier:10,Duration:100},{Id:17,Amplifier:10,Duration:100},{Id:4,Amplifier:10,Duration:100},{Id:2,Amplifier:10,Duration:100}],CustomPotionColor:16717583,display:{Name:"§c§lСТРЕЛА ЧЕТЫРЁХ ПРОКЛЯТИЙ",Lore:["§r","§fЭффекты:","§c> Голод X (0:05)","§c> Иссушение (0:05)","§c> Утомление X (0:05)","§c> Стан (0:05)","§r"]}}'
+    - '[console] p take %player_name% 879'
+  'black_panel':
+    material: stained_glass_pane
+    data: 0
+    display_name: '&r'
+    priority: 2
+    slots:
+    - 39
+    - 38
+    - 37
+    - 41
+    - 42
+    - 43
+  'orange_panel':
+    material: stained_glass_pane
+    data: 5
+    display_name: '&r'
+    priority: 2
+    slots:
+    - 9
+    - 8
+    - 17
+    - 0
+    - 27
+    - 36
+    - 35
+    - 44
+  'shop_menu':
+    material: basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZTRjNDE3NDZhZjU1N2EyNGJlOGEwOTAzNjlhNTkxYWU2M2Q1Y2U5YzRiZjQwNWQzNTQyNDdkODEwYzdjNyJ9fX0=
+    slot: 40
+    display_name: '&a&lНАЗАД'
+    lore:
+    - ''
+    - '&a▪ &fНажмите, чтобы вернуться назад'
+    left_click_commands:
+    - '[console] animatedmenu open shop %player_name%'
+    right_click_commands:
+    - '[console] animatedmenu open shop %player_name%'

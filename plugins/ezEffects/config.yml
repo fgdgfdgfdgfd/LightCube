@@ -1,0 +1,107 @@
+#t.me/ezstudio
+#Проверка обновлений
+update-checker: true
+
+#t.me/ezstudio
+#Дополнительные функции
+#(фейк тнт, аллах мод, рокет лаунч, фейк тнт, ослепление)
+advanced-features: true
+advanceddisabled: "&a&lL&F&LC&7&L: &fЭта функция отключена в конфиге!"
+
+#t.me/ezstudio
+#Сообщения плагина
+eznoperms: "&a&lL&F&LC&7&L: &rВы не можете использовать эту команду!"
+ezpermitted: "&a&lL&F&LC&7&L: &rВы не игрок!"
+noargs: "&a&lL&F&LC&7&L: &rВведите аргумент команды!"
+noplayer: "&a&lL&F&LC&7&L: &rИгрок не найден!"
+ezhelpmsg:
+  - "&a&lL&F&LC&7&L: &rПомощь по плагину:"
+  - "&a╔ /ezrocket ник - &rзапускает игрока в космос"
+  - "&a║ /eztargetboom ник - &rвключает игроку режим аллаха"
+  - "&a║ /ezblind ник - &rослепляет игрока"
+  - "&a║ /ezsleak - &rсмазаться"
+  - "&a║ /ezskyli - &rпоскулить"
+  - "&a║ /ezrage - &rзаорать"
+  - "&a║ /ezcum - &rкончить"
+  - "&a║ /ezspit - &rплюнуть"
+  - "&a║ /ezpee - &rпоссать"
+  - "&a║ /ezpoop - &rпокакать"
+  - "&a║ /ezfaketnt - &rсоздать фейковый тнт"
+  - "&a║ /ezeffsreload - &rперезагрузить плагин"
+  - "&a╚ /ezeffshelp - &rпоказывает сообщение помощи"
+
+ezspitted: "&a&lL&F&LC&7&L: &rВы успешно плюнули!"
+ezspitted2: "&a&lL&F&LC&7&L: &rВы успешно плюнули и это увидел &aигрок&r!"
+ezspitted3: "&a&lL&F&LC&7&L: &rВы попали плевком в &aигрока&r!"
+ezcummed: "&a&lL&F&LC&7&L: &rВы успешно кончили!"
+ezcummed2: "&a&lL&F&LC&7&L: &rВы успешно кончили и это увидел &aигрок&r!"
+ezcummed3: "&a&lL&F&LC&7&L: &rВы успешно кончили и попали в &aигрока&r!"
+ezotherc: "&a&lL&F&LC&7&L: &rИгрок &a{sender}&r кончил и попал в вас!"
+ezother: "&a&lL&F&LC&7&L: &rИгрок &a{sender}&r кончил!"
+spitotherc: "&a&lL&F&LC&7&L: &rИгрок &a{sender}&r плюнул в вас!"
+spitother: "&a&lL&F&LC&7&L: &rИгрок &a{sender}&r плюнул!"
+poopother: "&a&lL&F&LC&7&L: &rИгрок &a{sender}&r посрал!"
+poopother2: "&a&lL&F&LC&7&L: &rИгрок &a{sender}&r посрал и попал в вас!"
+peeother: "&a&lL&F&LC&7&L: &rИгрок &a{sender}&r поссал!"
+peeother2: "&a&lL&F&LC&7&L: &rИгрок &a{sender}&r поссал и попал в вас!"
+
+ezobosran2: "&a&lL&F&LC&7&L: &rВы посрали и это увидел &aигрок&r!"
+ezobosran: "&a&lL&F&LC&7&L: &rВы посрали и попали в &aигрока&r!"
+poopsuccess: "&a&lL&F&LC&7&L: &rВы успешно посрали!"
+
+ezobossan2: "&a&lL&F&LC&7&L: &rВы поссали и это увидел &aигрок&r!"
+ezobossan: "&a&lL&F&LC&7&L: &rВы поссали и попали в &aигрока&r!"
+peesuccess: "&a&lL&F&LC&7&L: &rВы успешно поссали!"
+
+ezskylied: "&a&lL&F&LC&7&L: &rИгрок &a{sender} &rпоскулил и вы услышали!"
+ezskylied2: "&a&lL&F&LC&7&L: &rВы поскулили и вас услышал &aигрок&r!"
+ezskyliednull: "&a&lL&F&LC&7&L: &rВы успешно поскулили!"
+
+raged: "&a&lL&F&LC&7&L: &rИгрок &a{sender} &rзаорал и вы услышали!"
+raged2: "&a&lL&F&LC&7&L: &rВы заорали и вас услышал &aигрок&r!"
+ragednull: "&a&lL&F&LC&7&L: &rВы успешно заорали!"
+
+sleaked: "&a&lL&F&LC&7&L: &rИгрок &a{sender} &rсмазался и вы услышали!"
+sleaked2: "&a&lL&F&LC&7&L: &rВы смазались и вас услышал &aигрок&r!"
+sleakednull: "&a&lL&F&LC&7&L: &rВы успешно смазались!"
+
+ezreloaded: "&a&lL&F&LC&7&L: &rКонфиг плагина успешно перезагружен!"
+
+#t.me/ezstudio
+#Кулдаун удаления мочи/говна
+cooldown: "80"
+
+#Настройки дополнений
+#t.me/ezstudio
+#ezblind
+show-blind-messages: true
+show-blind-other-messages: true
+show-blind-self-messages: true
+ezblinded: "&a&lL&F&LC&7&L: &rВы успешно ослепли!"
+ezblindedby: "&a&lL&F&LC&7&L: &rВас ослепил &a{sender}&r!"
+ezblindedother: "&a&lL&F&LC&7&L: &rВы ослепили игрока &a{targetname}&r!"
+#t.me/ezstudio
+#ezrocketlauncher
+show-launch-messages: true
+launchedby: "&a&lL&F&LC&7&L: &rВас запустил в небо игрок &a{sender}&r!"
+launchedother: "&a&lL&F&LC&7&L: &rВы запустили в небо игрока &a{targetname}&r!"
+launchedself: "&a&lL&F&LC&7&L: &rВы запустили себя в небо!"
+rocket-invulnerable: false
+#t.me/ezstudio
+#ezfaketnt
+show-faketnt-messages: true
+fakedtntnull: "&a&lL&F&LC&7&L: &rФейковый динамит успешно заспавнен!"
+cooldown2: "77" #Лучше не ставить выше 79 иначе может взорвать
+#t.me/ezstudio
+#ezallah
+show-allah-messages: true
+ezboom: "&9&lВ КОСМОС..."
+boomsubtitle: "&a&lВы взлетели!"
+boomsubtitle2: "&a&lВы взлетели!"
+permsubtitle: "&a&lL&F&LC&7&L: &c&lНедостаточно прав!"
+eznotitle: "&c&lОШИБКА!"
+eznosub: "&a&lL&F&LC&7&L: &c&lИГРОК НЕ НАЙДЕН!"
+eznoself: "&a&lL&F&LC&7&L: &fИспользуйте &a/allahboom&f, чтобы взорвать себя!"
+eznoself2: "&a&lL&F&LC&7&L: &fИспользуйте &a/allahboom&f, чтобы взорвать себя!"
+ezselfboom: "&a&lL&F&LC&7&L: &rИгрок &a{player} &rвзлетел в космос"
+ezothersboom: "&a&lL&F&LC&7&L: &rИгрок &a{sender} &rотправил в космос игрока &a{target}&r"

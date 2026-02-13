@@ -1,0 +1,446 @@
+menu_title: '&a&l↯ &0&lУбийца'
+open_command: minehype_quest.killer
+size: 54
+open_requirement:
+  requirements:
+    permission:
+      type: has permission
+      permission: killer.quests
+      deny_commands:
+        - '[message] &a&lL&F&LC&7&L: &fСначала выполните предыдущие квесты!'
+items:
+  # квест 1
+  'quest_1_no':
+    material: LEATHER_CHESTPLATE
+    slot: 20
+    priority: 2
+    display_name: '&f&l◈ &a&lП&e&lЕРВЫЙ &a&lКВЕСТ'
+    lore:
+    - ''
+    - '&a&l ┏ &fВам нужно убить &a50 &fигроков'
+    - '&a&l ┗ &fПрогресс: &a%statistic_player_kills%&8/&a50'
+    - ''
+    - '&a&l ┏ &fНаграды:'
+    - '&a&l ┗ &a275 λлайтов'
+    - ''
+    - '§8 ▸ &c§nНажмите§f, чтобы сдать'
+    left_click_requirement:
+      requirements:
+        quest_check:
+          type: javascript
+          expression: '%statistic_player_kills% >= 50'
+          deny_commands:
+          - '[sound] BLOCK_LEVER_CLICK'
+    left_click_commands:
+      - '[sound] ENTITY_PLAYER_LEVELUP'
+      - '[console] lp user %player_name% permission set killer.quest.2'
+      - '[console] lp user %player_name% permission set killer.quest.3.no'
+      - '[console] p give %player_name% 275'
+      - '[message] &a&lL&F&LC&7&L: &fВы &aуспешно &fвыполнили этот квест!'
+      - '[refresh]'
+  'quest_1_yes':
+    material: LEATHER_CHESTPLATE
+    slot: 20
+    priority: 1
+    display_name: '&f&l◈ &a&lП&a&lЕРВЫЙ &a&lК&a&lВЕСТ &8(&aВыполнен&8)'
+    lore:
+    - ''
+    - '&a&l ┏ &fВам нужно убить &a50 &fигроков'
+    - '&a&l ┗ &fПрогресс: &a50&8/&a50'
+    - ''
+    - '&a&l ┏ &fНаграды:'
+    - '&a&l ┗ &a275 λлайтов'
+    - ''
+    - '§8 ▸ &c§nОшибка§f, квест выполнен'
+    view_requirement:
+      requirements:
+        complete:
+         type: has permission
+         permission: 'killer.quest.2'
+    left_click_commands:
+      - '[sound] ENTITY_PLAYER_LEVELUP'
+      - '[message] &a&lL&F&LC&7&L: &fКвест уже выполнен'
+      - '[refresh]'
+
+  # квест 2
+  'quest_2_no1':
+    material: BARRIER
+    slot: 21
+    priority: 5
+    display_name: '&f&l◈ &c&lН&c&lЕДОСТУПНО'
+    lore:
+    - ''
+    - '&a&l ┏ &fДля начала выполните'
+    - '&a&l ┗ &fпредыдущие задания'
+    - ''
+  'quest_2_no':
+    material: CHAINMAIL_CHESTPLATE
+    slot: 21
+    priority: 4
+    display_name: '&f&l◈ &a&lВ&a&lТОРОЙ &a&lК&a&lВЕСТ'
+    lore:
+    - ''
+    - '&a&l ┏ &fВам нужно убить &a100 &fигроков'
+    - '&a&l ┗ &fПрогресс: &a%statistic_player_kills%&8/&a100'
+    - ''
+    - '&a&l ┏ &fНаграды:'
+    - '&a&l ┗ &a420 λлайтов'
+    - ''
+    - '§8 ▸ &c§nНажмите§f, чтобы сдать'
+    view_requirement:
+      requirements:
+        complete:
+         type: has permission
+         permission: 'killer.quest.3.no'
+    left_click_requirement:
+      requirements:
+        quest_check:
+          type: javascript
+          expression: '%statistic_player_kills% >= 100'
+          deny_commands:
+          - '[sound] BLOCK_LEVER_CLICK'
+    left_click_commands:
+      - '[sound] ENTITY_PLAYER_LEVELUP'
+      - '[console] lp user %player_name% permission unset killer.quest.3.no'
+      - '[console] lp user %player_name% permission set killer.quest.3.yes'
+      - '[console] lp user %player_name% permission set killer.quest.4.no'
+      - '[console] p give %player_name% 420'
+      - '[message] &a&lL&F&LC&7&L: &fВы &aуспешно &fвыполнили этот квест!'
+      - '[refresh]'
+  'quest_2_yes':
+    material: CHAINMAIL_CHESTPLATE
+    slot: 21
+    priority: 3
+    display_name: '&f&l◈ &a&lВ&a&lТОРОЙ &a&lК&a&lВЕСТ &8(&aВыполнен&8)'
+    lore:
+    - ''
+    - '&a&l ┏ &fВам нужно убить &a100 &fигроков'
+    - '&a&l ┗ &fПрогресс: &a100&8/&a100'
+    - ''
+    - '&a&l ┏ &fНаграды:'
+    - '&a&l ┗ &a420 λлайтов'
+    - ''
+    - '§8 ▸ &c§nОшибка§f, квест выполнен'
+    view_requirement:
+      requirements:
+        complete:
+         type: has permission
+         permission: 'killer.quest.3.yes'
+    left_click_commands:
+      - '[sound] ENTITY_PLAYER_LEVELUP'
+      - '[message] &a&lL&F&LC&7&L: &fКвест уже выполнен'
+      - '[refresh]'
+  # квест 3
+  'quest_3_no1':
+    material: BARRIER
+    slot: 22
+    priority: 5
+    display_name: '&f&l◈ &c&lН&c&lЕДОСТУПНО'
+    lore:
+    - ''
+    - '&a&l ┏ &fДля начала выполните'
+    - '&a&l ┗ &fпредыдущие задания'
+    - ''
+  'quest_3_no':
+    material: GOLD_CHESTPLATE
+    slot: 22
+    priority: 4
+    display_name: '&f&l◈ &a&lТ&a&lРЕТИЙ &a&lК&a&lВЕСТ'
+    lore:
+    - ''
+    - '&a&l ┏ &fВам нужно убить &a180 &fигроков'
+    - '&a&l ┗ &fПрогресс: &a%statistic_player_kills%&8/&a180'
+    - ''
+    - '&a&l ┏ &fНаграды:'
+    - '&a&l ┗ &a1 Мега кейс с лайтами'
+    - ''
+    - '§8 ▸ &c§nНажмите§f, чтобы сдать'
+    view_requirement:
+      requirements:
+        complete:
+         type: has permission
+         permission: 'killer.quest.4.no'
+    left_click_requirement:
+      requirements:
+        quest_check:
+          type: javascript
+          expression: '%statistic_player_kills% >= 180'
+          deny_commands:
+          - '[sound] BLOCK_LEVER_CLICK'
+    left_click_commands:
+      - '[sound] ENTITY_PLAYER_LEVELUP'
+      - '[console] lp user %player_name% permission unset killer.quest.4.no'
+      - '[console] lp user %player_name% permission set killer.quest.4.yes'
+      - '[console] lp user %player_name% permission set killer.quest.5.no'
+      - '[console] cases give %player_name% megacaserub 1'
+      - '[message] &a&lL&F&LC&7&L: &fВы &aуспешно &fвыполнили этот квест!'
+      - '[refresh]'
+  'quest_3_yes':
+    material: GOLD_CHESTPLATE
+    slot: 22
+    priority: 3
+    display_name: '&f&l◈ &a&lТ&a&lРЕТИЙ &a&lК&a&lВЕСТ &8(&aВыполнен&8)'
+    lore:
+    - ''
+    - '&a&l ┏ &fВам нужно убить &a180 &fигроков'
+    - '&a&l ┗ &fПрогресс: &a180&8/&a180'
+    - ''
+    - '&a&l ┏ &fНаграды:'
+    - '&a&l ┗ &a1 Мега кейс с лайтами'
+    - ''
+    - '§8 ▸ &c§nОшибка§f, квест выполнен'
+    view_requirement:
+      requirements:
+        complete:
+         type: has permission
+         permission: 'killer.quest.4.yes'
+    left_click_commands:
+      - '[sound] ENTITY_PLAYER_LEVELUP'
+      - '[message] &a&lL&F&LC&7&L: &fКвест уже выполнен'
+      - '[refresh]'
+  # квест 4
+  'quest_4_no1':
+    material: BARRIER
+    slot: 23
+    priority: 5
+    display_name: '&f&l◈ &c&lН&c&lЕДОСТУПНО'
+    lore:
+    - ''
+    - '&a&l ┏ &fДля начала выполните'
+    - '&a&l ┗ &fпредыдущие задания'
+    - ''
+  'quest_4_no':
+    material: IRON_CHESTPLATE
+    slot: 23
+    priority: 4
+    display_name: '&f&l◈ &a&lЧ&a&lЕТВЁРТЫЙ &a&lК&a&lВЕСТ'
+    lore:
+    - ''
+    - '&a&l ┏ &fВам нужно убить &a220 &fигроков'
+    - '&a&l ┗ &fПрогресс: &a%statistic_player_kills%&8/&a220'
+    - ''
+    - '&a&l ┏ &fНаграды:'
+    - '&a&l ┗ &aНабор KING'
+    - ''
+    - '§8 ▸ &c§nНажмите§f, чтобы сдать'
+    view_requirement:
+      requirements:
+        complete:
+         type: has permission
+         permission: 'killer.quest.5.no'
+    left_click_requirement:
+      requirements:
+        quest_check:
+          type: javascript
+          expression: '%statistic_player_kills% >= 220'
+          deny_commands:
+          - '[sound] BLOCK_LEVER_CLICK'
+    left_click_commands:
+      - '[sound] ENTITY_PLAYER_LEVELUP'
+      - '[console] lp user %player_name% permission unset killer.quest.5.no'
+      - '[console] lp user %player_name% permission set killer.quest.5.yes'
+      - '[console] lp user %player_name% permission set killer.quest.6.no'
+      - '[console] kit king %player_name%'
+      - '[message] &a&lL&F&LC&7&L: &fВы &aуспешно &fвыполнили этот квест!'
+      - '[refresh]'
+  'quest_4_yes':
+    material: IRON_CHESTPLATE
+    slot: 23
+    priority: 3
+    display_name: '&f&l◈ &a&lЧ&a&lЕТВЁРТЫЙ &a&lК&a&lВЕСТ &8(&aВыполнен&8)'
+    lore:
+    - ''
+    - '&a&l ┏ &fВам нужно убить &a220 &fигроков'
+    - '&a&l ┗ &fПрогресс: &a220&8/&a220'
+    - ''
+    - '&a&l ┏ &fНаграды:'
+    - '&a&l ┗ &aНабор KING'
+    - ''
+    - '§8 ▸ &c§nОшибка§f, квест выполнен'
+    view_requirement:
+      requirements:
+        complete:
+         type: has permission
+         permission: 'killer.quest.5.yes'
+    left_click_commands:
+      - '[sound] ENTITY_PLAYER_LEVELUP'
+      - '[message] &a&lL&F&LC&7&L: &fКвест уже выполнен'
+      - '[refresh]'
+  # квест 5
+  'quest_5_no1':
+    material: BARRIER
+    slot: 24
+    priority: 5
+    display_name: '&f&l◈ &c&lН&c&lЕДОСТУПНО'
+    lore:
+    - ''
+    - '&a&l ┏ &fДля начала выполните'
+    - '&a&l ┗ &fпредыдущие задания'
+    - ''
+  'quest_5_no':
+    material: DIAMOND_CHESTPLATE
+    slot: 24
+    priority: 4
+    display_name: '&f&l◈ &a&lП&a&lЯТЫЙ &a&lК&a&lВЕСТ'
+    lore:
+    - ''
+    - '&a&l ┏ &fВам нужно убить &a1000 &fигроков'
+    - '&a&l ┗ &fПрогресс: &a%statistic_player_kills%&8/&a1000'
+    - ''
+    - '&a&l ┏ &fНаграды:'
+    - '&a&l ┗ &a3 мега кейса с лайтами'
+    - ''
+    - '§8 ▸ &c§nНажмите§f, чтобы сдать'
+    view_requirement:
+      requirements:
+        complete:
+         type: has permission
+         permission: 'killer.quest.6.no'
+    left_click_requirement:
+      requirements:
+        quest_check:
+          type: javascript
+          expression: '%statistic_player_kills% >= 1000'
+          deny_commands:
+          - '[sound] BLOCK_LEVER_CLICK'
+    left_click_commands:
+      - '[sound] ENTITY_PLAYER_LEVELUP'
+      - '[console] lp user %player_name% permission unset killer.quest.6.no'
+      - '[console] lp user %player_name% permission set killer.quest.6.yes'
+      - '[console] lp user %player_name% permission set killer.quest.5.no'
+      - '[console] lp user %player_name% permission set killer.quest.prize.no'
+      - '[console] cases give %player_name% megacaserub 3'
+      - '[message] &a&lL&F&LC&7&L: &fВы &aуспешно &fвыполнили этот квест!'
+      - '[refresh]'
+  'quest_5_yes':
+    material: DIAMOND_CHESTPLATE
+    slot: 24
+    priority: 3
+    display_name: '&f&l◈ &a&lП&a&lЯТЫЙ &a&lК&a&lВЕСТ &8(&aВыполнен&8)'
+    lore:
+    - ''
+    - '&a&l ┏ &fВам нужно убить &a1000 &fигроков'
+    - '&a&l ┗ &fПрогресс: &a1000&8/&a1000'
+    - ''
+    - '&a&l ┏ &fНаграды:'
+    - '&a&l ┗ &a3 мега кейса с лайтами'
+    - ''
+    - '§8 ▸ &c§nОшибка§f, квест выполнен'
+    view_requirement:
+      requirements:
+        complete:
+         type: has permission
+         permission: 'killer.quest.6.yes'
+    left_click_commands:
+      - '[sound] ENTITY_PLAYER_LEVELUP'
+      - '[message] &a&lL&F&LC&7&L: &fКвест уже выполнен'
+      - '[refresh]'
+  # приз
+  'quest_prize_no':
+    material: basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvODBkODQxNGNmY2JiZGZkYjM4M2E4YjNmMzFkMjg5MTQ2ZjM4NjcyZDU3NGUxNTQyOTZlMTEwYWFkOWUxMTQyOCJ9fX0=
+    slot: 31
+    priority: 4
+    display_name: '&f&l◈ &a&lЗ&a&lАВЕРШИТЬ &a&lК&a&lАМПАНИЮ'
+    lore:  
+    - ''
+    - '&a&l ┏ &fСпасибо, что прошёл эту кампанию.'
+    - '&a&l ┗ &fЗдесь ты можешь забрать награду!'
+    - ''
+    - '§8 ▸ &c§nНажмите§f, чтобы завершить'
+    view_requirement:
+      requirements:
+        complete:
+         type: has permission
+         permission: 'killer.quest.prize.no'
+    left_click_commands:
+      - '[sound] ENTITY_PLAYER_LEVELUP'
+      - '[console] title %player_name% title {"text":"۩ Кампания успешно пройдена!","color":"green"}'
+      - '[console] customitems give %player_name% rune2'
+      - '[console] give %player_name% potion 1 {CustomPotionEffects:[{Id:1,Amplifier:2,Duration:3600},{Id:2,Amplifier:1,Duration:200},{Id:3,Amplifier:1,Duration:3600},{Id:5,Amplifier:1,Duration:3600},{Id:10,Amplifier:1,Duration:3600},{Id:11,Duration:3600},{Id:15,Duration:200},{Id:24,Duration:200},{Id:25,Duration:60}],CustomPotionColor:4059161,display:{Name:"§6§lЗЕЛЬЕ §2§l«§a§lКОШКИ§2§l»"}}'
+      - '[console] money give %player_name% 15000'
+      - '[console] lp user %player_name% permission unset killer.quest.prize.no'
+      - '[console] lp user %player_name% permission set killer.quest.prize.yes'
+      - '[console] lp user %player_name% permission set hunter.quests'
+      - '[console] p give %player_name% 240'
+      - '[message] &a&lL&F&LC&7&L: &fВы &aуспешно &fвыполнили этот квест!'
+      - '[refresh]'
+      - '[close]'
+  'quest_prize_yes':
+    material: basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvODBkODQxNGNmY2JiZGZkYjM4M2E4YjNmMzFkMjg5MTQ2ZjM4NjcyZDU3NGUxNTQyOTZlMTEwYWFkOWUxMTQyOCJ9fX0=
+    slot: 31
+    priority: 5
+    display_name: '&f&l◈ &c&lН&c&lЕДОСТУПНО'
+    lore:
+    - ''
+    - '&a&l ┏ &fСначала выполни последний'
+    - '&a&l ┗ &fквест в этой кампании!'
+    - ''
+    left_click_commands:
+      - '[message] &a&lL&F&LC&7&L: &fВыполни последнее задание!'
+      - '[refresh]'
+  'quest_prize_vsal':
+    material: barrier
+    slot: 31
+    view_requirement:
+      requirements:
+        complete:
+         type: has permission
+         permission: 'killer.quest.prize.yes'
+    priority: 3
+    display_name: '&f&l◈ &a&lЗ&a&lАВЕРШИТЬ &a&lК&a&lАМПАНИЮ &8(&aНаграда получена&8)'
+    lore:
+    - ''
+    - '&a&l ┏ &fСпасибо, что прошёл эту кампанию.'
+    - '&a&l ┗ &fМожешь приступить к кампании шахтёра!'
+    - ''
+    - '§8 ▸ &c§nОшибка§f, вы уже завершили кампанию'
+    left_click_commands:
+      - '[refresh]'
+#################################### FOOTER ####################################
+  "back":
+    material: spectral_arrow
+    display_name: "&a&lВЕРНУТЬСЯ НАЗАД"
+    lore: 
+      - "&a&l↳ &fНажмите, чтобы вернуться назад"
+    priority: 1
+    slot: 49
+    left_click_commands:
+    - "[player] quest1"
+    right_click_commands:
+    - "[player] quest1"
+  'HoweShop1':
+    material: stained_glass_pane
+    data: 5
+    display_name: '&3'
+    priority: 2
+    slots:
+    - 0
+    - 1
+    - 9
+    - 7
+    - 8
+    - 17
+    - 36
+    - 45
+    - 46
+    - 53
+    - 52
+    - 44
+  'HoweShop21':
+    material: stained_glass_pane
+    data: 0
+    display_name: '&3'
+    priority: 2
+    slots:
+    - 2
+    - 10
+    - 16
+    - 26
+    - 6
+    - 18
+    - 27
+    - 37
+    - 47
+    - 51
+    - 43
+    - 35

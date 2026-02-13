@@ -1,0 +1,9 @@
+Prefix: ''
+Help:
+- '&f| &a/mh reload &f- перезагрузить плагин.'
+- '&f| &a/mh info &f- получить информацию о плагине.'
+Money:
+  Pickup: '&a&lL&F&LC&7&L: &fВы подобрали &a$%s&f'
+  Take: '&a&lL&F&LC&7&L: &fВы подобрали &a$%s&f'
+NoPerm: '&a&lL&F&LC&7&L: &fОшибка, недостаточно прав.'
+Reload: '&a&lL&F&LC&7&L: &cКонфигурация перезагружена.'

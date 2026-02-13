@@ -1,0 +1,168 @@
+Enable: yes
+Menu-Name: '                 §0§l§nНабор§r'
+Rows: 6
+Command: 'kitelite'
+Items:
+- Slot: 12
+  Material: 276
+  NAME: ''
+  # Hide-Flags: unbreakable, attributes
+  enchantments:
+  - damage_all:4
+  - durability:2
+  - fire_aspect:1
+- Slot: 13
+  Material: BOW
+  NAME: ''
+  enchantments:
+  - power:4
+  - durability:1
+  - arrow_fire:1
+- Slot: 14
+  Material: arrow:48
+  NAME: ''
+- Slot: 15
+  Material: SHIELD
+  NAME: ''
+  # Hide-Flags: unbreakable, attributes
+  enchantments:
+  - durability:1
+- Slot: 16
+  Material: 279
+  NAME: ''
+  # Hide-Flags: unbreakable, attributes
+  enchantments:
+  - efficiency:4
+  - durability:1
+- Slot: 20
+  Material: 278
+  NAME: ''
+  enchantments:
+  - efficiency:4
+  - durability:1
+- Slot: 21
+  Material: 277
+  NAME: ''
+  enchantments:
+  - efficiency:4
+  - durability:1
+- Slot: 22
+  Material: 310
+  NAME: ''
+  enchantments:
+  - protection:3
+  - durability:1
+- Slot: 23
+  Material: 311
+  NAME: ''
+  enchantments:
+  - protection:4
+  - durability:2
+- Slot: 24
+  Material: 312
+  NAME: ''
+  enchantments:
+  - protection:4
+  - durability:2
+- Slot: 25
+  Material: 313
+  NAME: ''
+  enchantments:
+  - protection:4
+  - durability:2
+- Slot: 26
+  Material: 449
+  NAME: ''
+- Slot: 29
+  Material: cooked_beef:48
+  NAME: ''
+- Slot: 30
+  Material: golden_apple:16
+  NAME: ''
+- Slot: 31
+  Material: log:48
+  NAME: ''
+- Slot: 32
+  Material: log:48:1
+  NAME: ''
+- Slot: 33
+  Material: cobblestone:48
+  NAME: ''
+- Slot: 34
+  Material: stained_glass_pane:28:7
+  NAME: ''
+- Slot: 35
+  Material: torch:20
+  NAME: ''
+- Slot: 4, 6
+  Material: chest
+  NAME: ' §a§l◊ §a§lНАБОР §a§lELITE'
+  LORE:
+  - ''
+  - ' §a§l▸ §fНажмите сюда для'
+  - ' §a§l▸ §fПолучения набора §aELITE'
+  - ''
+  - ' §a§l➥ §fНабор доступен для §a§lELITE&f, &9&lМОДЕР'
+  - ''
+  Commands:
+  - 'kit elite'
+- Slot: 6, 6
+  Material: ender_chest
+  Points: 319
+  Points-message: '&a&lL&F&LC&7&L: &FУ вас недостаточно средств.'
+  NAME: ' §a§l◊ §a§lНАБОР §a&lELITE &8&l| &fЦена: &a319 λлайтов'
+  LORE:
+  - ''
+  - ' §a§l▸ §fНажмите сюда для'
+  - ' §a§l▸ §fПокупки набора §aELITE '
+  - ''
+  Commands:
+  - 'console: kit elite %player_name%'
+- Slot: 
+  - 1, 1
+  - 2, 1
+  - 3, 1
+  - 4, 1
+  - 5, 1
+  - 6, 1
+  - 7, 1
+  - 8, 1
+  - 9, 1
+  - 1, 2
+  - 2, 2
+  - 8, 2
+  - 9, 2
+  - 1, 3
+  - 9, 3
+  - 1, 4
+  - 9, 4
+  - 1, 5
+  - 2, 5
+  - 8, 5
+  - 9, 5
+  - 1, 6
+  - 2, 6
+  - 3, 6
+  #- 4, 6
+  - 5, 6
+  #- 6, 6
+  - 7, 6
+  - 8, 6
+  - 9, 6
+  Hide-Flags: 63
+  Material: stained_glass_pane:1:0
+  Close: always
+  Name: '&7'
+  Commands:
+  - 'menu'
+- Slot:
+  - 1
+  - 9
+  - 46
+  - 54
+  Hide-Flags: 63
+  Material: stained_glass_pane:1:0
+  Close: always
+  Name: ''
+  Commands:
+  - 'menu'

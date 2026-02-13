@@ -1,0 +1,34 @@
+MESSAGES:
+
+  PREFIX:
+    SUCCESS: '&a&lL&F&LC&7&L:' # {success}
+    ERROR: '&a&lL&F&LC&7&L:' # {error}
+
+  HELPING:
+    - ''
+    - '&8&m----------------------------------------------------'
+    - '&e Помощь по плагину &6mytLeaveItems &8| &eТекущая версия: &f{version}'
+    - '&8 ▪ &f/leaveitems help'
+    - '&8 ▪ &f/leaveitems give <игрок> <предмет> &7[количество]'
+    - '&8 ▪ &f/leaveitems reload'
+    - ''
+    - '&e Создатель: &6MishaNeYT &e(&9https://discord.gg/Nz6tNVBN56&e)'
+    - '&8&m----------------------------------------------------'
+    - ''
+
+  COMMAND:
+    PERMISSION: '{error} &fКоманда не найдена или введена неправильно!'
+    CONSOLE: '{error} &fПроизошла неизвестная ошибка!'
+    RELOAD: '{success} &fПлагин &aуспешно &fперезагружен!'
+
+    USE:
+      ONLINE: '{error} &fИгрок не найден или же не находиться на сервере.'
+      NUMBER: '{error} &fКоличество должно быть числом!'
+      WORLD_DISABLE: '{error} &fВ этом мире запрещено использовать этот предмет!'
+
+    SUCCESS:
+      GIVE: '{success} &fВы &aуспешно &fвыдали игроку &7{player} &fпредмет &e{item}'
+      GIVE_AMOUNT: '{success} &fВы &aуспешно &fвыдали игроку &7{player} &fпредмет &e{item} &fколичество &e{amount}x'
+
+  INTERACT:
+    COOLDOWN: '{success} &fВы сможете использовать этот предмет через &a{time}с'

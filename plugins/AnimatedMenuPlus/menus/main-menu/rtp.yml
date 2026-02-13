@@ -1,0 +1,106 @@
+Enable: yes
+Menu-Name: '§8§nРандомная телепортация§r'
+Rows: 5
+Command:
+  Name: rtp 
+  Fallback: '123'
+Items:
+- Slot: 21
+  Material: 326
+  NAME: ' §6§l◊ §a§lТЕЛЕПОРТАЦИЯ В БЕЗОПАСНОЕ МЕСТО'
+  LORE:
+  - ''
+  - ' §6§l▸ §fНажмите сюда для'
+  - ' §6§l▸ §fТелепорта в §aбезопасное место'
+  - ''
+  - ' §6§l➥ §fТелепорт доступен §aвсем'
+  Commands:
+  - 'tpr safe'
+- Slot: 23
+  Material: 335
+  NAME: ' §6§l◊ §a§lТЕЛЕПОРТАЦИЯ В ДАЛЕКОЕ МЕСТО'
+  LORE:
+  - ''
+  - ' §6§l▸ §fНажмите сюда для'
+  - ' §6§l▸ §fТелепорта в §aдалекое место'
+  - ''
+  - ' §6§l➥ §fТелепорт доступен от &a&lᴇʟɪᴛᴇ'
+  Commands:
+  - 'tpr far'
+- Slot: 25
+  Material: 327
+  NAME: ' §6§l◊ §a§lТЕЛЕПОРТАЦИЯ ОКОЛО ИГРОКОВ'
+  LORE:
+  - ''
+  - ' §6§l▸ §fНажмите сюда для'
+  - ' §6§l▸ §fТелепорта §aоколо игроков'
+  - ''
+  - ' §6§l➥ §fТелепорт доступен от &b&lʟᴇɢᴇɴᴅ'
+  - ''
+  Commands:
+  - 'tpr near'
+- Slot: 
+  - 2
+  - 3
+  - 4
+  - 5
+  - 6
+  - 7
+  - 8
+  - 10
+  - 22
+  - 24
+  - 11
+  - 17
+  - 18
+  - 19
+  - 27
+  - 28
+  - 29
+  - 35
+  - 36
+  - 38
+  - 39
+  - 40
+  - 41
+  - 42
+  - 43
+  - 44
+  Hide-Flags: 63
+  Material: stained_glass_pane:1:5
+  Close: always
+  Name: '&7'
+  Commands:
+  - 'menu'
+- Slot:
+  - 1
+  - 9
+  - 37
+  - 46
+  Hide-Flags: 63
+  Material: stained_glass_pane:1:0
+  Close: always
+  Name: ''
+  Commands:
+  - 'menu'
+- Slot: 
+  - 12
+  - 13
+  - 15
+  - 30
+  - 31
+  - 32
+  - 33
+  - 34
+  - 31
+  - 14
+  - 16
+  - 20
+  - 26
+  - 32
+  Hide-Flags: 63
+  Material: stained_glass_pane:1:0
+  Close: always
+  Name: '&7'
+  Commands:
+  - 'menu'

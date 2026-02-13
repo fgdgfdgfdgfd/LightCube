@@ -1,0 +1,448 @@
+menu_title: '&a&l↯ &0&lОхотник'
+open_command: minehype_quest.hunter
+size: 54
+open_requirement:
+  requirements:
+    permission:
+      type: has permission
+      permission: hunter.quests
+      deny_commands:
+        - '[message] &a&lL&F&LC&7&L: &fСначала выполните предыдущие квесты!'
+items:
+  # квест 1
+  'quest_1_no':
+    material: PORK
+    slot: 20
+    priority: 2
+    display_name: '&f&l◈ &a&lП&a&lЕРВЫЙ &a&lК&a&lВЕСТ'
+    lore:
+    - ''
+    - '&a&l ┏ &fВам нужно убить &a50 &fзомби'
+    - '&a&l ┗ &fПрогресс: &a%statistic_kill_entity:Zombie%&8/&a50'
+    - ''
+    - '&a&l ┏ &fНаграды:'
+    - '&a&l ┗ &a$10500'
+    - ''
+    - '§8 ▸ &a§nНажмите§f, чтобы сдать'
+    left_click_requirement:
+      requirements:
+        quest_check:
+          type: javascript
+          expression: '%statistic_kill_entity:Zombie% >= 50'
+          deny_commands:
+          - '[sound] BLOCK_LEVER_CLICK'
+    left_click_commands:
+      - '[sound] ENTITY_PLAYER_LEVELUP'
+      - '[console] lp user %player_name% permission set hunter.quest.2'
+      - '[console] lp user %player_name% permission set hunter.quest.3.no'
+      - '[console] money give %player_name% 10500'
+      - '[message] &a&lL&F&LC&7&L: &fВы &aуспешно &fвыполнили этот квест!'
+      - '[refresh]'
+  'quest_1_yes':
+    material: PORK
+    slot: 20
+    priority: 1
+    display_name: '&f&l◈ &a&lП&a&lЕРВЫЙ &a&lК&a&lВЕСТ &8(&aВыполнен&8)'
+    lore:
+    - ''
+    - '&a&l ┏ &fВам нужно убить &a50 &fзомби'
+    - '&a&l ┗ &fПрогресс: &a50&8/&a50'
+    - ''
+    - '&a&l ┏ &fНаграды:'
+    - '&a&l ┗ &a$1500'
+    - ''
+    - '§8 ▸ &c§nОшибка§f, квест выполнен'
+    view_requirement:
+      requirements:
+        complete:
+         type: has permission
+         permission: 'hunter.quest.2'
+    left_click_commands:
+      - '[sound] ENTITY_PLAYER_LEVELUP'
+      - '[message] &a&lL&F&LC&7&L: &fКвест уже выполнен'
+      - '[refresh]'
+
+  # квест 2
+  'quest_2_no1':
+    material: BARRIER
+    slot: 21
+    priority: 5
+    display_name: '&f&l◈ &c&lНЕДОСТУПНО'
+    lore:
+    - ''
+    - '&a&l ┏ &fДля начала выполните'
+    - '&a&l ┗ &fпредыдущие задания'
+    - ''
+  'quest_2_no':
+    material: RAW_BEEF
+    slot: 21
+    priority: 4
+    display_name: '&f&l◈ &a&lВ&a&lТОРОЙ &a&lК&a&lВЕСТ'
+    lore:
+    - ''
+    - '&a&l ┏ &fВам нужно убить &a80 &fзомби'
+    - '&a&l ┗ &fПрогресс: &a%statistic_kill_entity:Zombie%&8/&a80'
+    - ''
+    - '&a&l ┏ &fНаграды:'
+    - '&a&l ┗ &a120 λлайтов'
+    - ''
+    - '§8 ▸ &a§nНажмите§f, чтобы сдать'
+    view_requirement:
+      requirements:
+        complete:
+         type: has permission
+         permission: 'hunter.quest.3.no'
+    left_click_requirement:
+      requirements:
+        quest_check:
+          type: javascript
+          expression: '%statistic_kill_entity:Zombie% >= 80'
+          deny_commands:
+          - '[sound] BLOCK_LEVER_CLICK'
+    left_click_commands:
+      - '[sound] ENTITY_PLAYER_LEVELUP'
+      - '[console] lp user %player_name% permission unset hunter.quest.3.no'
+      - '[console] lp user %player_name% permission set hunter.quest.3.yes'
+      - '[console] lp user %player_name% permission set hunter.quest.4.no'
+      - '[console] p give %player_name% 120'
+      - '[message] &a&lL&F&LC&7&L: &fВы &aуспешно &fвыполнили этот квест!'
+      - '[refresh]'
+  'quest_2_yes':
+    material: RAW_BEEF
+    slot: 21
+    priority: 3
+    display_name: '&f&l◈ &a&lВ&a&lТОРОЙ &a&lК&a&lВЕСТ &8(&aВыполнен&8)'
+    lore:
+    - ''
+    - '&a&l ┏ &fВам нужно убить &a80 &fзомби'
+    - '&a&l ┗ &fПрогресс: &a80&8/&a80'
+    - ''
+    - '&a&l ┏ &fНаграды:'
+    - '&a&l ┗ &a120 λлайтов'
+    - ''
+    - '§8 ▸ &c§nОшибка§f, квест выполнен'
+    view_requirement:
+      requirements:
+        complete:
+         type: has permission
+         permission: 'hunter.quest.3.yes'
+    left_click_commands:
+      - '[sound] ENTITY_PLAYER_LEVELUP'
+      - '[message] &a&lL&F&LC&7&L: &fКвест уже выполнен'
+      - '[refresh]'
+  # квест 3
+  'quest_3_no1':
+    material: BARRIER
+    slot: 22
+    priority: 5
+    display_name: '&f&l◈ &c&lНЕДОСТУПНО'
+    lore:
+    - ''
+    - '&a&l ┏ &fДля начала выполните'
+    - '&a&l ┗ &fпредыдущие задания'
+    - ''
+  'quest_3_no':
+    material: GOLDEN_APPLE
+    slot: 22
+    priority: 4
+    display_name: '&f&l◈ &a&lТ&a&lРЕТИЙ &a&lК&a&lВЕСТ'
+    lore:
+    - ''
+    - '&a&l ┏ &fВам нужно убить &a150 &fзомби'
+    - '&a&l ┗ &fПрогресс: &a%statistic_kill_entity:Zombie%&8/&a150'
+    - ''
+    - '&a&l ┏ &fНаграды:'
+    - '&a&l ┗ &a250 λлайтов'
+    - ''
+    - '§8 ▸ &a§nНажмите§f, чтобы сдать'
+    view_requirement:
+      requirements:
+        complete:
+         type: has permission
+         permission: 'hunter.quest.4.no'
+    left_click_requirement:
+      requirements:
+        quest_check:
+          type: javascript
+          expression: '%statistic_kill_entity:Zombie% >= 150'
+          deny_commands:
+          - '[sound] BLOCK_LEVER_CLICK'
+    left_click_commands:
+      - '[sound] ENTITY_PLAYER_LEVELUP'
+      - '[console] lp user %player_name% permission unset hunter.quest.4.no'
+      - '[console] lp user %player_name% permission set hunter.quest.4.yes'
+      - '[console] lp user %player_name% permission set hunter.quest.5.no'
+      - '[console] p give %player_name% 250'
+      - '[message] &a&lL&F&LC&7&L: &fВы &aуспешно &fвыполнили этот квест!'
+      - '[refresh]'
+  'quest_3_yes':
+    material: GOLDEN_APPLE
+    slot: 22
+    priority: 3
+    display_name: '&f&l◈ &a&lТ&a&lРЕТИЙ &a&lК&a&lВЕСТ &8(&aВыполнен&8)'
+    lore:
+    - ''
+    - '&a&l ┏ &fВам нужно убить &a150 &fзомби'
+    - '&a&l ┗ &fПрогресс: &a150&8/&a150'
+    - ''
+    - '&a&l ┏ &fНаграды:'
+    - '&a&l ┗ &a250 λлайтов'
+    - ''
+    - '§8 ▸ &c§nОшибка§f, квест выполнен'
+    view_requirement:
+      requirements:
+        complete:
+         type: has permission
+         permission: 'hunter.quest.4.yes'
+    left_click_commands:
+      - '[sound] ENTITY_PLAYER_LEVELUP'
+      - '[message] &a&lL&F&LC&7&L: &fКвест уже выполнен'
+      - '[refresh]'
+  # квест 4
+  'quest_4_no1':
+    material: BARRIER
+    slot: 23
+    priority: 5
+    display_name: '&f&l◈ &c&lНЕДОСТУПНО'
+    lore:
+    - ''
+    - '&a&l ┏ &fДля начала выполните'
+    - '&a&l ┗ &fпредыдущие задания'
+    - ''
+  'quest_4_no':
+    material: EYE_OF_ENDER
+    slot: 23
+    priority: 4
+    display_name: '&f&l◈ &a&lЧ&a&lЕТВЁРТЫЙ &a&lК&a&lВЕСТ'
+    lore:
+    - ''
+    - '&a&l ┏ &fВам нужно убить &a200 &fскелетов'
+    - '&a&l ┗ &fПрогресс: &a%statistic_kill_entity:Skeleton%&8/&a200'
+    - ''
+    - '&a&l ┏ &fНаграды:'
+    - '&a&l ┗ &a5 кейсов с титулами'
+    - ''
+    - '§8 ▸ &a§nНажмите§f, чтобы сдать'
+    view_requirement:
+      requirements:
+        complete:
+         type: has permission
+         permission: 'hunter.quest.5.no'
+    left_click_requirement:
+      requirements:
+        quest_check:
+          type: javascript
+          expression: '%statistic_kill_entity:Skeleton% >= 200'
+          deny_commands:
+          - '[sound] BLOCK_LEVER_CLICK'
+    left_click_commands:
+      - '[sound] ENTITY_PLAYER_LEVELUP'
+      - '[console] lp user %player_name% permission unset hunter.quest.5.no'
+      - '[console] lp user %player_name% permission set hunter.quest.5.yes'
+      - '[console] lp user %player_name% permission set hunter.quest.6.no'
+      - '[console] cases give %player_name% title 5'
+      - '[message] &a&lL&F&LC&7&L: &fВы &aуспешно &fвыполнили этот квест!'
+      - '[refresh]'
+  'quest_4_yes':
+    material: EYE_OF_ENDER
+    slot: 23
+    priority: 3
+    display_name: '&f&l◈ &a&lЧ&a&lЕТВЁРТЫЙ &a&lК&a&lВЕСТ &8(&aВыполнен&8)'
+    lore:
+    - ''
+    - '&a&l ┏ &fВам нужно убить &a200 &fскелетов'
+    - '&a&l ┗ &fПрогресс: &a200&8/&a200'
+    - ''
+    - '&a&l ┏ &fНаграды:'
+    - '&a&l ┗ &a5 кейсов с титулами'
+    - ''
+    - '§8 ▸ &c§nОшибка§f, квест выполнен'
+    view_requirement:
+      requirements:
+        complete:
+         type: has permission
+         permission: 'hunter.quest.5.yes'
+    left_click_commands:
+      - '[sound] ENTITY_PLAYER_LEVELUP'
+      - '[message] &a&lL&F&LC&7&L: &fКвест уже выполнен'
+      - '[refresh]'
+  # квест 5
+  'quest_5_no1':
+    material: BARRIER
+    slot: 24
+    priority: 5
+    display_name: '&f&l◈ &c&lНЕДОСТУПНО'
+    lore:
+    - ''
+    - '&a&l ┏ &fДля начала выполните'
+    - '&a&l ┗ &fпредыдущие задания'
+    - ''
+  'quest_5_no':
+    material: basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMzY0YjNkMzhmYWE1ZGE0MDg4OGU5NzA1NmE0YTU3MmU5ZDMxMWU5MDZiMjhiNTU1N2M2YjQyNTdkMjY3YzIwOSJ9fX0=
+    slot: 24
+    priority: 4
+    display_name: '&f&l◈ &a&lП&a&lЯТЫЙ &a&lК&a&lВЕСТ'
+    lore:
+    - ''
+    - '&a&l ┏ &fВам нужно убить &a25.000 &fлюбых мобов'
+    - '&a&l ┗ &fПрогресс: &a%statistic_mob_kills%&8/&a25.000'
+    - ''
+    - '&a&l ┏ &fНаграды:'
+    - '&a&l ┗ &a1000 λлайтов'
+    - '&a&l ┗ &a3 кейса с титулами'
+    - ''
+    - '§8 ▸ &a§nНажмите§f, чтобы сдать'
+    view_requirement:
+      requirements:
+        complete:
+         type: has permission
+         permission: 'hunter.quest.6.no'
+    left_click_requirement:
+      requirements:
+        quest_check:
+          type: javascript
+          expression: '%statistic_mob_kills% >= 25000'
+          deny_commands:
+          - '[sound] BLOCK_LEVER_CLICK'
+    left_click_commands:
+      - '[sound] ENTITY_PLAYER_LEVELUP'
+      - '[console] lp user %player_name% permission unset hunter.quest.6.no'
+      - '[console] lp user %player_name% permission set hunter.quest.6.yes'
+      - '[console] lp user %player_name% permission set hunter.quest.5.no'
+      - '[console] lp user %player_name% permission set hunter.quest.prize.no'
+      - '[console] p give %player_name% 1000'
+      - '[console] cases give %player_name% title 3'
+      - '[message] &a&lL&F&LC&7&L: &fВы &aуспешно &fвыполнили этот квест!'
+      - '[refresh]'
+  'quest_5_yes':
+    material: basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMzY0YjNkMzhmYWE1ZGE0MDg4OGU5NzA1NmE0YTU3MmU5ZDMxMWU5MDZiMjhiNTU1N2M2YjQyNTdkMjY3YzIwOSJ9fX0=
+    slot: 24
+    priority: 3
+    display_name: '&f&l◈ &a&lП&a&lЯТЫЙ &a&lК&a&lВЕСТ &8(&aВыполнен&8)'
+    lore:
+    - ''
+    - '&a&l ┏ &fВам нужно убить &a25.000 &fлюбых мобов'
+    - '&a&l ┗ &fПрогресс: &a25.000&8/&a25.000'
+    - ''
+    - '&a&l ┏ &fНаграды:'
+    - '&a&l ┗ &a1000 λлайтов'
+    - '&a&l ┗ &a3 кейса с титулами'
+    - ''
+    - '§8 ▸ &c§nОшибка§f, квест выполнен'
+    view_requirement:
+      requirements:
+        complete:
+         type: has permission
+         permission: 'hunter.quest.6.yes'
+    left_click_commands:
+      - '[sound] ENTITY_PLAYER_LEVELUP'
+      - '[message] &a&lL&F&LC&7&L: &fКвест уже выполнен'
+      - '[refresh]'
+  # приз
+  'quest_prize_no':
+    material: basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvODBkODQxNGNmY2JiZGZkYjM4M2E4YjNmMzFkMjg5MTQ2ZjM4NjcyZDU3NGUxNTQyOTZlMTEwYWFkOWUxMTQyOCJ9fX0=
+    slot: 31
+    priority: 4
+    display_name: '&f&l◈ &a&lЗ&a&lАВЕРШИТЬ &a&lК&a&lАМПАНИЮ'
+    lore:  
+    - ''
+    - '&a&l ┏ &fСпасибо, что прошёл эту кампанию.'
+    - '&a&l ┗ &fЗдесь ты можешь забрать награду!'
+    - ''
+    - '§8 ▸ &a§nНажмите§f, чтобы завершить'
+    view_requirement:
+      requirements:
+        complete:
+         type: has permission
+         permission: 'hunter.quest.prize.no'
+    left_click_commands:
+      - '[sound] ENTITY_PLAYER_LEVELUP'
+      - '[console] title %player_name% title {"text":"۩ Кампания успешно пройдена!","color":"green"}'
+      - '[console] give %player_name% potion 1 {CustomPotionEffects:[{Id:25,Duration:200}],CustomPotionColor:16777215,display:{Name:"§6§lЗЕЛЬЕ §f§l«БАБОЧКА»"}}'
+      - '[console] money give %player_name% 15000'
+      - '[console] lp user %player_name% permission unset hunter.quest.prize.no'
+      - '[console] lp user %player_name% permission set hunter.quest.prize.yes'
+      - '[console] lp user %player_name% permission set wooder.quests'
+      - '[console] p give %player_name% 200'
+      - '[message] &a&lL&F&LC&7&L: &fВы &aуспешно &fвыполнили этот квест!'
+      - '[refresh]'
+      - '[close]'
+  'quest_prize_yes':
+    material: basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvODBkODQxNGNmY2JiZGZkYjM4M2E4YjNmMzFkMjg5MTQ2ZjM4NjcyZDU3NGUxNTQyOTZlMTEwYWFkOWUxMTQyOCJ9fX0=
+    slot: 31
+    priority: 5
+    display_name: '&f&l◈ &c&lНЕДОСТУПНО'
+    lore:
+    - ''
+    - '&a&l ┏ &fСначала выполни последний'
+    - '&a&l ┗ &fквест в этой кампании!'
+    - ''
+    left_click_commands:
+      - '[message] &a&lL&F&LC&7&L: &fВыполни последний квест!'
+      - '[refresh]'
+  'quest_prize_vsal':
+    material: barrier
+    slot: 31
+    view_requirement:
+      requirements:
+        complete:
+         type: has permission
+         permission: 'hunter.quest.prize.yes'
+    priority: 3
+    display_name: '&f&l◈ &a&lЗ&a&lАВЕРШИТЬ &a&lК&a&lАМПАНИЮ &8(&aНаграда получена&8)'
+    lore:
+    - ''
+    - '&a&l ┏ &fСпасибо, что прошёл эту кампанию.'
+    - '&a&l ┗ &fМожешь приступить к следующей кампании!'
+    - ''
+    - '§8 ▸ &c§nОшибка§f, вы уже завершили кампанию'
+    left_click_commands:
+      - '[refresh]'
+#################################### FOOTER ####################################
+  "back":
+    material: spectral_arrow
+    display_name: "&a&lВЕРНУТЬСЯ НАЗАД"
+    lore: 
+      - "&a&l↳ &fНажмите, чтобы вернуться назад"
+    priority: 1
+    slot: 49
+    left_click_commands:
+    - "[player] quest1"
+    right_click_commands:
+    - "[player] quest1"
+  'HoweShop1':
+    material: stained_glass_pane
+    data: 5
+    display_name: '&3'
+    priority: 2
+    slots:
+    - 0
+    - 1
+    - 9
+    - 7
+    - 8
+    - 17
+    - 36
+    - 45
+    - 46
+    - 53
+    - 52
+    - 44
+  'HoweShop21':
+    material: stained_glass_pane
+    data: 0
+    display_name: '&3'
+    priority: 2
+    slots:
+    - 2
+    - 10
+    - 16
+    - 26
+    - 6
+    - 18
+    - 27
+    - 37
+    - 47
+    - 51
+    - 43
+    - 35

@@ -1,0 +1,61 @@
+#
+# Файл регионов WorldGuard
+#
+# ПРЕДУПРЕЖДЕНИЕ: ЭТОТ ФАЙЛ АВТОМАТИЧЕСКИ СГЕНЕРИРОВАН. Если изменить этот файл
+# вручную, имейте в виду, ЧТО ОДИН НЕПРАВИЛЬНО ВВЕДЕННЫЙ СИМВОЛ МОЖЕТ ПОВЕРЕДИТЬ ФАЙЛ. Если
+# WorldGuard будет неспособен разобрать файл, ваши регионы НЕ ЗАГРУЗЯТСЯ, и
+# содержимое этого файла будет сброшено. Пожалуйста, используйте валидатор YAML, такой как
+# http://yaml-online-parser.appspot.com (для небольших файлов).
+#
+# НЕ ЗАБУДЬТЕ ПЕРИОДИЧЕСКИ ДЕЛАТЬ РЕЗЕРВНЫЕ КОПИИ.
+#
+regions:
+    regionboss:
+        min: {x: -61.0, y: 11.0, z: 9.0}
+        max: {x: -61.0, y: 14.0, z: 9.0}
+        members: {}
+        flags: {enderpearl: allow, chorus-fruit-teleport: deny, use: allow, invincible: deny,
+            pvp: allow, mob-spawning: allow}
+        owners: {}
+        type: cuboid
+        priority: 11
+    spawn:
+        min: {x: -915.0, y: 0.0, z: -534.0}
+        max: {x: 346.0, y: 255.0, z: 1011.0}
+        members: {}
+        flags: {enderpearl: deny, chorus-fruit-teleport: deny, invincible: allow,
+            use: allow, pvp: deny, mob-spawning: deny}
+        owners: {}
+        type: cuboid
+        priority: 0
+    spawnrtp:
+        min: {x: -77.0, y: 61.0, z: -16.0}
+        max: {x: -49.0, y: 65.0, z: 11.0}
+        members: {}
+        flags: {}
+        owners: {}
+        type: cuboid
+        priority: 0
+    pvp:
+        min: {x: -113.0, y: 0.0, z: -32.0}
+        max: {x: 7.0, y: 30.0, z: 86.0}
+        members: {}
+        flags: {enderpearl: allow, chorus-fruit-teleport: deny, invincible: deny,
+            use: allow, pvp: allow, mob-spawning: deny}
+        owners: {}
+        type: cuboid
+        priority: 10
+    __global__:
+        members: {}
+        flags: {}
+        owners: {}
+        type: global
+        priority: 0
+    svyatayavoda:
+        min: {x: -33.0, y: 65.0, z: 20.0}
+        max: {x: -24.0, y: 66.0, z: 30.0}
+        members: {}
+        flags: {invincible: allow, pvp: deny}
+        owners: {}
+        type: cuboid
+        priority: 0

@@ -1,0 +1,242 @@
+# Создатель плагина WinLocker - vk.com/winlocker02
+# Права:
+# wcooldowns.admin - Убрать кулдауны
+
+time:
+    days: '&a%size%д'
+    minutes: '&a%size%м'
+    seconds: '&a%size%с'
+    hours: '&a%size%ч'
+    now: '&a0с'
+
+groups:
+
+    admin:
+        tempban: 0
+        unban: 0
+    st.moder: 
+        ezspit: 5
+        broadcast: 60    
+        afk: 60
+        tpa: 8
+        call: 8
+        msg: 7
+        pm: 7
+        m: 7
+        r: 7
+    moder: 
+        ezspit: 5
+        broadcast: 160     
+        ban: 30
+        akyloffapi:afk: 60
+        afk: 60
+        tpa: 8
+        call: 8
+        msg: 7
+        pm: 7
+        m: 7
+        r: 7
+    st.helper: 
+        broadcast: 160     
+        ban: 20
+        afk: 60
+        akyloffapi:afk: 60
+        tpa: 8
+        call: 8
+        ezspit: 5
+        msg: 7
+        pm: 7
+        m: 7
+        r: 7
+    helper:
+        broadcast: 160
+        kick: 30
+        tempmute: 30
+        unmute: 30
+        day: 10
+        night: 10
+        sun: 10
+        rain: 10
+        setwarp: 3000
+        ext: 10
+        ptime: 10
+        afk: 30
+        akyloffapi:afk: 60
+        tpa: 8
+        call: 8
+        ezspit: 5
+        msg: 7
+        pm: 7
+        m: 7
+        r: 7
+        points: 60
+    youtube:
+        banip: 120
+        ebanip: 120
+        tempbanip: 120
+        emuteip: 120
+        etempbanip: 120
+        emute: 60
+        etempmute: 60
+        etempban: 60
+        ekick: 60
+        broadcast: 160
+        tempban: 120
+        kick: 120
+        tempmute: 60
+        unban: 60
+        unmute: 60
+        tpa: 8
+        call: 8
+        ezspit: 5
+        msg: 3
+        pm: 3
+        m: 3
+        r: 3
+        rtp: 1
+        points: 1
+    aristocrat: 
+        banip: 1800
+        ebanip: 1800
+        tempbanip: 1800
+        emuteip: 1800
+        etempbanip: 1800
+        emute: 1800
+        etempmute: 1800
+        etempban: 1800
+        ekick: 1800
+        broadcast: 120       
+        tempban: 1800
+        kick: 1800
+        tempmute: 1800
+        unban: 1800
+        unmute: 1800
+        tpa: 8
+        call: 8
+        ezspit: 5
+        msg: 1
+        pm: 1
+        m: 1
+        r: 1
+        points: 30
+    king: 
+        broadcast: 300
+        tempban: 1800
+        kick: 1800
+        tempmute: 1800
+        broadcast: 120
+        unban: 1800
+        unmute: 1800
+        /wand: 20
+        wand: 20
+        tpr far: 1
+        tpa: 8
+        call: 8
+        ezspit: 15
+        msg: 1
+        pm: 1
+        m: 1
+        r: 1
+        points: 180
+    phantom:
+        /wand: 20
+        wand: 20
+        tempban: 1800
+        kick: 650
+        broadcast: 200
+        tempmute: 1800
+        tempban: 1800
+        unmute: 1800
+        tpr far: 5
+        tpr near: 2
+        tpa: 10
+        call: 10
+        ezspit: 30
+        msg: 7
+        pm: 7
+        m: 7
+        r: 7
+    legend:
+        wand: 25
+        //wand: 25
+        broadcast: 240
+        kick: 1000
+        tempmute: 360
+        unmute: 360
+        setwarp: 30000
+        ptime: 45
+        tpr far: 5
+        tpr near: 5
+        tpa: 10
+        call: 10
+        ezspit: 40
+        msg: 7
+        pm: 7
+        m: 7
+        r: 7
+    elite:
+        /wand: 25
+        broadcast: 300
+        wand: 25
+        ptime: 60
+        tpr far: 15
+        msg: 7
+        cmi pm: 7
+        m: 7
+        r: 7
+        tpa: 10
+        call: 10
+        ezspit: 40
+        cmi msg: 7
+    prince:
+        /wand: 25
+        wand: 25
+        ptime: 90
+        msg: 5
+        pm: 5
+        m: 5
+        r: 5
+        tpa: 12
+        call: 12
+        ezspit: 40
+    hero:
+        /wand: 25
+        wand: 25
+        ext: 120
+        ptime: 120
+        msg: 5
+        pm: 5
+        m: 5
+        r: 5
+        tpa: 12
+        call: 12
+    epic:
+        /wand: 25
+        wand: 25
+        msg: 3
+        pm: 5
+        m: 5
+        r: 5
+        tpa: 12
+        call: 12
+    star:
+        /wand: 25
+        wand: 25
+        msg: 5
+        pm: 5
+        m: 5
+        r: 5
+        tpa: 12
+        call: 12
+    default:
+        /wand: 25
+        wand: 25
+        msg: 7
+        pm: 7
+        m: 7
+        r: 7
+        tpa: 12
+        call: 12
+messages:
+    prefix: '&a&lL&F&LC&7&L: &f'
+    cooldown: 'Вы сможете выполнить эту команду через &a%time%'

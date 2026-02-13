@@ -1,0 +1,25 @@
+Prefix: ''
+Commands:
+  Help:
+    Usage: '&cUsage: &e/dailyrewards %command% %usage%'
+    Commands:
+    - '&8&m-----------&8&l[ &aЕжедневные награды &8&l]&8&m-----------'
+    - ''
+    - '&2» &a/dailyrewards &f- Открыть меню.'
+    - '&2» &a/dailyrewards help &f- Меню помощи.'
+    - '&2» &a/dailyrewards reload &f- Перезагрузить плагин.'
+    - ''
+    - '&8&m--------------------------------------'
+Command:
+  Reload:
+    Exec: '&aКонфигурация перезагружена!'
+Time:
+  Sec: сек.
+  Min: мин.
+  Hour: ч.
+  Day: дн.
+Error:
+  NoPerm: '§a§lLIGHT§F§lCUBE§7§l: &fУ вас &cнедостаточно &fправ'
+  Number: '§a§lLIGHT§F§lCUBE§7§l: &fЧисло введено &cневерно'
+  NoPlayer: '§a§lLIGHT§F§lCUBE§7§l: &fИгрок не найден!'
+  Console: '&cЭта команда только для игроков!'
